@@ -1,0 +1,3785 @@
+#RWP1 fi 2026121201 3784
+
+
+
+
+
+
+
+Abu Dhabin emiirikunta
+Ajmanin emiraatti
+Dubain emiraatti
+Fujairan emiraatti
+Ras al-Khaiman emiraatti
+Sharjan emiraatti
+Umm al-Qaiwainin emiraatti
+Badahšan
+Badghisin maakunta
+Baghlanin maakunta
+Bamiyanin maakunta
+Farahin maakunta
+Faryabin maakunta
+Ghaznin maakunta
+Ghowrin maakunta
+Helmandin maakunta
+Heratin maakunta
+Kabulin maakunta
+Kapisan maakunta
+Logarin maakunta
+Nangarharin maakunta
+Nimruzin maakunta
+Kandaharin maakunta
+Qunduzin maakunta
+Takharin maakunta
+Vardakin maakunta
+Zabolin maakunta
+Paktikan maakunta
+Balkhin maakunta
+Jowzjanin maakunta
+Samanganin maakunta
+Sar-e Polin maakunta
+Konarin maakunta
+Laghmanin maakunta
+Paktian maakunta
+Khostin maakunta
+Nurestanin maakunta
+Uruzganin maakunta
+Parvanin maakunta
+Daikondin maakunta
+Panjshirin maakunta
+
+Saint George
+Saint John
+Saint Maryin kunta
+Saint Paulin pitäjä
+Saint Peterin kunta
+Saint Philipin kunta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Beratin maakunta
+Dibërin maakunta
+Durrësin maakunta
+Elbasanin maakunta
+Fierin maakunta
+Gjirokastërin maakunta
+Korçën maakunta
+Kukësin maakunta
+Lezhën maakunta
+Shkodërin maakunta
+Tiranan maakunta
+Vlorën maakunta
+
+
+
+Geghark'unik'
+Kotajk'
+Lorri
+Širak
+Sjunik'
+Tavuš
+Vajots' Dzor
+Jerevan
+Benguelan maakunta
+Bié
+
+Cuanza Norte
+Cuanza Sul
+Cunene
+Huambon maakunta
+Huila
+Malanjen maakunta
+Namiben maakunta
+
+Uigen maakunta
+Zairen maakunta
+Lunda Norte
+Lunda Sul
+Bengo
+Luandan maakunta
+
+
+
+Buenos Airesin maakunta
+Catamarcan maakunta
+Chacon maakunta
+Chubutin maakunta
+Córdoban maakunta
+Corrientesin maakunta
+
+Entre Ríosin maakunta
+Formosan maakunta
+Jujuyn maakunta
+La Pampan maakunta
+La Riojan maakunta
+Mendozan maakunta
+Misionesin maakunta
+Neuquénin maakunta
+Río Negron maakunta
+Saltan maakunta
+San Juanin maakunta
+San Luisin maakunta
+Santa Cruzin maakunta
+Santa Fen maakunta
+Santiago del Esteron maakunta
+Tulimaan
+Tucumánin maakunta
+
+
+
+
+
+
+
+Ala-Itävalta
+Ylä-Itävalta
+
+
+Tiroli
+
+
+Australian pääkaupunkiterritorio
+Uusi Etelä-Wales
+Pohjoisterritorio
+Queensland
+Etelä-Australia
+Tasmania
+Victoria
+Länsi-Australia
+
+
+
+Apšeronin piirikunta
+Ağcabədin piirikunta
+Ağdamin piirikunta
+Ağdaşin piirikunta
+Ağstafan piirikunta
+Ağsun piirikunta
+
+Astaran piirikunta
+Baku
+Balakənin piirikunta
+Bərdən piirikunta
+Beyləqanin piirikunta
+Biləsuvarin piirikunta
+Cəbrayılin piirikunta
+Cəlilabadin piirikunta
+Daşkəsənin piirikunta
+Şabranin piirikunta
+Füzulin piirikunta
+Gədəbəyn piirikunta
+Gəncə
+Goranboyn piirikunta
+Göyçayn piirikunta
+Hacıqabulin piirikunta
+İmişlin piirikunta
+İsmayıllın piirikunta
+Kəlbəcərin piirikunta
+Kürdəmirin piirikunta
+Laçınin piirikunta
+Lənkəranin piirikunta
+Lerikin piirikunta
+Masallın piirikunta
+Mingəçevir
+
+Nahitševan
+Neftçalan piirikunta
+Oğuzin piirikunta
+Qəbələn piirikunta
+Qaxin piirikunta
+Qazaxin piirikunta
+Qobustanin piirikunta
+Quban piirikunta
+Qubadlın piirikunta
+Qusarin piirikunta
+Saatlın piirikunta
+Sabirabadin piirikunta
+Şəkin piirikunta
+Şəki
+Salyanin piirikunta
+Şamaxın piirikunta
+Şəmkirin piirikunta
+Samuxin piirikunta
+Siyəzənin piirikunta
+Sumqayıt
+Şuşan piirikunta
+Tərtərin piirikunta
+Tovuzin piirikunta
+Ucarin piirikunta
+Xaçmazin piirikunta
+Göygölin piirikunta
+Xızın piirikunta
+Xocalın piirikunta
+Xocavəndin piirikunta
+Yardımlın piirikunta
+Yevlaxin piirikunta
+Yevlax
+Zəngilanin piirikunta
+Zaqatalan piirikunta
+Zərdabin piirikunta
+Bosnia ja Hertsegovinan federaatio
+Serbitasavalta
+Brčkon kaupunginosa
+
+
+
+
+
+
+
+
+
+
+Dhakan alue
+Khulnan alue
+Rajshahin alue
+Chittagongin alue
+Barisalin alue
+Sylhetin alue
+Rangpurin alue
+Mymensinghin alue
+Brysselin pääkaupunkialue
+
+Vallonia
+Boucle du Mouhoun
+Cascades
+
+
+
+
+
+
+Hauts-Bassins
+
+
+
+Sud-Ouest
+Blagoevgradin alue
+Burgasin alue
+Dobritšin alue
+Gabrovon alue
+
+Haskovon alue
+Kărdžalin alue
+Kjustendilin alue
+Lovetšin alue
+Montanan alue
+Pazardžikin alue
+Pernikin alue
+Plevenin alue
+Plovdivin alue
+Razgradin alue
+Rusen alue
+Šumenin alue
+Silistran alue
+Slivenin alue
+Smoljanin alue
+Sofian alue
+Stara Zagoran alue
+Tărgovišten alue
+Varnan alue
+Veliko Tărnovon alue
+Vidinin alue
+Vratsan alue
+Jambolin alue
+Muharraqn kuvernoraatti
+
+
+
+Bubanzan provinssi
+Bururin provinssi
+Cankuzon provinssi
+Cibitoken provinssi
+Gitegan provinssi
+Kayanzan provinssi
+Kirundon provinssi
+Makamban provinssi
+Muyingan provinssi
+Ngozin provinssi
+Rutanan provinssi
+Ruyigin provinssi
+Bujumbura Mairie
+Bujumbura Rural
+Rumongen provinssi
+
+Atakora
+Atlantique
+Borgou
+Collines
+Kouffo
+
+
+
+Ouémé
+Plateau
+Zou
+Hamiltonin pitäjä
+Hamilton
+Sandysin pitäjä
+Warwickin kunta
+
+Brunei ja Muara
+
+
+Chuquisaca
+Cochabamba
+Beni
+La Pazin departementti
+Oruron departementti
+Pando
+Potosí
+Santa Cruz
+Tarija
+
+
+
+
+
+
+
+
+
+Distrito Federal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bimini
+
+Exuma
+
+Long
+
+Ragged Island
+Harbour Island
+
+Acklins
+Freeport
+Berrysaaret
+San Salvador
+Black Point
+Keski-Abaco
+Keski-Andros
+Keski-Eleuthera
+Crooked Island
+Itä- Grand Bahama
+Grand Cay
+Hope Town
+
+
+Pohjois-Abaco
+Pohjois-Andros
+Pohjois-Eleuthera
+
+Etelä-Abaco
+Etelä-Andros
+Etelä-Eleuthera
+Spanish Wells
+Länsi Grand Bahama
+Bumthang
+Chukha
+Tsirang
+Dagana
+Sarpang
+Haa
+Lhuntse
+Mongar
+Paro
+Pemagatshel
+Punakha
+Samtse
+Samdrup Jongkhar
+Zhemgang
+Trashigang
+Thimphu
+Trongsa
+Wangdue Phodrang
+
+Trashiyangste
+
+Ghanzi
+Kgalagadi
+Kgatleng
+Kweneng
+North-East District
+South-East District
+
+North-West District
+
+
+
+
+
+
+
+Brestin alue
+Homelin alue
+Hrodnan alue
+Minsk
+Minskin alue
+Mahiljoun alue
+Vitsebskin alue
+Belize
+Cayon kaupunginosa
+Corozalin kaupunginosa
+Orange Walkin kaupunginosa
+Stann Creekin kaupunginosa
+Toledonin kaupunginosa
+
+Brittiläinen Kolumbia
+
+New Brunswick
+Newfoundland ja Labrador
+
+
+Prinssi Edwardin saari
+Quebec
+
+
+Luoteisterritoriot
+
+Équateur
+Itä-Kasai
+
+Keski-Kongo
+Maniema
+Pohjois-Kivu
+Etelä-Kivu
+Ala-Uele
+Ylä-Katanga
+
+Ylä-Uele
+
+Kasai
+
+
+
+
+Keski-Kasai
+Mai-Ndombe
+
+Pohjois-Ubangi
+
+
+Tanganyika
+
+
+
+
+
+
+
+Kémo
+
+
+Nana-Mambéré
+
+
+Ouham-Pendé
+
+Nana-Grébizi
+Sangha-Mbaéré
+
+Bangui
+
+
+
+Bouenzan departmentti
+Kouiloun depatermentti
+Lékoumoun departmentti
+
+Niarin hallintoalue
+Plateauxin departmentti
+
+Poolin departmentti
+Brazzaville
+Cuvetten departmentti
+Cuvette-Ouestn departmentti
+
+Aargau
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+Bern
+Basel-Landschaft
+Basel-Stadt
+Fribourg
+Geneve
+Glarus
+Graubünden
+Kantoni Jura
+Luzern
+Neuchâtel
+Nidwalden
+Obwalden
+Sankt Gallen
+Schaffhausen
+Solothurn
+Schwyz
+Thurgau
+Ticino
+Uri
+Vaud
+Valais
+Zug
+Zürich
+Bas-Sassandran kaupunginosa
+Denguélén piirikunta
+Montagnesin piirikunta
+Lacsin piirikunta
+Lagunesin piirikunta
+Savanesin kaupunginosa
+Vallée du Bandaman kaupunginosa
+
+
+Comoé District
+Gôh-Djibouan piirikunta
+Sassandra-Marahouén piirikunta
+Woroban piiri
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaíson alue
+Aisén del General Carlos Ibáñez del Campo
+Antofagastan alue
+Araucanía
+Atacaman alue
+Biobíon alue
+Coquimbo
+Libertador General Bernardo O'Higginsin maakunta
+Magallanes y la Antártica Chilenan alue
+Maule
+Santiago Metropolitan maakunta
+Los Lagosin maakunta
+Tarapacá
+Arica-Parinacota
+Los Ríos
+
+East
+Littoral
+Luoteisalue
+West
+Southwest
+Adamawa
+Centre
+Extrême-Nord
+North
+South
+
+
+
+
+
+
+
+Heilongjiang
+He'nan
+Hebei
+
+
+Xinjiang
+Tiibetin autonominen alue
+
+Guangxi
+
+
+Sisä-Mongolia
+Ningxia
+
+Shanghai
+
+
+
+Tianjin
+
+
+
+
+Chongqing
+
+Antioquia
+Arauca
+Atlántico
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba
+Guaviare
+Guainía
+Huila
+Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andrés, Providencia y Santa Catalina
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
+Cundinamarca
+Bogotá
+Bolívar
+Boyacá
+Caldas
+Magdalena
+Alajuelan maakunta
+Cartagon maakunta
+Guanacasten maakunta
+Heredian maakunta
+Limónin maakunta
+Puntarenasin maakunta
+San Josén maakunta
+Pinar del Río
+
+Matanzasin lääni
+
+Camagüey
+Ciego de Ávila
+Cienfuegos
+Granma
+Guantánamo
+Holguín
+Las Tunasin provinssi
+Sancti Spíritusin lääni
+Santiago de Cuba
+Villa Claran lääni
+
+Mayabequen lääni
+Boa Vista
+Brava
+
+Paul
+Ribeira Grande
+Sal
+São Vicente
+Mosteiros
+Praia
+Santa Catarina
+Santa Cruz
+São Domingos
+São Filipe
+
+Tarrafal
+Porto Novo
+Ribeira Brava
+Ribeira Grande de Santiago
+Santa Catarina do Fogo
+
+São Salvador do Mundo
+Tarrafal de São Nicolau
+Famagustan alue
+Kyrenian alue
+Larnakan alue
+Nikosian alue
+Limassolin alue
+Pafoksen alue
+
+Etelä-Määrin lääni
+Etelä-Böömin lääni
+Vysočinan lääni
+Karlovy Varyn lääni
+Hradec Královén lääni
+Liberecin lääni
+Olomoucin lääni
+Määrin-Sleesian lääni
+Pardubicen lääni
+Plzeňin lääni
+Keski-Böömin lääni
+Ústín lääni
+Zlínin lääni
+
+Baijeri
+
+Hampuri
+
+Ala-Saksi
+
+
+
+
+
+Mecklenburg-Etu-Pommeri
+Saksi
+Saksi-Anhalt
+Thüringen
+Berliini
+Ali Sabiehin alue
+Obockin maakunta
+Tadjourahin maakunta
+Dikhilin maakunta
+
+Artan maakunta
+Pääkaupunkialue
+Keski-Jyllanti
+Pohjois-Jyllanti
+Sjælland
+Etelä-Tanskan alue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Duarte
+Espaillat
+
+La Altagracian provinssi
+
+La Romanan lääni
+María Trinidad Sánchezn lääni
+
+Pedernalesin lääni
+
+Hermanas Mirabalin lääni
+Samanán lääni
+Sánchez Ramírezin lääni
+San Juanin lääni
+
+Santiagon provinssi
+Santiago Rodríguezin provinssi
+Valverden lääni
+
+
+La Vegan provinssi
+Monseñornoueln provinssi
+
+San Cristóbalin lääni
+
+Peravian provinssi
+San José de Ocoan lääni
+Santo Domingon lääni
+Algerin maakunta
+Batnan maakunta
+Constantinen lääni
+Médéan provinssi
+Mostaganemin lääni
+Oranin maakunta
+Saïdan maakunta
+Sétifin provinssi
+Tiaretin provinssi
+Tizi Ouzoun lääni
+Tlemcenin kunta
+Béjaïan provinssi
+Biskra
+Blidan provinssi
+Bouïran provinssi
+Djelfan lääni
+Guelman provinssi
+Jijelin lääni
+Laghouat
+Mascaran lääni
+M'Silan lääni
+Oum El Bouaghin lääni
+Sidi Bel Abbèsn provinssi
+Skikdan lääni
+Tébessan lääni
+Adrarin maakunta
+Aïn Deflan provinssi
+Aïn Témouchentin provinssi
+Annaban maakunta
+Bécharin maakunta
+Bordj Bou Arréridjin provinssi
+Boumerdèsin lääni
+Chlefin maakunta
+El Bayadhn lääni
+El Oued Province
+El Tarfin lääni
+Ghardaïan maakunta
+Illizin maakunta
+Khenchelan lääni
+Milan provinssi
+Naaman provinssi
+Ouarglan maakunta
+Relizanen lääni
+Souk Ahrasin provinssi
+Tamanrassetin maakunta
+Tindoufin maakunta
+Tipasan provinssi
+Tissemsiltin provinssi
+Beni Abbesin maakunta
+Bordj Badji Mokhtarin maakunta
+
+
+
+
+
+
+
+Timimounin maakunta
+Galápagosin maakunta
+Azuay
+Bolívar
+
+Carchi
+
+Cotopaxi
+El Oro
+Esmeraldas
+Guayas
+Imbabura
+Loja
+Los Ríos
+Manabí
+Morona-Santiago
+
+Pichincha
+
+Zamora-Chinchipe
+Sucumbíos
+Napo
+
+Santa Elena
+Santo Domingo de los Tsáchilas
+
+Hiidenmaa
+Itä-Virumaa
+
+
+
+Länsi-Virumaa
+
+
+
+Saarenmaa
+
+
+
+
+Al-Daqahliyya
+Al-Bahr al-Ahmar
+Al-Buhaira
+Al-Fayyumin kuvernoraatti
+Al-Gharbiyyan kuvernoraatti
+Al-Iskandariyyan kuvernoraatti
+Al-Isma’iliyyan kuvernoraatti
+Al-Gizan kuvernoraatti
+Al-Minufiyya
+Al-Minyan kuvernoraatti
+Kairon kuvernoraatti
+Al-Qalyubiyya
+Al-Wadi al-Gadid
+Al-Šarqiyya
+Al-Suwaisin kuvernoraatti
+Assuanin kuvernoraatti
+Asyutin kuvernoraatti
+Bani Suwaifin kuvernementti
+Bur Sa’idin kuvernoraatti
+Dumjatin kuvernoraatti
+Kafr al-Šaykh
+Matruhin kuvernoraatti
+Qinan kuvernoraatti
+Suhaj
+Janub Sina’
+Šamal Sina'
+Luxorin kuvernoraatti
+Pohjoinen alue
+Eteläinen alue
+Eteläinen Punaisenmeren alue
+Gash-Barkan alue
+Keskinen alue
+Pohjoinen Punaisenmeren alue
+Baleaarit
+
+Madrid
+Murcia
+
+Asturia
+Kantabria
+
+Aragonia
+Kanariansaaret
+Kastilia-La Mancha
+Kastilia ja León
+Katalonia
+
+
+Baskimaa
+Valencia
+
+
+Addis Abeba
+Afar
+Amhara
+Benishangul-Gumuz
+Dire Dawa
+Gambela
+Harari
+Oromia
+Somali
+Tigré
+
+
+
+
+
+
+
+
+
+Päijät-Häme
+
+Etelä-Karjala
+Etelä-Savo
+
+
+Keski-Suomi
+Etelä-Pohjanmaa
+
+
+
+
+Lappi
+
+Itäinen alue
+
+
+
+Kosraen osavaltio
+Pohnpein osavaltio
+Chuuk
+Yapin osavaltio
+
+
+Sandoy
+Streymoy
+Suðuroy
+Vágar
+
+
+
+Normandia
+
+
+
+
+Uusi-Akvitania
+Oksitania
+
+Provence-Alpes-Côte d’Azur
+
+
+Haut Ogooué
+Moyen Ogooué
+Ngounié
+Nyanga
+Ogooué-Ivindon lääni
+Ogooué-Lolon provinssi
+Ogooué-Maritimen lääni
+Woleu-Ntemin provinssi
+Englanti
+Pohjois-Irlanti
+Skotlanti
+
+
+
+
+
+
+
+
+Abhasia
+Adžaria
+Tbilisi
+
+
+
+
+
+Ratša-Letškhumi ja Kvemo Svaneti
+Samegrelo ja Zemo Svaneti
+Samtskhe-Džavakheti
+Šida Kartli
+
+
+
+
+
+
+
+
+
+
+
+Greater Accra
+Ashantin hallintoalue
+Centralin hallintoalue
+Eastern Ghana
+Northern Ghana
+Voltan hallintoalue
+Westernin maakunta
+Upper East Ghana
+Upper West Ghana
+
+
+
+
+Otin hallintoalue
+Savannah hallintoalue
+
+
+
+
+
+
+
+Lower Riverin Alue
+Central Riverin Alue
+Upper River Division
+West Coast Division
+North Bank Division
+
+Bokén alue
+Kindian alue
+Faranahin alue
+Kankanin alue
+Labén alue
+Mamoun alue
+Nzérékoré
+
+Annobónin provinssi
+Bioko Norten provinssi
+Bioko Surin provinssi
+Centro Surin provinssi
+Kié-Ntemin provinssi
+Litoralin provinssi
+Wele-Nzasin provinssi
+
+Athos
+Itä-Makedonia ja Traakia
+Keski-Makedonia
+Länsi-Makedonia
+Thessalia
+Epeiros
+Jooniansaaret
+Länsi-Kreikka
+Keski-Kreikka
+Peloponnesos
+Attican maakunta
+Pohjois-Egean saaret
+Etelä-Egean saaret
+Kreeta
+Alta Verapaz
+Baja Verapazin departementti
+Chimaltenangon departmentti
+Chiquimula
+El Progreson departmentti
+Escuintlan departmentti
+Guatemala
+Huehuetenangon departmentti
+Izabal
+Jalapan Departementti
+Jutiapan departementti
+Petén
+Quetzaltenangon departementti
+Quichén departmentti
+Retalhuleun departmentti
+Sacatepéquezin departementti
+San Marcosin departmentti
+Santa Rosan departmentti
+Sololán departmentti
+Suchitepéquezin departmentti
+Totonicapánin departmentti
+Zacapan depatermentti
+Agana Heights
+
+Asan-Maina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bafatán alue
+Quinaran alue
+Oion alue
+Bolaman alue
+Cacheun alue
+Tombalin alue
+Gabún alue
+Bissau
+Biombon alue
+Barima-Waini
+Cuyuni-Mazaruni
+Demerara-Mahaica
+East Berbice-Corentyne
+Essequibo Islands-West Demerara
+
+Pomeroon-Supenaam
+Potaro-Siparuni
+Upper Demerara-Berbice
+Upper Takutu-Upper Essequibo
+
+
+
+
+
+Kwun Tong (piiri)
+
+
+
+
+
+
+
+Sha Tin (piiri)
+
+
+
+
+Atlántida
+Choluteca
+Colón
+Comayagua
+Copán
+Cortés
+El Paraiso
+Francisco Morazán
+Gracias a Dios
+Intibucán departmentti
+Islas de la Bahía
+La Pazin departementti
+Lempiran departmentti
+Ocotepeque
+Olancho
+Santa Bárbaran departmentti
+Valle
+Yoron departmentti
+Bjelovar-Bilogora
+Brod-Posavina
+Dubrovnik-Neretva
+Istrian piirikunta
+Karlovac
+‎Koprivnica-Križevci
+Krapina-Zagorje
+Lika-Senj
+Međimurje
+Osijek-Baranja
+Požega-Slavonia
+Primorje-Gorski Kotar
+Šibenik-Knin
+Sisak-Moslavina
+Split-Dalmatia
+Varaždinin piirikunta
+Virovitica-Podravina
+Vukovar-Syrmia
+Zadarin piirikunta
+Zagreb
+
+
+Artibonite
+
+
+Nord-Est
+Ouest
+
+
+Grand’Anse
+Nippes
+Bács-Kiskun
+Baranya
+Békés
+Borsod-Abaúj-Zemplén
+
+
+Fejér
+Győr-Moson-Sopron
+
+Heves
+
+Nógrád
+Pest
+Somogy
+
+
+Tolna
+Vas
+Veszprém
+Zala
+
+Bali
+Bengkulu
+Jakarta
+Jambi
+Keski-Jaava
+Itä-Jaava
+Daérah Istiméwa Yogyakarta
+Länsi-Kalimantan
+Etelä-Kalimantan
+Keski-Kalimantan
+Itä-Kalimantan
+Lampung
+Läntinen Nusa Tenggara
+Itäinen Nusa Tenggara
+Keski-Sulawesi
+Kaakkois-Sulawesi
+Länsi-Sumatra
+Pohjois-Sumatra
+Molukit
+Pohjois-Molukit
+Länsi-Jaava
+Pohjois-Sulawesi
+Etelä-Sumatra
+
+Gorontalo
+Bangka-Belitung
+Papua
+Riau
+Etelä-Sulawesi
+Länsi-Papua
+Riausaaret
+Länsi-Sulawesi
+Pohjois-Kalimantan
+Lounais-Papua
+
+
+
+
+
+
+
+Eteläinen hallintoalue
+Keski-Israelin hallintoalue
+Pohjoinen hallintoalue
+Haifan hallintoalue
+
+Jerusalemin hallintoalue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andamaanit ja Nikobaarit
+Andhra Pradesh
+
+Chandigarh
+Delhi
+Gujarat
+Haryana
+Himachal Pradesh
+Jammu ja Kashmir
+Kerala
+Lakshadweep
+Maharashtra
+
+Meghalaya
+Karnataka
+Nagaland
+Orissa
+Puducherry
+Punjab
+Rajasthan
+Tamil Nadu
+
+Länsi-Bengali
+
+Arunachal Pradesh
+
+
+Bihar
+
+
+Chhattisgarh
+Jharkhand
+Uttarakhand
+Telangana
+
+
+Al-Anbar
+Basra
+Al-Muthanna
+Qadisiyya
+Sulaymaniyya
+Babil
+Bagdad
+Dahuk
+Dhi Qar
+Diyala
+Erbil
+Karbalan maakunta
+Kirkukin maakunta
+Maysan
+Ninawa
+Wasit
+Najaf
+Salah al-Din
+Halabja
+Āzārbāyjān-e Gharbī
+Chahār Mahāl ja Bakhtīārī
+Sīstān ja Balūchestān
+Boyer Ahmadī ja Kohkīlūyeh
+Fārs
+Gīlān
+Hamadān
+Ilām
+Hormozgān
+Kermānšāh
+Khūzestān
+Kordestān
+Būšehr
+Lorestān
+Semnān
+Tehrān
+Eṣfahān
+Kermān
+Ardabīl
+Āzārbāyjān-e Sharqī
+Markazī
+Māzandarān
+Zanjān
+Golestanin provinssi
+Qazvīn
+Qom
+Yazd
+Khorāsān-e Junoubi
+Khorāsān-e Razavi
+Khorāsān-e Shomali
+Ālborz
+
+Höfuðborgarsvæðið
+Norðurland eystra
+Norðurland vestra
+
+
+Länsivuonot
+
+
+
+
+
+
+Friuli-Venezia Giulia
+Latium
+
+
+
+
+
+Apulia
+Sardinia
+Sisilia
+
+Etelä-Tiroli
+
+Aostanlaakso
+
+
+
+
+Clarendon kunta
+Hanoverin kunta
+Manchesterin kunta
+Portlandin kunta
+
+Saint Ann
+Saint Catherine Parish
+Saint Elizabethin kunta
+Saint Jamesin pitäjä
+Saint Maryin pitäjä
+Saint Thomasin kunta
+Trelawnyin kunta
+Westmorelandin pitäjä
+Kingstonin kunta
+Al Balqa'
+
+At Tafilah
+
+Amman
+Az Zarqa
+
+Ma'an
+Ajlun
+Al 'Aqabah
+Jarash
+Madaba
+Aichin prefektuuri
+Akitan prefektuuri
+Aomorin prefektuuri
+Chiban prefektuuri
+Ehimen prefektuuri
+Fukuin prefektuuri
+Fukuokan prefektuuri
+Fukushiman prefektuuri
+Gifun prefektuuri
+Gunman prefektuuri
+Hiroshiman prefektuuri
+
+Hyōgon prefektuuri
+Ibarakin prefektuuri
+Ishikawan prefektuuri
+Iwaten prefektuuri
+Kagawan prefektuuri
+Kagoshiman prefektuuri
+Kanagawan prefektuuri
+Kōchin prefektuuri
+Kumamoton prefektuuri
+Kioton prefektuuri
+Mien prefektuuri
+Miyagin prefektuuri
+Miyazakin prefektuuri
+Naganon prefektuuri
+Nagasakin prefektuuri
+Naran prefektuuri
+Niigatan prefektuuri
+Ōitan prefektuuri
+Okayaman prefektuuri
+Osakan prefektuuri
+Sagan prefektuuri
+Saitaman prefektuuri
+Shigan prefektuuri
+Shimanen prefektuuri
+Shizuokan prefektuuri
+Tochigin prefektuuri
+Tokushiman prefektuuri
+Tokio
+Tottorin prefektuuri
+Toyaman prefektuuri
+Wakayaman prefektuuri
+Yamagatan prefektuuri
+Yamaguchin prefektuuri
+Yamanashin prefektuuri
+Okinawan prefektuuri
+Nairobin piirikunta
+Baringon piirikunta
+Bometin piirikunta
+Bungoman piirikunta
+Busian piirikunta
+
+Embun piirikunta
+Garissan piirikunta
+Homa Bayn piirikunta
+Isiolon piirikunta
+Kajiadon piirikunta
+Kakamegan piirikunta
+Kerichon piirikunta
+Kiambun piirikunta
+Kilifin piirikunta
+Kirinyagan piirikunta
+Kisiin piirikunta
+Kisumun piirikunta
+Kituin piirikunta
+Kwalen piirikunta
+Laikipian piirikunta
+
+Machakosin piirikunta
+Makuenin piirikunta
+Manderan piirikunta
+Marsabitin piirikunta
+Merun piirikunta
+Migorin piirikunta
+Mombasan piirikunta
+Murangan piirikunta
+Nakurun piirikunta
+
+Narokin piirikunta
+Nyamiran piirikunta
+Nyandaruan piirikunta
+Nyerin piirikunta
+Samburun piirikunta
+Siayan piirikunta
+Taita-Tavetan piirikunta
+Tana Riverin piirikunta
+Tharaka-Nithin piirikunta
+Trans-Nzoian piirikunta
+Turkanan piirikunta
+Uasin Gishun piirikunta
+Vihigan piirikunta
+Wajirin piirikunta
+Länsi-Pokotin piirikunta
+Biškek
+Tšyin alue
+Žalal-Abadin alue
+Narynin alue
+Talasin alue
+Yssyk-Kölin alue
+Ošin alue
+Batkenin alue
+Kâmpóng Cham
+Kâmpóng Chhnăng
+Kâmpóng Spœ
+Kâmpóng Thum
+Kândal
+Kaôh Kông
+Krâchéh
+Môndôl Kiri
+Poŭthĭsăt
+Preăh Vihéar
+Prey Vêng
+Stŏeng Trêng
+Svay Riĕng
+Takêv
+Kâmpôt
+
+Rôtanak Kiri
+Siĕm Réab
+Bântéay Méancheăy
+Kêb
+Ŏtâr Méancheăy
+Sihanoukville
+Băt Dâmbâng
+Pailĭn
+
+Gilbertsaaret
+
+Phoenixsaaret
+Anjouan
+Iso-Komori
+
+
+Saint Anne Sandy Pointin kunta
+Saint George Basseterrein kunta
+Saint George Gingerlandin kunta
+Saint James Windwardin kunta
+Saint John Capisterrein kunta
+Saint John Figtreein kunta
+
+Saint Paul Capisterrein kunta
+Saint Paul Charlestownin kunta
+Saint Peter Basseterrein kunta
+Saint Thomas Lowlandin kunta
+Saint Thomas Middle Islandin kunta
+Trinity Palmetto Pointin kunta
+Chagang
+Etelä-Hamgyŏng
+Etelä-Hwanghae
+Pohjois-Hwanghae
+Kangwŏn
+Pohjois-P'yŏngan
+Pjongjang
+
+
+Etelä-P'yŏngan
+Pohjois-Hamgyŏng
+Rasŏn
+
+Jeju
+Pohjois-Jeolla
+Pohjois-Chungcheon
+
+
+Soul
+
+Gyeonggi
+Pohjois-Gyeongsang
+
+Etelä-Jeolla
+Etelä-Chungcheong
+
+
+Etelä-Gyeongsang
+
+Sejong
+
+Al Ahmadin kuvernoraatti
+
+Al Farwaniyahn kuvernoraatti
+Hawalli
+Mubarak Al-Kabeern kuvernoraatti
+
+
+
+
+
+
+Almaty maakunta
+
+Aqmolan alue
+Aqtöben alue
+
+Atıraw’n alue
+Länsi-Kazakstanin alue
+
+Mañğıstaw’n alue
+Türkistanin alue
+Pavlodarin alue
+Karakandan alue
+Abain alue
+Jetısun alue
+Ūlytaun alue
+Qostanayn alue
+Kyzyl-Ordan alue
+Itä-Kazakstanin alue
+
+Pohjois-Kazakstanin alue
+Jambılin alue
+
+
+
+Oudomxai
+
+Xiangkhouangin lääni
+
+Loung Namtha
+Lūang Phabāng
+Phongsali
+
+Savannakhet
+Bokeo
+
+Vientiane (prefektuuri)
+Xekong
+Vientiane
+
+Beiruin kuvernoraatti
+Mount Lebanonin kuvernoraatti
+Etelä-Libanonin hallintoalue
+Nabatîyén alue
+Bekaan laakson hallintoalue
+North kuvernoraatti
+
+
+
+
+
+
+
+Laborie Quarter
+Micoud Quarter
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sri Lankan keskinen provinssi
+Sri Lankan keskipohjoinen provinssi
+Sri Lankan luoteisprovinssi
+Sabaragamuwa
+Sri Lankan eteläinen provinssi
+Uva
+Sri Lankan läntinen provinssi
+Sri Lankan itäinen provinssi
+Sri Lankan pohjoinen provinssi
+Bong
+Nimba
+Sinoe
+Grand Bassan kunta
+Grand Cape Mountin kunta
+Maryland
+Montserrado
+Bomi
+Grand Krun kunta
+Margibin kunta
+Rivercessin kunta
+Grand Gedehin kunta
+Lofa
+Gbarpolu
+River Geen kunta
+
+Butha-Buthen alue
+Leriben alue
+Mafeteng
+Maserun alue
+Mohale's Hoekin kaupunginosa
+
+Qacha'snekin kaupunginosa
+
+
+Alytusin lääni
+Kaunasin lääni
+Klaipėdan lääni
+Marijampolėn lääni
+Panevėžysin lääni
+Šiauliain lääni
+Tauragėn lääni
+Telšiain lääni
+Utenan lääni
+Vilnan lääni
+
+Mullerthal
+
+
+Luxemburg
+
+
+
+
+Aizkrauklen piiri
+Alūksnen kunta
+
+
+
+Väinänlinna
+
+Gulbene
+Jēkabpilsin kunta
+
+
+
+
+
+
+
+
+Madona
+
+Preiļin kunta
+
+Rēzeknen kunta
+Riika
+Saldusin kunta
+Talsin kunta
+
+Valkan kunta
+
+
+Ventspilsin kunta
+Ādažin kunta
+
+Līvānin kunta
+Mārupen kunta
+Olainen kunta
+
+Ropažin kunta
+Salaspilsin kunta
+Saulkrastin kunta
+Siguldan kunta
+Smiltenen kunta
+
+Varakļānin kunta
+Al Jabal al Akhdar
+Jufra
+Kufran kaupunginosa
+Marjin kaupunginosa
+Nuqat al Khams
+Zawiyan kaupunginosa
+Bengasi
+
+Ghatin kaupunginosa
+Misratan kaupunginosa
+Murzuq District
+Nalut
+Sabhan kaupunginosa
+
+Tarabulus
+Wadi al Shatiin kaupunginosa
+Butnan kaupunginosa
+Al Jabal al Gharbi
+Jafaran kunta
+Murqubin kunta
+Al Wahat
+Wadi al Hayaan kaupunginosa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anenii Noin piiri
+Bălți
+Basarabeascan piiri
+Bender
+Bricenin piiri
+Cahulin piiri
+Cantemirin kaupunginosa
+Călărașin piiri
+Căușenin piiri
+Cimișlian kaupunginosa
+Criulenin kaupunginosa
+Dondușenin kaupunginosa
+Drochian piiri
+Dubăsarin kaupunginosa
+Edinețin piiri
+Făleștin kaupunginosa
+Floreștin kaupunginosa
+Glodenin piiri
+Hînceștin kaupunginosa
+Ialovenin hallintopiiri
+Leovan kaupunginosa
+Nisporenin kaupunginosa
+Ocnițan piiri
+Orhein piiri
+Rezinan kaupunginosa
+Rîșcanin kaupunginosa
+Sîngerein piiri
+Șoldăneștin kaupunginosa
+Sorocan kaupunginosa
+Ștefan Vodăn piiri
+Strășenin kaupunginosa
+Taraclian kaupunginosa
+Teleneștin kaupunginosa
+Unghenin piiri
+Andrijevican kunta
+Barin kunta
+Beranen kunta
+Bijelo Poljen kunta
+Budvan kunta
+Cetinjen kunta
+Danilovgradin kunta
+Herceg Novin kunta
+Kolašinin kunta
+
+Mojkovacin kunta
+Nikšićn kunta
+Plavin kunta
+Pljevljan kunta
+Plužinen kunta
+
+
+Šavnikin kunta
+
+Ulcinjin kunta
+Žabljakin kunta
+
+
+
+
+Analamanga
+Vakinankaratra
+Itasy
+Bongolava
+Haute Matsiatra
+Amoron’i Mania
+Ihorombe
+Atsimo-Atsinanana
+
+
+Atsinanana
+Analanjirofo
+Alaotra-Mangoro
+Boeny
+Sofian alue
+Betsiboka
+Melaky
+Atsimo-Andrefana
+Androy
+Anosy
+Menabe
+Dianan maakunta
+Sava
+Ailinglaplap
+Ailuk
+Arno
+
+Ebon
+Enewetak
+Jabat
+Jaluit
+Kili
+Kwajalein
+Lae
+Lib
+
+
+Maloelap
+
+Mili
+Namorik
+Namu
+
+Ujae
+
+
+
+Aračinovon kunta
+Berovon kunta
+Bitolan kunta
+Bogdancin kunta
+Bosilovon kunta
+Brvenican kunta
+Centar Župan kunta
+Češinovo-Obleševon kunta
+Čučer-Sandevon kunta
+Delčevon kunta
+
+Dolnenin kunta
+
+Gradskon kunta
+Ilindenin kunta
+
+Kičevon kunta
+Kočanin kunta
+Končen kunta
+Kratovon kunta
+Kriva Palankan kunta
+Krivogaštanin kunta
+Kruševon kunta
+Lipkovon kunta
+Lozovon kunta
+Makedonska Kamenican kunta
+Negotinon kunta
+Novo Selon kunta
+Pehčevon kunta
+
+Plasnican kunta
+Probištipin kunta
+Radovišin kunta
+Rankovcen kunta
+
+
+Sopišten kunta
+
+Štipn kunta
+Studeničanin kunta
+Sveti Nikolen kunta
+Tearcen kunta
+Vasilevon kunta
+
+Vinican kunta
+
+Zelenikovon kunta
+Želinon kunta
+Zrnovcin kunta
+Bogovinjen kunta
+Čaškan kunta
+Debarin kunta
+
+Gostivarin kunta
+Jegunovcen kunta
+Kavadarcin kunta
+Kumanovon kunta
+Makedonski Brodin kunta
+
+
+Ohridin kunta
+Prilepin kunta
+Mavrovo and Rostušan
+
+Strugan kunta
+Strumican kunta
+Tetovon kunta
+
+
+Debarcan kunta
+
+Bamako
+Kayesin alue
+Moptin alue
+Ségoun alue
+Sikasson alue
+Koulikoron alue
+Timbuktun alue
+Gaon alue
+Kidalin alue
+Taoudénitin alue
+
+Rakhine
+Chin
+Ayeyarwady
+Kachin
+Kayin
+Kayah
+Mandalay
+Sagaing
+Shan
+Tanintharyi
+Mon
+Magway
+Bago
+Yangon
+
+Arkhangai
+Bajanhongor
+Bajan-Ölgii
+Dornod
+Dornogovi
+Dundgovi
+Zavhan
+Govi-Altai
+Hentii
+
+Hövsgöl
+Ömnögovi
+Övörhangai
+Selenge
+Sühbaatar
+Tuv
+Uvs
+
+
+Darhan-Uul
+Govisumber
+Orhon
+
+
+Pohjoissaaret
+
+
+
+
+Hodh El Charghi
+Hodh El Gharbin maakunta
+Assaban alue
+Gorgolin maakunta
+Braknan alue
+Trarzan maakunta
+
+Dakhletnouadhibou
+Tagantin maakunta
+Guidimakan alue
+Tiris-Zemmour
+Inchirin maakunta
+
+
+
+Saint Anthony
+Saint Peter
+
+
+Birgu
+
+
+Cospicua
+
+Floriana
+Fontana
+
+Għarb
+Għargħur
+Għaxaq
+Gudja
+Gżira
+Ħamrun
+Iklin
+Mdina
+Mġarr
+Mqabba
+Msida
+Mtarfa
+Senglea
+Kalkara
+Kerċem
+
+
+
+
+
+
+Mellieħa
+Mosta
+Munxar
+Nadur
+Naxxar
+
+
+
+
+Qrendi
+
+
+San Ġwann
+St. Julian’s
+
+Saint Paul's Bay
+Santa Venera
+
+Siġġiewi
+Sliema
+Swieqi
+
+Ta' Xbiex
+
+Xagħra
+Xewkija
+Xgħajra
+Żabbar
+Żebbuġ
+
+Żejtun
+Żurrieq
+Rivière Noiren kaupunginosa
+Flacqin kaupunginosa
+Grand Portin kaupunginosa
+Moka
+Pamplemoussesin kaupunginosa
+Plaines Wilhemsin kaupunginosa
+
+Rivière du Rempartin kaupunginosa
+Savannen kaupunginosa
+Agaléga
+
+
+
+Laamu Atoll
+Alif Dhaal Atoll
+Alif Alif Atoll
+Baa Atoll
+Dhaalu Atoll
+Faafu Atoll
+Gaafu Alif Atoll
+Gaafu Dhaalu Atoll
+Haa Alif Atoll
+Haa Dhaalu Atoll
+
+Lhaviyani Atoll
+Meemu Atoll
+
+
+Raa Atoll
+Shaviyani Atoll
+
+Vaavu Atoll
+Keskinen alue
+Pohjoinen alue
+Eteläinen alue
+Aguascalientes
+Baja California
+Baja California Sur
+Campeche
+Chiapas
+Chihuahua
+Coahuila
+Colima
+México
+Durango
+Guanajuato
+Guerrero
+Hidalgo
+Jalisco
+México
+Michoacán
+Morelos
+Nayarit
+Nuevo León
+Oaxaca
+Puebla
+Querétaro
+Quintana Roo
+San Luis Potosí
+Sinaloa
+Sonora
+Tabasco
+Tamaulipas
+Tlaxcala
+Veracruz
+Yucatán
+Zacatecas
+
+
+
+Malakka
+
+
+
+
+Penang
+
+
+
+
+
+
+
+Cabo Delgado
+Gaza
+Inhambane
+Maputon maakunta
+Sofala
+
+Niassa
+
+Zambezia
+Manica
+Maputo
+
+Caprivi
+
+
+
+
+
+
+
+
+
+
+
+
+Pohjoinen lääni
+Etelä-Provinssi
+
+
+
+Dosso
+
+
+
+
+Tillabéri
+Lagos
+Pääkaupunkiterritorio
+Ogun
+Akwa Ibom
+Cross River
+Kaduna
+Katsina
+Anambra
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
+Adamawa
+Delta
+
+Jigawa
+Kebbi
+Kogi
+Osun
+Taraba
+Yobe
+Abia
+Bauchi
+Enugu
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
+Ebonyi
+Ekiti
+Gombe
+Nasarawa
+Zamfara
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelín departmentti
+Granadan departementti
+Jinotega
+Leónin departementti
+Madrizin depatermentti
+Managuan departementti
+Masayan departmentti
+Matagalpa
+Nueva Segovian departmentti
+Río San Juanin departmentti
+Rivas departementti
+Región Autónoma del Atlántico Norte
+Región Autónoma del Atlántico Sur
+Drenthe
+Friisinmaa
+Gelderland
+Groningen
+Limburg
+Pohjois-Brabant
+Pohjois-Hollanti
+Utrecht
+Zeeland
+Etelä-Hollanti
+Overijssel
+Flevoland
+Akershusin lääni
+Buskerudin lääni
+Finnmarkin lääni
+Møren ja Romsdalin lääni
+Nordlandin lääni
+
+Østfoldin lääni
+Rogalandin lääni
+Telemarkin lääni
+Tromssan lääni
+Vestfoldin lääni
+Trøndelagin lääni
+
+
+
+
+
+
+
+
+
+
+Aiwo
+Anabar
+Anibare
+Baiti
+Ijuw
+Uaboe
+
+
+Aucklandin hallintoalue
+
+
+Gisbornen maakunta
+Hawke's Bayn maakunta
+Manawatu-Wanganuin
+
+
+
+
+
+Taranakin alue
+Waikaton maakunta
+Wellingtonin hallintoalue
+
+
+Al-Dakhiliyya
+Al-Batinan eteläinen kuvernoraatti
+Al-Wusta
+Aš-Šarqiyyan eteläinen kuvernementti
+Muscatin kuvernoraatti
+
+Dhofar
+Al-Zahira
+Al-Buraimi
+Al-Batinan pohjoinen kuvernoraatti
+Ash-Šarqiyyan pohjoinen kuvernoraatti
+Bocas del Toro
+Chiriquí
+Coclén provinssi
+Colón
+Dariénin lääni
+Herreran lääni
+Los Santosin lääni
+
+
+Veraguasin lääni
+Emberá-Wounaan Comarca
+Ngöbe-Buglé Comarca
+
+Amazonasin alue
+Ancash
+Apurímacin alue
+Arequipan alue
+Ayacuchon alue
+Cajamarcan alue
+Callaon alue
+Cuscon alue
+Huancavelican alue
+Huánucon alue
+Ican alue
+Junínin alue
+La Libertad
+Lambayequen alue
+Liman alue
+Loreton alue
+Madre de Diosin alue
+Moqueguan alue
+Pascon alue
+Piuran alue
+Punon alue
+San Martínin alue
+Tacnan alue
+Tumbesin alue
+Ucayalin alue
+Liman metropolialue
+Windwardsaaret
+Leewardsaaret
+Iles Tuamotu-Gambier
+Marquesassaaret
+
+Keskiprovinssi
+Gulf
+Milne Bayn provinssi
+Oro
+Southern Highlandsin lääni
+Läntinen provinssi
+
+Chimbun lääni
+Eastern Highlands lääni
+Itäinen Uusi-Britannia
+Itä-Sepikin lääni
+Madang
+Manus
+Moroben lääni
+Uusi-Irlanti
+Western Highlands
+Läntinen Uusi-Britannia
+Sandaunin lääni
+Engan provinssi
+Pääkaupunkialue (Papua-Uusi-Guinea)
+
+
+Ilocosin alue
+
+Keski-Luzon
+Bicolin alue
+Länsi-Visayas
+Keski-Visayas
+Itä-Visayas
+Zamboangan niemimaa
+Pohjois-Mindanaon alue
+Davaon alue
+
+
+Mindanaon autonominen muslimialue
+Cordilleran hallinnollinen alue
+
+
+
+
+Khyber Pakhtunkhwa
+Punjab
+
+Azad Kashmir
+
+
+Ala-Sleesian voivodikunta
+Kujavia-Pommerin voivodikunta
+Łódźin voivodikunta
+Lublinin voivodikunta
+Lubuszin voivodikunta
+Vähä-Puolan voivodikunta
+Masovian voivodikunta
+Opolen voivodikunta
+Ala-Karpatian voivodikunta
+Podlasian voivodikunta
+Pommerin voivodikunta
+Sleesian voivodikunta
+Świętokrzyskien voivodikunta
+Warmia-Masurian voivodikunta
+Ison-Puolan voivodikunta
+Länsi-Pommerin voivodikunta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Caguas
+
+
+Carolina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mayagüez
+Moca
+
+
+
+
+
+
+Ponce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vieques
+
+
+
+Gazan kaista
+Länsiranta
+Aveiron piiri
+Bejan piiri
+Bragan piiri
+Bragançan piiri
+Castelo Brancon piiri
+Coimbran piiri
+Évoran piiri
+Faron piiri
+
+Guardan piiri
+Leirian piiri
+Lissabonin piiri
+Portalegren piiri
+Porton piiri
+Santarémin piiri
+Setúbalin piiri
+Viana do Castelon piiri
+Vila Realin piiri
+Viseun piiri
+Azorit
+Aimeliik
+Airai
+Angaur
+Hatohobei
+Kayangel
+Koror
+Melekeok
+Ngaraard
+Ngarchelong
+Ngardmau
+Ngatpang
+Ngchesar
+Ngeremlengui
+Ngiwal
+Peleliu
+Sonsorol
+Alto Paranán maakunta
+Amambayn maakunta
+Caaguazún maakunta
+Caazapán maakunta
+Centralin departmentti
+Concepciónin maakunta
+Cordilleran maakunta
+Guairán maakunta
+Itapúan maakunta
+Misionesin maakunta
+Ñeembucún maakunta
+Paraguarín maakunta
+Presidente Hayesin maakunta
+San Pedron maakunta
+Canindeyún maakunta
+
+Alto Paraguayn maakunta
+Boquerónin maakunta
+Doha
+Al-Khawr
+
+
+Umm Salal
+
+Al-Dayyan
+
+
+
+
+Argeș
+
+
+Bistrița-Năsăud
+Botoșani
+
+Brașov
+
+
+Caraș-Severin
+
+
+
+Dâmbovița
+
+Galați
+
+
+
+Ialomița
+Iași
+Maramureș
+Mehedinți
+Mureș
+Neamț
+
+
+
+
+
+
+
+Timiș
+
+
+
+
+Călărași
+
+
+
+Vojvodina
+Adygeia
+Altain tasavalta
+Altain aluepiiri
+Amurin alue
+Arkangelin alue
+Astrahanin alue
+Baškortostan
+Belgorodin alue
+Brjanskin alue
+Burjatia
+Tšetšenia
+Tšeljabinskin alue
+Tšukotka
+Tšuvassia
+
+Ingušia
+Irkutskin alue
+Ivanovon alue
+Kabardi-Balkaria
+Kaliningradin alue
+Kalmukia
+Kalugan alue
+Karatšai-Tšerkessia
+Karjalan tasavalta
+Kemerovon alue
+Habarovskin aluepiiri
+Hakassia
+Hanti-Mansia
+Kirovin alue
+Komin tasavalta
+Kostroman alue
+Krasnodarin aluepiiri
+Kurganin alue
+Kurskin alue
+Leningradin alue
+Lipetskin alue
+Magadanin alue
+Marin tasavalta
+Mordva
+Moskovan alue
+Moskova
+Murmanskin alue
+Nenetsia
+Nižni Novgorodin alue
+Novgorodin alue
+Novosibirskin alue
+Omskin alue
+Orenburgin alue
+Orjolin alue
+Penzan alue
+Primorjen aluepiiri
+Pihkovan alue
+Rostovin alue
+Rjazanin alue
+Sahan tasavalta
+Sahalinin alue
+Samaran alue
+Pietari
+Saratovin alue
+Pohjois-Ossetia-Alania
+Smolenskin alue
+Stavropolin aluepiiri
+Sverdlovskin alue
+Tambovin alue
+
+Tomskin alue
+Tulan alue
+Tverin alue
+Tjumenin alue
+Tuva
+Udmurtia
+Uljanovskin alue
+Vladimirin alue
+Volgogradin alue
+Vologdan alue
+Voronežin alue
+Jamalin Nenetsian autonominen piirikunta
+Jaroslavlin alue
+Juutalaisten autonominen alue
+Permin aluepiiri
+Krasnojarskin aluepiiri
+Kamtšatkan aluepiiri
+Taka-Baikalian aluepiiri
+Itäinen provinssi
+Kigali
+Pohjois-Ruanda
+Länsi-Ruanda
+Etelä-Ruanda
+Al Bahah
+Al Madinah
+Al-Šarqiyya
+Al Qasim
+Ar Riyad
+Asir
+Ha'il
+Makkah
+Al Hudud ash Shamaliyah
+Najran
+Jizan
+Tabuk
+Al Jawf
+Malaita provinssi
+Guadalcanalin provinssi
+Isabel
+
+Temotu
+
+
+Choiseulin provinssi
+Rennell ja Bellona
+
+
+
+
+
+
+
+
+
+Grand'Anse Praslin
+
+La Digue and Inner Islands
+La Rivière Anglaise
+
+
+
+Al-Bahr al-Ahmar
+Al Jazirah
+Al Qadarif
+
+
+
+Länsi-Darfur
+Etelä-Darfur
+Etelä-Kordofan
+Kassala
+
+Pohjois-Darfur
+North Kurdufan
+
+Itä-Darfur
+Central Darfur
+Länsi-Kordofan
+Blekingen lääni
+Gävleborgin lääni
+Gotlannin lääni
+Hallandin lääni
+Jämtlandin lääni
+Jönköpingin lääni
+Kalmarin lääni
+Taalainmaan lääni
+Kronobergin lääni
+Norrbottenin lääni
+Örebron lääni
+Itä-Götanmaan lääni
+Södermanlandin lääni
+Uppsalan lääni
+Värmlannin lääni
+Västerbottenin lääni
+Västernorrlandin lääni
+Västmanlandin lääni
+Tukholma
+Skoone
+Länsi-Götanmaan lääni
+
+
+
+Ajdovščinan kunta
+Beltincu
+Bledin kunta
+Bohinjn kunta
+Borovnican kunta
+Bovecin kunta
+Brdan kunta
+Brežicen kunta
+Brezovican kunta
+Celjen kaupunginosa
+Cerklje na Gorenjskem
+Cerknican kunta
+Cerknon kunta
+Črenšovcin kunta
+Črna na Koroškemin kunta
+Črnomeljin kunta
+Divačan kunta
+Dobrepoljen kunta
+Dol pri Ljubljanin kunta
+Dornavan kunta
+Dravogradin kunta
+Duplekin kunta
+Gorenja Vas–Poljanen kunta
+Gorišnican kunta
+
+Gornji Gradin kunta
+Gornji Petrovcin kunta
+Grosupljen kunta
+Hrastnikin kunta
+Hrpelje–Kozinan kunta
+
+Ign kunta
+Ilirska Bistrica
+Ivančna Gorican kunta
+Izola
+Juršincin kunta
+Kanal ob Soči
+Kidričevon kunta
+Kobaridin kunta
+Kobiljen kunta
+
+
+Kozjen kunta
+Kranj Cityn kunta
+Kranjska Gora
+Krškon kunta
+Kungotan kunta
+Laškon kunta
+
+Ljubnon kunta
+Logatecin kunta
+Loški Potokin kunta
+Lukovican kunta
+Medvoden kunta
+Mengešn kunta
+Metlika
+
+Mislinja
+Moravčen kunta
+Moravske Toplicen kunta
+Mozirjen kunta
+
+Mutan kunta
+Naklon kunta
+Nazarjen kunta
+Nova Gorica
+Odranci
+
+
+Pesnican kunta
+Pivkan kunta
+Podčetrtekin kunta
+Postojnan kunta
+
+Rače–Framin kunta
+
+
+Radlje ob Dravin kunta
+Radovljican kunta
+Rogašovcin kunta
+
+Rogatecin kunta
+Semičn kunta
+
+Šentiljin kunta
+Šentjernejin kunta
+Sevnican kunta
+Sežanan kunta
+Škocjanin kunta
+Škofja Lokan kunta
+Škofljican kunta
+
+Slovenske Konjice
+Šmarje pri Jelšahin kunta
+Šmartno ob Pakin kunta
+Šoštanjin kunta
+Staršen kunta
+Štoren kunta
+Sveti Jurij ob Ščavnicin kunta
+Tolminin kunta
+
+Trebnjen kunta
+Tržičin kunta
+
+
+Velike Laščen kunta
+Vipavan kunta
+Vitanje
+Vodice
+Vrhnika
+Vuzenican kunta
+
+Zavrčn kunta
+Železnikin kunta
+
+Zrečen kunta
+Benedikt
+Bistrica ob Sotlin kunta
+Bloken kunta
+Braslovčen kunta
+Cankovan kunta
+Cerkvenjakin kunta
+Destrnikin kunta
+Dobjen kunta
+Dobrnan kunta
+Dobrova–Polhov Gradecin kunta
+
+Dolenjske Toplicen kunta
+
+Gradin kunta
+Hajdinan kunta
+Hoče–Slivnican kunta
+Hodošnin kunta
+Horjulin kunta
+Jesenicen kunta
+Jezerskon kunta
+Kamnikin kunta
+Kočevjen kunta
+Komendan kunta
+Kostelin kunta
+Križevcin kunta
+Kuzman kunta
+Lenartin kunta
+Lendava
+Litijan kunta
+
+Loška Dolinan kunta
+
+Lučen kunta
+Majšperkin kunta
+Mariborin kunta
+Markovcin kunta
+
+Miren–Kostanjevican kunta
+Mirna Pečin kunta
+Novo Meston kaupunki
+Oplotnican kunta
+Piran
+Podlehnikin kunta
+Podvelkan kunta
+Polzelan kunta
+Preboldin kunta
+Preddvorin kunta
+Prevalje
+Ptuj
+Ravnena Koroškem
+Razkrižjen kunta
+Ribnican kunta
+Ribnica na Pohorjun kunta
+Rušen kunta
+Šalovci
+Selnica ob Dravinin kunta
+Šempeter–Vrtojban kunta
+Šentjurin kunta
+Slovenska Bistrica
+Šmartno pri Litiji
+Sodražican kunta
+
+Sveta Anan kunta
+Sveti Andraž v Slovenskih Goricahn kunta
+Taborin kunta
+
+Trnovska Vasin kunta
+
+Velika Polanan kunta
+Veržejin kunta
+
+
+Vransko
+Žalecin kunta
+Žetalen kunta
+Žirovnican kunta
+Žužemberk
+
+
+
+
+
+
+
+
+Poljčane
+
+
+
+
+
+
+
+
+
+
+Huippuvuoret
+
+Banská Bystrican alue
+Bratislavan alue
+Košicen alue
+Nitran alue
+Prešovin alue
+Trenčínin alue
+Trnavan alue
+Žilinan alue
+Itäinen maakunta
+Pohjoinen maakunta
+Eteläinen maakunta
+Läntinen alue
+Luoteinen maakunta
+Acquaviva
+
+Domagnano
+Faetano
+Fiorentino
+Borgo Maggiore
+San Marino
+Montegiardino
+
+Dagar
+Diourbelin maakunta
+Tambacoundan maakunta
+Thièsin alue
+
+Kaolackin alue
+
+
+
+
+
+Kaffrine
+Kédougoun alue
+Sédhiou
+Bakool
+Banaadir
+Bari
+Bay
+Galguduud
+Gedo
+Hiiraan
+Keski-Juba
+Ala-Juba
+Mudug
+Sanaag
+Shabeellaha Dhexe
+Shabeellaha Hoose
+Nugaal
+Togdheer
+Woqooyi Galbeed
+Awdal
+Sool
+Brokopondo
+Commewijne
+Coronie
+Marowijne
+Nickerie
+Para
+Paramaribon piiri
+Saramacca
+Sipaliwini
+Wanica
+Central Equatoria
+
+
+
+Northern Bahr el-Ghazal
+
+
+Warrap
+Western Bahr el-Ghazal
+
+
+
+Ahuachapánin departmentti
+Cabañasn departmentti
+
+Cuscatlánin departmentti
+La Libertadin departmentti
+La Pazin depatermentti
+
+Morazánin departmentti
+San Miguelin departmentti
+San Salvadorin departmentti
+Santa Anan departmentti
+San Vicenten departementti
+Sonsonate
+Usulutánin departmentti
+Al-Hasakan maakunta
+Lattakian maakunta
+Al-Qunaytran maakunta
+Al-Raqqan maakunta
+Al-Suwaydanin maakunta
+Dar'an maakunta
+Dayr al-Zawrin maakunta
+Rif Dimašqin maakunta
+Aleppon maakunta
+Haman maakunta
+Homsin maakunta
+Idlibin maakunta
+Damaskoksen maakunta
+Tartusin maakunta
+
+Lubombo
+
+Shiselweni
+Batha
+Wadi Fira
+Guéra
+Kanem
+Lac
+Logone Occidental
+Logone Oriental
+Ouaddaï
+Salamat
+Tandjilé
+Chari-Baguirmi
+Mayo-Kebbi Est
+Moyen-Chari
+
+
+Mayo-Kebbi Ouest
+
+Barh el Gazel
+Borkou
+
+Tibesti
+
+
+
+Kerguelen
+
+
+
+
+
+Mae Hong Son
+Chiang Mai
+Chiang Rai
+Nan
+Lamphun
+Lampang
+Phrae
+Tak
+Sukhothai
+Uttaradit
+Kamphaeng Phet
+Phitsanulok
+Phichit
+Phetchabun
+Uthai Thani
+Nakhon Sawan
+Nong Khai
+Loei
+Sakon Nakhon
+Khon Kaen
+Kalasin
+Maha Sarakham
+Roi Et
+Chaiyaphum
+Nakhon Ratchasima
+Buriram
+Surin
+Si Sa Ket
+Narathiwat
+Chai Nat
+Sing Buri
+Lopburi
+Ang Thong
+
+Saraburi
+Nonthaburi
+Pathum Thani
+
+Phayao
+Samut Prakan
+Nakhonnayok
+Chachoengsao
+Chon Buri
+Rayong
+Chanthaburi
+Trat
+Kanchanaburi
+Suphanburi
+Ratchaburi
+Nakhon Pathom
+Samut Songkhram
+Samut Sakhon
+Phetchaburi
+Prachuap Khiri Khan
+Chumphon
+Ranong
+Surat Thani
+Phang Nga
+Phuket
+Krabi
+Nakhon Si Thammarat
+Trang
+Phatthalung
+Satun
+Songkhla
+Pattani
+Yala
+Yasothon
+Nakhon Phanom
+Prachin Buri
+Ubon Ratchathani
+Udon Thani
+Amnat Charoen
+Mukdahan
+Nong Bua Lam Phu
+Sa Kaeo
+Bueng Kan
+Vuoristo-Badahšanin autonominen alue
+Hatlon
+Sugd
+
+Hallinnon alaiset piirit
+
+
+
+Aileun alue
+Ainaron alue
+Baucaun alue
+Bobonaron alue
+Cova Liman alue
+Dilin alue
+Ermeran alue
+Lautemin alue
+Liquiçán alue
+Manufahin alue
+Manatuton alue
+Oecussen alue
+Viquequen alue
+Ahalin maakunta
+Balkanin maakunta
+Daşoguzin maakunta
+Lebapin maakunta
+Maryn maakunta
+Ašgabat
+Kasserinen kuvernoraatti
+Kairouan
+Jendouba
+Kef
+Mahdia
+Monastir
+Béja
+Bizerte
+Nabeul
+Siliana
+Sousse
+Ben Arous
+Medenine
+Gabès
+Gafsa
+Kebilin kuvernoraatti
+Sfax
+Sidi Bou Said
+
+Tozeurn kuvernoraatti
+
+Zaghouanin kuvernoraatti
+Ariana
+Manouban kuvernoraatti
+
+
+Vava'u
+
+
+Adıyamanin maakunta
+Afyonkarahisarin maakunta
+Ağrın maakunta
+Amasyan maakunta
+Antalyan maakunta
+Artvinin maakunta
+Aydınin maakunta
+Balıkesirin maakunta
+Bilecikin maakunta
+Bingölin maakunta
+Bitlisin maakunta
+Bolun maakunta
+Burdurin maakunta
+Bursan maakunta
+Çanakkalen maakunta
+Çorumin maakunta
+Denizlin maakunta
+Diyarbakırin maakunta
+Edirnen maakunta
+Elazığin maakunta
+Erzincanin maakunta
+Erzurumin maakunta
+Eskişehirin maakunta
+Giresunin maakunta
+Hatayn maakunta
+Mersinin maakunta
+Ispartan maakunta
+İstanbulin maakunta
+İzmirin maakunta
+Kastamonun maakunta
+Kayserin maakunta
+Kırklarelin maakunta
+Kırşehirin maakunta
+Kocaelin maakunta
+Kütahyan maakunta
+Malatyan maakunta
+Manisan maakunta
+Kahramanmaraşin maakunta
+Muğlan maakunta
+Muşin maakunta
+Nevşehirin maakunta
+Ordun maakunta
+Rizen maakunta
+Sakaryan maakunta
+Samsunin maakunta
+Sinopin maakunta
+Sivasin maakunta
+Tekirdağin maakunta
+Tokatin maakunta
+Trabzonin maakunta
+Tuncelin maakunta
+Şanlıurfan maakunta
+Uşakin maakunta
+Vanin maakunta
+Yozgatin maakunta
+Ankaran maakunta
+Gümüşhanen maakunta
+Hakkarin maakunta
+Konyan maakunta
+Mardinin maakunta
+Niğden maakunta
+Siirtin maakunta
+Aksarayn maakunta
+Batmanin maakunta
+Bayburtin maakunta
+Karamanin maakunta
+Kırıkkalen maakunta
+Şırnakin maakunta
+Adanan maakunta
+Çankırın maakunta
+Gaziantepin maakunta
+Karsin maakunta
+Zonguldakin maakunta
+Ardahanin maakunta
+Bartınin maakunta
+Iğdırin maakunta
+Karabükin maakunta
+Kilisin maakunta
+Osmaniyen maakunta
+Yalovan maakunta
+Düzcen maakunta
+
+Rio Claro-Mayaron hallintoalue
+
+
+
+
+Couva-Tabaquite-Talparon hallintoalue
+Diego Martin hallintoalue
+Penal-Deben hallintoalue
+Princes Townin hallintoalue
+
+Sangre Granden hallintoalue
+Siparian hallintoalue
+San Juan-Laventillen hallintoalue
+Tunapuna-Piarcon hallintoalue
+
+
+
+
+
+
+
+
+Fujianin lääni
+
+
+Taiwanin provinssi
+Pwanin alue
+Dodoman alue
+Iringan alue
+Kigoman alue
+Kilimanjaron alue
+Lindin alue
+Maran alue
+Mbeyan alue
+Morogoron alue
+Mtwaran alue
+Mwanzan alue
+North Pemban maakunta
+Ruvuman alue
+Shinyangan alue
+Singidan alue
+Taboran alue
+Tangan alue
+Kageran alue
+South Pemban maakunta
+
+Zanzibar Northn maakunta
+Dar es Salaam
+Rukwan alue
+Zanzibar Urban/West Region
+Arushan alue
+Manyaran alue
+Geitan alue
+Katavin alue
+Njomben alue
+Simiyun alue
+Songwen alue
+Tšerkasyn alue
+Tšernihivin alue
+Tšernivtsin alue
+Dnipropetrovskin alue
+Donetskin alue
+Ivano-Frankivskin alue
+Harkovan alue
+Hersonin alue
+Hmelnitskyin alue
+Kirovohradin alue
+Krimin autonominen tasavalta
+
+Kiovan alue
+Luhanskin alue
+Lvivin alue
+Mykolajivin alue
+Odessan alue
+Pultavan alue
+Rivnen alue
+
+Sumyn alue
+Ternopilin alue
+Vinnytsjan alue
+Volynian alue
+Taka-Karpatian alue
+Zaporižžjan alue
+Žytomyrin alue
+Ugandan keskinen alue
+Itäinen alue
+Pohjoinen alue
+Läntinen alue
+Howlandinsaari
+
+
+Midwaysaaret
+Navassa
+Palmyran atolli
+Wakensaari
+
+
+
+
+Kalifornia
+
+
+
+
+
+
+Havaiji
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pohjois-Carolina
+Pohjois-Dakota
+
+
+
+
+
+
+
+
+
+
+
+Etelä-Carolina
+Etelä-Dakota
+
+
+
+
+
+
+
+Länsi-Virginia
+
+Artigas
+Canelones
+Cerro Largo
+Colonia
+Durazno
+Flores
+Florida
+Lavalleja
+Maldonado
+Montevideo
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
+San José
+Soriano
+Tacuarembó
+Treinta y Tres
+Andižanin alue
+Buharan alue
+Ferganan alue
+Xorazmin alue
+Namanganin alue
+Navoiyn alue
+Qashqadaryon alue
+Karakalpakia
+Samarkandin alue
+Surxondaryon alue
+Taškent
+Taškentin alue
+Jizzaxin alue
+Sirdaryon alue
+Charlotten kunta
+Saint Andrewin pitäjä
+Saint Davidin pitäjä
+Saint Georgen kunta
+Saint Patrickin pitäjä
+
+Amazonas
+Anzoátegui
+Apure
+Aragua
+Barinas
+Bolívar
+Carabobo
+Cojedes
+
+Falcón
+Guárico
+Lara
+Mérida
+
+Monagas
+Nueva Esparta
+Portuguesa
+Sucre
+Táchira
+Trujillo
+Yaracuy
+Zulia
+Liittovaltiollinen alue
+Pääkaupunkialue
+La Guaira
+
+
+
+
+Cao Bằng
+
+Điện Biên
+Lai Châu
+Sơn La
+
+
+Lạng Sơn
+Quảng Ninh
+
+
+
+
+
+Thanh Hóa
+Nghệ An
+Hà Tĩnh
+
+Huế
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Torba
+Sanma
+Tafea
+Malampa
+Penama
+Shefa
+
+
+Uvea
+
+
+
+Fa’asaleleaga
+Gaga'emauga
+Va'a-o-Fonoti
+Gaga'ifomauga
+
+Satupa'itea
+
+
+Ferizaj’n piiri
+Gjakovan piiri
+Gjilanin piiri
+Kosovska Mitrovican kaupunginosa
+Pećn kaupunginosa
+Pristinan kaupunginosa
+Prizrenin kaupunginosa
+Abyan
+Aden
+Mahra
+Hadramaut
+Šabwa
+Hodeida
+Al Mahwit
+Dhamar
+Marib
+Saada
+
+Al Dali
+Amran
+Al Bayda
+Al Jawf
+Hajjah
+
+Lahij
+Taizz
+
+Raima
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Limpopon provinssi
+
+
+Läntinen maakunta
+Keskinen maakunta
+Itäinen maakunta
+Luapulan maakunta
+Pohjoinen maakunta
+Luoteisprovinssi
+Eteläinen maakunta
+Copperbeltin provinssi
+Lusakan lääni
+Muchingan maakunta
+Manicaland
+Midlands
+Mashonaland Central
+Mashonaland East
+Mashonaland West
+Matabeleland North
+Matabeleland South
+Masvingo
+
+

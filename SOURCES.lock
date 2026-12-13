@@ -1,0 +1,57 @@
+{
+ "fetchedOn": "2026-12-12",
+ "inputs": {
+  "allCountries.zip": {
+   "head": {
+    "content-length": "422598449",
+    "etag": "\"19305731-66266d28199e3\"",
+    "last-modified": "Sat, 12 Dec 2026 02:46:58 GMT"
+   },
+   "release": "GeoNames daily dump",
+   "sha256": "59431e99c35ef8c4a3d8a870bb3737cb2252bca8748ee26381690c212da3ad66",
+   "size": 422598449,
+   "url": "https://download.geonames.org/export/dump/allCountries.zip"
+  },
+  "alternateNamesV2.zip": {
+   "head": {
+    "content-length": "205223739",
+    "etag": "\"c3b773b-66266e4ec2353\"",
+    "last-modified": "Sat, 12 Dec 2026 02:52:07 GMT"
+   },
+   "release": "GeoNames daily dump",
+   "sha256": "ecbdcfc83872a134c73a035143480d8c145f95a6bfdbcc8f6f629d7831e87b12",
+   "size": 205223739,
+   "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip"
+  },
+  "countryInfo.txt": {
+   "head": {
+    "content-length": "32112",
+    "etag": "\"7d70-66266e5ec41cb\"",
+    "last-modified": "Sat, 12 Dec 2026 02:52:23 GMT"
+   },
+   "release": "GeoNames daily dump",
+   "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+   "size": 32112,
+   "url": "https://download.geonames.org/export/dump/countryInfo.txt"
+  },
+  "timezones.geojson.zip": {
+   "release": "timezone-boundary-builder 2026f (land)",
+   "sha256": "2d160501c844d382233f30b0cd0db2533fe17f93a118a3d38959fe73e3ac20c3",
+   "size": 52008272,
+   "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026f/timezones.geojson.zip"
+  }
+ },
+ "lockVersion": 1,
+ "names": {
+  "admin.tsv.gz": {
+   "rows": 136086,
+   "sha256": "b24ba9892a331fb9df5949a07ae3e3eb02d95a66e973cd7b7cd8f28bb3c63020",
+   "size": 1178028
+  },
+  "places.tsv.gz": {
+   "rows": 1683125,
+   "sha256": "5aea3f3c7b61d17000fdc460e6066caabed3349a403fff0791c1d21a9c32948c",
+   "size": 14360341
+  }
+ }
+}

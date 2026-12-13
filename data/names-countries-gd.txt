@@ -1,0 +1,251 @@
+#RWP1 gd 2026121201 250
+
+Na h-Iomaratan Arabach Aonaichte
+Afghanastàn
+Aintìoga is Barbuda
+Anguillia
+Albàinia
+Airmeinea
+Angòla
+An Antartaig
+An Argantain
+Samotha na h-Aimeireaga
+An Ostair
+Astràilia
+Arùba
+Na h-Eileanan Åland
+Asarbaideàn
+Bosna is Hearsagobhana
+
+Bangladais
+A’ Bheilg
+Buirciona Faso
+A’ Bhulgair
+Bachrain
+Burundaidh
+Beinin
+Saint Barthélemy
+Bearmùda
+Brùnaigh
+Boilibhia
+Na Tìrean Ìsle Caraibeach
+Braisil
+Na h-Eileanan Bhathama
+Butàn
+Eilean Bouvet
+Botsuana
+A’ Bhealaruis
+A’ Bheilìs
+
+Na h-Eileanan Chocos (Keeling)
+A’ Chongo (PDC)
+Poblachd Meadhan Afraga
+A’ Chongo
+An Eilbheis
+Côte d’Ivoire
+Eileanan Cook
+An t-Sile
+Camarun
+An t-Sìn
+Coloimbia
+Costa Rìcea
+Cùba
+An Ceap Uaine
+Curaçao
+Eilean na Nollaig
+Cìopras
+An t-Seic
+A’ Ghearmailt
+Diobùtaidh
+An Danmhairg
+Doiminicea
+A’ Phoblachd Dhoiminiceach
+Aildiria
+Eacuador
+An Eastoin
+An Èiphit
+Sathara an Iar
+Eartra
+An Spàinnt
+An Itiop
+An Fhionnlann
+Fìdi
+Na h-Eileanan Fàclannach
+Na Meanbh-eileanan
+Na h-Eileanan Fàro
+An Fhraing
+
+RA
+Greanàda
+A’ Chairtbheil
+Guidheàna na Frainge
+Geàrnsaidh
+Gàna
+Diobraltar
+A’ Ghraonlann
+A’ Ghaimbia
+Gini
+Guadalup
+Gini Mheadhan-Chriosach
+A’ Ghreug
+Seòirsea a Deas is na h-Eileanan Sandwich a Deas
+Guatamala
+
+Gini-Bioso
+Guidheàna
+
+Eilean Heard is MhicDhòmhnaill
+Hondùras
+A’ Chròthais
+Haidhti
+An Ungair
+Na h-Innd-innse
+Èirinn
+Iosrael
+Eilean Mhanainn
+Na h-Innseachan
+Ranntair Breatannach Cuan nan Innseachan
+Ioràc
+Ioràn
+Innis Tìle
+An Eadailt
+Deàrsaidh
+Diameuga
+Iòrdan
+An t-Seapan
+Ceinia
+Cìorgastan
+Cambuidea
+Ciribeas
+
+Naomh Crìstean is Nibheis
+Coirèa a Tuath
+Coirèa
+Cuibhèit
+Na h-Eileanan Caimean
+Casachstàn
+Làthos
+Leabanon
+Naomh Lùisea
+Lichtenstein
+Sri Lanca
+Libèir
+Leasoto
+An Liotuain
+Lugsamburg
+An Laitbhe
+Libia
+Moroco
+
+A’ Mholdobha
+Am Monadh Neagrach
+Naomh Màrtainn
+Madagasgar
+Eileanan Mharshall
+A’ Mhasadon a Tuath
+Màili
+Miànmar
+Dùthaich nam Mongol
+Macàthu
+Na h-Eileanan Mairianach a Tuath
+Mairtinic
+Moratàinea
+Montsarat
+
+Na h-Eileanan Mhoiriseas
+Na h-Eileanan Mhaladaibh
+Malabhaidh
+Meagsago
+Malaidhsea
+Mòsaimbic
+An Namaib
+Cailleann Nuadh
+Nìgeir
+Eilean Norfolk
+Nigèiria
+Niocaragua
+Na Tìrean Ìsle
+Nirribhidh
+Neapàl
+Nabhru
+
+Sealainn Nuadh
+Omàn
+
+Pearù
+Poilinèis na Frainge
+Gini Nuadh Phaputhach
+Na h-Eileanan Filipineach
+Pagastàn
+A’ Phòlainn
+Saint Pierre agus Miquelon
+Eileanan Pheit a’ Chàirn
+Porto Rìceo
+Palastain
+A’ Phortagail
+Palabh
+Paraguaidh
+Catar
+Réunion
+Romàinia
+An t-Sèirb
+An Ruis
+Rubhanda
+Aràibia nan Sabhd
+Eileanan Sholaimh
+Na h-Eileanan Sheiseall
+Sudàn
+An t-Suain
+Singeapòr
+Eilean Naomh Eilidh
+An t-Slòbhain
+Svalbard is Jan Mayen
+An t-Slòbhac
+Siarra Leòmhann
+
+Seanagal
+Somàilia
+Suranam
+Sudàn a Deas
+São Tomé agus Príncipe
+An Salbhador
+
+Siridhea
+eSwatini
+Na h-Eileanan Turcach is Caiceo
+An t-Seàd
+Ranntairean a Deas na Frainge
+
+Dùthaich nan Tàidh
+Taidigeastàn
+
+Timor-Leste
+Turcmanastàn
+Tuinisea
+
+An Tuirc
+Trianaid agus Tobago
+Tubhalu
+Taidh-Bhàn
+An Tansan
+An Ucràin
+
+Meanbh-Eileanan Iomallach nan SA
+SA
+Uruguaidh
+Usbagastàn
+Cathair na Bhatacain
+Naomh Bhionsant agus Eileanan Greanadach
+A’ Bheiniseala
+Eileanan Breatannach na Maighdinn
+Eileanan na Maighdinn aig na SA
+Bhiet-Nam
+
+Uallas agus Futuna
+Samotha
+A’ Chosobho
+An Eaman
+
+Afraga a Deas
+Sàimbia
+An t-Sìombab

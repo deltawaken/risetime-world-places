@@ -1,0 +1,3785 @@
+#RWP1 tr 2026121201 3784
+
+
+
+
+
+
+
+Abu Dabi Emirliği
+Acman Emirliği
+Dubai Emirliği
+Füceyre Emirliği
+Resü'l-Hayme Emirliği
+Şârika Emirliği
+Ummül-Kayveyn Emirliği
+Badahşan Vilayeti
+Badgis Vilayeti
+Baglan Vilayeti
+Bamyan Vilayeti
+Ferah Vilayeti
+Faryab Vilayeti
+Gazni Vilayeti
+Gur Vilayeti
+Helmend Vilayeti
+Herat Vilayeti
+Kâbil Vilayeti
+Kapisa Vilayeti
+Lovgar Vilayeti
+Nangarhar Vilayeti
+Nimruz Vilayeti
+Kandehar Vilayeti
+Kunduz Vilayeti
+Tahar Vilayeti
+Vardak Vilayeti
+Zabul Vilayeti
+Paktika Vilayeti
+Belh Vilayeti
+Cüzcan Vilayeti
+Samangan Vilayeti
+Sar-i Pol Vilayeti
+Kunar Vilayeti
+Lagman Vilayeti
+Paktiya Vilayeti
+Host Vilayeti
+Nuristan Vilayeti
+Uruzgan Vilayeti
+Parvan Vilayeti
+Daykundi Vilayeti
+Pençşir Vilayeti
+
+Saint George Parish
+
+Saint Mary Parish
+Saint Paul PArish
+Saint Peter Parish
+Saint Philip Paris
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Berat ili
+Debre ili
+Dıraç ili
+Elbasan ili
+Fier ili
+Ergiri
+Görice ili
+Kukës ili
+Leç ili
+İşkodra ili
+Tiran ili
+Avlonya ili
+Alagöz
+Develi
+Kurdukulu
+Geğarkunik
+Yelkovan
+
+Konakkıran
+Sönük
+Tavuş
+
+Erivan
+Benguela Bölgesi
+Bié Bölgesi
+Cabinda Bölgesi
+Cuanza Norte Bölgesi
+Cuanza Sul Bölgesi
+Cunene Bölgesi
+Huambo Bölgesi
+Huíla Bölgesi
+Malanje Bölgesi
+Namibe Bölgesi
+Moxico Bölgesi
+Uíge Bölgesi
+Zaire Bölgesi
+Lunda Norte Bölgesi
+Lunda Sul Bölgesi
+Bengo Bölgesi
+Luanda Bölgesi
+
+
+
+Buenos Aires eyaleti
+Catamarca eyaleti
+Chaco eyaleti
+Chubut eyaleti
+Córdoba eyaleti
+Corrientes eyaleti
+
+Entre Ríos eyaleti
+Formosa eyaleti
+Jujuy eyaleti
+La Pampa eyaleti
+La Rioja Eyaleti
+Mendoza eyaleti
+Misiones eyaleti
+Neuquén eyaleti
+Río Negro eyaleti
+Salta eyaleti
+San Juan eyaleti
+San Luis eyaleti
+Santa Cruz
+Santa Fe eyaleti
+Santiago del Estero eyaleti
+Ateş Toprakları
+Tucumán eyaleti
+Doğu Bölgesi, Amerikan Samoası
+
+Rose Atolu
+Swains Adası
+Batı Bölgesi, Amerikan Samoası
+
+Karintiya
+Aşağı Avusturya
+Yukarı Avusturya
+
+
+
+
+Viyana
+Avustralya Başkent Bölgesi
+Yeni Güney Galler
+Kuzey Toprakları
+Queensland
+Güney Avustralya
+Tasmanya
+Victoria
+Batı Avustralya
+
+
+
+Abşeron Rayonu
+Ağcabedi Rayonu
+Ağdam Rayonu
+Ağdaş Rayonu
+Ağstafa Rayonu
+Ağsu Rayonu
+
+Astara Rayonu
+Bakü
+Balaken Rayonu
+Berde Rayonu
+Beylegan Rayonu
+Bilesuvar rayonu
+Cebrayıl Rayonu
+Celilabad Rayonu
+Daşkesen Rayonu
+Şabran rayonu
+Füzuli Rayonu
+Gedebey Rayonu
+Gence
+Goranboy Rayonu
+Göyçay Rayonu
+Hacıkabul Rayonu
+İmişli Rayonu
+İsmayıllı Rayonu
+Kelbecer Bölgesi
+Kürdemir Rayonu
+Laçın Rayonu
+Lenkeran Rayonu
+Lerik Rayonu
+Masallı Rayonu
+Mingeçevir
+
+Nahçıvan
+Neftçala Rayonu
+Oğuz Rayonu
+Kabala Rayonu
+Kah rayonu
+Kazah Rayonu
+Kobustan Rayonu
+Kuba Rayonu
+Kubadlı Rayonu
+Kusar Rayonu
+Saatlı Rayonu
+Sabirabad Rayonu
+Şeki Rayonu
+Şeki
+Salyan Rayonu
+Şamahı Rayonu
+Şemkir Rayonu
+Samuh Rayonu
+Siyezen Rayonu
+Sumgayıt
+Şuşa Rayonu
+Terter Rayonu
+Tovuz Rayonu
+Ucar Rayonu
+Haçmaz Rayonu
+Göygöl Rayonu
+Hızı Rayonu
+Hocalı Rayonu
+Hocavend Rayonu
+Yardımlı Rayonu
+Yevlah Rayonu
+Yevlah
+Zengilan Rayonu
+Zakatala Rayonu
+Zerdab Rayonu
+Bosna-Hersek Federasyonu
+Sırp Cumhuriyeti
+Brçko Bölgesi
+Christ Kilisesi
+
+
+
+Sain Joseph
+
+
+
+Sain Philip
+
+
+
+Racşahi
+Chittagong İli
+Barisal Bölümü
+Silhet
+Rangpur
+Mimensingh
+Brüksel Başkent Bölgesi
+Flaman Bölgesi
+Valonya
+Boucle du Mouhoun Bölgesi
+Cascades Bölgesi
+Centre Bölgesi
+Centre-Est Bölgesi
+Centre-Nord Bölgesi
+Centre-Ouest Bölgesi
+Centre-Sud Bölgesi
+Est Bölgesi
+Hauts-Bassins Bölgesi
+Nord Bölgesi
+Plateau-Central Bölgesi
+Sahel Bölgesi
+Sud-Ouest Bölgesi
+Yukarı Cuma ili
+Burgaz ili
+Dobriç ili
+Gabrova
+Sofya şehri ili
+Hasköy ili
+Kırcaali ili
+Köstendil ili
+Lofça ili
+Kutluviçe ili
+Tatarpazarcığı
+Pernik ili
+Plevne ili
+Filibe ili
+Razgrad ili
+Rusçuk ili
+Şumnu ili
+Silistre ili
+İslimiye ili
+Paşmaklı ili
+Sofya
+Eski Zağra ili
+Eski Cuma ili
+Varna ili
+Tırnova ili
+Vidin ili
+İvraca ili
+Yanbolu ili
+Muharraq Yönetimi
+Başkent
+Güney Valiliği
+Kuzey Valiliği
+Bubanza ili
+Bururi ili
+Cankuzo ili
+
+
+
+
+
+
+
+
+
+Bujumbra Mairie Province
+Bujumbura Rural ili
+
+Alibori Departmanı
+Atakora Departmanı
+Atlantique Departmanı
+Borgou Departmanı
+Collines Departmanı
+
+Donga Departmanı
+Littoral Departmanı
+Mono Departmanı
+Ouémé Departmanı
+Plateau Departmanı
+Zou Departmanı
+Hamilton Parish
+Hamilton
+
+
+Belait District
+Brunedi-Muara District
+Temburong District
+Tutong District
+Chuquisaca Departmanı
+Cochabamba Departmanı
+Beni Departmanı
+La Paz Departmanı
+Oruro Departmanı
+Pando Departmanı
+Potosi Departmanı
+Santa Cruz Departmanı
+Tarija Departmanı
+
+
+
+
+
+
+
+
+
+Federal Bölge
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Brimini
+Cat Adası
+Exuma
+
+
+
+Ragged Adassı
+Harbour Adası
+
+Acklins
+Freeport
+Berry Adaları
+San Salvador Adaları
+Black Point
+Orta Abako
+Central Andros
+Orta Eleuthera
+Crooked Adası
+East Grand Bahama
+Grand Cay
+Hope Town
+
+
+Kuzey Abavo
+Kuzey Andros
+Kuzey Eleuthra
+
+Güney Abaco
+Güney Andros
+
+Spanish Wells
+West Grand Bahama
+Bumthang District
+Chuka District
+
+
+
+Haa District
+Lhuntse District
+Mongar District
+Paro
+Pemagatshe District
+Punakha District
+Samtse District
+Samdrup Jonkh District
+Zhemgang
+Trashigang District
+Thimpu District
+Trongsa District
+Wangdue Phodrang
+Gasa District
+Trashiyangste
+Merkez Bölgesi
+Ghanzi Bölgesi
+Kgalagadi Bölgesi
+Kgatleng Bölgesi
+Kweneng Bölgesi
+Kuzeydoğu Bölgesi
+Güneydoğu Bölgesi
+Güney Bölgesi
+Kuzeybatı Bölgesi
+
+
+
+
+
+
+
+Byerastsye Bölgesi
+Homyel Voblastı
+Horadniya Bölgesi
+Minsk
+Minsk Voblastı
+Mahilyov Bölgesi
+Vitsebsk Voblastı
+
+
+
+
+
+
+
+Britanya Kolumbiyası
+
+Yeni Brunswick
+Newfoundland ve Labrador
+Yeni İskoçya
+
+Prens Edward Adası
+
+
+
+Kuzeybatı Toprakları
+
+Equateur
+
+
+Bas-Congo
+Maniema
+Kuzey Kivu
+Güney Kivu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Basse-Kotto Prefecture
+
+Mambéré-Kadei
+
+Kémo
+Lobaye Kaymakamlığı
+Mbomou Bölgesi
+Nana-Mambéré
+Ouaka Bölgesi
+Ouham Bölgesi
+Quận Ouham-Pendé
+
+Nana-Grébizi
+Sangha-Mbaéré
+
+Bangui
+
+
+
+Bouenza
+Kouilou
+
+
+Niari
+
+
+
+Brazzaville
+
+Batı Cuvette
+
+Aargau
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+Bern
+Basel-Landschaft
+Basel-Kent
+Freiburg
+Cenevre
+Glarus
+Graubünden
+Jura
+Luzern
+Neuchâtel
+Nidwalden
+Obwalden
+St. Gallen
+Schaffhausen
+Solothurn
+Schwyz
+Thurgau
+Ticino
+Uri
+Vaud
+Valais
+Zug
+Zürih
+Bas-Sassandra District
+Denguélé District
+
+
+
+Savanes District
+Vallée du Bandama District
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaíso bölgesi
+Aysen bölgesi
+Antofagasta bölgesi
+Araucanía bölgesi
+Atacama bölgesi
+Bío-Bío bölgesi
+Coquimbo bölgesi
+O'Higgins bölgesi
+Magallanes y la Antártica Chilena bölgesi
+Maule bölgesi
+Santiago Metropolitan bölgesi
+Los Lagos bölgesi
+Tarapacá bölgesi
+Arica ve Parinacota bölgesi
+Los Ríos bölgesi
+Ñuble
+Doğu Bölgesi
+Littoral Bölgesi
+Kuzeybatı Bölgesi
+Batı Bölgesi
+Güneybatı Bölgesi
+Adamawa Bölgesi
+Merkez Bölgesi
+Far North Bölgesi
+Kuzey Bölgesi
+Güney Bölgesi
+
+
+
+
+
+Çinghay
+
+Heilongjiang
+
+Hebei
+
+
+Doğu Türkistan
+Tibet Özerk Bölgesi
+Kansu
+Guangxi Zhuang Özerk Bölgesi
+
+
+İç Moğolistan
+Ningxia Huizu Özerk Bölgesi
+
+Şanghay
+Şanşi
+Şantung
+Şensi
+Tientsin
+Yünnan
+
+
+Siçuan
+Çongçing
+Amazonas Departmantı
+Antioquia
+Arauca
+Atlántico
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba
+Guaviare
+Guainía
+Huila
+La Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andrés, Providencia ve Santa Catalina Takımadaları
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
+Cundinamarca
+Bogotá
+Bolívar
+Boyacá
+Caldas
+Magdalena
+Alajuela Province
+Cartago ili
+Guanacaste Province
+Heredia ili
+Limón ili
+Puntaneras Province
+San soze Province
+Pinar del Río
+
+Matanzas ili
+
+Camagüey ili
+Ciego de Avila Province
+Cienfuegos ili
+Granma ili
+Guantánamo ili
+Holguín ili
+Las Tunas ili
+Sancti Spíritus ili
+Santiago de Cuba ili
+Villa Clara ili
+Artemisa ili
+Mayabeque ili
+Boa Vista
+Brava
+
+Paul
+Riberie GRande
+Sal
+Sao Vicente
+Mosteiros
+Praia
+Santa Catarina
+Santa Cruz
+Sao Domingos
+Sao Filipe
+
+Tarrafal
+Porto Novo
+Ribeira Brava
+Ribeira Grande de Santiago
+Santa Catarina do Fogo
+Sao Lourenco dos Orgaos
+Sao Salvador do Mundo
+Tarrafal de Sao Belediyesi
+Magosa İlçesi
+Girne İlçesi
+Larnaka İlçesi
+Lefkoşa İlçesi
+Limasol İlçesi
+Baf İlçesi
+
+Güney Moravya ili
+Güney Bohemya ili
+Vysocina Bölgesi
+Karlovy Vary ili
+Hradec Králové ili
+Liberec Bölgesi
+Olomuc Bölgesi
+Moravya-Silezya Bölgesi
+Pardubice Bölgesi
+Plzen Region
+Orta Bohemia
+Ústí nad Labem
+Zlin Bölgesi
+
+Bavyera
+
+Hamburg
+
+Aşağı Saksonya
+Kuzey Ren-Vestfalya
+Renanya-Palatina
+
+
+
+Mecklenburg-Vorpommern
+Saksonya
+Saksonya-Anhalt
+Türingiya
+Berlin
+Ali Sabieh Bölgesi
+Obuk Bölgesi
+Tadjourah Bölgesi
+Dikhil Bölgesi
+
+Arta Bölgesi
+Danimarka Capital Bölgesi
+Merkezi Danimarka Bölgesi
+Kuzey Danimarka Bölgesi
+Zealand Bölgesi
+Güney Danimarka Bölgesi
+Saint Andrew Parish
+Saint David Parish
+Saint George Parish
+Saint John Parish
+Sain Joseph Parish
+Saint Luke Parish
+Saint Mark Parish
+Saint Patrick Parish
+Saint Paul Parish
+Saint Peter Parish
+Azua Province
+Baoruco Province
+Barahona Province
+
+Duerte Province
+Espaillat Province
+Independencia Province
+La Altagracia Province
+Elias Pina Province
+La Romano Province
+María Trinidad Sánchez
+Monte Cristi Province
+Pedernales Province
+Puerto Plata Province
+Hermanas Mirabal Province
+Samana Province
+Sanchez Ramirez
+San Juan Province
+
+Santiago Province
+Santiago Rodriguez Province
+
+El Seibo Province
+Hato Mayor Province
+La Vega Province
+Monsenor Nouel Province
+Monte Plata Province
+San Cristobal Province
+
+Prevaia Province
+San José de Ocoa
+Santo domingo
+Cezayir Vilayeti
+Batna Vilayeti
+Konstantine Vilayeti
+Mediye Vilayeti
+Mostaganem Vilayeti
+Oran Vilayeti
+Saida Vilayeti
+Setif Vilayeti
+Tiyaret Vilayeti
+Tizi Vuzu Vilayeti
+Tlemsan Vilayeti
+Becaye Vilayeti
+Biskra Vilayeti
+Blida Vilayeti
+Buira Vilayeti
+Celfa Vilayeti
+Kalime Vilayeti
+Cicel Vilayeti
+Lagvat Vilayeti
+Muaskar Vilayeti
+M'Sila Vilayeti
+Em El Buvaki Vilayeti
+Sidi Belabbas Vilayeti
+Sekikda Vilayeti
+Tebesa Vilayeti
+Adrar Vilayeti
+Ayn el Defla Vilayeti
+Ayn Temuşent Vilayeti
+Annaba Vilayeti
+Beşar Vilayeti
+Burc Bu Ariric Vilayeti
+Bumerdas Vilayeti
+Şelf Vilayeti
+El Beyaz Vilayeti
+El Vadi Vilayeti
+El Tarif Vilayeti
+Gardaye Vilayeti
+İlizi Vilayeti
+Henşle Vilayeti
+Mila Vilayeti
+Niame Vilayeti
+Vurkla Vilayeti
+Relizane Vilayeti
+Sevk Ahras Vilayeti
+Tamanrasset Vilayeti
+Tinduf Vilayeti
+Tibaze Vilayeti
+Tissemsilt Vilayeti
+Beni Abbas
+Burc Baci Muhtar
+
+
+
+
+
+
+
+Timimun
+Galapagos Province
+Azuay Province
+Bolivar Province
+Canar Province
+Carchi Province
+
+Cotopaxi Province
+El Oro Province
+Esmeraldas
+Guayas
+Imbabura Province
+Loja province
+Los Rios Province
+Manabi Province
+Morona-Santiago
+Pastaza Province
+Pichincha ili
+Tungurahua Province
+Zamora-Chinchip Province
+Sucumbios Province
+Napo Province
+Orellana Province
+Santa Elena Province
+Santo Domingo de los Tsachilas Province
+Harju ili
+Hiiu ili
+Ida-Viru ili
+Järva ili
+Jõgeva ili
+Lääne ili
+Lääne-Viru ili
+Pärnu ili
+Põlva ili
+Rapla ili
+Saare ili
+Tartu ili
+Valga ili
+Viljandi ili
+Võru ili
+Dekahliye
+Kızıldeniz
+Buheyre
+Feyyum
+Garbiya
+İskenderiye
+İsmailiye
+Gize
+Minufiye
+Minye
+Kahire
+Kalyubiye
+Yeni Vadi
+Şarkiye
+Süveyş
+Asvan
+Asyut
+Beni Suveyf
+
+Dimyat
+Kafrü'ş-Şeyh
+Matruh
+Kina
+Sevhac
+Güney Sina
+Kuzey Sina
+Luksor
+Anseba
+Debub
+Güney Kızıldeniz
+Gash-Barka
+Maekel
+Kuzey Kızıldeniz
+Balear Adaları
+
+Madrid
+Murcia
+
+Asturies
+Kantabria
+Endülüs
+
+Kanarya Adaları
+Kastilya-La Mancha
+Kastilya ve Leon
+Katalonya
+Ekstremadura
+Galiçya
+Bask Bölgesi
+Valensiya
+Sebte
+
+
+Afar Bölgesi
+Amhara Bölgesi
+Benishangul-Gumuz Bölgesi
+Dire Dawa
+Gambela Bölgesi
+Harari Bölgesi
+Oromia Bölgesi
+Somali Bölgesi
+Tigray Bölgesi
+
+
+
+
+
+Güneybatı Finlandiya
+
+Tavastia Proper
+
+Päijänne Tavastia
+
+Güney Karelya
+Güney Savonya
+Kuzey Savonya
+Kuzey Karelya
+Orta Finlandiya
+Güney Ostrobothnia
+Ostrobothnia
+Orta Ostrobothnia
+Kuzey Ostrobothnia
+
+Lappi
+
+
+
+
+
+
+Pohnpei Eyaleti
+Chuuk
+Yap
+Norðoyar
+
+Sandoy
+Streymoy
+Suduroy
+Vágar
+
+Merkez
+
+Normandiya
+
+
+
+Bretonya
+
+
+
+
+
+
+Haut-Ogooué
+Moyen-Ogooué
+Ngounié
+Nyanga
+Ogooué-Ivindo
+Ogooué-Lolo
+Ogooué-Maritime
+Woleu-Ntem
+İngiltere
+Kuzey İrlanda
+İskoçya
+Galler
+Saint Andrew Parish
+Saint David Parish
+Sain George Parish
+Saint John Parish
+Saint Mark Parish
+Saint Patrick Parish
+
+Abhazya
+Acara
+Tiflis
+
+İmereti
+Kaheti
+
+Mtsheta-Mtianeti
+Raca-Leçhumi ve Kvemo Svaneti
+Samegrelo-Zemo Svaneti
+Samtshe-Cavaheti
+Şida Kartli
+
+
+
+
+
+
+
+
+
+
+
+Büyük Accra Bölgesi
+Ashanti Bölgesi
+Merkez Bölgesi
+Doğu Bölgesi
+Kuzey Bölgesi
+Volta Bölgesi
+Batı Bölgesi
+Yukarı Doğu Bölgesi
+Yukarı Batı Bölgesi
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lower River Bölgesi
+Central River Bölgesi
+Upper River Bölgesi
+
+North Bank Bölgesi
+
+Boké Bölgesi
+Kindia Bölgesi
+
+Kankan Bölgesi
+
+Mamou Bölgesi
+Nzérékoré Bölgesi
+
+Annobón Province
+Bioko Norte Province
+Bioko Sur Province
+Centro Sur Province
+Kié-Ntem Province
+Litoral Province
+Wele-Nzas Province
+
+
+Doğu Makedonya ve Trakya
+Orta Makedonya
+Batı Makedonya
+Tesalya
+Epir
+İyonya Adaları
+Batı Yunanistan
+Orta Yunanistan
+Mora
+Attika
+Kuzey Ege
+Güney Ege
+
+Alta Verapaz İli
+Baja Verapaz
+Chimaltenango District
+Chiquimula Departmanı
+El Progreso Departmanı
+Escuintla Departmano
+Guatemala Departmanı
+Huehuetenango
+Izabel Departmanı
+Jalapa Departmanı
+Jutiapa Department
+Peten Departmanı
+Quetzaltenango
+Quiche Departmanı
+Retalhuleu Departmanı
+Sacatepeques District
+San Marcos Departmanı
+Santa Rosa Departman
+Solola Departmanı
+Suchitepéquez District
+Totonicapán
+Zacapa Department
+
+
+Asan-Maina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bafata Bölgesi
+Quinara Bölgesi
+Oio Bölgesi
+Bolama Bölgesi
+Cacheu
+Tombali Bölgesi
+Gabu Bölgesi
+Bissau
+Biombo Region
+Barima-Waini
+Cuyuni-Maarauni
+Demerara- Mahaica
+Doğu Berbice-County
+Essequibo Adaları - Batı Demerara
+
+Pomeroon-Supenaam
+Potaro-Siparuni
+Upper Demerara- Berbice
+Upper Takutu- Upper Essequibo
+Orta ve Batı
+Doğu Semti
+Güney Semti
+
+
+
+
+
+
+Islands
+
+Kuzey Semti
+Sai Kung
+
+
+Tai Po
+Tsuen Wan
+Yuen Long
+Atlántida Departmanı
+Choluteca Departmanı
+Colon Departmanı
+Comayagua ili
+Copan Departmanı
+Cortés Departmanı
+El Paraiso Departmanı
+Francisco Moraz
+Gracias a Dios
+Intibuca Departmanı
+Bay Adaları
+La paz
+Lempira Departmanı
+Ocotepeque Departmanı
+Olancho Department
+Santa Bárbara
+Valle Department
+Yoro Departmanı
+Bjelovar-Bilogora
+Brod-Posavina
+Dubrovnik-Neretva
+İstriya
+Karlovac Bölgesi
+Koprivnica-Križevci
+Krapina-Zagorje
+Lika-Senj
+Međimurje
+Osijek-Baranya
+Požega-Slavonija
+Primorje-Gorski Kotar
+Šibenik-Knin
+Sisak-Moslavina
+Split-Dalmaçya
+Varaždin Bölgesi
+Virovitica-Podravina
+Vukovar-Syrmia
+Zadar Bölgesi
+Zagreb Bölgesi
+
+
+Artibonite
+
+
+Nord-Est
+Ouest
+
+
+
+Nippes
+Bács-Kiskun ili
+Baranya ili
+Bekeş ili
+Borsod-Abaúj-Zemplén ili
+Budapeşte
+
+Fejér ili
+Győr-Moson-Sopron ili
+Hajdú-Bihar ili
+Heves ili
+Komárom-Esztergom ili
+Nógrád ili
+Pest ili
+Somogy ili
+Szabolcs-Szatmár-Bereg ili
+Jász-Nagykun-Szolnok ili
+Tolna ili
+Vas ili
+Vesprim ili
+Zala ili
+Açe
+Bali
+Bengkulu
+Cakarta
+Jambi
+Orta Cava
+Doğu Cava
+Yogyakarta Özel Bölgesi
+Batı Kalimantan
+Güney Kalimantan
+Orta Kalimantan
+Doğu Kalimantan
+Lampung
+Batı Nusa Tenggara
+Doğu Nusa Tenggara
+Orta Sulawesi
+Güneydoğu Sulawesi
+Batı Sumatra
+Kuzey Sumatra
+Maluku
+Kuzey Maluku
+Batı Cava
+Kuzey Sulawesi
+Güney Sumatra
+Bentem
+Gorontalo
+Bangka-Belitung
+Papua
+Riau
+Güney Sulawesi
+Batı Papua
+Riau Adaları
+Batı Sulawesi
+Kuzey Kalimantan
+
+
+
+
+
+
+
+
+Güney Bölgesi
+Merkez Bölge
+Kuzey Bölgesi
+Hayfa Bölgesi
+Tel Aviv Bölgesi
+Kudüs Bölgesi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andaman ve Nikobar adaları
+Andhra Pradeş
+
+Çhandigarh
+Delhi
+Gucerat
+Haryana
+Himaçhal Pradeş
+Cemmu ve Keşmir
+Kerala
+Lakşadvip Adaları
+Maharaştra
+
+Meghalaya
+Karnataka
+Nagaland
+Orissa
+Puduçeri
+Pencap
+Racastan
+Tamil Nadu
+
+Batı Bengal
+
+Arunaçhal Pradesh
+
+
+Bihar
+Madhya Pradeş
+Uttar Pradeş
+Chhattisgarh
+Jharkhand
+Uttarakhand
+Telangana
+
+
+Enbar ili
+Basra İli
+Müsenna ili
+Kadisiye İli
+Süleymaniye ili
+Babil ili
+Bağdat ili
+Duhok ili
+Zi Kar İli
+Diyala ili
+Erbil ili
+Kerbela ili
+Kerkük ili
+Meysan ili
+Ninova ili
+Vasıt ili
+Necef ili
+Selahaddin ili
+Halepçe ili
+Batı Azerbaycan Eyaleti
+Çaharmahal ve Bahtiyari Eyaleti
+Sistan ve Belucistan Eyaleti
+Kohgiluye ve Buyer Ahmed Eyaleti
+Fars Eyaleti
+Gilan Eyaleti
+Hamedan Eyaleti
+İlam Eyaleti
+Hürmüzgan Eyaleti
+Kirmanşah Eyaleti
+Huzistan
+Kürdistan Eyaleti
+Buşehr
+Luristan Eyaleti
+Simnan Eyaleti
+Tahran Eyaleti
+İsfahan Eyaleti
+Kirman Eyaleti
+Erdebil Eyaleti
+Doğu Azerbaycan Eyaleti
+Merkezi Eyaleti
+Mazenderan Eyaleti
+Zencan Eyaleti
+Gülistan Eyaleti
+Kazvin Eyaleti
+Kum Eyaleti
+Yezd Eyaleti
+Güney Horasan Eyaleti
+Razavi Horasan Eyaleti
+Kuzey Horasan Eyaleti
+Elburz Eyaleti
+Doğu Bölgesi
+Başkent Bölgesi
+Kuzeydoğu Bölgesi
+Kuzeybatı Bölgesi
+Güney Bölgesi
+Reykjanes Bölgesi
+
+Batı Bölgesi
+
+
+
+
+
+Friuli-Venezia Giulia
+
+Ligurya
+Lombardiya
+
+
+Piyemonte
+
+Sardinya
+Sicilya Özerk Bölgesi
+Toskana
+
+
+Aosta Vadisi
+
+
+
+
+Clarendon Parish
+Hanover Parish
+Manchester Parish
+Portland Parish
+
+Saint Ann Parish
+Saint Catherine District
+Saint Elizabeth Parish
+Saint James Parish
+Saint Mary Parish
+Saint Thomas Parish
+Trelawny Parish
+Westmoreland Parish
+Kingston Parish
+Balqa Yönetimi
+Karak Yönetimi
+Tafilah Yönetimi
+Mafraq Yönetimi
+Amman ili
+Zarqa Yönetimi
+Irbid Yönetimi
+Ma'an Valiliği
+Ajloun Yönetimi
+Aqaba Yönetimi
+Jerash Yönetimi
+Madaba Yönetimi
+Aichi
+
+Aomori
+Chiba ili
+
+
+Fukuoka
+Fukuşima Prefektörlüğü
+
+Gunma
+Hiroşima
+
+Hyōgo ili
+
+Ishikawa
+
+Kagawa
+Kagoşima prefektörlüğü
+Kanagawa ili
+Kōchi
+
+Kyoto
+Mie ili
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Ōita
+Okayama
+Osaka ili
+Saga
+Saitama ili
+
+Shimane
+
+
+Tokushima
+Tokyo
+
+Toyama
+
+Yamagata
+Yamaguchi Prefecture
+
+
+Nairobi County
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Machakos ili
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bişkek
+Çuy İli
+Celal-Abad İli
+Narın ili
+Talas İli
+Issık-Göl İli
+Oş İli
+Batken İli
+
+Kampong Chhang Province
+Kampong Speu Province
+
+Kandal Province
+Koh kong
+Kratie District
+Mondulkiri Province
+Pursat Province
+Preah Vihear Province
+Prey Veng Profince
+Stung Treng Province
+Svay Rieng Province
+Takéo Belediyesi
+Kampot Province
+
+
+Siem Reap Province
+
+Kep, Kamboçya
+Odday Mecanhey Province
+Sihanoukville
+Battambang Province
+Pailin Province
+
+Gilbert Adaları
+
+Phoenix Adaları
+Anjouan
+
+Moheli
+
+
+
+
+
+Saint John Capisterre
+
+
+Saint Paul Capisterre
+
+
+
+
+
+Chagang
+Güney Hamgyong
+Güney Hwanghae
+Kuzey Hwanghae
+Kangvon
+Kuzey Pyongan
+
+
+
+Güney Pyongan
+Kuzey Hamgyong
+
+
+Jeju
+Kuzey Jeolla Province
+Kuzey Çungçeong
+Kangvon
+
+Seul
+İncheon
+Gyeonggi
+Kuzey Gyeongsang
+
+Güney Jeolla
+Güney Çungçeong
+
+
+Güney Gyeongsang
+
+Sejong
+El Asime Valiliği
+El Ahmedî Valiliği
+El Cehrâ
+El Fervaniye Valiliği
+Hawalli Yönetimi
+Mübarek El Kebir Valiliği
+
+
+
+
+
+
+Almatı Eyaleti
+Almatı
+Akmola Eyaleti
+Aktöbe eyaleti
+
+Atırav Eyaleti
+Batı Kazakistan Eyaleti
+Baykonur
+Mangıstav eyaleti
+Türkistan Eyaleti
+Pavlodar Eyaleti
+Karagandı Eyaleti
+Abay
+Yedisu
+Ulıtav
+Kostanay Eyaleti
+Kızılordu Eyaleti
+Doğu Kazakistan Eyaleti
+Çimkent
+Kuzey Kazakistan Eyaleti
+Jambıl Eyaleti
+Attapeu
+Çampasak Bölgesi
+Huaphanh
+Oudomxay Province
+Sainyabuli Province
+Sīang Khwāng
+Khammouane Province
+Luang Namtha Province
+Luang prabang Province
+Phongsaly Province
+Salavan Province
+Savanakhet Province
+Bokeo Province
+bolikhamsai Province
+Vientiane Özel Yönetim Bölgesi
+Sekong Province
+Vientiane Bölgesi
+
+Beyrut ili
+Cebel-i Lübnan İli
+Cenub ili
+Nebatiye ili
+Bikâ ili
+Şimal İli
+Akkar ili
+Baalbek-Hirmil ili
+Anse la Raye
+
+
+
+Gros Islet
+
+
+
+Vieux Fort
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Uva
+Batı Eyaleti
+
+
+
+Nimba
+
+
+
+
+
+
+
+
+Rivercess County
+
+
+
+
+Berea District
+Butha-Buthe Bölgesi
+
+
+Maseru District
+Mohale's Hoek District
+Mokhotlong District
+Qacha's Nek District
+Quthing Distring
+Thaba-Tseka District
+
+
+Klaipėda
+
+Panevezys County
+Siauliai County
+Taurage County
+Teislai County
+Utena
+
+Diekirch kantonu
+Echternach kantonu
+Esch-sur-Alzette kantonu
+Grevenmacher kantonu
+Lüksemburg kantonu
+Mersch kantonu
+Redange kantonu
+Remich kantonu
+Wiltz kantonu
+
+Aluksne Belediyesi
+
+
+
+
+
+Gulbene Belgesi
+Jekabpils Belediyesi
+
+
+Jurmala
+
+
+
+
+
+Madona Belediyesi
+
+Preili Belediyesi
+Rezekne
+Rezekne Belediyesi
+Riga
+Saldus Belediyesi
+Talsi Belediyesi
+
+Valka Belediyesi
+
+
+Ventspils Belediyesi
+Adazi Belediyesi
+
+Livani Belediyesi
+Mareupe Belediyesi
+Olaine Belediyesi
+
+Ropazi Belediyesi
+Salaspils Belediyesi
+Saulkrasti Belediyesi
+Sigulda Belediyesi
+Smiltene Belediyesi
+
+Varakjani Belediyesi
+Cebeliahdar
+El Cufra ili
+El-Küfre
+Meriç
+Hums
+Züvâre
+Bingazi
+Derne
+Gât
+Mısrâte
+Merzûk
+Nalut
+Sebhâ
+Sirte
+Trablusgarp
+Vadi'ş-Şati
+Cağbub
+Cebeligarbî
+Cefare
+Merküb
+Cüdabiye
+Vadi el-Hayat
+
+Doğu
+
+
+
+
+Marakeş-Asfi
+Dirâ-Tafilalit
+Sus-Massa
+Gulmim-Vadi Nun
+Layun-Sakiye El-Hamra
+Dahla-Vadi Ed-Dahab
+
+Gagavuzya
+Kişinev
+
+Anenii Noi ili
+Balçık
+Besarabka ili
+Bender Municipality
+Briceni ili
+Kartal ili
+Kandemir
+Călărași ili
+Căușeni ili
+Cimișlia ili
+Criuleni ili
+Dondușeni ili
+Drochia ili
+Dubăsari ili
+Yeniköy ili
+Fălești ili
+Florești ili
+Glodeni ili
+Hîncești ili
+Ialoveni ili
+Leova ili
+Nisporeni ili
+Ocnița ili
+Orhei ili
+Rezina ili
+Rîșcani ili
+Sîngerei ili
+Șoldănești ili
+Suryaka ili
+Kızıl ili
+Strășeni ili
+Taraclia ili
+Telenești ili
+Ungheni ili
+Andrijevica Belediyesi
+Bar Belediyesi
+Berane Municipality
+Akova
+Budva Belediyesi
+Cetinje Belediyesi
+Danilovgrad Belediyesi
+Herceg Novi Belediye
+Kolasin Belediyesi
+
+Mojkovac Belediyesi
+Niksic Belediyesi
+Plav Province
+Pljevlja Belediyesi
+Pluzine Belediyesi
+
+
+Savnik Belediyesi
+
+Ulcinj Belediyesi
+Zabljak Belediyesi
+
+
+
+
+Analamanga
+Vakinankaratra
+Itasy
+Bongolava
+Hauta Matsiatra
+Amoron'i Mania
+Ihorombe
+Atsimo-Atsinanana
+
+
+Atsinanana
+Analanjirofo
+Alaotra-Mangoro
+Boeny
+Sofia Bölgesi
+Betsiboka
+Melaky
+Atsimo-Andrefana
+Androy
+Anosy
+Menabe
+Diana Bölgesi
+
+
+
+
+
+
+Enewetak Mercan Adaları
+
+
+
+Kwajalein Atolü
+
+
+
+
+maloelap atoll
+
+
+
+
+
+
+
+
+
+Aračinovo
+Berova
+Manastır
+Boğdancı
+
+
+Centar Župa
+
+Čučer-Sandevo
+Sultaniye
+Demir Kapı
+Dolyan
+Gevgili
+
+
+
+Kırçova
+Koçana
+Konçe
+Kıratova
+Eğridere
+Krivogaštani
+Kruşova
+Lipkovo
+Cumalı
+
+Negotin
+Yeniköy
+Osmaniye
+
+
+Probiştip
+Radovişte
+Rankovce
+Resne
+
+Sopište
+Staro Nagoričane
+İştip
+İstudeniçan
+Kiliseli
+
+
+Vevčani
+Viniça
+Vrapčište
+
+Želino
+
+
+Čaška
+Debre
+
+
+
+Tikveş
+Kumanova
+
+
+
+Ohri
+Pirlepe
+Mavrova
+Doyran
+Ustruga
+Ustrumca
+Kalkandelen
+Valandova
+
+
+
+Bamako
+Kayes Bölgesi
+
+Ségou Bölgesi
+Sikasso Bölgesi
+Koulikoro Bölgesi
+Tombouctou Bölgesi
+Gao Belediyesi
+
+
+
+Arakan
+Chin Eyaleti
+Ayeryarwady Bölgesi
+Kachin Eyaleti
+Kayin Eyaleti
+Kayah Eyaleti
+Mandalay Bölgesi
+Sagaing Bölgesi
+
+
+Mon Eyaleti
+Magway Bölgesi
+Bago
+Yangon Bölgesi
+
+Arhangay
+Bayanhongor
+Bayan Ölgii ili
+Dornod
+Dornogobi
+Dundgobi
+Zavhan
+Gobi-Altay
+Hentii ili
+
+Hövsgöl
+Umnugobi
+Övörhangay
+Selenge
+Sühbatur
+Tuv
+Uvs
+
+
+Darhan-Ul
+Gobisümber
+Orhun
+
+
+
+
+
+
+
+Hodh Ech Chargui Bölgesi
+Hodh El Garbi
+Assaba Bölgesi
+Gorgol Region
+Brakna Bölgesi
+Trarza Bölgesi
+Adrar Bölgesi
+Dakhlet Nouadhi
+Tagant Bölgesi
+Guidimaka Bölgesi
+Tiris Zemmour Bölgesi
+Ichiri Bölgesi
+
+
+
+Saint Anthony
+Saint Peter
+
+
+Birgu
+
+Birzebbuga
+Cospicua
+
+Floriana
+Fontana
+Ghajnsielem
+Gharb
+Gharghur
+Ghaxaq
+Gudja
+Gzira
+Hamrun
+Iklin
+Mdina
+Mgarr
+Mqabba
+Msida
+Mtarfa
+Senglea
+Kalkara
+Kercem
+
+
+
+Marsa
+
+
+Melliana
+Mosta
+Munxar
+Nadur
+Naxxar
+
+
+
+
+Qrendi
+
+
+San Gwann
+St. Julian's
+
+St. Paul's Bay
+Santa Venera
+
+Siggiewi
+Sliema
+Sweiqi
+
+Ta'Zbiex
+
+Xaghra
+Xekija
+Xghajra
+Zabbar
+Zebbug
+
+Zejtun
+Zurrieq
+Black River Bölgesi
+Flacq Bölgesi
+Grand Port Bölgesi
+Moka Bölgesi
+Pamplemousses Bölgesi
+Plaines Wilhems Bölgesi
+Port Louis ilçesi
+Riviere du Rempart Bölgesi
+Savanne Bölgesi
+Agaléga Adaları
+
+
+
+Laamu Atoll
+Alif Dhaal Atoll
+Alif Alif Atoll
+Baa Atoll
+Dhaalu Atoll
+Faafu Atoll
+Gaafu Alif Atoll
+Gaafu Dhaalu Atoll
+Haa Alif Atoll
+Haa Dhaalu Atoll
+
+Lhayviyani Atoll
+Meemu Atoll
+
+
+Raa Atoll
+Shayviyani Atoll
+
+Vaavu Atoll
+Merkez Bölgesi
+Kuzey Bölgesi
+Güney Bölgesi
+Aguascalientes
+Aşağı Kaliforniya
+Güney Aşağı Kaliforniya
+Campeche
+Chiapas
+Chihuahua
+Coahuila
+Colima
+Meksiko
+Durango
+Guanajuato
+Guerrero
+Hidalgo
+Jalisco
+Meksika
+Michoacán
+Morelos
+Nayarit
+Nuevo León
+Oaxaca
+Puebla
+Querétaro
+Quintana Roo
+San Luis Potosí
+Sinaloa
+Sonora
+Tabasco
+Tamaulipas
+Tlaxcala
+Veracruz
+Yucatán
+Zacatecas
+Johore
+
+
+Malakka
+
+
+
+
+Penang
+Saravak
+
+
+
+
+
+
+Cabo Delgado Bölgesi
+Gaza Bölgesi
+Inhambane Bölgesi
+Maputo Bölgesi
+Sofala Bölgesi
+Nampula Bölgesi
+Niassa Bölgesi
+Tete Bölgesi
+Zambezia Bölgesi
+Manica Bölgesi
+Maputo
+
+Caprivi
+
+
+
+
+
+
+
+
+
+
+
+
+North Province
+South Province
+Loyalty Adaları Province
+Agadez bölgesi
+Diffa bölgesi
+Dosso bölgesi
+Maradi bölgesi
+Tahoua bölgesi
+Zinder bölgesi
+Niamey bölgesi
+Tillabéri bölgesi
+Lagos Eyaleti
+Federal Başkent Bölgesi
+Ogun Eyaleti
+Akwa Ibom Eyaleti
+Cross River Eyaleti
+Kaduna Eyaleti
+Katsina Eyaleti
+Anambra Eyaleti
+Benue Eyaleti
+Borno Eyaleti
+Imo Eyaleti
+Kano Devleti
+Kwara Eyaleti
+Niger Eyaleti
+Oyo Eyaleti
+Adamawa Eyaleti
+Delta Eyaleti
+Edo Eyaleti
+Jigawa Eyaleti
+Kebbi Eyaleti
+Kogi Eyaleti
+Osun Eyaleti
+Taraba Eyaleti
+Yobe Eyaleti
+Abia Eyaleti
+Bauchi Eyaleti
+Enugu Eyaleti
+Ondo Eyaleti
+Plateau Eyaleti
+Rivers Eyaleti
+Sokoto Eyaleti
+Bayelsa Eyaleti
+Ebonyi Eyaleti
+Ekiti Eyaleti
+Gombe Eyaleti
+Nasarawa Eyaleti
+Zamfara Eyaleti
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelí İli
+Granada Departmanı
+Jinotega
+León
+Madriz Departmanı
+Managua Departmanı
+Masaya Departmanı
+Matagalpa Departmanı
+Nueva Segovia District
+Rio San Juan Departmanı
+Rivas
+Özerk Bölge
+Güney Atlantik Otonom Bölgesi
+Drenthe
+Frizya
+Gelderland
+Groningen
+Limburg
+Kuzey Brabant
+Kuzey Hollanda
+Utrecht
+Zelanda
+Güney Hollanda
+Overijssel
+Flevoland
+Akershus
+Buskerud
+Finnmark
+Møre og Romsdal
+Nordland
+
+Østfold
+Rogaland
+Telemark
+Troms
+Vestfold
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Baiti
+İyuv
+
+
+
+Auckland Bölgesi
+Bay of Plenty Bölgesi
+Canterbury Bölgesi
+Gisborne Bölgesi
+Hawke Limano Bölgesi
+Manawatu-Wanguni Bölgesi
+Marlborough Bölgesi
+
+Northland Bölgesi
+Otago Bölgesi
+Southland Bölgesi
+Taranaki Bölgesi
+Waikato Bölgesi
+Wellington Bölgesi
+Batı Sahili Bölgesi
+Tasman Dstrict
+Ed Dahiliye Bölgesi
+Al Batinah Güney Yönetimi
+El Vusta Bölgesi
+Güney Şarkiye
+Maskat valiliği
+Musandam valiliği
+Zufar valiliği
+Ez Zahira Bölgesi
+El Buraymi valiliği
+Kuzey Batıne
+Ash Sharqiyah Kuzey Yönetimi
+Bocas del Toro
+Chiriqui Province
+Coclé Province
+Colon Province
+Darién
+Herrera Province
+Los Santos Province
+Panama
+
+Veraguas Province
+Embera-Wounaa Comarca
+Ngöbe-Buglé County
+
+Amazonas Bölgesi
+Ancash Bölgesi
+Apurímac Bölgesi
+Arequipa bölgesi
+Ayacuchı Bölgesi
+Cajamarca
+
+Cusco Bölgesi
+Huancavelica Bölgesi
+Huanuco Region
+Ica Bölgesi
+Junin Region
+La Libertad Bölgesi
+Lambayaque Bölgesi
+Lima Bölgesi
+Loreto Bölgesi
+Madre de Dior Bölgesi
+Moquegua Bölgesi
+Pasco Bölgesi
+Piura Bölgesi
+Puno Bölgesi
+San Martín Bölgesi
+Tacna Bölge
+Tumbe Departmanı
+Ucayali Bölgesi
+Lima ili
+Windward Adaları
+Leeward Adaları
+Iles Tuamotu-Gambier
+Markiz Adaları
+
+
+gulf
+
+Oro Province
+Southern Highlands
+
+
+Chimbu
+Doğu Highlands
+Doğu Yeni Britanya
+Doğu Sepik Province
+Madang ili
+
+
+
+
+West New Britaion
+Sandaun Province
+
+
+
+
+Ilocos Bölgesi
+Cagayan Vadisi
+Merkez Luzon
+
+Batı Visayas
+Merkez Visayas
+Doğu Visayas
+Zamboanga Yarımadası
+
+Davao Bölgesi
+
+
+Müslüman Mindanao Özerk Bölgesi
+Cordillera İdari Bölgesi
+
+
+
+Belucistan Eyaleti
+Kuzeybatı Sınır Eyaleti
+Pencap Eyaleti
+Sind Eyaleti
+Azad Keşmir
+
+İslamabad Başkent Bölgesi
+Aşağı Silezya Voyvodalığı
+Kuyavya-Pomeranya Voyvodalığı
+Łódź Voyvodalığı
+Lublin Voyvodalığı
+Lubusz Voyvodalığı
+Küçük Polonya Voyvodalığı
+Mazovya Voyvodalığı
+Opole Voyvodalığı
+Alt Karpatya Voyvodalığı
+Podlakya Voyvodalığı
+Pomeranya Voyvodalığı
+Silezya Voyvodalığı
+Świętokrzyskie Voyvodalığı
+Varmiya-Mazurya Voyvodalığı
+Büyük Polonya Voyvodalığı
+Batı Pomeranya Voyvodalığı
+
+
+
+
+
+
+
+
+
+
+
+
+Bayamón
+
+Caguas
+
+
+Carolina Özerk Belediyesi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mayagüez
+Moca
+
+
+
+
+
+
+Ponce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vieques
+
+
+Yauco, Porto Riko
+Gazze Şeridi
+Batı Şeria
+Aveiro
+Beja
+Braga
+Bragança
+Castelo Branco
+Coimbra
+Évora
+Faro
+Madeira Adaları
+Guarda
+Leiria
+Lisbon
+Portalegre
+Porto
+Santarém
+Setúbal
+Viana do Castelo
+Vila Real
+Viseu
+Azorlar
+Aimeliik
+Airai
+Angaur
+Hatohobei
+Kayangel
+Koror
+Melekeok
+Ngaraard
+Ngarchelong
+Ngardmau
+Ngatpang
+Ngchesar
+Ngeremlengui
+Ngiwal
+Peleliu
+Sonsorol
+Alto Parana
+Amambay
+Caagazu
+Caazapa
+Central Departmant
+Concepción ili, Paraguay
+Cordillera
+Guaira
+Itapua
+Misiones
+Neembucu
+Paraguarí
+Presidente Hayes
+San Pedro
+Canindeyú
+
+Alta Paraguai
+XVI Boqueron
+Doha
+Al Khor
+
+
+Ümmü Salâl
+
+Ed-Daayin
+Eş-Şahaniye
+
+Alba ili
+Arad ili
+Argeș ili
+Bacău ili
+Bihor ili
+Bistrița-Năsăud ili
+Botoșani ili
+Brăila ili
+Brașov ili
+
+Buzău ili
+Caraș-Severin ili
+
+Köstence ili
+Covasna ili
+Dâmbovița ili
+Dolj ili
+Galați ili
+Gorj ili
+Harghita ili
+Hunedoara ili
+Ialomița ili
+Yaș ili
+Maramureș ili
+Mehedinți ili
+Mureș ili
+Neamț ili
+Olt ili
+Prahova ili
+Sălaj ili
+Satu Mare ili
+Sibiu ili
+Suceava ili
+Teleorman ili
+Timiș ili
+Tulcea ili
+Vaslui ili
+Vâlcea ili
+Vrancea ili
+Călărași ili
+Yergöğü ili
+Ilfov ili
+Merkez Sırbistan
+Voyvodina
+Adıge Cumhuriyeti
+Altay Cumhuriyeti
+Altay Krayı
+Amur Oblastı
+Arhangelsk Oblastı
+Astrahan Oblastı
+Başkurdistan
+Belgorod Oblastı
+Bryansk Oblastı
+Buryatya
+Çeçenistan
+Çelyabinsk Oblastı
+Çukotka Özerk Okrugu
+Çuvaşistan
+Dağıstan
+İnguşetya
+İrkutsk Oblastı
+İvanovo Oblastı
+Kabardino-Balkarya
+Kaliningrad Oblastı
+Kalmukya
+Kaluga Oblastı
+Karaçay-Çerkesya
+Karelya Cumhuriyeti
+Kemerovo Oblastı
+Habarovsk Krayı
+Hakasya
+Hantı-Mansi Özerk Okrugu
+Kirov Oblastı
+Komi Cumhuriyeti
+Kostroma Oblastı
+Krasnodar Krayı
+Kurgan Oblastı
+Kursk Oblastı
+Leningrad eyaleti
+Lipetsk Oblastı
+Magadan Oblastı
+Mari El
+Mordovya
+Moskova Oblastı
+Moskova
+Murmansk Oblastı
+Nenets Özerk Okrugu
+Nijniy Novgorod Oblastı
+Novgorod Oblastı
+Novosibirsk Oblastı
+Omsk Oblastı
+Orenburg Oblastı
+Oryol Oblastı
+Penza Oblastı
+Primorskiy Krayı
+Pskov Oblastı
+Rostov Oblastı
+Ryazan Oblastı
+Yakutistan
+Sahalin Oblastı
+Samara Oblastı
+
+Saratov Oblastı
+Kuzey Osetya-Alanya
+Smolensk Oblastı
+Stavropol Krayı
+Sverdlovsk Oblastı
+Tambov Oblastı
+Tataristan
+Tomsk Oblastı
+Tula Oblastı
+Tver Oblastı
+Tümen Oblastı
+Tuva Cumhuriyeti
+Udmurtya
+Ulyanovsk Oblastı
+Vladimir Oblastı
+Volgograd Oblastı
+Vologda Oblastı
+Voronej Oblastı
+Yamalo-Nenets Özerk Okrugu
+Yaroslavl Oblastı
+Yahudi Özerk Oblastı
+Perm Krayı
+Krasnoyarsk Krayı
+Kamçatka Krayı
+Zabaykalskiy Krayı
+Doğu Eyaleti
+Kigali
+Kuzey Eyaleti
+Batı Eyaleti
+Güney Eyaleti
+El Baha Bölgesi
+Medine Bölgesi
+Doğu Bölgesi
+Kasım
+Riyad Bölgesi
+Asir Bölgesi
+Hail Bölgesi
+Mekke Bölgesi
+Kuzey Sınır Bölgesi
+Necran Bölgesi
+Cizan Bölgesi
+Tebük Bölgesi
+Cevf Bölgesi
+
+
+
+
+
+
+
+Choiseul Province
+Rennel and Bellona Province
+
+
+
+
+
+
+
+
+
+Grand'Anse Praslin
+
+La Digue dan Inner Islands
+La Rivière Anglaise
+
+
+Hartum Eyaleti
+Kızıl Deniz Eyaleti
+El Cezire Eyaleti
+El Kadarif Eyaleti
+Beyaz Nil Eyaleti
+Mavi Nil Eyaleti
+Kuzey
+Batı Darfur Eyaleti
+Güney Darfur Eyaleti
+Güney Kordofan Eyaleti
+Kassala Eyaleti
+Nil Nehri Eyaleti
+Kuzey Darfur Eyaleti
+Kuzey Kordofan Eyaleti
+Sennar Eyaleti
+
+Orta Darfur
+Batı Kordofan
+Blekinge ili
+Gävleborg ili
+Gotland ili
+Halland ili
+Jämtland ili
+Jönköping ili
+Kalmar ili
+Dalarna ili
+Kronoberg ili
+Norrbotten ili
+Örebro ili
+Östergötland ili
+Södermanland ili
+Uppsala ili
+Värmland ili
+Västerbotten ili
+Västernorrland ili
+Västmanland ili
+Stockholm
+Skåne ili
+Västra Götaland ili
+
+
+
+Ajdovščina
+Beltinci
+Bled
+Bohinj
+Borovnica
+Bovec
+Brda
+Brežice
+Brezovica
+Celje
+Cerklje na Gorenjskem
+Cerknica
+Cerkno
+Črenšovci
+Črna na Koroškem
+Črnomelj
+Divača
+Dobrepolje
+Dol pri Ljubljani
+Dornava
+Dravograd
+Duplek
+Občina Gorenja vas-Poljane
+Gorišnica
+Gornja Radgona
+Gornji Grad
+Gornji Petrovci
+Grosuplje
+Hrastnik
+Hrpelje-Kozina
+Idrija
+Ig
+Ilirska Bistrica
+Ivančna Gorica
+Izola
+Juršinci
+Kanal ob Soči
+Kidričevo
+Kobarid
+Kobilje
+
+Koper
+Kozje
+Kranj
+Kranjska Gora
+Krško
+Kungota
+Laško
+Ljubljana
+Ljubno
+Logatec
+Loški Potok
+Lukovica
+Medvode
+Mengeš
+Metlika
+Mežica
+Mislinja
+Moravče
+Moravske Toplice
+Mozirje
+Murska Sobota
+Muta
+Naklo
+Nazarje
+Nova Gorica
+Odranci
+Ormož
+Osilnica
+Pesnica
+Pivka
+Podčetrtek
+Postojna
+Puconci
+Rače–Fram
+Radeče
+Radenci
+Radlje ob Dravi
+Radovljica
+Rogašovci
+Rogaška Slatina
+Rogatec
+Semič
+
+Šentilj
+Šentjernej
+Sevnica
+Sežana
+Škocjan
+Škofja Loka
+Škofljica
+Slovenj Gradec
+Slovenske Konjice
+Šmarje pri Jelšah
+Šmartno ob Paki
+Šoštanj
+Starše
+Štore
+Sveti Jurij ob Ščavnici
+Tolmin
+Trbovlje
+Trebnje
+Tržič
+Turnišče
+Velenje
+Velike Lašče
+Vipava
+Vitanje
+Vodice
+
+Vuzenica
+Zagorje ob Savi
+Zavrč
+Železniki
+Žiri
+Zreče
+Benedikt
+Bistrica ob Sotli
+Bloke
+Braslovče
+Cankova
+Cerkvenjak
+Destrnik
+Dobje
+Dobrna
+Dobrova–Polhov Gradec
+Dobrovnik
+Dolenjske Toplice
+Domžale
+Grad
+Hajdina
+Hoče-Slivnica
+Hodoš
+Horjul
+Jesenice
+Jezersko
+Kamnik
+Kočevje
+
+Kostel
+Križevci
+Kuzma
+Lenart
+Lendava
+Litija
+Ljutomer
+Loška Dolina
+Lovrenc na Pohorju
+Luče
+Majšperk
+Maribor City
+Markovci
+Miklavž na Dravskem Polju
+Miren–Kostanjevica
+Mirna Peč
+Novo Mesto
+Oplotnica
+Piran
+Podlehnik
+Podvelka
+Polzela
+Prebold
+Preddvor
+Prevalje
+Ptuj
+Ravne na Koroškem
+Razkrižje
+Ribnica
+Ribnica na Pohorju
+Ruše
+Salovci
+Selnica ob Dravi
+Šempeter–Vrtojba
+Šentjur
+Slovenska Bistrica
+Šmartno pri Litiji
+Sodražica
+Solčava
+Sveta Ana
+Sveti Andraž v Slovenskih Goricah
+Tabor
+Tišina
+Trnovska Vas
+Trzin
+Velika Polana
+Veržej
+Videm
+
+Vransko
+Žalec
+Žetale
+Žirovnica
+Zuzembark
+Apače
+Cirkulane
+Gorje
+Kostanjevica na Krki
+Log–Dragomer
+Makole
+
+Mokronog-Trebelno
+Poljčane
+
+Renče–Vogrsko
+
+Šmarješke Toplice
+
+Straža
+Sveta Trojica v Slovenskih Goricah
+Sveti Jurij v Slovenskih Goricah
+Sveti Tomaž
+
+
+
+Banská Bystrica
+Bratislava bölgesi
+Košice
+
+Prešov bölgesi
+Trenčín
+
+Žilina
+
+
+
+
+
+Acquaviva
+
+Domagnano
+Faetano
+Fiorentino
+Borgo Maggiore
+San Marino
+Montegiardino
+
+
+Diorbel Bölgesi
+Tambacounda Bölgesi
+Thiès
+
+kaolack
+
+
+
+
+
+Kaffrine
+Kédougou
+Sédhiou
+Bakul
+Banaadir
+Bari
+Bay
+Galgudud
+Gedo
+Hiran
+Orta Cuba
+Aşağı Cubba
+Mudug
+Sanag
+Orta Şabel
+Aşağı Şabelle
+Nugal
+Togdeyr
+Woqoyi Galbed
+Adal
+Sul
+Brokopondo District
+Commewjine District
+Coronie
+Marowjine District
+Nickerie District
+Para District
+
+Saramacca District
+Sipaliwini District
+Wanica District
+Orta Equatoria
+Doğu Equatoria
+
+
+Kuzey Bahr el Ghazal
+
+Yukarı Nil Eyaleti
+Warrap
+Batı Bahr el Ghazal
+Batı Equatoria
+
+
+Ahuachpan Departmanı
+Cabanas Departmanı
+Chalatenango ili
+Cuscatian Departmanı
+La Libertad Departmanı
+Le Paz Departmanı
+
+Morazan Departmanı
+San Miguel Departmanı
+San Salvador
+Santa Ana Departmanı
+San Vicente Departmanı
+Sonsonate Departmanı
+Usulutan Departmanı
+Hasiçi İli
+Lazkiye İli
+Kuneytire
+Rakka İli
+Süveyde İli
+Dera İli
+Deyrizor İli
+Rif Şam
+Halep İli
+Hama İli
+Humus İli
+İdlip İli
+Şam İli
+Tartus İli
+Hhohho District
+
+Manzini District
+
+Batha Bölgesi
+Wadi Fira Bölgesi
+Guéra Bölgesi
+Kanem Bölgesi
+Lac Bölgesi
+Logone Occidental Bölgesi
+Logone Oriental Bölgesi
+Ouaddaï Bölgesi
+Salamat Bölgesi
+Tandjilé Bölgesi
+Chari-Baguirmi Bölgesi
+Mayo-Kebbi Est Bölgesi
+Moyen-Chari Bölgesi
+Hadjer-Lamis Bölgesi
+Mandoul Bölgesi
+Mayo-Kebbi Ouest Bölgesi
+
+Bahr el Gazel Bölgesi
+Borkou Bölgesi
+Sila Bölgesi
+Tibesti Bölgesi
+
+
+Saint Paul ve Amsterdam Adaları
+Kerguelen Adaları
+
+
+
+
+
+Mae Hong Son
+Chiang Mai
+Chiang Rai
+Nan ili
+Lamphun
+Lampang
+Phrae
+Tak
+Sukhothai
+Uttaradit
+Kamphaeng Phet
+Phitsanulok
+Phichit
+Phetchabun
+Uthai Thani
+Nakhon Sawan
+Nong Khai
+Loei
+Sakon Nakhon
+Khon Kaen
+Kalasin
+Maha Sarakham
+Roi Et
+Chaiyaphum
+Nakhon Ratchasima
+Buriram
+Surin
+Sisaket
+Narathiwat
+Chainat
+Singburi
+Lopburi
+Ang Thong
+Ayutthaya
+Saraburi
+Nonthaburi
+Pathum Thani
+
+Phayao
+Samut Prakan
+Nakhon Nayok
+Chachoengsao
+Chonburi
+Rayong
+Chanthaburi
+Trat
+Kanchanaburi
+Suphanburi
+Ratchaburi
+Nakhon Pathom
+Samut Songkhram
+Samut Sakhon
+Phetchaburi
+Prachuap Khiri Khan
+Chumphon
+Ranong
+Surat Thani
+Phang Nga
+Phuket
+Krabi
+Nakhon Si Thammarat
+Trang
+Phatthalung
+Satun
+Songkhla
+Pattani ili
+Yala
+Yasothon
+Nakhon Phanom
+Prachinburi
+Ubon Ratchathani
+Udon Thani
+Amnat Charoen
+Mukdahan
+Nong Bua Lamphu
+Sa Kaeo
+Bueng Kan
+Dağlık Badahşan
+Hatlon
+Sogd
+
+Karategin
+
+
+
+Aileu Belediyesi
+Ainora Belediyesi
+Baucau Belediyesi
+Bobonaro Belediyesi
+Cova Lima Belediyesi
+Dili
+Ermera District
+Lautém Belediyesi
+Liquaca Belediyesi
+Manufahi Belediyesi
+Manatuto District
+Oecusse Belediyesi
+Viqueque Belediyesi
+Ahal vilayeti
+Balkan vilayeti
+Daşoğuz vilayeti
+Lebap vilayeti
+Mary vilayeti
+Aşkabat
+Kassarin ili
+Kayravan
+Cendube ili
+Kâf ili
+Mehdiye ili
+Munastır
+Bace ili
+Binzert ili
+Nabil ili
+Silyana ili
+Susa ili
+Ben Arus ili
+Medenin ili
+Gabes
+Kafsa ili
+Kabili ili
+Sfaks ili
+Sidi Bu Zeyd ili
+Tatavin ili
+Tuzer ili
+Tunus ili
+Zağvan ili
+Aryana Vilayeti
+Manuba ili
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bursa İli
+
+
+
+
+
+Elazığ
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Samsun İli
+
+
+
+
+
+
+
+
+
+
+
+
+Hakkâri
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rio Claro-Mayaro
+
+
+
+
+Couva-Tabaquite-Talparo Regional Corporation
+Diego Martin Bölgesel Ortaklığı
+Penal-Debe Bölgesi
+Princes Town Bölgesi
+
+Sangre Grande Bölgesel Kurumu
+Siparia Regional Corporation
+San Juan-Laventille Bölgesel Kurumu
+Tunapuna-Piarco Regional Corporation
+
+
+
+
+
+
+
+
+Fuijan Province
+
+
+Tayvan
+
+Dodoma
+Iringa
+Kigoma Bölgesi
+Kilimanjaro Bölgesi
+
+Mara Bölgesi
+Mbeya Bölgesi
+Morogora Bölgesi
+Mtwara Bölgesi
+Mwanza Bölgesi
+Kuzey Pemba Bölgesi
+
+Shinyanga Bölgesi
+Singida Bölgesi
+
+
+Kagera Bölgesi
+South Pemba Bölgesi
+
+Kuzey Zanzibar Bölgesi
+Dar es Salaam Bölgesi
+Rukwa Bölgesi
+Zanzibar Kırsal/Batı Bölgesi
+
+Manyara Bölgesi
+Geita Bölgesi
+Katavi Bölgesi
+Nhombe Bölgesi
+
+
+Çerkası Oblastı
+Çernigov Oblastı
+Çernivtsi Oblastı
+Dnipropetrovsk Oblastı
+Donetsk Oblastı
+İvano-Frankivsk Oblastı
+Harkiv Oblastı
+Herson Oblastı
+Hmelnitski Oblastı
+Kirovograd Oblastı
+Kırım Özerk Cumhuriyeti
+
+Kiev Oblastı
+Luhansk Oblastı
+Lviv Oblastı
+Mıkolayiv Oblastı
+Odessa Oblastı
+Poltava Oblastı
+Rivne Oblastı
+
+Sumi Oblastı
+Ternopil Oblastı
+Vinnitsa Oblastı
+Volın Oblastı
+Zakarpatya Oblastı
+Zaporijya Oblastı
+Jitomir Oblastı
+Merkez Bölgesi
+Doğu Bölgesi
+Kuzey Bölgesi
+Batı Bölgesi
+Howland Adası
+
+
+Midway Adası
+Navassa Adası
+Palmyra Atolü
+Wake Adası
+
+
+
+
+Kaliforniya
+
+
+Kolumbiya Bölgesi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kuzey Karolina
+Kuzey Dakota
+
+
+
+
+
+
+
+
+
+Pensilvanya
+
+Güney Karolina
+Güney Dakota
+
+Teksas
+
+
+
+
+
+Batı Virginia
+
+Artigas Departmanı
+Canelones Departmanı
+Cerro Largo
+Colonia Department
+Durazno Departmanı
+Flores Departmanı
+Florida Departmanı
+Lavalleja Departmanı
+Maldonado Departmanı
+Montevideo Departmanı
+Paysandu Departmanı
+Río Negro Departmanı
+Rivera Departmanı
+Rocha Departmanı
+Salto Departmanı
+San Jose Departmanı
+Soriana Department
+Tacuarembo Departmanı
+Treinta y Tres
+Andican ili
+Buhara ili
+Fergana ili
+Harezm ili
+Namangan ili
+Navoiy ili
+Kaşkaderya
+Karakalpakistan
+Semerkand ili
+Surhanderya
+Taşkent
+Taşkent ili
+Cizzak ili
+Sirderya ili
+Charlotte Parish
+Saint Andrew Parish
+Saint David Parish
+Saint George Parish
+Saint Patrick Parish
+
+Amazonas
+Anzoategui
+Apure
+Aragua
+Barinas
+Bolivar
+Carabobo
+Cojedes
+Deltra Amacuro
+Falcon
+Guarico
+Lara
+Mérida
+
+Monagas
+Nueva Esparta
+Portuguesa
+Sucre
+Táchira
+Trujillo
+Yaracuy
+Zulia
+Federal Dependencies
+Venezuela Başkent Bölgesi
+Vargas
+
+
+
+
+Cao Bằng ili
+
+Dien Bien
+Lai Chau
+Son la
+
+
+Lang Son
+Quang Ninh
+
+
+
+
+
+Thanh Hóa
+Nghe An
+Hà Tĩnh
+
+Huế
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Malamba Province
+
+
+
+
+Uvea
+
+
+
+Fa'asaleleaga
+Gaga'emauga
+Va-o-Fonoti
+Gaga'ifomauga
+
+Satupa'itea
+Tuarmasaga
+
+Ferizovik ili
+Yakova ili
+Gilan ili
+Mitroviça ili
+İpek ili
+Priştine ili
+Prizren ili
+Abyan ili
+Aden ili
+El Mahra ili
+Hadramut ili
+Şabva ili
+El Hudeyde ili
+El Mahvit ili
+Zamar ili
+Ma'rib ili
+Saada ili
+San'a ili
+Ed Dali ili
+Amran ili
+El Beyda ili
+El Cavf ili
+Hacca ili
+İb ili
+Lahic ili
+Taiz ili
+
+Rayima ili
+Sokotra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Özgür Devlet
+Doğu Kap
+
+
+Kuzey Kap
+
+Kuzeybatı
+Batı Kap
+Batı Bölgesi
+Merkez Bölgesi
+Doğu Bölgesi
+Luapula Bölgesi
+Kuzey Bölgesi
+Kuzeybatı Bölgesi
+Güney Bölgesi
+Copperbelt Bölgesi
+Lusaka Bölgesi
+Muchinga Bölgesi
+Manicaland
+Midlands
+Mashonaland Merkez
+Doğu Mashonaland
+Batı Mashonaland
+Kuzey Matabeleland
+Güney Matabeleland
+Masvingo
+
+

@@ -1,0 +1,3785 @@
+#RWP1 lv 2026121201 3784
+Kaniljo
+Enkampa
+Lamasana
+
+Santžulija de Lorija
+
+Eskaldesa-Engordaņa
+Abū Dabī
+Adžmāna
+Dubaijas emirāts
+Fudžeiras emirāts
+Rāselhaimas emirāts
+Šārdžas emirāts
+Ummelkaivainas emirāts
+Badahšāna
+Bādgīsa
+Baglāna
+Bāmijānas province
+Farāha
+Farjaba
+Gazni province
+Gouras province
+Helmandas vilajets
+Herātas vilajets
+Kabulas province
+Kapisa
+Lougara
+Nangarhara
+Nīmrūzas province
+Kandahāras vilajets
+Kondozas province
+Tahāra
+Vardaka
+Zābola
+Paktika
+Balhas province
+Džouzdžānas province
+Samangānas province
+Sarepola
+Kunāra
+Lagmāna
+Paktija
+Houstas province
+Nūrestāna
+Orūzgānas province
+Parvanas province
+Dājkondī province
+Pandžšīras province
+
+Sentdžordža pagasts
+Sentdžona pagasts
+Sentmerī pagasts
+Sentpola pagasts
+Sentpītera pagasts
+Sentfilipa pagasts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Berati ķarka
+Dibras ķarka
+Duresi ķarka
+Eļbasani ķarka
+Fieri ķarka
+Ģirokastras apgabals
+Korčas apgabals
+Kukesi ķarka
+Ļežas ķarka
+Škodras ķarka
+Tirānas ķarka
+Vļoras ķarka
+Aragacotnas marze
+Ararata marze
+Armaviras reģions
+Gegarkunikas reģions
+Kotaikas reģions
+Loru marze
+Širakas reģions
+Sjunikas reģions
+Tavušas reģions
+Vajocdzoras marze
+Erevāna
+Bengelas province
+Biē province
+Kabindas province
+Ziemeļkvanzas province
+Dienvidkvanza
+Kunenes province
+Hvambo province
+Uilas province
+Malanžes province
+Namibes province
+Mošiko province
+Uižes province
+Zaires province
+Ziemeļlundas province
+Dienvidlundas province
+Bengo province
+Luandas province
+
+
+
+Buenosairesas province
+Katamarkas province
+Čako province
+Čubutas province
+Kordovas province
+Korrjentesas province
+
+Entreriosas province
+Formosas province
+Huhujas province
+Lapampas province
+Larjohas province
+Mendosas province
+Misjonesas province
+Neukenas province
+Rionegro province
+Saltas province
+Sanhuanas province
+Sanluisas province
+Santakrusas province
+Santafē province
+Santjado del Estero province
+Tjerra del Fuego province
+Tukumanas province
+
+
+
+
+
+Burgenlande
+Karintija
+Lejasaustrija
+Augšaustrija
+Zalcburga
+Štīrija
+Tirole
+Forarlberga
+Vīne
+Austrālijas galvaspilsētas teritorija
+Jaundienvidvelsa
+Ziemeļu teritorija
+Kvīnslenda
+Dienvidaustrālija
+Tasmanija
+Viktorija
+Rietumaustrālija
+
+
+
+Abšeronas rajons
+Agdžabedi rajons
+Agdamas rajons
+Agdašas rajons
+Agstafas rajons
+Agsu rajons
+
+Astaras rajons
+Baku
+Balakenas rajons
+Bardas rajons
+Bejleganas rajons
+Bilesuvaras rajons
+Džebrajilas rajons
+Dželilabadas rajons
+Daškesenas rajons
+Šabranas rajons
+Fuzuli rajons
+Gedebejas rajons
+Gendže
+Goranbojas rajons
+Gejčalas rajons
+Hadžigabulas rajons
+Imišli rajons
+Ismajilli rajons
+Kelbedžeras rajons
+Kurdemiras rajons
+
+Lenkeranas rajons
+Lerikas rajons
+Masalli rajons
+Mingačevira
+
+Nahčivanas Autonomā Republika
+Neftčalas rajons
+Oghužas rajons
+Gebeles rajons
+Gahas rajons
+Gazahas rajons
+Gobustanas rajons
+Gubas rajons
+Gubadli rajons
+Gusaras rajons
+Saatli rajons
+Sabirabadas rajons
+Šeki rajons
+Šeki
+Saljanas rajons
+
+Šemkiras rajons
+Samuhas rajons
+Sijezenas rajons
+Sumgajita
+Šušas rajons
+Terteras rajons
+Tovuzas rajons
+Udžaras rajons
+Hačmazas rajons
+
+
+Hodžalinas rajons
+
+Jardimli rajons
+Jevlahas rajons
+Jevlaha
+Zengilanas rajons
+Zagatalas rajons
+Zerdabas rajons
+Bosnijas un Hercegovinas Federācija
+Serbu Republika
+Brčko apgabals
+Kraistčērčas pagasts
+Sentendrū pagasts
+Sentdžeimsa
+Sendžona
+Sentdžozefa pagasts
+Sentlūsijas pagasts
+Sentmišelas pagasts
+Sentpītera
+Sentfilipa pagasts
+Senttomasa
+Dakas apgabals
+Khulnas apgabals
+Rādžšāhī apgabals
+Čitagongas apgabals
+Barisālas apgabals
+Siletas apgabals
+Ranpuras apgabals
+Maimansinhas apgabals
+Briseles galvaspilsētas reģions
+
+Valonija
+
+
+
+
+
+
+
+
+
+
+
+
+
+Blagojevgrandas apgabals
+Burgasas apgabals
+Dobričas apgabals
+Gabrovas apgabals
+Sofijas pilsētas apgabals
+Haskovas apgabals
+Kardžali apgabals
+Kjustendilas apgabals
+Lovečas apgabals
+Montanas apgabals
+Pazardžikas apgabals
+Pernikas apgabals
+Plevenas apgabals
+Plovdivas apgabals
+Razgradas apgabals
+Ruses apgabals
+Šumenas apgabals
+Silistras apgabals
+Slivenas apgabals
+Smoļanas province
+Sofijas apgabals
+Stara Zagoras apgabals
+Targovištes apgabals
+Varnas apgabals
+Veliko Tarnovas apgabals
+Vidinas apgabals
+Vracas apgabals
+Jambolas apgabals
+Muharrakas muhāfaza
+
+
+
+Bubanzas province
+Bururi province
+Ķankuzo province
+Ķibotokes province
+Gitegas province
+Kajanzas province
+Kirundo province
+Makambas province
+Mujingas province
+Ngozi province
+Rutanas province
+Rujigi province
+Bužumburas Mērijas province
+Bužumburas lauku province
+
+Alibori departaments
+Atakoras departaments
+Atlantikas departaments
+Borgu departaments
+Kolinzas departaments
+Kufo departaments
+Dongas departaments
+Litorālais departaments
+Mono departaments
+Uemes departaments
+Plato departaments
+Zu departaments
+Hamiltona pagasts
+Hamiltona
+Sendisa pagasts
+Vorika pagasts
+Belaitas distrikts
+Bruneimuaras distrikts
+Temburonas distrikts
+Tutonas distrikts
+Čukisakas departaments
+Kočabambas departaments
+Beni departaments
+Lapasas departaments
+Oruro departaments
+Pando departaments
+Potosi departaments
+Santakrusas departaments
+Tarihas departaments
+
+
+Sintēstatiusa
+Akri
+Alagoasa
+Amapa
+Amazonasa
+Baija
+Seara
+Federālais distrikts
+Espīritu Santu
+Matugrosu du Sula
+Maraņauna
+Matugrosu
+Minasžeraisa
+Para
+Paraiba
+Parana
+Pjaui
+Riodežaneiro
+Riugrandi du Norti
+Riugrandi du Sula
+Rondonija
+
+Santakatarina
+Sanpaulu
+Seržipi
+Gojasa
+Pernambuku
+Tokantinsa
+Bimini
+Kata sala
+Eksuma
+
+Longailenda
+
+Ragedas sala
+Hāborailenda
+
+Aklinsa
+Frīporta
+Berija salas
+Sansalvadoras sala
+Blekpointa
+Centrālā Abako
+Centrālā Androsa
+Centrālilūtera
+Krukedailenda
+Austrumu Lielā Bahama
+Grandkeja
+Hoptauna
+Mangrovkeja
+
+Ziemeļabako
+Ziemeļandrosa
+Ziemeļilūtera
+
+Dienvidabako
+Dienvidandrosa
+Dienvidilūtera
+Spenišvelsa
+Rietumu Lielā Bahama
+Bumtangas distrikts
+Čhukhas distrikts
+
+
+
+Ha distrikts
+Lhunci distrikts
+Mongā distrikts
+Paro distrikts
+Pemagačeles distrikts
+Punakhas distrikts
+Samcī distrikts
+Samdzupdzonkhā distrikts
+Žemgas distrikts
+Trašigas distrikts
+Thimphu distrikts
+Tongsā distrikts
+Vangdi-Podrangas distrikts
+Gasas distrikts
+Trašijanci distrikts
+Centrālais distrikts
+Ganzi distrikts
+Khalahadi distrikts
+Khatlenas distrikts
+Kvenenas distrikts
+Ziemeļaustrumu distrikts
+Dienvidaustrumu distrikts
+Dienvidu distrikts
+Ziemeļrietumu distrikts
+
+
+
+
+
+
+
+Brestas apgabals
+Gomeļas apgabals
+Grodņas apgabals
+Minska
+Minskas apgabals
+Mogiļevas apgabals
+Vitebskas apgabals
+Belizas distrikts
+Kajo distrikts
+Korosalas distrikts
+Orindžvokas distrikts
+Stankrīkas distrikts
+Toledo distrikts
+
+Britu Kolumbija
+
+Ņūbransvika
+Ņūfaundlenda un Labradora
+Jaunskotija
+Ontārio
+Prinča Edvarda Sala
+Kvebeka
+Saskačevana
+Jukona
+Ziemeļrietumu Teritorijas
+Nunavuta
+Ekvators
+Austrumkasai
+
+Centrālās Kongo province
+Maniema
+Ziemeļu Kivu
+Dienvidkivu
+Lejasvele
+Augškatanga
+
+Augšvele
+
+Kasai
+Kvango
+Kvilu
+
+
+Centrālā Kasai
+Maji-Ndombe
+
+Ziemeļubangi
+
+
+Tangaņika
+Čopo
+Čuapa
+Bamingi-Bangoranas prefektūra
+Lejaskoto prefektūra
+Augškoto
+Mambere-Kadei
+Augšmbomu prefektūra
+Kemo prefektūra
+Lobajes prefektūra
+Mbomu prefektūra
+Nana-Mamberes prefektūra
+Vakas prefektūra
+Vamas prefektūra
+Vama-Pende
+Vakagas prefektūra
+Nana-Grebizi ekonomiskā prefektūra
+Sangas-Mbaeres ekonomiskā prefektūra
+Ombelas-Mpoko prefektūra
+Bangi
+
+
+
+Buenzas departaments
+Kuilu departaments
+Lekumu novads
+Likvalas departaments
+Niari departaments
+Plato departaments
+Sangas departaments
+Pulas departaments
+Brazavila
+Kivetas departaments
+Rietumkivetas departaments
+
+Ārgavas kantons
+Apencelles-Innerrodenes kantons
+Apencelles-Auserrodenes kantons
+Bernes kantons
+Bāzeles lauku kantons
+Bāzeles pilsētas kantons
+Fribūras kantons
+Ženēvas kantons
+Glarusas kantons
+Graubindenes kantons
+Juras kantons
+Lucernas kantons
+Neišateles kantons
+Nidvaldenes kantons
+Obvaldenes kantons
+Sanktgallenes kantons
+Šafhauzenes kantons
+Zoloturnas kantons
+Švīces kantons
+Turgavas kantons
+Tičīno kantons
+Ūrī kantons
+Vo kantons
+Valē kantons
+Cūgas kantons
+Cīrihes kantons
+Bassasandras distrikts
+Dengeles distrikts
+
+
+
+Savannas distrikts
+Bandamas ielejas distrikts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaiso reģions
+Aisenas reģions
+Antofagastas reģions
+Araukānijas reģions
+Atakamas reģions
+Biobio reģions
+Kokimbo reģions
+Ohiginsa reģions
+Magaljanesas un Čīles Antarktikas reģions
+Maules reģions
+Santjago Metropoles reģions
+Loslagosas reģions
+Tarapakas reģions
+Arika un Parinakota
+Losroisas reģions
+Njuvles reģions
+Austrumu reģions
+Piekrastes reģions
+Ziemeļrietumu reģions
+Rietumu reģions
+Dienvidrietumu reģions
+Adamavas reģions
+Centrālais reģions
+Galējo Ziemeļu reģions
+Ziemeļu reģions
+Dienvidu reģions
+Aņhui
+Džedzjana
+Dzjansji
+Dzjansu
+Dzjiliņa
+Cjinhai
+Fudzjaņa
+Heilundzjana
+Henaņa
+Hebei
+Hunaņa
+
+Siņdzjana
+Tibetas autonomais reģions
+Gaņsu
+Guansji Džuanu autonomais reģions
+Guidžou
+Liaonina
+Iekšējā Mongolija
+Ninsjas Hueju autonomais reģions
+
+Šanhaja
+Šaņsji
+Šaņduna
+Šaaņsji
+Tjaņdziņa
+Juņnaņa
+Guanduna
+Hainaņa
+Sičuaņa
+Čuncjina
+Amazonasas departaments
+Antjokijas departaments
+Araukas departments
+Atlantiko departaments
+Kaketas departaments
+Kaukas departaments
+Sesaras departaments
+Čoko departaments
+Kordobas departaments
+Guavjares departaments
+Gvainijas departaments
+Uilas departaments
+Lagvahiras departaments
+Metas departaments
+Narinjo departaments
+Ziemeļsantanderas departaments
+Putumajo departaments
+Kindio departaments
+Risaraldas departaments
+Sanandresas, Providensijas un Santakatalinas arhipelāgs
+Santanderas departaments
+Sukres departaments
+Tolimas departaments
+Valjes del Kaukas departaments
+Vaupesas departaments
+Vičadas departaments
+Kasanares departaments
+Kundinamarkas departaments
+Bogota
+Bolivara departaments
+Bojasas departaments
+Kaldasas departaments
+Magdalenas departaments
+Alahvelas province
+
+Gvanakastes province
+
+
+Puantarenasas province
+Sanhosē province
+Pinaras del Rio province
+
+Matansasas province
+
+Kamagvejas province
+Sjego de Avilas province
+Sjenfuegosas province
+Granmas province
+
+Holginas province
+Lastunasas province
+Sanktispiritusas province
+Santjago de Kubas province
+Viljaklaras province
+Artemisas province
+Majabekes province
+Boavišta
+Brava
+
+Paula
+Ribeiragrandi
+Sala
+Sanvinsenti
+Mosteiros
+Praja
+Santakatarina
+Santakruza
+Sandomigusa
+Sanfilipi
+
+Tarafala
+Portonovu
+Ribeirabrava
+Ribeiragrandi di Santjagu pašvaldība
+Santakatarina du Fugu
+Sanlourensu du Orgaosa
+Sansalvadora du Mundu
+Tarafala du Sanikolava
+
+Kerinijas eparhija
+Larnakas eparhija
+Nikosijas eparhija
+Limasolas eparhija
+Pafas eparhija
+
+Dienvidmorāvijas apgabals
+Dienvidčehijas apgabals
+Visočinas apgabals
+Karlovi Varu reģions
+Hradeckrāloves apgabals
+Liberecas apriņķis
+Olomoucas apgabals
+Morāvijas-Silēzijas apgabals
+Pardubices apgabals
+Plzeņas apgabals
+Centrālčehijas apgabals
+Ūstu apgabals
+Zlīnas apgabals
+Bādene-Virtemberga
+Bavārija
+Brēmene
+Hamburga
+Hesene
+Lejassaksija
+Ziemeļreina-Vestfālene
+Reinzeme-Pfalca
+Zāra
+Šlēsviga-Holšteina
+Brandenburga
+Mēklenburga-Priekšpomerānija
+Saksija
+Saksija-Anhalte
+Tīringene
+Berlīne
+Alī Sabīhas reģions
+Ubukas reģions
+Tedžūras reģions
+Dihilas reģions
+
+Artas reģions
+Galvaspilsētas reģions
+Vidusjitlandes reģions
+Ziemeļjitlandes reģions
+Zēlandes reģions
+Dienviddānijas reģions
+Sentendrū pagasts
+Sentdeivida pagasts
+Sentdžordža pagasts
+Sentdžona pagasts
+Sentdžozefa pagasts
+Sentlūka pagasts
+Sentmarka pagasts
+Sentpatrika pagasts
+Sentpola pagasts
+Sentpītera pagasts
+Asvas province
+Baoruko province
+Baraonas province
+
+Duartes province
+Espailjatas province
+Independesijas province
+Laaltagrasija province
+Eliaspinjas province
+Laromana province
+Marijas Trindidadas Sančesas province
+Montekristi province
+Pedernalesas province
+Puertoplatas province
+Hermanaso Mirabai province
+Samanas province
+Sančesramiresas province
+Sanhuanas province
+Sanpedro de Makorisas province
+Santjago province
+Santjagorodrigesas province
+Valverdes province
+Elseibo province
+Atomajoras province
+Lavegas province
+Monsenjornoeula province
+Monteplatas province
+Sankristobalas province
+
+Peravijas province
+Sanhosē de Okoas province
+Santodomingo province
+
+Bātinas vilāja
+Konstantinas vilāja
+Medejas vilāja
+Mustegānimas vilāja
+Orānas vilāja
+Saīdas vilāja
+Satīfas vilāja
+Tiaretas vilāja
+Tīzī Vuzū vilāja
+Tlīmsānas vilāja
+Bidžājas vilāja
+Biskra
+Blīdas vilāja
+Būīras vilāja
+Džilfas vilāja
+Gālmas vilāja
+Džīdžilas vilāja
+Agvātas vilāja
+Maskaras vilāja
+Msīlas vilāja
+Umm el Bavāgī vilāja
+Sīdī Bil Abāsas vilāja
+Skīkidas vilāja
+Tibisas vilāja
+Adrāras vilāja
+Deflas vilāja
+Ain Tīmūšentas vilāja
+Annābas vilāja
+Bešāras vilāja
+Bordž Bū Arrīridžas vilāja
+Būmerdāsas vilāja
+Šelīfas vilāja
+Bejedas vilāja
+Vādas vilāja
+Tārfas vilāja
+Gardājas vilāja
+Illīzī vilāja
+Hanselas vilāja
+Mīlas vilāja
+Naāmas vilāja
+Varglas vilāja
+Relīzanas vilāja
+Sūk Ehrāsas vilāja
+Tamanrāsetas vilāja
+Tīndūfas vilāja
+Tibisas vilāja
+Tisemsīltas vilāja
+
+
+
+
+
+
+
+
+
+
+Galapagu province
+Asvajas province
+Bolivara province
+Kanjaras province
+Karči province
+Čimbaraso province
+Kotopaksi province
+Eloro province
+Esmeraldasas province
+Gvajasas province
+Imbaburas province
+Lohas province
+Losriosas province
+Manabi province
+Moronas Santjago province
+Pastasas province
+Pičinčas province
+Tunguravas province
+Samoras Činčipes province
+Sukumbiosas province
+Napo province
+Oreljanas province
+Santaelenas province
+Santodomingo de los Cačilasas province
+Harju apriņķis
+Hījumā apriņķis
+Austrumviru apriņķis
+Jervas apriņķis
+Jegevas apriņķis
+Lēnes apriņķis
+Rietumviru apriņķis
+Pērnavas apriņķis
+Pelvas apriņķis
+Raplas apriņķis
+Sāremā apriņķis
+Tartu apriņķis
+Valgas apriņķis
+Viljandi apriņķis
+Veru apriņķis
+Dekahlījas muhāfaza
+Sarkanās jūras muhāfaza
+Buheirātas muhāfaza
+Faijūmas muhāfaza
+Garbijas muhāfaza
+Aleksandrijas muhāfaza
+Ismaīlījas muhāfaza
+Gīzas muhāfaza
+Minūfījas muhāfaza
+Minjas muhāfaza
+Kairas muhāfaza
+Kaljūbījas muhāfaza
+Vādīelgedīdas muhāfaza
+Šerkījas muhāfaza
+Suecas muhāfaza
+Asuānas muhāfaza
+Asjūtas muhāfaza
+Benī Sueifas muhāfaza
+Portsaīdas muhāfaza
+Dumjātas muhāfaza
+Kefr eš Šeihas muhāfaza
+Matrūhas muhāfaza
+Kinas muhāfaza
+Sauhāgas muhāfaza
+Dienvidsīnāja muhāfaza
+Ziemeļu Sinajas muhāfaza
+
+Ansebas zoba
+Debubas zoba
+Debubavi Kejihbahri zoba
+Gašas-Barkas zoba
+Maakeles zoba
+Semenavi Kejihbahri zoba
+Baleāru Salas
+Larjoha
+Madrides apgabals
+Mursijas reģions
+
+Astūrija
+Kantabrija
+Andalūzija
+Aragona
+Kanāriju Salas
+Kastīlija-Lamanča
+Kastīlija un Leona
+Katalonija
+Estremadura
+Galisija
+Basku Zeme
+Valensijas apgabals
+Seuta
+Melilja
+Adisabeba
+Afaras kiliks
+Amharas kiliks
+Benišangulas Gumizas kiliks
+Dire Dava
+Gambelas kiliks
+Harari kiliks
+Oromijas kiliks
+Somāli kiliks
+Tigrajas kiliks
+
+
+Sidama
+
+Ūsimā
+Dienvidrietumsomija
+
+Kantaheme
+Pirkanmā
+Peijetheme
+Kjumenlākso
+Dienvidkarēlija
+Dienvidsavo
+Ziemeļsavo
+Ziemeļkarēlija
+Vidussomija
+Dienvidpohjanmā
+Pohjanmā
+Viduspohjanmā
+Ziemeļpohjanmā
+Kainū
+Lapzeme
+Centrālais apgabals
+Austrumu apgabals
+Ziemeļu apgabals
+
+Rietumu apgabals
+
+Ponpejas štats
+Čuukas štats
+Japa
+
+
+Sandoja
+Streimoja
+Sūroja
+Voara
+Ildefransa
+Centrs-Valdeluāra
+Burgundija—Franškontē
+Normandija
+Odefransa
+Grandesta
+Luāra
+Bretaņa
+Jaunakvitānija
+Oksitānija
+Overņa-Rona-Alpi
+Provansa-Alpi-Azūra Krasts
+
+Estuāras province
+Augšogoves province
+Vidusogoves province
+Nguņes province
+Njangas province
+Ogoves-Ivindo province
+Ogoves-Lolo province
+Piejūras Ogoves province
+Voles-Ntemas province
+Anglija
+Ziemeļīrija
+Skotija
+Velsa
+Sentrendrū pagasts
+Sentdeivida pagasts
+Sentdžordža pagasts
+Sentdžona pagasts
+Sentmarka pagasts
+Sentpatrika pagasts
+
+Abhāzija
+Adžārija
+Tbilisi
+Gurija
+Imeretija
+Kahetija
+Lejaskartlija
+Mcheta-Mtianeti
+Rača-Lečhumi un Lejassventija
+Megrelija-Augšvanetija
+Samche-Džavahetija
+Iekšējā Kartlija
+
+
+
+
+
+
+
+Sentpīterporta
+
+
+
+Lielās Akras reģions
+Ašanti reģions
+Centrālais reģions
+Austrumu reģions
+Ziemeļu reģions
+Voltas reģions
+Rietumu reģions
+Austrumaugšējais reģions
+Rietumaugšējais reģions
+
+
+
+
+
+
+
+Kujaleka
+Kekata
+Sermersooka
+Kekertalika
+Avannāta
+Bandžula
+Lejupupes daļa
+Centrālā upes daļa
+Augšteces daļa
+Rietumu daļa
+Ziemeļkrasta daļa
+
+Bokes reģions
+Kindijas reģions
+
+Kankanas reģions
+
+Mamū reģions
+Nzerekores reģions
+
+Annobonas province
+Ziemeļbioko province
+Dienvidbioko province
+Centrālā Dienvidu province
+Kē-Ntemas province
+Litorālā province
+Veles-Nzasas province
+
+
+Austrummaķedonijas un Trāķijas perifērija
+Centrālās Maķedonijas perifērija
+Rietummaķedonijas perifērija
+Tesālija
+Epīras perifērija
+
+Rietumgrieķijas perifērija
+Centrālās Grieķijas perifērija
+Peloponesas perifērija
+Atikas perifērija
+Ziemeļegejas perifērija
+Dienvidegeja
+
+Altaverapasas departaments
+Bahaverapasas departaments
+Čimeltenango departaments
+Čikimulas departaments
+Elprogreso departaments
+Eskuintlas departaments
+Gvatemalas departements
+Venetenango departaments
+Isabalas departaments
+Halapas departaments
+Hutjapas departaments
+Petenas departaments
+Kesaltenango departaments
+Kičes departaments
+Retaluleu departaments
+Sakatepekeso departaments
+Sanmarkosas departaments
+Santarosas departaments
+Solosas departaments
+Sučitepekesas departaments
+Totonipakana departaments
+Sakapas departaments
+
+
+
+
+
+
+Dededo
+
+
+
+
+
+
+
+
+
+
+
+
+Bafatas reģions
+Kinaras reģions
+Oio reģions
+Bolamas reģions
+Kašeu reģions
+Tombali reģions
+Gabu reģions
+Bisava
+Biombo reģions
+Barima-Vaini
+Kujuni-Mazaruni
+Demerara-Mahaika
+Austrumberbisa-Koranteina
+Esekibo salas-Rietumdemerara
+
+Pomerūna-Supenāma
+Potaro-Siparuni
+Augšdemerara-Berbisa
+Augštakutu-Augšesekibo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Atlantīdas departaments
+Čolutekas departaments
+Kolonas departaments
+
+Kopanas departaments
+Kortesa departaments
+Elparaiso departaments
+Fransiskomorasanas departaments
+Grasjasadjosas departaments
+Intibukas departaments
+Baijas Salas departaments
+Lapasas departaments
+Lempiras departaments
+Okotepekes departaments
+Olančo departaments
+Santabarbaras departaments
+Valjes departaments
+Joro departaments
+Bjelovaras-Bilogoras župānija
+Brodas-Posavinas župānija
+Dubrovnikas-Neretvas župānija
+Istrijas župānija
+Karlovacas župānija
+Koprivnica Križevci župānija
+Krapinas-Zagorjes župānija
+Likas-Seņas župānija
+Medžimurjes župānija
+Osijekas-Baranjas župānija
+Požegas-Slavonskas župānija
+Primorskas-Goranskas župānija
+Šibenikas-Kninas županija
+Sisakas-Moslavinas župānija
+Splitas-Dalmācijas župānija
+Varaždinas župānija
+Viroviticas–Podravinas župānija
+Vukovaras-Srijemas župānija
+Zadaras župānija
+Zagrebas župānija
+
+Ziemeļrietumi
+Artibonita
+Centrs
+Ziemeļi
+Ziemeļaustrumi
+Rietumi
+Dienvidi
+Dienvidaustrumi
+Granansa
+Nipesa
+Bāčas-Kiškunas meģe
+Baraņas meģe
+Bēkēšas meģe
+Boršodas-Abaūjas-Zemplēna meģe
+Budapešta
+
+Fejēras meģe
+Ģēras-Mošonas-Šopronas meģe
+Hajdū-Biharas meģe
+Hevešas meģe
+Komāromas-Estergomas meģe
+Nogrādas meģe
+Peštas meģe
+Šomoģas meģe
+Sabolčas-Satmāras-Beregas meģe
+Jāsas-Naģkunas-Solnokas meģe
+Tolnas meģe
+Vašas meģe
+Vesprēmas meģe
+Zalas meģe
+Ačeha
+Bali
+Benkulu
+Džakarta
+Džambi province
+Centrālā Java
+Austrumjava
+Jogjakartas speciālais reģions
+Rietumkalimantāna
+Dienvidkalimantāna
+Centrālā Kalimantāna
+Austrumkalimantāna
+Lampungas province
+Rietumu Nusa Tengara
+Austrumu Nusa Tengara
+Centrālā Sulavesi
+Dienvidaustrumu Suvalesi
+Rietumsumatra
+Ziemeļsumatra
+Maluku province
+Ziemeļu Moluku province
+Rietumjava
+Ziemeļsulavesi province
+Dienvidsumatra
+Bantena
+Gorontalo province
+Banka-Belituna
+Papua
+Riau province
+Dienvidsulavesi
+Rietumpapua province
+Riau salas
+Rietumsulavesi
+Ziemeļkalimantāna
+Dienvidrietumu Papua
+
+
+
+Konahta
+Lenstera
+Manstera
+Olstera
+Dienvidu apgabals
+Centra apgabals
+Ziemeļu apgabals
+Haifas apgabals
+Telavivas apgabals
+Jeruzalemes apgabals
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andamanu un Nikobaru Salas
+Āndhra Pradēša
+Asama
+Čandīgarha
+Deli
+Gudžarāta
+Harjāna
+Himāčala Pradēša
+Džammu un Kašmīra
+Kerala
+Lakšadvīpa
+Mahārāštra
+Manipura
+Meghālaja
+Karnātaka
+Nāgālenda
+Orisa
+Pudučerri
+Pendžāba
+Rādžastāna
+Tamilnāda
+
+Rietumbengāle
+Sikima
+Arunāčala Pradēša
+Mizorāma
+
+Bihāra
+Madhja Pradēša
+Utarpradēša
+Čhatīsgarha
+Džhārkhanda
+Utarakhanda
+Telangāna
+
+
+Anbāras muhāfaza
+Basra
+Mutanna muhāfaza
+Kādisījas muhāfaza
+Suleimānījas muhāfaza
+Bābilas muhāfaza
+Bagdādes muhāfaza
+Dahukas muhafaza
+Dīkāras muhāfaza
+Dijālas muhāfaza
+Erbīlas muhāfaza
+Kerbelas muhāfaza
+Kirkuko muhāfaza
+Meisānas muhāfaza
+Nainavas muhafaza
+Vāsitas muhāfaza
+Nedžefas muhāfaza
+Salāh ed Dīnas muhāfaza
+Halebdžas muhāfaza
+Rietumazerbaidžāna
+Čahārmahāla un Bahtijārī
+Sīstāna un Beludžistāna
+Kohkīlūje un Būjerahmada
+Fārsa
+Gīlāna
+Hamadāna
+Īlāma
+Hormozgāna
+Kermānšāha
+Hūzestāna
+Kurdistāna
+Būšehra
+Luristāna
+Semnāna
+Teherāna
+Isfahānas ostāns
+Kermāna
+Ardabīla
+Austrumazerbaidžāna
+Markazī
+Māzenderāna
+Zandžāna
+Golestāna
+Kazvīna
+Kuma
+Jezda
+Dienvidhorasāna
+Rezāvi Horasāna
+Ziemeļhorasāna
+Alborzas ostāns
+Austrumu reģions
+Galvaspilsētas reģions
+Ziemeļaustrumu reģions
+Ziemeļrietumu reģions
+Dienvidu reģions
+Dienvidu pussala
+Rietumfjordi
+Rietumu reģions
+Abruco
+Bazilikata
+Kalabrija
+Kampānija
+Emīlija-Romanja
+Friuli-Venēcija Džūlija
+Lacio
+Ligūrija
+Lombardija
+Marke
+Molize
+Pjemonta
+Apūlija
+Sardīnija
+Sicīlija
+Toskāna
+Trentīno-Alto Adidže
+Umbrija
+Valle d'Aosta
+
+
+
+
+Klarendonas pagasts
+Henoveras pagasts
+Mančestras pagasts
+Portlendas pagasts
+Senendrjū pagasts
+Sentenas pagasts
+Sentketerinas pagasts
+Senelizabetes pagasts
+Sendžeimsa pagasts
+Sentmerī pagasts
+Sentomasa pagasts
+Triloni pagasts
+Vestmorlendas pagasts
+Kingstonas pagasts
+Balkas muhāfaza
+Kerākas muhāfaza
+Tafilas muhāfaza
+Mefrakas muhāfaza
+Ammānas muhāfaza
+Zerkas muhāfaza
+Irbidas muhāfaza
+Maānas muhāfaza
+Adžlūnas muhāfaza
+Akabas muhāfaza
+Džerasas muhāfaza
+Mādebas muhāfaza
+Aiči
+Akitas prefektūra
+Aomori prefektūra
+Čibas prefektūra
+Ehimes prefektūra
+Fukuji prefektūra
+Fukuokas prefektūra
+Fukusimas prefektūra
+Gifu prefektūra
+Gummas prefektūra
+Hirosimas prefektūra
+Hokaido prefektūra
+Hjogo prefektūra
+Ibaraki prefektūra
+Isikavas prefektūra
+Ivates prefektūra
+Kagavas prefektūra
+Kagosimas prefektūra
+Kanagavas prefektūra
+Koči prefektūra
+Kumamoto prefektūra
+Kioto prefektūra
+Mie prefektūra
+Mijagi prefektūra
+Mijadzaki prefektūra
+Nagano prefektūra
+Nagasaki prefektūra
+Naras prefektūra
+Ņiigatas prefektūra
+Oitas prefektūra
+Okajamas prefektūra
+Osakas prefektūra
+Sagas prefektūra
+Saitamas prefektūra
+Sigas prefektūra
+Simanes prefektūra
+Sidzuokas prefektūra
+Točigi prefektūra
+Tokusimas prefektūra
+Tokija
+Totori prefektūra
+Tojamas prefektūra
+Vakajamas prefektūra
+Jamagatas prefektūra
+Jamaguči prefektūra
+Jamanasi prefektūra
+Okinavas prefektūra
+Nairobi province
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Biškeka
+Čujas apgabals
+Džalalabadas apgabals
+Narinas apgabals
+Talasas apgabals
+Isikula apgabals
+Ošas apgabals
+Batkenas apgabals
+Kamponķhnanas province
+Kampongčnangas province
+Kampongspi province
+Kamponthumas province
+Kandālas province
+Kohkongas province
+Kraķēhas province
+Mondolkīrī province
+Pothisatas province
+Prīehvihīeras province
+Prijvēnas province
+Stentrēnas province
+Svājrīenas province
+Tākēvas province
+Kampotas province
+Pnompeņa
+Ratanakiri province
+Sīemrīebas province
+Bantīejmīenķeajas province
+Kēbas province
+Otarmīenķijas province
+Sianukvila
+Batdambanas province
+Pajlinas province
+
+Gilberta salas
+
+Fēniksa salas
+Anžuana
+Nazidža
+Mvali
+Kraistčērča Nikoltaunas pagasts
+Sentanna Sendipointas pagast
+Sentdžordža Bastera pagasts
+Sentdžordža Džindžerlandes pagasts
+Sentdžeimsa Vindvorda pagasts
+Sentdžona Kaspitera pagasts
+Sentdžona Figtrī pagasts
+Sentmerī Keionas pagasts
+Sentpola Kaspitera pagasts
+Sentpola Čārlstaunas pagasts
+Sentpītera Bastera pagasts
+Senttomasa Lovlandas pagasts
+Senttomasa Midlailendas pagasts
+Triniti Palmetopointas pagasts
+Čagando province
+Hamgjonnamdo province
+Hvanhenamdo province
+Hvanhepukto province
+Kanvondo province
+Phjonanpukto province
+Phenjana
+Rjangando province
+
+Phjonannamdo province
+
+Rasona
+
+Čendžu
+Čollapukto province
+Čhunčhonpukto province
+Kanvondo province
+Pusana
+Seula
+Inčhona
+Kjongido
+Kjonsanpukto province
+Tegu
+Čollanamdo province
+Čhunčhonnamdo province
+Kvandžu
+Tedžona
+Kjonsannamdo province
+Ulsana
+Sedžona
+
+Ahmedi muhāfaza
+
+Farvānijas muhāfaza
+Havalli muhāfaza
+Mubarāk el Kebīras muhāfaza
+
+
+
+
+
+
+Almati apgabals
+
+Akmolas apgabals
+Aktebes apgabals
+
+Atirau apgabals
+Rietumkazahstānas apgabals
+Baikonura
+Manghistau apgabals
+Turkestānas apgabals
+Pavlodaras apgabals
+Karaghandi apgabals
+Abaja apgabals
+Žetisu apgabals
+Ulitau apgabals
+Kostanajas apgabals
+Kizilordas apgabals
+Austrumkazahstānas apgabals
+
+Ziemeļkazahstānas apgabals
+Žambilas apgabals
+Atapī province
+Čampāsakas province
+Hūephanas province
+Udomsai province
+Saiņabūlī province
+Sjenkhoānas province
+Khammūanas province
+Lūennamthā province
+Lūenphabānas province
+Phonsālī province
+Sālavanas province
+Savannakhētas province
+Bokēo province
+Bolikhamsai province
+
+Sēkonas province
+
+
+Beirūtas muhāfaza
+Kalnu Libānas muhāfaza
+Dienvidu muhāfaza
+Nabatijas muhāfaza
+Bekaas muhāfaza
+Ziemeļlibānas muhāfaza
+Akāras muhāfaza
+Baalbekas-Hermelas muhāfaza
+Anslavua
+
+
+Denerī
+Grozilē
+Laborī
+Mikū
+
+Vjēfora
+
+
+
+
+
+
+Šāna
+
+
+
+Vaduca
+
+
+
+
+
+
+
+
+
+Bongas grāfiste
+Nimba
+Sinoe grāfiste
+Grandbasas grāfiste
+Grandkeipmauntas grāfiste
+Merilendas grāfiste
+Montserado grāfiste
+Bomi grāfiste
+Grandkru grāfiste
+Margibi grāfiste
+Riversesas grāfiste
+Grandgedes grāfiste
+Lofas grāfiste
+Gbarpolu grāfiste
+Rivergī grāfiste
+Berjas distrikts
+Buthabethes distrikts
+Leribes distrikts
+Mafetenas distrikts
+Maseru distrikts
+Mohaleshukas distrikts
+Mohothlonas distrikts
+Kachasnekas distrikts
+Kuthinas distrikts
+Thabacekas distrikts
+Alītas apriņķis
+Kauņas apriņķis
+Klaipēdas apriņķis
+Marijampoles apriņķis
+Panevēžas apriņķis
+Šauļu apriņķis
+Tauraģes apriņķis
+Telšu apriņķis
+Utenas apriņķis
+Viļņas apriņķis
+
+
+
+
+Luksemburgas kantons
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ķekavas Novads
+Līvānu Novads
+Mārupes Novads
+Olaines Novads
+
+
+
+
+
+
+
+
+Džabala al Ahdara
+Džufras šebīja
+Kufras šebīja
+Mardžas šebīja
+Nukāta al Hamsa
+Zāvijas šebīja
+
+
+Gātas šebīja
+Misrātas šebīja
+Murzūkas šebīja
+
+Sebhas šebīja
+
+
+Vādī el Šati šebīja
+Butnānas šebīja
+
+Džifāra
+Murgūbas šebīja
+
+Vādī el Hajātas šebīja
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gagauzija
+
+
+Aneni Nojas rajons
+Belci
+Besarabjaskas rajons
+
+Bričenu rajons
+Kahulas rajons
+Kantemiras rajons
+Kelerasu rajons
+Keušenu rajons
+Čimišlijas rajons
+Krjulenu rajons
+Dondušenu rajons
+Drokijas rajons
+Dubesaru rajons
+Jedinecas rajons
+Feleštu rajons
+Floreštu rajons
+Glodenu rajons
+Hinčeštu rajons
+Jalovenu rajons
+Leovas rajons
+Nisperonu rajons
+Oknicas rajons
+Orhejas rajons
+Rezinas rajons
+Riškanu rajons
+Sindžerejas rajons
+Šoldeneštu rajons
+Sorokas rajons
+Štefanvodes rajons
+Strešenu rajons
+Taraklijas rajons
+Teleneštu rajons
+Ungenu rajons
+Andrijevicas pašvaldība
+Baras pašvaldība
+Beranes pašvaldība
+Bijelo Poljes pašvaldība
+Budvas pašvaldība
+Cetiņes pašvaldība
+Danilovgradas pašvaldība
+Hercegnovi pašvaldība
+Kolašinas pašvaldība
+
+Mojkovacas pašvaldība
+Nikšičas pašvaldība
+Plavas pašvaldība
+Pljevljas pašvaldība
+Plužines pašvaldība
+
+
+Šavnikas pašvaldība
+
+Ulciņas pašvaldība
+Žabļakas pašvaldība
+
+
+
+
+Analamanga
+Vakinankaratra
+Itasi prefektūra
+Bongolava
+Hote Maciatra
+Amoroni Mania
+Ihorumbe
+Atsimo-Atsinanana
+
+
+Atsinanana
+Analandžirufu
+Alautra-Mangoro
+Boeni
+Sofijas reģions
+Becibuka
+Melaki
+Acimu-Andrefana
+Andrua
+Anusi prefektūra
+Menabe
+Dianas prefektūra
+Savas prefektūra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aračinovo pašvaldība
+Berovo pašvaldība
+Bitolas pašvaldība
+Bogdancu pašvaldība
+Bosilovo pašvaldība
+Brvenicas pašvaldība
+Centaras Župas pašvaldība
+Češinovo-Obleševo pašvaldība
+Čučer-Sandevo pašvaldība
+Delčevo pašvaldība
+
+Dolnenu pašvaldība
+
+Gradsko pašvaldība
+Ilindenas pašvaldība
+
+Kičevo pasvaldība
+Kočanu pašvaldība
+Končes pašvaldība
+Kratovo pašvaldība
+Kriva Palankas pašvaldība
+Krivogaštanu pašvaldība
+Kruševo pašvaldība
+Lipkovo pašvaldība
+Lozovo pašvaldība
+Maķedonijas Kamenicas province
+Negotino pašvaldība
+Novo Selo pašvaldība
+Pehčevo pašvaldība
+
+Plasnicas pašvaldība
+Probištipas pašvaldība
+Radovišas pašvaldība
+Rankovces pašvaldība
+Reseņas pašvaldība
+
+Sopištes pašvaldība
+
+Štipas pašvaldība
+Studeničanu pašvaldība
+Sveti Nikole pašvaldība
+Tearces pašvaldība
+Vasilevo pašvaldība
+
+Vinicas pašvaldība
+
+Zelenikovo pašvaldība
+Želino pašvaldība
+Zrnovci pašvaldība
+Bogovinjes pašvaldība
+Čaškas pašvaldība
+Debaras pašvaldība
+
+Gostivara
+Jegunovces municipalitāte
+Kavadarci pašvaldība
+Kumanovo pašvaldība
+Makedonskij-Brodas pašvaldība
+
+
+Ohridas pašvaldība
+Prilepas pašvaldība
+Mavrovo un Rostušas pašvaldība
+
+Strugas pašvaldība
+Strumicas pašvaldība
+Tetovo pašvaldība
+
+
+Debarcas pašvaldība
+
+Bamako
+Kajesas reģions
+Mopti reģions
+Segu reģions
+Sikaso reģions
+Kulikoro reģions
+Tombuktu reģions
+Gao reģions
+Kidalas reģions
+Taudenni reģions
+
+Rakhainas pavalsts
+Čina
+Ajejarvadžio reģions
+Kačinas pavalsts
+Karenas pavalsts
+Kajas pavalsts
+Mandalajas reģions
+Sikainas reģions
+Šanas pavalsts
+Tanintaji reģions
+Monas pavalsts
+Magves reģions
+Pegu
+Jangonas reģions
+
+Arhangaja aimaks
+Bajanhongoras aimaks
+Bajanulgī aimaks
+Dornodo province
+Austrumgobi aimaks
+Vidusgobi aimaks
+Dzavhanas aimaks
+Gobi Altaja aimaks
+Henteja aimaks
+Hovdas aimaks
+Huvsgula aimaks
+Dienvidgobi aimaks
+Uvurhangaja aimaks
+Selengas aimaks
+Suhebatoras aimaks
+Tuves aimaks
+Uvsas aimaks
+
+Bulganas aimaks
+Darhanūlas aimaks
+Govisumberas aimaks
+Orhonas aimaks
+
+
+
+
+
+
+
+Austrumhodas vilājs
+Hod el Garbi reģions
+Asābas vilājs
+Gorgolas vilājs
+Braknas vilājs
+Trarzas vilājs
+Adrāras vilājs
+Dahlet-Nuadibu vilājs
+Tagantas vilājs
+Gidimakas vilājs
+Tīris Zemmūras vilājs
+Inširi vilājs
+
+
+Dienvidnuakšota
+Senantonija
+Sentpītera
+Atarda
+Balzana
+Birgu
+
+Birzebudžia
+
+
+Floriana
+Fontana
+Gadžnsīlema
+Garba
+Gargura
+Gašaka
+Gudža
+Gzira
+Hamrūna
+Iklina
+Mdina
+Mgara
+Mkaba
+Msida
+Mtarfa
+Sengleja
+Kalkara
+Kerčema
+Kirkopa
+Lidža
+Luka
+
+
+Marsašloka
+Melliha
+Mosta
+Munšara
+Nadura
+Našara
+
+Pembroka
+
+Kormi
+Krendi
+Viktorija
+
+Sangvana
+Sentdžuliansa
+Senlorenca
+Senpola līcis
+Santa Venera
+Sanata
+Sidživija
+Sliema
+Svieki
+Taršina
+Tašbiša
+Valleta
+Šagra
+Šeukidža
+Šgaira
+Zabara
+Zebuča
+
+Zejtuna
+Zurrī
+Blekriveras distrikts
+Flakas distrikts
+Granporas distrikts
+Mokas distrikts
+Pamplmusas distrikts
+Plēnvilemsas distrikts
+
+Rivjēras di Ramparas distrikts
+Savannas distrikts
+Agalega
+
+Rodrigesa
+
+Laamu atols
+Alifu Daalu atols
+Alif Alifas atols
+Bā atols
+Dālu atols
+Faafu atols
+Gaafu Alifas atols
+Gaafu Dhaalu atols
+Haa Alifas atols
+Haa Daalu atols
+Kāfu atols
+Lavijani atols
+Meemu atols
+Gnavijani atols
+Noonu atols
+Rā atols
+Šavijani atols
+
+Vaavu atols
+
+
+
+Agvaskaljentesa
+Lejaskalifornija
+Dienvidu Lejaskalifornija
+Kampeče
+Čjapasa
+Čivava
+Koavila de Saragosa
+Kolima
+Mehiko
+Durango
+Gvanahvato
+Gerrero
+Idalgo
+Halisko
+Mehiko
+Mičoakana de Okampo
+Morelosa
+Najarita
+Nuevoleona
+Oahaka
+Puebla
+Keretaro
+Kintana Roo
+Sanluisa Potosi
+Sinaloa
+Sonora
+Tabasko
+Tamaulipasa
+Tlaskala
+Verakrusa de Ignasio de la Ljave
+Jukatana
+Sakatekasa
+Džohora
+Kedaha
+Kelantana
+
+Negerisembulana
+Pahana
+Peraka
+
+Penanga
+Saravaka
+Selanora
+Terenganu
+
+Labuana
+Sabaha
+Putradžaja
+Kabu Delgadu province
+Gazas province
+Iņambanes province
+
+Sofalas province
+Nampulas province
+Ņasas province
+Tetes province
+Zambezijas province
+Manikas province
+Maputu
+Khomasas reģions
+Zambezi reģions
+Erongo reģions
+Hardapas reģions
+Karasas reģions
+Kunenes reģions
+Ohanvenas reģions
+
+Omusati reģions
+Ošanas reģions
+Ošikoto reģions
+Očonzonķepas reģions
+
+
+Ziemeļu province
+Dienvidu province
+Lojaltī salu province
+Agadesas reģions
+Difas reģions
+Doso reģions
+Maradi reģions
+Tahua reģions
+Zinderas reģions
+
+Tilaberi reģions
+Lagosa
+Federālā galvaspilsētas teritorija
+Oguno štats
+Akvas Ibomas štats
+Krosriveras štats
+Kadunas štats
+Kacinas štats
+Anambras štats
+Benue štats
+Borno štats
+Imo štats
+Kano štats
+Kvaras štats
+Nigēras štats
+Ojo
+Adamavas štats
+Deltas štats
+Edo štats
+Džigavas štats
+Kebi štats
+Kogi štats
+Osunas štats
+Tarabas štats
+Jobes štats
+Abija
+Bauči štats
+Enugu štats
+Ondo
+Plato štats
+Riversas štats
+Sokoto štats
+Bajelsas štats
+Eboņi štats
+Ekiti štats
+Gombes štats
+Nasaravas štats
+Zamfaras štats
+Boako departaments
+Karaso departaments
+Činandegas departaments
+Čontalesas departaments
+Esteli departaments
+Granadas departaments
+Hinotegas departaments
+León departaments
+Madrisas departaments
+Managvas departaments
+Masajas departaments
+Matagalpas departaments
+Nuevasegovijas departaments
+Riosanhuanas departaments
+Rivasas departaments
+Ziemeļatlantijas autonomais reģions
+Dienvidatlantijas autonomais reģions
+Drente
+Frīzlande
+Gelderlande
+Groningena
+Limburga
+Ziemeļbrabante
+Ziemeļholande
+Utrehta
+Zēlande
+Dienvidholande
+Overeisela
+Flevolande
+Ākešhusa
+Buskeruda
+Finnmarka
+Mēre un Rumsdāle
+Nūrlanne
+
+Estfolla
+Rūgalanne
+Tēlemarka
+Trumse
+Vestfolda
+Trendelāga
+
+Agdere
+Vestlanne
+
+
+
+
+
+
+
+Aivo distrikts
+Anabaras distrikts
+Anabares distrikts
+Baiti distrikts
+Iju distrikts
+Uaboe distrikts
+Jarena
+
+Oklendas reģions
+Bejofplenti reģions
+Kenterberijas reģions
+Gisbornas reģions
+Hoksbejas reģions
+Manavatu-Vanganuji
+Mārlboro reģions
+
+Nortlendas reģions
+Otago reģions
+Sautlendas reģions
+Taranaki reģions
+Vaikato reģions
+Velingtonas reģions
+Vestkostas reģions
+Tasmanas reģions
+Dāhilījas mintaka
+Dienvidbātinas muhāfaza
+Vustas muhāfaza
+Dienvidšerkījas muhāfaza
+Muskatas muhāfaza
+Musendemas muhāfaza
+Dofaras muhāfaza
+Zāhiras mintaka
+Buraimī muhāfaza
+
+Aš Šarkijas ziemeļu muhāfaza
+Bokasa del Toro
+Čiriki
+Kokle
+Kolona
+Darjena
+Errera
+Lossantosa
+Panama
+Gunajala
+Veragvasa
+Embera-Vounaana
+Ngobe-Bugle
+Rietumpanama
+Amazonasas departaments
+Ankašas departaments
+Apurimakas departaments
+Arekipa reģions
+Ajakučo departaments
+Kahamarkas departaments
+
+Kusko departaments
+Vankavelikas departaments
+Vanuko departaments
+Ikas departaments
+Huninas departaments
+Lalibertadas departaments
+Lambajekes departaments
+Limas departaments
+Loreto departaments
+Madre De Dios reģions
+Mokegvas departaments
+Pasko departaments
+Pjuras departaments
+
+Sanmartinas departaments
+Taknas departaments
+Tumbesas departaments
+Ukajali departaments
+Limas province
+Vindvārdas salas
+Aizvēja salas
+Tuamotu-Gambjē salas
+Marķīza salas
+
+Centrālā province
+Galfa
+Milnbejas province
+Oro province
+Dienvidu kalnienes province
+Rietumu province (Papua-Jaungvineja)
+Bugenvile
+Simbu
+Austrumu kalnienes province
+Austrumjaunbritānijas province
+Austrumu Sepikas province
+Madangas province
+Manusas province
+Morobes province
+Jaunīrijas province
+Rietumu kalnienes province
+Rietumu Jaunbritānijas province
+Sandaunas province
+Engas province
+
+Helas province
+Jivakas province
+Ilokosa
+Kagajanas Ieleja
+Centrālā Lusona
+Bikola
+Rietumu Visajas
+Centrālās Visajas
+Austrumu Visajas
+Zamboangas Pussala
+Ziemeļmindanao
+Davao reģions
+Soksksarhena
+Karaga
+
+Kordiljeras administratīvais reģions
+Kalabarsona
+
+
+Beludžistāna
+Haibara Pahtūnhva
+Pendžāba
+Sinda
+Azadkašmīra
+Gilgita-Baltistāna
+
+Lejassilēzijas vojevodiste
+Kujāvijas-Pomožes vojevodiste
+Lodzas vojevodiste
+Ļubļinas vojevodiste
+Lubušas vojevodiste
+Mazpolijas vojevodiste
+Mazovijas vojevodiste
+Opoles vojevodiste
+Piekarpatu vojevodiste
+Podlases vojevodiste
+Pomožes vojevodiste
+Silēzijas vojevodiste
+Sventokšiskas vojevodiste
+Varmijas-Mazūrijas vojevodiste
+Lielpolijas vojevodiste
+Rietumpomožes vojevodiste
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kagua
+
+
+Karolina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Majaguesa
+Moka
+
+
+
+
+
+
+Ponse
+
+
+
+
+
+
+Sanhuana
+
+
+
+
+
+
+
+
+
+Vjekesa
+
+
+Jauko
+Gazas josla
+Rietumkrasts
+
+Bedžas distrikts
+Bragas distrikts
+
+Kaštelu Branku distrikts
+Kombras distrikts
+Evoras distrikts
+Faru apgabals
+
+
+Leirijas distrikts
+
+
+
+Santarēmas distrikts
+Setubalas distrikts
+Viana du Kaštelu distrikts
+
+Viseu distrikts
+Azoru salas
+Aimeliika
+Airai
+Angaura
+Hatohobei
+Kajanela
+Korora
+Melegeoka
+Narārta
+Narelona
+Nardmau
+Natpana
+Nesara
+Neremlenui
+Nivalas štats
+Peleliu
+Sonsorola
+Alto Parana
+Amambeja
+Kaagvasu
+Kaasapa
+Centrālais departaments
+Konsepsjonas departaments
+Kordiljera
+Gvaira
+Itapva
+Misjonesa
+Njeembuku
+Paragvari departaments
+Presidente Ajes
+Sanpedro
+Kanindegu
+Asunsjona
+Altoparagvajas departaments
+Bokeronas departaments
+Doha
+Haura
+
+
+Umm-Salālas pašvaldība
+
+Zaājīna
+
+
+Albas žudecs
+Aradas žudecs
+Ardžešas žudecs
+Bakeu žudecs
+Bihoras žudecs
+Bistricas-Neseudas žudecs
+Botošanu žudecs
+Breilas žudecs
+Brašovas žudecs
+
+Buzeu žudecs
+Karašas-Severinas žudecs
+Klužas žudecs
+Konstancas žudecs
+Kovasnas žudecs
+Dimbovicas žudecs
+Dolžas žudecs
+Galacas žudecs
+Goržas žudecs
+Hargitas žudecs
+Hunedoaras žudecs
+Jalomicas žudecs
+Jasu žudecs
+
+Mehedincu žudecs
+Murešas žudecs
+Njamcas žudecs
+Oltas žudecs
+Prahovas žudecs
+Selažas žudecs
+Satumares žudecs
+Sibiu žudecs
+Sučavas žudecs
+Teleormanas žudecs
+Timišas žudecs
+Tulčas žudecs
+Vaslujas žudecs
+Vilčas žudecs
+Vrančas žudecs
+Kelerašu žudecs
+Džurdžu žudecs
+Ilfovas žudecs
+
+Vojevodina
+Adigeja
+Altaja Republika
+Altaja novads
+Amūras apgabals
+Arhangeļskas apgabals
+Astrahaņas apgabals
+Baškortostāna
+Belgorodas apgabals
+Brjanskas apgabals
+Burjatija
+Čečenija
+Čeļabinskas apgabals
+Čukotkas autonomais apvidus
+Čuvašija
+Dagestāna
+Ingušija
+Irkutskas apgabals
+Ivanovas apgabals
+Kabarda-Balkārija
+Kaļiņingradas apgabals
+Kalmikija
+Kalugas apgabals
+Karačaja-Čerkesija
+Karēlijas Republika
+Kemerovas apgabals
+Habarovskas novads
+Hakasija
+Hantu-mansu autonomais apvidus-Jugra
+Kirovas apgabals
+
+Kostromas apgabals
+Krasnodaras novads
+Kurgānas apgabals
+Kurskas apgabals
+Ļeņingradas apgabals
+Ļipeckas apgabals
+Magadanas apgabals
+Marijela
+Mordvija
+Maskavas apgabals
+Maskava
+Murmanskas apgabals
+Ņencu autonomais apvidus
+Ņižņijnovgorodas apgabals
+Novgorodas apgabals
+Novosibirskas apgabals
+Omskas apgabals
+Orenburgas apgabals
+Orlas apgabals
+Penzas apgabals
+Piejūras novads
+Pleskavas apgabals
+Rostovas apgabals
+Rjazaņas apgabals
+Saha
+Sahalīnas apgabals
+Samaras apgabals
+Sanktpēterburga
+Saratovas apgabals
+Ziemeļosetija-Alānija
+Smoļenskas apgabals
+Stavropoles novads
+Sverdlovskas apgabals
+Tambovas apgabals
+Tatarstāna
+Tomskas apgabals
+Tulas apgabals
+Tveras apgabals
+Tjumeņas apgabals
+Tuva
+Udmurtija
+Uļjanovskas apgabals
+Vladimiras apgabals
+Volgogradas apgabals
+Vologdas apgabals
+Voroņežas apgabals
+Jamalas Ņencu autonomais apvidus
+Jaroslavļas apgabals
+Ebreju autonomais apgabals
+Permas novads
+Krasnojarskas novads
+Kamčatkas novads
+Aizbaikāla novads
+Austrumu province
+Kigali
+Ziemeļu province
+Rietumu province
+Dienvidu province
+Bāhas mintaka
+Medīnas mintaka
+Austrumu province
+Kasīmas mintaka
+Rijādas mintaka
+Asīras mintaka
+Hāilas mintaka
+Mekas mintaka
+
+Nedžrānas mintaka
+
+Tebūkas mintaka
+Džaufas mintaka
+Malaitas province
+Gvadalkanāla province
+Isabelas province
+Makira-Ulava
+Temotu province
+Centrālā province
+Rietumu province
+Šuazelas province
+Renelas un Belonas province
+
+Ansebualo
+Ansurualē
+Belazare
+Besentanne
+Bevalonna
+Belombre
+Kaskāde
+
+Grandansepraslina
+
+Ladiga un Iekšējās salas
+Inglišrivera
+Portglo
+Lesmamelles
+Hartūma
+Sarkanā jūra
+Džazīra
+Gadārifa
+Baltās Nīlas vilājs
+Zilās Nīlas vilājs
+Ziemeļu vilājs
+Rietumdārfūra
+Dienviddārfūra
+Dienvidkordofāna
+Kasala
+Nīlas vilājs
+Ziemeļdārfūra
+Ziemeļkordofāna
+Senara
+Austrumdārfūra
+Centrālā Dārfūra
+
+Blēkinges lēne
+Jēvleborjas lēne
+Gotlandes lēne
+Hallandes lēne
+Jemtlandes lēne
+Jenšēpingas lēne
+Kalmāras lēne
+Dalarnas lēne
+Krūnuberjas lēne
+Norbotenas lēne
+Erebrū lēne
+Esterjētlandes lēne
+Sēdermanlandes lēne
+Upsālas lēne
+Vermlandes lēne
+Vesterbotenas lēne
+Vesternorlandes lēne
+Vestmanlandes lēne
+Stokholmas lēne
+Skones lēne
+Vesterjētlandes lēne
+
+
+
+Ajdovščinas pašvaldība
+Beltincu pašvaldība
+Bledas pašvaldība
+Bohinjas pašvaldība
+Borovnicas pašvaldība
+Bovecas pašvaldība
+Brdas pašvaldība
+Brežices pašvaldība
+Brezovicas pašvaldība
+Ceļes pilsētas pašvaldība
+Cerklje na Gorenjskemas pašvaldība
+Cerknicas pašvaldība
+Cerkno pašvaldība
+Črenšovcu pašvaldība
+Črna na Koroškemas pašvaldība
+Črnomeljas pašvaldība
+Divačas pašvaldība
+Dobrepoļes pašvaldība
+Dol Pri Ļjubļaņes pašvaldība
+Dornavas pašvaldība
+Dravogradas pašvaldība
+Duplekas pašvaldība
+Gorenjas Vas–Poljanes pašvaldība
+Gorišnicas pašvaldība
+
+Gornji Gradas pašvaldība
+Gornji Petrovcu pašvaldība
+Grosupljes pašvaldība
+Hrastnikas pašvaldība
+Hrpelje–Kozinas pašvaldība
+
+Igas pašvaldība
+Ilirska Bistrica
+Ivančna Gorica pašvaldība
+Izola
+Juršincu pašvaldība
+Kanala ob Soči
+Kidričevo pašvaldība
+Kobaridas pašvaldība
+Kobiljes pašvaldība
+
+
+Kozjes pašvaldība
+Kraņas pilsētas pašvaldība
+Kranjskas Goras pašvaldība
+Krško pašvaldība
+Kungotas pašvaldība
+Laško pašvaldība
+
+Ljubno pašvaldība
+Logatecas pašvaldība
+Loški Potokas pašvaldība
+Lukovicas pašvaldība
+Medvodes pašvaldība
+Mengešas pašvaldība
+Metlika
+
+Mislinja
+Moravčes pašvaldība
+Moravskes Toplices province
+Mozirjes pašvaldība
+Murska Sobotas pilsēta
+Mutas pašvaldība
+Naklo pašvaldība
+Nazarjes pašvaldība
+
+Odranci
+
+
+Pesnicas pašvaldība
+Pivkas pašvaldība
+Podčetrtekas pašvaldība
+Postojnas pašvaldība
+
+Rače–Framas pašvaldība
+
+
+Radljes ob Dravu pašvaldība
+Radovļjicas pašvaldība
+Rogašovcu pašvaldība
+
+Rogatecas pašvaldība
+Semičas pašvaldība
+
+Šentiljas pašvaldība
+Šentjernejas pašvaldība
+Sevnicas pašvaldība
+Sežanas pašvaldība
+Škocjanas pašvaldība
+Škofjas Lokas pašvaldība
+Škofljicas pašvaldība
+Slovenjas Gradecas pilsētas pašvaldība
+Slovenske Konjice
+Šmarjes pri Jelšahas pašvaldība
+Šmartno ob Paku pašvaldība
+Šoštanjas pašvaldība
+Staršes pašvaldība
+Štores pašvaldība
+Sveti Jurija ob Ščavnicu pašvaldība
+Tolminas pašvaldība
+
+Trebnjes pašvaldība
+Tržičas pašvaldība
+
+
+Velike Laščes pašvaldība
+Vipavas pašvaldība
+Vitanje
+Vodice
+
+Vuzenicas pašvaldība
+
+Zavrčas pašvaldība
+Železniku pašvaldība
+
+Zrečes pašvaldība
+Benediktas pašvaldība
+Bistricas ob Sotli pašvaldība
+Blokes pašvaldība
+Braslovčes pašvaldība
+Cankovas pašvaldība
+Cerkvenjakas pašvaldība
+Destrnikas municipalitāte
+Dobjes pašvaldība
+Dobrnas pašvaldība
+Dobrovas–Polhovas Gradecas pašvaldība
+
+Dolenjskes Toplices pašvaldība
+
+Gradas pašvaldība
+Hajdinas pašvaldība
+Hoče–Slivnicas pašvaldība
+Hodošas pašvaldība
+Horjulas pašvaldība
+Jesenices pašvaldība
+Jezersko pašvaldība
+Kamnikas pašvaldība
+Kočevjes pašvaldība
+Komendas pašvaldība
+Kostelas pašvaldība
+Križevci pašvaldība
+Kuzmas pašvaldība
+Lenartas pašvaldība
+Lendava
+Litijas pašvaldība
+
+Loška Dolinas pašvaldība
+
+Lučes pašvaldība
+Majšperkas pašvaldība
+Mariboras pilsētas pašvaldība
+Markovcu pašvaldība
+
+Miren–Kostanjevicas pašvaldība
+Mirna Pečas pašvaldība
+Novo Mesto pilsētas pašvaldība
+Oplotnicas pašvaldība
+Pirana
+Podlehnikas pašvaldība
+Podvelkas pašvaldība
+Polzelas pašvaldība
+Preboldas pašvaldība
+Preddvoras pašvaldība
+Prevaljes pašvaldība
+Ptuja
+Ravne uz Koroškema
+Razkrižjes pašvaldība
+Ribnicas pašvaldība
+Ribnicas na Pohorju pašvaldība
+Rušes pašvaldība
+Šalovci
+Selnica ob Dravi
+Šempeter–Vrtojbas pašvaldība
+Šentjuras pašvaldība
+Slovenska Bistrica
+Šmartno Pri Litiji
+Sodražicas pašvaldība
+
+Sveta Anas pašvaldība
+Sveti Andražas v Slovenskih Goricah pašvaldība
+Taboras pašvaldība
+
+Trnovska Vasas pašvaldība
+
+Velika Polanas pašvaldība
+Veržejas pašvaldība
+
+
+Vransko
+Žalecas pašvaldība
+Žetales pašvaldība
+Žirovnicas pašvaldība
+Žužemberka
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Svalbāra
+
+Banska Bistricas apgabals
+Bratislavas apgabals
+Košices apgabals
+Nitras apgabals
+Prešovas apgabals
+Trenčīnas apgabals
+Trnavas apgabals
+Žilinas apgabals
+Austrumu province
+Ziemeļu province
+Dienvidu province
+Rietumu apgabals
+
+Akvaviva
+Kjezanuova
+Domanjāno
+Featāno
+Fiorentīno
+Borgo Madžore
+Sanmarīno
+Montedžardino
+
+Dakara
+Diūrbelas reģions
+Tambakundas reģions
+Tjesas reģions
+Fatika
+Kaulaka
+
+Ziginšora
+Lugas reģions
+Senluisa
+Matama
+Kafrines reģions
+Kēdugu
+Sēgu
+Bakūla
+Banādira
+Bari
+Bāja
+Galgududa
+Gedo
+Hīrāna
+Vidusdžūba
+Lejasdžūba
+Muduga
+
+Vidusšabēlaha
+Lejasšabele
+Nūgālas reģions
+
+
+
+
+Brokopondo distrikts
+Kommeveines distrikts
+Koroni distrikts
+Maroveines distrikts
+Nikerio reģions
+Paras distrikts
+Paramaribo apgabals
+Saramakas distrikts
+Sipalivini distrikts
+Vanikas distrikts
+Centrālā Ekvatorija
+Austrumu Ekvatorija
+Džūnkalī
+Buheirāta
+Ziemeļu Bahrelgazāla
+Vahdas vilājs
+Augšnīla
+Vārāpa
+Rietumbahrelgazāla
+Rietumu Ekvatorija
+
+
+Avačapanas departaments
+Kabanjasas departaments
+
+Kuskatlanas departaments
+Lalibertadas departaments
+Lapaso departaments
+
+Morasanas departaments
+Sanmigelas departaments
+Sansalvadoras departaments
+Santaanas departaments
+Sanvisentes departaments
+Sonsonates departaments
+Usulutanas departaments
+Hasekas muhāfaza
+
+Kunaitiras muhāfaza
+
+Suveidas muhāfaza
+
+Deir ez Zoras muhāfaza
+Damaskas muhāfaza
+
+Hamas muhāfaza
+Himsas munāfaza
+Idlibas munāfaza
+Damaskas muhāfaza
+Tartūsas muhāfaza
+Hoho reģions
+Lubombo reģions
+Manzini reģions
+Šiselveni reģions
+Batas reģions
+Vādī Firas reģions
+Geras reģions
+Kanemas reģions
+Lakas reģions
+Rietumlogones reģions
+Austrumlogones reģions
+Vadaji reģions
+Salamatas reģions
+Tandžiles reģions
+Šari-Bagirmi reģions
+Austrumu Majo Kebi reģions
+Vidusšari reģions
+Hadžēras-Lami reģions
+Mandūlas reģions
+Rietumu Majo Kebi reģions
+
+Bahrelgazalas reģions
+Borku reģions
+Silas reģions
+Tībestī reģions
+
+
+
+Kergelēna arhipelāgs
+Centrālais reģions
+Karas reģions
+Piejūras reģions
+Plato reģions
+Savanes reģions
+Mēhonsonas province
+Čhīanmai
+Čiangraja
+Nāna
+Lamphūna
+Lampanga
+Phrē
+Tāka
+Sukhothai
+Utaradita
+Kamphēnphetas province
+Pitsanulokas province
+Phičitas province
+Fečabunas province
+Uthajthānī province
+Nakhonsavana
+Nonkhāi province
+Leja
+Sakonnakhona
+Khonkēna
+Kālasina
+Mahāsārakhāmas province
+Rojeta
+Čhaijapūma
+Nakhonratčhasīmas province
+Burīrama
+Surinas province
+Sīsakēta
+Narāthivātas province
+Čhajnāta
+Sinburī province
+Lopburi
+Ānthonas province
+Ajutthaja
+Saraburi
+Nonthaburī
+Pathumthānī
+Bangkoka
+Phajau
+Samutprākāna
+Nakhonnājokas province
+Čhačhonsau
+Čonburi
+Rajona
+Čanthaburi
+Trāta
+Kānčanaburī
+Suphanburī
+Rātčhaburī
+Nakhonpathomas province
+Samutsonkhrāmas province
+Samutsākhona
+Phētčhaburī
+Pračuapkhīrīkhana
+Čhumphonas province
+Ranona
+Surātthānī
+Phannā province
+Phuketas province
+Krabi province
+Nakhonsīthammarāta
+Tranga
+Phatthalunas province
+Satuna
+Sonkhla
+Patani
+Jalā
+Jasothonas province
+Nakhonphanomas province
+Pračīnburī province
+Ubonrātčhatānī
+Udonthānī province
+Amnātčaronas province
+Mukdāhānas province
+Nonbualamphu province
+Sakēu province
+Bungkana
+Kalnu Badahšāna
+Hatlona
+Sugda
+
+Tadžikistānas republikas pakļautības rajoni
+
+
+
+Aileu pašvaldība
+Ainaro pašvaldība
+Baukau pašvaldība
+Bobonaro pašvaldība
+Kova Lima pašvaldība
+Dili pašvaldība
+Ermeras distrikts
+Lautenas pašvaldība
+Likisas pašvaldība
+Manufahi distrikts
+Manatuto distrikts
+Okussi pašvaldība
+Vikekes pašvaldība
+Ahala vilajets
+Balkanas vilajets
+Dašoguzas vilajets
+Lebapa vilajets
+Mari vilajets
+Ašgabata
+Kasrainas vilāja
+
+Džundūbas vilāja
+Kāfas vilāja
+Mehdījas vilāja
+Monastīras vilāja
+
+Bizertas vilāja
+Nābulas vilāja
+Siljānas vilāja
+Sūsas vilāja
+Ben Aruso vilājets
+Medenīnas vilāja
+Gābisas vilāja
+Gafsas vilāja
+Kibilī vilāja
+Sfāksas vilāja
+Sīdī Bū Zeidas vilāja
+Tatāvīnas vilāja
+Tauzāras vilāja
+
+Zagvānas vilāja
+
+Manūbas vilāja
+
+
+
+
+Niuasa
+Adijamanas ils
+Afjonas ils
+Agri ils
+Amasjas ils
+Antaljas ils
+Artvinas ils
+Ajdinas ils
+Balikesiras ils
+Biledžikas ils
+Bingelas ils
+Bitlisas ils
+Bolu ils
+Burduras ils
+Bursas ils
+Čanakales ils
+Čorumas ils
+Denizli ils
+Dijarbakiras ils
+Edirnes ils
+Elazīgas ils
+Erzindžanas ils
+Erzurumas ils
+Eskišehiras ils
+Giresunas ils
+Hatajas ils
+Mersinas ils
+Ispartas ils
+Stambulas ils
+Izmiras ils
+Kastamonu ils
+Kajseri ils
+Kirkraleri ils
+Kiršehiras ils
+Kodžaeli ils
+Kitahjas ils
+Malatjas ils
+Manisas ils
+Kahramanmarašas ils
+Muglas ils
+Mušas ils
+Nevšehiras ils
+Ordu ils
+Rizes ils
+Sakarjas ils
+Samsunas ils
+Sinopas ils
+Sivasas ils
+Tekirdāgas ils
+Tokatas ils
+Trabzonas ils
+Tundželi ils
+Šanliurfas ils
+Ušakas ils
+Vanas ils
+Jozgatas ils
+Ankaras ils
+Gimišhanes ils
+Hakari ils
+Konjas ils
+Mardinas ils
+Nīgdes ils
+Siirtas ils
+Aksarajas ils
+Batmanas ils
+Bajburtas ils
+Karamanas ils
+Kirikales ils
+Širnakas ils
+Adanas ils
+Čankiri ils
+Gaziantepas ils
+Karsas ils
+Zonguldakas ils
+Ardahanas ils
+Bartinas ils
+Īgdiras ils
+Karabikas ils
+Kilisas ils
+Osmanijes ils
+Jalovas ils
+Dizdžes ils
+
+Rioklaro-Majaro reģionālā pašvaldība
+
+
+Tobāgo
+Čaguanasa
+Kūvas-Tabakites-Talparo reģionālā pašvaldība
+Diegomārtinas reģionālā pašvaldība
+Pīnalas-Debes reģionālā pašvaldība
+Prinsestaunas reģionālā pašvaldība
+
+Sangrigrandi reģionālā pašvaldība
+Siparijas reģionālā pašvaldība
+Sanvānas-Laventilas reģionālā pašvaldība
+Tunapuna-Piarko reģionālā pašvaldība
+
+
+
+
+
+
+
+
+Fudzjaņas province
+Gaosjuna
+Taibei
+Taivānas province
+Pvani reģions
+Dodomas reģions
+Iringas reģions
+Kigomas reģions
+Kilimandžaro reģions
+Lindi reģions
+Mara reģions
+Mbejas reģions
+Morogoro reģions
+Mtvaras reģions
+Mvanzas reģions
+Ziemeļpembas reģions
+Ruvumas reģions
+Šiņangas reģions
+Singidas reģions
+Taboras reģions
+Tangas reģions
+Kageras reģions
+Dienvidpembas reģions
+Dienvidzanzibāras reģions
+Ziemeļungudžas reģions
+Dāresalāmas reģions
+Rukvas reģions
+Rietumzanzibāras reģions
+Arušas reģions
+Manjaras reģions
+Geitas reģions
+Katavi reģions
+Nģombes reģions
+Simiju reģions
+Songves reģions
+Čerkasu apgabals
+Čerņigovas apgabals
+Čerņivcu apgabals
+Dņipropetrovskas apgabals
+Doņeckas apgabals
+Ivanofrankivskas apgabals
+Harkovas apgabals
+Hersonas apgabals
+Hmeļnickas apgabals
+Kirovogradas apgabals
+Krimas Autonomā Republika
+
+Kijivas apgabals
+Luhanskas apgabals
+Ļvovas apgabals
+Nikolajevas apgabals
+Odesas apgabals
+Poltavas apgabals
+Rivnes apgabals
+
+Sumu apgabals
+Ternopiļas apgabals
+Vinnicas apgabals
+Volīnijas apgabals
+Aizkarpatu apgabals
+Zaporožjes apgabals
+Žitomiras apgabals
+
+
+
+
+Haulenda sala
+
+
+Midveja atols
+Navasa
+Palmiras atols
+Veika sala
+Aļaska
+
+Ārkanzasa
+
+Kalifornija
+Kolorādo
+Konektikuta
+
+Delavēra
+
+Džordžija
+Havajas
+Aiova
+Aidaho
+Ilinoisa
+Indiāna
+Kanzasa
+Kentuki
+Luiziāna
+Masačūsetsa
+Mērilenda
+Mena
+Mičigana
+Minesota
+Misūri
+Misisipi
+Montāna
+Ziemeļkarolīna
+Ziemeļdakota
+
+Ņūhempšīra
+Ņūdžersija
+Ņūmeksika
+
+Ņujorka
+Ohaio
+
+Oregona
+Pensilvānija
+Rodailenda
+Dienvidkarolīna
+Dienviddakota
+Tenesī
+Teksasa
+Jūta
+Virdžīnija
+Vērmonta
+Vašingtona
+Viskonsina
+Rietumvirdžīnija
+Vaiominga
+Artigasas departaments
+Kanelonesas departaments
+Serrolago departaments
+Kolonijas departaments
+Durasno departaments
+Floresas departaments
+Floridas departaments
+Lavaljehas departaments
+Maldonado departaments
+Montevideo departaments
+Paisandu departaments
+Rionegro departaments
+Riveras departaments
+Ročas departaments
+Salto departaments
+Sanhosē departaments
+Sorjano departaments
+Takvarembo departaments
+Treinta i Tresas departaments
+Andidžonas vilojats
+Buhāras vilojats
+Fergānas vilojats
+Horezmas vilojats
+Namanganas vilojats
+Navoji vilojats
+Kaškadarjas vilojats
+Karakalpakstāna
+Samarkandas vilojats
+Surhondarjas vilojats
+Taškenta
+Taškentas vilojats
+Džizahas vilojats
+Sirdarjas vilojats
+Šarlotes pagasts
+Sentendrū pagasts
+Sentdeivida pagasts
+Sentdžordža pagasts
+Sentpatrika pagasts
+
+Amazonasa
+Ansoategi
+Apure
+Aragva
+Barinasa
+Bolivara
+Karabobo
+Kohedesa
+Delta Amakuro
+Falkona
+Gvariko
+Lara
+Merida
+
+Monagasa
+Nueva Esparta
+Portugesa
+Sukre
+Tačira
+Truhiljo
+Jarakuja
+Sulija
+Federālie valdījumi
+Federālais distrikts
+Vargasa
+
+
+
+Hanoja
+Kaobana
+
+Djenbjenas province
+Lajķou province
+Sonla
+
+
+Lanšona
+Kuangniņa
+
+
+
+
+
+Thaņhoa province
+Ngeana
+Hatiņas province
+
+Hue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Torbas province
+Sanma province
+Tafea province
+Malampas province
+Penamas province
+Šefa
+
+
+Uvea
+Aana
+
+
+Faasaleleaga
+Gagajemauga
+Vaa-o-Fonoti
+
+
+Satupaitea
+
+
+
+
+
+Kosovska Mitrovicas pašvaldība
+Pejas rajons
+Pristinas distrikts
+Prizrenas rajons
+Abjānas muhāfaza
+
+Mahras muhāfaza
+Hadramautas muhāfaza
+Šebvas muhāfaza
+Hudeidas muhāfaza
+Mehvītas muhāfaza
+Demāras muhāfaza
+Maaribas muhāfaza
+Saadas muhāfaza
+
+Dālī muhāfaza
+Amrānas muhāfaza
+Baidas muhāfaza
+Džaufas muhāfaza
+Hadžas muhāfaza
+Ibas muhāfaza
+
+Taizas muhāfaza
+
+Raimas muhāfaza
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kvazulu-Natāla
+Frīsteita
+Austrumkāpa
+Hautena
+
+Ziemeļkāpa
+
+Ziemeļrietumi
+Rietumkāpa
+Rietumu province
+Centrālā province
+Austrumu province
+Luapalas province
+Ziemeļu province
+Ziemeļrietumu province
+Dienvidu province
+Koperbeltas province
+Lusakas province
+Mučingas province
+Manikalandes province
+Midlendsas province
+Centrālās Mašonalendas province
+Austrummašonalendas province
+Rietummašonalendas province
+Ziemeļmatabelelendas province
+Dienvidmatabelelendas province
+Masvingo province
+
+Harare

@@ -1,0 +1,3785 @@
+#RWP1 cs 2026121201 3784
+
+
+
+
+
+
+
+Abú Zabí
+Adžmán
+Dubaj
+Fudžajra
+Rás al-Chajma
+Šardžá
+Umm al-Kuvajn
+Badachšán
+Bádghís
+Baghlán
+Bamján
+Faráh
+Fárjáb
+Ghazní
+Ghór
+Hilmand
+Herát
+Kábul
+Kápísá
+Lógar
+Nangarhár
+Nímróz
+Kandahár
+Kundúz
+Tachár
+Vardak
+Zábul
+Paktíka
+Balch
+Džúzdžán
+Samangán
+Sar-e Pol
+Kúnar
+Laghmán
+Paktíja
+Chóst
+Núristán
+Orúzgán
+Parván
+Dájkundí
+Pandžšír
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Berat
+Dibrë
+Drač
+Elbasan
+Fier
+Gjirokastër
+Korçë
+Kukës
+Lezhë
+Shkodër
+
+Vlora
+Aragacotn
+
+
+
+Kotajk
+Lorri
+Širak
+Sjunik
+Tavuš
+Vajoc Dzor
+Jerevan
+
+Bié
+
+
+
+
+
+
+Malanje
+
+
+
+
+
+
+Bengo
+Luanda
+
+
+
+
+Catamarca
+Chaco
+Chubut
+Córdoba
+Corrientes
+
+Entre Ríos
+Formosa
+Jujuy
+La Pampa
+La Rioja
+Mendoza
+Misiones
+Neuquén
+Río Negro
+Salta
+San Juan
+San Luis
+Santa Cruz
+Santa Fé
+Santiago del Estero
+Ohňová země
+Tucumán
+
+
+
+
+
+
+Korutany
+Dolní Rakousy
+Horní Rakousy
+Salcbursko
+Štýrsko
+Tyrolsko
+Vorarlbersko
+Vídeň
+Teritorium hlavního města Austrálie
+Nový Jižní Wales
+Severní teritorium
+Queensland
+Jižní Austrálie
+Tasmánie
+Victoria
+Západní Austrálie
+
+
+
+Apšeron
+Agdžabadi
+Agdam
+Agdaš
+Agstafa
+Agsu
+
+Astara
+Baku
+Balakan
+Barda
+Bejlagan
+Bilasuvar
+
+Džalilabad
+Daškasan
+Šabran
+Füzuli
+
+Gandža
+
+
+
+
+
+
+
+Lačinský okres
+
+
+
+Mingačevir
+
+Nachičevan
+
+
+Gabala
+
+
+Gobustan
+
+
+
+
+Sabirabad
+
+Şəki
+
+Šamachi
+
+
+
+Sumqayıt
+okres Šuša
+
+
+
+
+Göygöl
+
+Chodžali
+
+Jardymli
+
+Jevlach
+Zangilanský rajón
+
+
+Federace Bosny a Hercegoviny
+Republika srbská
+Brčko
+
+
+
+
+
+
+
+
+
+
+Dhácká oblast
+Khulanská oblast
+Rádžašáhská oblast
+Čattagrámská oblast
+Barišálská oblast
+Silétská oblast
+Rangpurská oblast
+Mymensinghská oblast
+Bruselský region
+Vlámský region
+Valonsko
+
+
+
+
+
+
+
+Goulmou
+
+
+
+
+
+Blagoevgradská oblast
+Burgaská oblast
+Dobričská oblast
+Gabrovská oblast
+Oblast Sofie
+Chaskovská oblast
+Kardžalijská oblast
+Kjustendilská oblast
+Lovečská oblast
+Montanská oblast
+Pazardžická oblast
+Pernická oblast
+Plevenská oblast
+Plovdivská oblast
+Razgradská oblast
+Rusenská oblast
+Šumenská oblast
+Silisterská oblast
+Slivenská oblast
+Smoljanská oblast
+Sofijská oblast
+Starozagorská oblast
+Targovišťská oblast
+Varenská oblast
+Velikotarnovská oblast
+Vidinská oblast
+Vracká oblast
+Jambolská oblast
+Muharrak
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hamilton
+
+
+
+
+
+
+Departement Chuquisaca
+Cochabamba
+Departement Beni
+Departement La Paz
+Departement Oruro
+Pando
+Departement Potosí
+departement Santa Cruz
+Departement Tarija
+
+
+Svatý Eustach
+
+
+
+
+
+
+Federální distrikt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bimini
+
+
+
+
+
+
+
+
+Acklins
+Freeport
+
+San Salvador
+
+
+
+
+Crooked Island
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bumthang
+Chhukha
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Okres Kgalagadi
+
+
+
+
+
+
+
+
+
+
+
+
+
+Brestská oblast
+Homelská oblast
+Hrodenská oblast
+Minsk
+Minská oblast
+Mohylevská oblast
+Vitebská oblast
+
+
+Distrikt Corozal
+
+
+
+
+Britská Kolumbie
+
+Nový Brunšvik
+Newfoundland a Labrador
+Nové Skotsko
+
+Ostrov prince Edwarda
+
+
+
+Severozápadní teritoria
+
+
+
+
+Kongo Central
+Maniema
+Severní Kivu
+Jižní Kivu
+
+
+
+
+
+
+
+
+
+
+Střední Kasai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bangui
+
+
+
+
+
+
+
+
+
+
+
+Brazzaville
+
+
+
+Aargau
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+Bern
+Basilej-venkov
+Basilej-město
+Fribourg
+Ženeva
+Glarus
+Graubünden
+Kanton Jura
+Lucern
+Neuchâtel
+Nidwalden
+Obwalden
+St. Gallen
+Schaffhausen
+Solothurn
+Schwyz
+Thurgau
+Ticino
+Uri
+Vaud
+Valais
+Zug
+Curych
+
+
+distrikt Hor
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaíso
+Aysén
+Antofagasta
+Araukánie
+Region Atacama
+Bío-Bío
+Region Coquimbo
+Region O'Higgins
+Magallanes a Chilská Antarktida
+Region Maule
+Metropolitní region Santiago
+Los Lagos
+Region Tarapacá
+Region Arica y Parinacota
+Los Ríos
+Ñuble
+
+Littoral
+Severozápadní provincie
+
+
+
+
+
+
+
+An-chuej
+Če-ťiang
+Ťiang-si
+Ťiang-su
+Ťi-lin
+Čching-chaj
+Fu-ťien
+Chej-lung-ťiang
+Che-nan
+Che-pej
+Chu-nan
+Chu-pej
+Sin-ťiang
+Tibet
+Kan-su
+Kuang-si
+Kuej-čou
+Liao-ning
+Vnitřní Mongolsko
+Ning-sia
+
+Šanghaj
+Šan-si
+Šan-tung
+Šen-si
+Tchien-ťin
+Jün-nan
+Kuang-tung
+Chaj-nan
+S'-čchuan
+Čchung-čching
+
+Antioquia
+Arauca
+Atlántico
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba
+Guaviare
+Guainía
+Huila
+La Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andrés a Providencia
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
+Cundinamarca
+Bogota
+Bolívar
+Boyacá
+Caldas
+Magdalena
+Alajuela
+Cartago
+Guanacaste
+Heredia
+Limón
+Puntarenas
+San José
+Pinar del Río
+
+Matanzas
+
+Camagüey
+Ciego de Ávila
+Cienfuegos
+Granma
+Guantánamo
+Holguín
+
+Sancti Spíritus
+Santiago de Cuba
+
+
+Mayabeque
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Famagusta
+Kyrenia
+Larnaka
+Nikósie
+Distrikt Lemesos
+Distrikt Pafos
+
+
+
+
+
+Královéhradecký
+Liberecký
+
+
+
+
+
+Ústecký
+
+Bádensko-Württembersko
+Bavorsko
+Svobodné hanzovní město Brémy
+Hamburk
+Hesensko
+Dolní Sasko
+Severní Porýní-Vestfálsko
+Porýní-Falc
+Sársko
+Šlesvicko-Holštýnsko
+Braniborsko
+Meklenbursko-Přední Pomořansko
+Sasko
+Sasko-Anhaltsko
+Durynsko
+Berlín
+
+
+
+
+
+
+Hovedstaden
+Midtjylland
+Nordjylland
+Sjælland
+Syddanmark
+
+
+
+
+
+
+
+
+
+
+
+
+
+Provincie Dajabón
+
+
+
+
+
+
+
+
+
+Provincie Puerto Plata
+
+
+Sánchez Ramírez
+Provincie San Juan
+
+
+
+
+
+
+
+
+Provincie Monte Plata
+
+
+
+Provincie San José de Ocoa
+
+
+
+
+
+Mostaganem
+Provincie Vahrán
+Saida
+
+
+
+Tilimsán
+
+Biskra
+Blida
+
+Dželfa
+
+Džidžel
+
+
+
+
+
+Skikda
+Tebessa
+
+
+
+
+Béchar
+
+
+
+
+El-Véd
+
+Ghardája
+
+
+
+
+
+Relízán
+
+Tamanrasset
+Tindúf
+Tipasa
+
+
+
+
+
+
+
+
+
+
+
+Galapágy
+
+provincie Bolívar
+
+
+
+
+El Oro
+
+
+Imbabura
+
+Los Ríos
+Manabí
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Daqahlíja
+Al-Bahr al-Ahmar
+Buhajra
+Fajjúm
+Gharbíja
+Alexandrie
+Ismailia
+Gíza
+Minúfija
+Minjá
+Káhira
+Kaljúbíja
+Al-Vádí al-Gadíd
+Šarkíja
+
+Asuán
+Asijút
+Baní Suwajf
+
+Dumját
+Kafr aš-Šajch
+Matrúh
+Kená
+Súhág
+Jižní Sinaj
+Severní Sinaj
+
+
+
+Jižní rudomořský region
+
+
+
+Baleáry
+
+Madridské autonomní společenství
+Murcie
+
+Asturie
+Kantábrie
+Andalusie
+Aragonie
+Kanárské ostrovy
+Kastilie – La Mancha
+Kastilie a León
+Katalánsko
+
+Galicie
+Autonomní společenství Baskicko
+Valencijské společenství
+
+
+Addis Abeba
+Afarsko
+Amharsko
+Beningšangul-Gumuz
+Dire Dawa
+Gambela
+Harari
+Oromie
+Somálsko
+Tigraj
+
+
+Sidama
+
+
+Vlastní Finsko
+
+
+
+Päijät-Häme
+
+Jižní Karélie
+Jižní Savo
+Severní Savo
+Severní Karélie
+Střední Finsko
+Jižní Pohjanmaa
+Ostrobotnia
+Střední Pohjanmaa
+Severní Pohjanmaa
+
+Laponsko
+
+
+
+
+
+
+
+Chuuk
+
+
+
+Sandoy
+Streymoy
+Suðuroy
+Vágar
+
+Centre
+Burgundsko-Franche-Comté
+
+
+
+
+Bretaň
+Nová Akvitánie
+Okcitánie
+
+
+
+
+Haut-Ogooué
+Moyen-Ogooué
+Ngounié
+Nyanga
+Ogooué-Ivindo
+Ogooué-Lolo
+Ogooué-Maritime
+Woleu-Ntem
+Anglie
+Severní Irsko
+Skotsko
+
+
+
+
+
+
+
+
+Abcházie
+Adžárie
+Tbilisi
+Gurie
+Imeretie
+Kachetie
+
+Mccheta-Mtianetie
+Rača Lečchumi a Kvemo Svaneti
+Samegrelo-Zemo Svaneti
+Samcche-Džavachetie
+Šida Kartli
+
+
+
+
+
+
+
+
+
+
+
+Greater Accra
+
+
+
+Severní kraj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Athos
+Východní Makedonie a Thrákie
+Střední Makedonie
+Západní Makedonie
+Thesálie
+
+Jónské ostrovy
+Západní Řecko
+Střední Řecko
+Peloponés
+Attika
+Severní Egeis
+Jižní Egeis
+Kréta
+
+
+
+
+
+
+
+
+
+
+
+Petén
+
+
+
+
+
+
+
+
+
+
+
+
+Asan-Maina
+
+
+
+
+
+
+Merizo
+
+
+
+
+
+
+
+
+
+
+
+Oio
+
+Cacheu
+
+
+Bissau
+
+Barima-Waini
+
+
+East Berbice-Corentyne
+Essequibo Islands-West Demerara
+
+
+
+
+
+Centrální a západní obvod
+Východní obvod
+Jižní obvod
+Wan Čchaj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Choluteca
+
+Comayagua
+
+Cortés
+
+
+Gracias a Dios
+
+Islas de la Bahía
+
+
+
+Olancho
+
+
+
+Bjelovarsko-bilogorská župa
+Brodsko-posávská župa
+Dubrovnicko-neretvanská župa
+Istrijská župa
+Karlovacká župa
+Koprivnicko-križevecká župa
+Krapinsko-zagorská župa
+Licko-senjská župa
+Mezimuřská župa
+Osijecko-baranjská župa
+Požežsko-slavonská župa
+Přímořsko-gorskokotarská župa
+Šibenicko-kninská župa
+Sisacko-moslavinská župa
+Splitsko-dalmatská župa
+Varaždinská župa
+Viroviticko-podrávská župa
+Vukovarsko-sremská župa
+Zadarská župa
+Záhřebská župa
+
+
+
+
+
+
+Ouest
+
+
+
+
+Bács-Kiskun
+Baranya
+Békés
+Borsod-Abaúj-Zemplén
+Budapešť
+
+Fejér
+Győr-Moson-Sopron
+
+Heves
+
+Nógrád
+Pest
+Somogy
+
+
+Tolna
+Vas
+Veszprém
+Zala
+Ačeh
+Bali
+Bengkulu
+Jakarta
+Jambi
+Střední Jáva
+Východní Jáva
+Daérah Istiméwa Yogyakarta
+Západní Kalimantan
+Jižní Kalimantan
+Střední Kalimantan
+Východní Kalimantan
+
+Západní Nusa Tenggara
+Východní Nusa Tenggara
+Střední Sulawesi
+Jihovýchodní Sulawesi
+Západní Sumatra
+Severní Sumatra
+Moluky
+Severní Moluky
+Západní Jáva
+Severní Sulawesi
+Jižní Sumatra
+
+Gorontalo
+Bangka-Belitung
+Papua
+Riau
+Jižní Sulawesi
+Západní Papua
+Ostrovy Riau
+Západní Sulawesi
+Severní Kalimantan
+Jihozápadní Papua
+
+
+
+
+
+
+
+Jižní distrikt
+Centrální distrikt
+Severní distrikt
+Haifský distrikt
+Telavivský distrikt
+Jeruzalémský distrikt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andamany a Nikobary
+Ándhrapradéš
+Ásám
+Čandígarh
+Dillí
+Gudžarát
+Harijána
+Himáčalpradéš
+Džammú a Kašmír
+Kérala
+Lakadivy
+Maháráštra
+Manípur
+Méghálaja
+Karnátaka
+Nágáland
+Urísa
+Puduččéri
+Paňdžáb
+Rádžasthán
+Tamilnádu
+
+Západní Bengálsko
+
+Arunáčalpradéš
+Mizóram
+
+Bihár
+Madhjapradéš
+Uttarpradéš
+Čhattísgarh
+Džhárkhand
+Uttarákhand
+Telangána
+
+
+Guvernorát Anbár
+Guvernorát Basra
+Guvernorát Mutanná
+Guvernorát Kádisíja
+Guvernorát Sulejmánie
+Guvernorát Bábil
+Bagdád
+Guvernorát Dahúk
+Dhíkár
+Guvernorát Dijála
+Guvernorát Irbíl
+Guvernorát Karbalá
+Guvernorát Kirkúk
+Guvernorát Majsán
+Guvernorát Ninive
+Guvernorát Wásit
+Nadžaf
+Saladdín
+Guvernorát Halabdža
+Západní Ázerbájdžán
+Čahármahál a Bachtijárí
+Sístán a Balúčistán
+Kohgíluje a Bójer-Ahmad
+Fárs
+Gílán
+Hamadán
+Ílám
+Hormozgán
+Kermánšáh
+Chúzistán
+Kurdistán
+Búšehr
+Lorestán
+Semnán
+Teherán
+Isfahán
+Kermán
+Ardabíl
+Východní Ázerbájdžán
+Markazí
+Mázandarán
+Zandžán
+Golestán
+Kazvín
+Qom
+Jazd
+Jižní Chorásán
+Chorásán Razaví
+Severní Chorásán
+Alborz
+
+Höfuðborgarsvæðið
+Norðurland eystra
+Norðurland vestra
+
+
+
+
+
+
+Kalábrie
+Kampánie
+
+Furlansko-Julské Benátsko
+
+Ligurie
+Lombardie
+
+
+Piemont
+Apulie
+Sardinie
+Sicílie
+Toskánsko
+Autonomní provincie Bolzano
+Umbrie
+Údolí Aosty
+Benátsko
+
+
+
+Clarendon Parish
+
+
+
+
+
+
+
+Saint James Parish
+
+
+Trelawny Parish
+
+
+Balká
+
+Tafila
+Mafrak
+
+Zarká
+
+Ma'án
+Adžlún
+
+Džaraš
+
+Prefektura Aiči
+Prefektura Akita
+Prefektura Aomori
+Prefektura Čiba
+Prefektura Ehime
+Prefektura Fukui
+Prefektura Fukuoka
+Prefektura Fukušima
+Prefektura Gifu
+Prefektura Gunma
+Prefektura Hirošima
+prefektura Hokkaidó
+Prefektura Hjógo
+Prefektura Ibaraki
+Prefektura Išikawa
+Prefektura Iwate
+Prefektura Kagawa
+Prefektura Kagošima
+Prefektura Kanagawa
+Prefektura Kóči
+Prefektura Kumamoto
+Prefektura Kjóto
+Prefektura Mie
+Prefektura Mijagi
+Prefektura Mijazaki
+Prefektura Nagano
+Prefektura Nagasaki
+Prefektura Nara
+Prefektura Niigata
+Prefektura Óita
+prefektura Okajama
+Prefektura Ósaka
+Prefektura Saga
+Prefektura Saitama
+Prefektura Šiga
+Prefektura Šimane
+Prefektura Šizuoka
+Prefektura Točigi
+Prefektura Tokušima
+Tokio
+Prefektura Tottori
+prefektura Tojama
+Prefektura Wakajama
+prefektura Jamagata
+Prefektura Jamaguči
+Prefektura Jamanaši
+prefektura Okinawa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Biškek
+Čujská oblast
+Džalalabadská oblast
+Narynská oblast
+Talaská oblast
+Issykkulská oblast
+Ošská oblast
+Batkenská oblast
+
+
+
+
+
+
+
+
+
+
+
+
+
+Takéo
+
+Phnompenh
+
+
+
+
+
+Sihanoukville
+
+
+
+Gilbertovy ostrovy
+
+Phoenixské ostrovy
+Nzwani
+Ngazidja
+Mwali
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Čagang
+Jižní Hamgjŏng
+Jižní Hwanghä
+Severní Hwanghä
+Kangwon
+Severní Pchjŏngan
+Pchjongjang
+Rjanggang
+
+Jižní Pchjŏngan
+Severní Hamgjŏng
+Rasŏn
+
+Čedžu
+Severní Čolla
+Severní Čchungčchong
+Kangwon
+Pusan
+Soul
+Inčchon
+Kjonggi
+Severní Kjongsang
+Tegu
+Jižní Čolla
+Jižní Čchungčchong
+Kwangdžu
+Tedžon
+Jižní Kjongsang
+
+Sedžong
+
+
+
+
+
+
+
+
+
+
+
+
+Almatská oblast
+
+Akmolská oblast
+Aktobská oblast
+
+Atyrauská oblast
+Západokazachstánská oblast
+Bajkonur
+Mangystauská oblast
+Turkestánská oblast
+Pavlodarská oblast
+Karagandská oblast
+Abajská oblast
+Žetysuská oblast
+Ulytauská oblast
+Kostanajská oblast
+Kyzylordská oblast
+Východokazachstánská oblast
+
+Severokazachstánská oblast
+Žambylská oblast
+Provincie Attapeu
+
+Houaphanh
+Oudomxay
+Provincie Sainyabuli
+Provincie Xiangkhouang
+Khammouane
+Luang Namtha
+Provincie Luang Prabang
+Provincie Phongsaly
+Provincie Salavan
+Provincie Savannakhet
+Bokeo
+Bolikhamsai
+Prefektura Vientiane
+Sekong
+Provincie Vientiane
+Provincie Xaisomboun
+Bejrútský guvernorát
+Horský Libanon
+Jižní Libanon
+Nabatíja
+Bikáa
+Severní Libanon
+
+Baalbek-Hermel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alytuský kraj
+Kaunaský kraj
+Klaipėdský kraj
+Marijampolský kraj
+Panevėžyský kraj
+Šiauliaiský kraj
+Tauragėský kraj
+Telšiaiský kraj
+Utenský kraj
+Vilniuský kraj
+
+
+Esch an der Alzette
+Kanton Grevenmacher
+Kanton Lucemburk
+Kanton Mersch
+Kanton Redingen
+Kanton Remich
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Riga
+
+
+Kraj Tukums
+
+
+
+
+Ādaži (kraj/okres)
+Ķekava
+
+
+
+
+
+
+
+
+
+Jižní Kuronsko
+
+
+Al-Džufra
+Al-Kufra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Al Wáhát
+
+
+
+
+
+
+
+Marrákeš-Sáfí
+Dra-Tafilalt
+Sús-Mássa
+
+
+
+
+Gagauzsko
+Kišiněvská municipalita
+Autonomní územně správní jednotka se zvláštním statusem Podněstří
+Okres Anenii Noi
+Bălți
+Okres Basarabeasca
+Bender
+Okres Briceni
+Okres Cahul
+Okres Cantemir
+Okres Călărași
+Okres Căușeni
+Okres Cimișlia
+Okres Criuleni
+Okres Dondușeni
+Okres Drochia
+Okres Dubăsari
+Okres Edineț
+Okres Fălești
+Okres Florești
+Okres Glodeni
+Okres Hîncești
+Okres Ialoveni
+Okres Leova
+Okres Nisporeni
+Okres Ocnița
+Okres Orhei
+Okres Rezina
+Okres Rîșcani
+Okres Sîngerei
+Okres Șoldănești
+Okres Soroca
+Okres Ștefan Vodă
+Okres Strășeni
+Okres Taraclia
+Okres Telenești
+Okres Ungheni
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Analamanga
+Vakinankaratra
+Itasy
+Bongolava
+
+Amoron'i Mania
+
+
+
+
+Atsinanana
+
+Alaotra Mangoro
+
+
+
+Melaky
+
+
+
+
+
+
+
+
+
+
+
+Eniwetok
+Jabat
+Jaluit
+
+Kwajalein
+
+
+
+
+
+
+
+
+Namu
+
+
+
+
+
+
+Opština Berovo
+Opština Bitola
+Opština Bogdanci
+Opština Bosilovo
+Opština Brvenica
+
+Opština Češinovo-Obleševo
+
+
+Opština Demir Kapija
+Opština Dolneni
+Opština Gevgelija
+Opština Gradsko
+
+Opština Karbinci
+
+
+
+Opština Kratovo
+Opština Kriva Palanka
+
+
+
+
+Opština Makedonska Kamenica
+Opština Negotino
+Opština Novo Selo
+
+
+Opština Plasnica
+
+
+
+Opština Resen
+Opština Rosoman
+Opština Sopiště
+
+
+
+Opština Sveti Nikole
+Opština Tearce
+Opština Vasilevo
+
+
+
+
+
+
+Opština Bogovinje
+
+Opština Debar
+Opština Demir Hisar
+Opština Gostivar
+Opština Jegunovce
+
+Opština Kumanovo
+Opština Makedonski Brod
+Opština Mogila
+
+Opština Ochrid
+Opština Prilep
+Opština Mavrovo a Rostuša
+Dojran
+Opština Struga
+Opština Strumica
+Opština Tetovo
+Opština Valandovo
+
+Opština Debarca
+
+Bamako
+
+
+Ségou
+
+
+
+
+
+
+
+Arakanský stát
+Čjinský stát
+Iravadská oblast
+Kačjinský stát
+Karenský stát
+Kajaský stát
+Mandalajská oblast
+Sakainská oblast
+Šanský stát
+Tenaserimská oblast
+Monský stát
+Makweiská oblast
+
+Rangúnská oblast
+
+Severochangajský ajmag
+
+Bajanölgijský ajmag
+Východní ajmag
+Východogobijský ajmag
+
+
+
+Chentij
+Chovdský ajmag
+
+Jihogobijský ajmag
+
+Selengský ajmag
+Süchbátarský ajmag
+Centrální ajmag
+
+
+
+Darchanúlský ajmag
+
+Orchonský ajmag
+
+
+
+
+
+
+
+
+
+
+
+
+Trarza
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vittoriosa
+
+
+
+
+Floriana
+Fontana
+Għajnsiele
+Għarb
+Għargħur
+
+
+Gżira
+Ħamrun
+
+Mdina
+Mġarr
+
+Msida
+
+
+Kalkara
+
+
+
+
+
+
+
+Mellieħa
+Mosta
+
+
+Naxxar
+
+
+Pietà (Malta)
+
+Qrendi
+
+
+San Ġwann
+San Ġiljan
+
+St. Paul's Bay
+Santa Venera
+
+
+Sliema
+Swieqi
+
+
+
+
+Xewkija
+Xgħajra
+Żabbar
+Żebbuġ
+
+
+Żurrieq
+
+
+
+
+
+
+
+
+
+Agalegské ostrovy
+
+
+Addu
+Lámu
+Alif Dál
+Alif Alif
+Bá
+
+
+Gáfu Alif
+Gáfu Dálu
+Há Alif
+Há Dálu
+Kaafu
+Lavijani
+
+Gnavijani
+Núnu
+Rá
+Šavijani
+Tá
+
+
+
+Jižní kraj
+Aguascalientes
+Baja California
+Baja California Sur
+Campeche
+Chiapas
+Chihuahua
+Coahuila
+Colima
+
+Durango
+Guanajuato
+Guerrero
+Hidalgo
+Jalisco
+México
+Michoacán
+Morelos
+Nayarit
+Nuevo León
+Oaxaca
+Puebla
+Querétaro
+Quintana Roo
+San Luis Potosí
+Sinaloa
+Sonora
+Tabasco
+Tamaulipas
+Tlaxcala
+Veracruz
+Yucatán
+Zacatecas
+
+
+
+Malakka
+
+
+
+
+Penang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Maputo
+
+Caprivi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lagos
+
+Ogun
+Akwa Ibom
+Cross River
+Kaduna
+Katsina
+Anambra
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
+Adamawa
+Delta
+
+Jigawa
+Kebbi
+Kogi
+Osun
+Taraba
+Yobe
+Abia
+Bauchi
+Enugu
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
+Ebonyi
+Ekiti
+Gombe
+Nassarawa
+Zamfara
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelí
+Granada
+Jinotega
+León
+Madriz
+Departement Managua
+Masaya
+Matagalpa
+Nueva Segovia
+Río San Juan
+Rivas
+Región Autónoma del Atlántico Norte
+Región Autónoma del Atlántico Sur
+Drenthe
+Frísko
+Gelderland
+Groningen
+Limburg
+Severní Brabantsko
+Severní Holandsko
+Utrecht
+Zeeland
+Jižní Holandsko
+Overijssel
+Flevoland
+Akershus
+Buskerud
+Finnmark
+Møre a Romsdal
+Nordland
+
+Østfold
+Rogaland
+Telemark
+Troms
+Vestfold
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Západní pobřeží
+
+ad-Dáchilíja
+Jižní al-Bátina
+al-Wustá
+Jižní aš-Šarkíja
+Maskat
+
+Dafár
+az-Záhira
+al-Burajmí
+Severní al-Bátina
+Severní aš-Šarkíja
+Bocas del Toro
+Chiriquí
+Coclé
+Colón
+Darién
+Herrera
+Los Santos
+Panama
+Kuna Yala
+Veraguas
+
+
+Západní Panama
+Amazonas
+Ancash
+Apurímac
+Arequipa
+Ayacucho
+Cajamarca
+Callao
+Cuzco
+Huancavelica
+Huánuco
+Ica
+Junín
+La Libertad
+Lambayeque
+Lima
+Loreto
+Madre de Dios
+Moquegua
+Pasco
+Piura
+Puno
+San Martín
+Tacna
+Tumbes
+Ucayali
+
+Návětrné ostrovy
+Závětrné ostrovy
+
+Markézy
+
+
+
+
+
+
+
+Autonomní území Bougainville
+Chimbu
+
+
+
+
+
+
+
+
+Západní Nová Británie
+
+
+
+
+
+
+
+Střední Luzon
+
+
+Střední Visayas
+
+Poloostrov Zamboanga
+Severní Mindanao
+
+
+
+Autonomní region Muslimské Mindanao
+
+
+
+
+Balúčistán
+Chajbar Paštúnchwá
+Paňdžáb
+
+Ázád Kašmír
+Gilgit-Baltistán
+
+Dolnoslezské vojvodství
+Kujavsko-pomořské vojvodství
+Lodžské vojvodství
+Lublinské vojvodství
+Lubušské vojvodství
+Malopolské vojvodství
+Mazovské vojvodství
+Opolské vojvodství
+Podkarpatské vojvodství
+Podleské vojvodství
+Pomořské vojvodství
+Slezské vojvodství
+Svatokřížské vojvodství
+Varmijsko-mazurské vojvodství
+Velkopolské vojvodství
+Západopomořanské vojvodství
+
+
+
+
+
+
+
+
+
+
+
+
+Bayamón
+
+
+
+
+Carolina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Juana Díaz
+
+
+
+
+
+
+
+
+
+
+Mayagüez
+
+
+
+
+
+
+
+Ponce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vega Baja
+Vieques
+
+
+
+Pásmo Gazy
+Západní břeh Jordánu
+
+Distrikt Beja
+Distrikt Braga
+
+
+
+
+
+
+
+
+Distrikt Lisabon
+
+Distrikt Porto
+Santarém
+okres Setúbal
+
+
+
+Azory
+Aimeliik
+Airai
+Angaur
+
+
+Koror
+Melekeok
+
+Ngarchelong
+
+
+
+
+
+Peleliu
+
+
+Amambay
+
+
+
+
+
+
+
+
+
+
+Presidente Hayes
+
+
+
+
+Boquerón
+Dauhá
+
+
+
+
+
+
+
+
+
+
+Argeș
+
+
+Bistrița-Năsăud
+Botoșani
+
+Brašov
+
+
+Karaš-Severin
+Kluž
+
+
+Dâmbovița
+
+Galați
+
+
+
+Ialomița
+Jasy
+Maramureș
+Mehedinți
+Mureș
+Neamț
+
+
+
+
+Sibiň
+Sučava
+
+Temešská župa
+
+
+
+
+Călărași
+
+
+Centrální Srbsko
+Vojvodina
+Adygejsko
+Altajská republika
+Altajský kraj
+Amurská oblast
+Archangelská oblast
+Astrachaňská oblast
+Baškortostán
+Belgorodská oblast
+Brjanská oblast
+Burjatsko
+Čečensko
+Čeljabinská oblast
+Čukotský autonomní okruh
+Čuvašsko
+Dagestán
+Ingušsko
+Irkutská oblast
+Ivanovská oblast
+Kabardsko-Balkarsko
+Kaliningradská oblast
+Kalmycko
+Kalužská oblast
+Karačajsko-Čerkesko
+Karelská republika
+Kemerovská oblast
+Chabarovský kraj
+Chakasie
+
+Kirovská oblast
+Republika Komi
+Kostromská oblast
+Krasnodarský kraj
+Kurganská oblast
+Kurská oblast
+Leningradská oblast
+Lipecká oblast
+Magadanská oblast
+Marij El
+Mordvinsko
+Moskevská oblast
+
+Murmanská oblast
+Něnecký autonomní okruh
+Nižněnovgorodská oblast
+Novgorodská oblast
+Novosibirská oblast
+Omská oblast
+Orenburská oblast
+Orelská oblast
+Penzenská oblast
+Přímořský kraj
+Pskovská oblast
+Rostovská oblast
+Rjazaňská oblast
+Sacha
+Sachalinská oblast
+Samarská oblast
+Petrohrad
+Saratovská oblast
+Severní Osetie-Alanie
+Smolenská oblast
+Stavropolský kraj
+Sverdlovská oblast
+Tambovská oblast
+Tatarstán
+Tomská oblast
+Tulská oblast
+Tverská oblast
+Ťumeňská oblast
+Tuva
+Udmurtsko
+Uljanovská oblast
+Vladimirská oblast
+Volgogradská oblast
+Vologdská oblast
+Voroněžská oblast
+Jamalo-něnecký autonomní okruh
+Jaroslavská oblast
+Židovská autonomní oblast
+Permský kraj
+Krasnojarský kraj
+Kamčatský kraj
+Zabajkalský kraj
+Východní provincie
+Kigali
+Severní provincie
+Západní provincie
+Jižní provincie
+Provincie al-Báha
+Provincie Medína
+Východní provincie
+Provincie al-Qassím
+Provincie Rijád
+Asír
+Provincie Háíl
+Mekka
+Provincie Severní hranice
+Provincie Nadžrán
+Džižan
+Tabúcká provincie
+Provincie al-Džauf
+
+
+
+
+
+Centrální provincie
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rudé moře
+
+Al Qadarif
+
+Modrý Nil
+Severní stát
+
+
+Jižní Kordofán
+
+
+
+
+
+Východní Dárfúr
+
+
+Blekinge län
+Gävleborg
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanland
+Uppsala
+Värmlands län
+Västerbotten
+Västernorrlandský kraj
+Västmanlan
+Stockholm
+Skåne
+Västra Götaland
+
+
+
+Občina Ajdovščina
+Občina Beltinci
+Občina Bled
+Občina Bohinj
+Občina Borovnica
+Občina Bovec
+Občina Brda
+Občina Brežice
+Občina Brezovica
+Městská občina Celje
+Občina Cerklje na Gorenjskem
+Občina Cerknica
+Občina Cerkno
+Občina Črenšovci
+Občina Črna na Koroškem
+Občina Črnomelj
+Občina Divača
+Občina Dobrepolje
+Občina Dol pri Ljubljani
+Občina Dornava
+Občina Dravograd
+Občina Duplek
+Občina Gorenja vas – Poljane
+Občina Gorišnica
+Občina Gornja Radgona
+Občina Gornji Grad
+Občina Gornji Petrovci
+Občina Grosuplje
+Občina Hrastnik
+Občina Hrpelje-Kozina
+Občina Idrija
+Občina Ig
+Ilirska Bistrica
+Občina Ivančna Gorica
+Izola
+Občina Juršinci
+Občina Kanal ob Soči
+Občina Kidričevo
+Občina Kobarid
+Občina Kobilje
+Občina Komen
+Městská občina Koper
+Občina Kozje
+Městská občina Kranj
+Občina Kranjska Gora
+Občina Krško
+Občina Kungota
+Laško
+Městská občina Lublaň
+Občina Ljubno
+Občina Logatec
+Občina Loški Potok
+Občina Lukovica
+Občina Medvode
+Občina Mengeš
+Metlika
+Občina Mežica
+
+Občina Moravče
+Občina Moravske Toplice
+Občina Mozirje
+Městská občina Murska Sobota
+Občina Muta
+Občina Naklo
+Občina Nazarje
+Nova Gorica
+
+Občina Ormož
+Občina Osilnica
+Občina Pesnica
+Občina Pivka
+Občina Podčetrtek
+Občina Postojna
+Občina Puconci
+Občina Rače-Fram
+Občina Radeče
+Občina Radenci
+Občina Radlje ob Dravi
+Občina Radovljica
+Občina Rogašovci
+Občina Rogaška Slatina
+Občina Rogatec
+Občina Semič
+
+Občina Šentilj
+Občina Šentjernej
+Občina Sevnica
+Občina Sežana
+Občina Škocjan
+Občina Škofja Loka
+Občina Škofljica
+Městská občina Slovenj Gradec
+Slovenske Konjice
+Občina Šmarje pri Jelšah
+Občina Šmartno ob Paki
+Občina Šoštanj
+Občina Starše
+Občina Štore
+Občina Sveti Jurij ob Ščavnici
+Občina Tolmin
+Občina Trbovlje
+Občina Trebnje
+Občina Tržič
+Občina Turnišče
+Městská občina Velenje
+Občina Velike Lašče
+Občina Vipava
+Občina Vitanje
+
+Vrhnika
+Občina Vuzenica
+Občina Zagorje ob Savi
+Občina Zavrč
+Občina Železniki
+Občina Žiri
+Občina Zreče
+Občina Benedikt
+Občina Bistrica ob Sotli
+Občina Bloke
+Občina Braslovče
+Občina Cankova
+Občina Cerkvenjak
+Občina Destrnik
+Občina Dobje
+Občina Dobrna
+Občina Dobrova-Polhov Gradec
+Občina Dobrovnik
+Občina Dolenjske Toplice
+Občina Domžale
+Občina Grad
+Občina Hajdina
+Občina Hoče-Slivnica
+Občina Hodoš
+Občina Horjul
+Občina Jesenice
+Občina Jezersko
+Občina Kamnik
+Občina Kočevje
+Občina Komenda
+Občina Kostel
+Občina Križevci
+Občina Kuzma
+Občina Lenart
+Lendava
+Občina Litija
+Občina Ljutomer
+Občina Loška dolina
+Občina Lovrenc na Pohorju
+Občina Luče
+Občina Majšperk
+Městská občina Maribor
+Občina Markovci
+Občina Miklavž na Dravskem Polju
+Občina Miren-Kostanjevica
+Občina Mirna Peč
+Městská občina Novo mesto
+Občina Oplotnica
+Piran
+Občina Podlehnik
+Občina Podvelka
+Občina Polzela
+Občina Prebold
+Občina Preddvor
+Občina Prevalje
+Ptuj
+Ravne na Koroškem
+Občina Razkrižje
+Občina Ribnica
+Občina Ribnica na Pohorju
+Občina Ruše
+Občina Šalovci
+Občina Selnica ob Dravi
+Občina Šempeter-Vrtojba
+Občina Šentjur
+Slovenska Bistrica
+
+Občina Sodražica
+Občina Solčava
+Občina Sveta Ana
+Občina Sveti Andraž v Slovenskih goricah
+Občina Tabor
+Občina Tišina
+Občina Trnovska vas
+Občina Trzin
+Občina Velika Polana
+Občina Veržej
+Občina Videm
+
+
+Žalec
+Občina Žetale
+Občina Žirovnica
+Žužemberk
+
+Občina Cirkulane
+Občina Gorje
+Občina Kostanjevica na Krki
+Občina Log-Dragomer
+Občina Makole
+Občina Mirna
+Občina Mokronog-Trebelno
+
+
+
+
+Občina Šmarješke Toplice
+Središče ob Dravi
+
+Občina Sveta Trojica v Slovenskih goricah
+Občina Sveti Jurij v Slovenskih goricah
+
+Občina Ankaran
+Špicberky
+
+Banskobystrický kraj
+Bratislavský kraj
+Košický kraj
+Nitranský kraj
+Prešovský kraj
+Trenčínský kraj
+Trnavský kraj
+Žilinský kraj
+
+
+
+
+
+Acquaviva
+
+Domagnano
+Faetano
+Fiorentino
+Borgo Maggiore
+San Marino
+Montegiardino
+
+
+Diourbelský kraj
+
+Thiès
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gedo
+
+
+Jižní Džuba
+
+Sanaag
+
+
+
+Togdheer
+
+Awdal
+Sool
+
+
+Coronie
+
+
+
+
+
+
+
+
+Východní rovníková provincie
+
+
+
+
+
+
+
+
+
+
+Ahuachapán
+Cabañas
+Chalatenango
+Cuscatlán
+La Libertad
+La Paz
+La Unión
+Morazán
+San Miguel
+San Salvador
+Santa Ana
+San Vicente
+Sonsonate
+Usulután
+Guvernorát Hasaka
+Guvernorát Latákia
+Guvernorát Kunejtra
+Guvernorát Rakka
+Guvernorát Suvajda
+Guvernorát Dar'á
+Guvernorát Dajr az-Zaur
+guvernorát Ríf Dimašq
+Guvernorát Aleppo
+guvernorát Hamá
+Guvernorát Homs
+Guvernorát Idlib
+
+Guvernorát Tartús
+
+
+
+
+Batha
+Wadi Fira
+Guéra
+
+
+Logone Occidental
+
+
+Salamat
+
+Chari-Baguirmi
+
+
+
+
+
+
+Barh El Gazel
+Borkou
+
+
+
+
+Ostrovy Svatý Pavel a Amsterdam
+Kergueleny
+
+
+
+
+
+
+Čiang Mai
+Čiang Rai
+
+
+
+
+
+
+
+
+Phitsanulok
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nonthaburi
+
+
+
+
+
+
+Čonburi
+Rayong
+
+
+
+
+
+
+
+
+
+
+
+
+
+Provincie Phang Nga
+Phuket
+Krabi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Horský Badachšán
+Chatlonský vilájet
+Sogdijský vilájet
+
+Centrálně spravované okresy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Balkanský region
+Daşoguz
+Lebapský region
+
+Ašchabad
+
+Kajruván
+
+
+
+
+
+
+Nábul
+
+
+
+Madanín
+Gábes
+
+
+Sfax
+Sídí Bú Zíd
+Tatáwín
+
+Tuniský guvernorát
+
+
+
+
+
+Vava'u
+
+
+Adıyamanská provincie
+Provincie Afyonkarahisar
+Ağrıská provincie
+Amasyjská provincie
+Antalijská provincie
+Artvinská provincie
+Aydınská provincie
+Balıkesirská provincie
+Biledžik
+Bingölská provincie
+Bitliská provincie
+Bolská provincie
+Burdurská provincie
+
+
+Çorumská provincie
+Denizliská provincie
+Diyarbakırská provincie
+Edirneská provincie
+
+Erzincanská provincie
+
+
+Giresunská provincie
+Hatayská provincie
+Mersinská provincie
+Ispartská provincie
+Istanbulská provincie
+Izmirská provincie
+Kastamonská provincie
+
+Kırklarelská provincie
+Kırşehirská provincie
+Kocaeliská provincie
+Kütahyanská provincie
+
+
+Kahramanmaraşská provincie
+Muğlanská provincie
+Muşská provincie
+Nevşehirská provincie
+Orduská provincie
+Rizenská provincie
+Sakaryjská provincie
+Samsunská provincie
+
+Sivaská provincie
+Tekirdağská provincie
+Tokatská provincie
+Trabzonská provincie
+Tuncelská provincie
+Şanlıurfská provincie
+Uşacká provincie
+Vanská provincie
+Yozgatská provincie
+Ankarská provincie
+Gümüşhanská provincie
+Hakkarijská provincie
+Konyanská provincie
+Mardinská provincie
+Niğdská provincie
+Siirtská provincie
+Aksarayská provincie
+
+Bayburtská provincie
+Karamanská provincie
+Kırıkkalská provincie
+Şırnakská provincie
+Adanská provincie
+Çankırská provincie
+Gaziantepská provincie
+Karská provincie
+Zonguldakská provincie
+Ardahanská provincie
+Bartınská provincie
+Iğdırská provincie
+Karabükská provincie
+Kiliská provincie
+Osmanijská provincie
+Yalovská provincie
+Düzcská provincie
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nanumaga
+
+
+Fu-ťien
+Kao-siung
+Tchaj-pej
+Provincie Tchaj-wan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tanga
+
+
+
+
+
+
+
+Arusha
+
+
+
+
+
+
+Čerkaská oblast
+Černihivská oblast
+Černovická oblast
+Dněpropetrovská oblast
+Doněcká oblast
+Ivanofrankivská oblast
+Charkovská oblast
+Chersonská oblast
+Chmelnycká oblast
+Kirovohradská oblast
+Autonomní republika Krym
+
+Kyjevská oblast
+Luhanská oblast
+Lvovská oblast
+Mykolajivská oblast
+Oděská oblast
+Poltavská oblast
+Rovenská oblast
+
+Sumská oblast
+Ternopilská oblast
+Vinnycká oblast
+Volyňská oblast
+Zakarpatská oblast
+Záporožská oblast
+Žytomyrská oblast
+
+
+
+
+Howlandův ostrov
+
+
+Midway
+Navassa
+Palmyra
+Wake
+Aljaška
+
+
+
+Kalifornie
+
+
+
+
+
+Georgie
+Havaj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Severní Karolína
+Severní Dakota
+
+
+
+Nové Mexiko
+
+
+
+
+
+Pensylvánie
+
+Jižní Karolína
+Jižní Dakota
+
+
+
+Virginie
+
+
+
+Západní Virginie
+
+
+Canelones
+
+Colonia
+
+Flores
+Florida
+Lavalleja
+Maldonado
+
+
+
+
+
+
+San José
+Soriano
+
+
+Andižanský vilájet
+Bucharský vilájet
+Ferganský vilájet
+Chorazmský vilájet
+Namanganský vilájet
+Navoiyská oblast
+Kaškadarjinský vilájet
+Karakalpakstán
+Samarkandský vilájet
+Surchandarijský kraj
+Taškent
+Taškentský vilájet
+Džizzacký vilájet
+Syrdarjinský vilájet
+
+
+
+
+
+
+Amazonas
+Anzoátegui
+Apure
+Aragua
+Barinas
+Bolívar
+Carabobo
+Cojedes
+
+Falcón
+Guárico
+Lara
+Mérida
+
+Monagas
+Nueva Esparta
+Portuguesa
+Sucre (stát)
+Táchira
+Trujillo
+Yaracuy
+Zulia
+Federální dependence
+Distrikt hlavního města
+La Guaira
+
+
+
+Hanoj
+Cao Bang
+
+Dien Bien
+Lai Chau
+Son La
+
+
+Lang Son
+Quang Ninh
+
+
+
+
+
+Thanh Hoa
+Nghệ An
+Ha Tinh
+
+Hue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Malampa
+Penama
+
+
+
+Uvea
+
+
+
+
+
+
+
+
+
+
+
+Uroševacký okruh
+Đakovický okruh
+Gnjilanský okruh
+Kosovskomitrovický okruh
+Pećský okruh
+Prištinský okruh
+Prizrenský okruh
+Abjan
+Aden
+
+Guvernorát Hadramaut
+
+Hudajda
+
+
+
+Provincie Sa'ada
+Saná
+
+
+
+
+
+
+
+Taiz
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Svobodný stát
+Východní Kapsko
+
+
+Severní Kapsko
+
+Severozápadní provincie
+Západní Kapsko
+
+Centrální provincie
+
+Provincie Luapula
+
+
+
+Copperbelt
+
+
+Provincie Manica
+Gweru
+
+
+
+
+
+
+
+

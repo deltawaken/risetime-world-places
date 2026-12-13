@@ -1,0 +1,3785 @@
+#RWP1 frr 2026121201 3784
+
+
+
+
+
+
+
+
+Adschmaan
+
+Fudschaira
+
+
+Umm al-Qaiwain
+Badachschaan
+Baadghiis
+Baghlaan
+Baamijaan
+Faraah
+Faarjaab
+Ghazni
+Ghor
+
+Heraat
+Kaabul
+Kaapiisaa
+Luwgar
+Nangarhaar
+Niimruuz
+Kandahaar
+Kunduuz
+Tachaar
+
+Zabuul
+Paktiikaa
+Balch
+Djuuzdjaan
+Samangaan
+
+Kuunar
+Laghmaan
+Paktiaa
+Chowst
+Nuuristaan
+Uruzgaan
+Parwaan
+Daaikondii
+Pandjschiir
+Barbuuda
+Saint George
+Saint John
+Saint Mary
+Saint Paul
+Saint Peter
+Saint Philip
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Berat
+Dibër
+Durrës
+Elbasan
+Fier
+Gjirokastër
+Korçë
+Kukës
+Lezhë
+Shkodër
+
+Vlorë
+
+
+Armawir
+
+Kotajk
+
+Schirak
+Sjunik
+Tawusch
+Wajots Dsor
+Jerewan
+
+Bié
+
+Cuanza Norte
+Cuanza Sul
+Cunene
+
+Huíla
+Malanje
+Namibe
+
+Uíge
+
+Lunda Norte
+Lunda Sul
+Bengo
+Luanda
+
+
+
+Prowins Buenos Aires
+Catamarca
+Chaco
+Chubut
+Córdoba
+Corrientes
+
+Entre Ríos
+Formosa
+Jujuy
+La Pampa
+La Rioja
+Mendoza
+Misiones
+Neuquén
+Río Negro
+Salta
+San Juan
+San Luis
+Santa Cruz
+Santa Fe
+Santiago del Estero
+Tierra del Fuego
+Tucumán
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+New South Wales
+
+Queensland
+South Australia
+Tasmaanien
+Victoria
+Western Australia
+
+
+
+
+
+
+
+
+
+
+
+Baku
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Föderatsion Bosnien an Hertsegowina
+
+Brčko-Distrikt
+
+
+
+
+
+
+
+
+
+
+Dhaka
+Khulna
+
+
+Barishal
+Sylhet
+Rangpur
+Maimansingh
+Regiuun Brüssel
+Flaamsk Regiuun
+Wallonii
+Boucle du Mouhoun
+Cascades
+
+
+
+
+
+
+Hauts-Bassins
+
+
+
+Sud-Ouest
+Blagoewgrad
+
+Dobritsch
+Gabrowo
+
+Chaskowo
+Kerdschali
+Kjustendil
+Lowetsch
+Montana
+Pasardschik
+
+Plewen
+Plowdiw
+Rasgrad
+Ruse
+Schumen
+Silistra
+Sliwen
+Smoljan
+Sofia (Prowins)
+Stara Sagora
+Tergowischte
+Warna
+Weliko Ternowo
+Widin
+Wratsa
+Jambol
+Muharraq
+Hoodsteedguwernement
+Süüdelk Guwernement
+Nuurdelk Guwernement
+Bubanza
+Bururi
+Cankuzo
+Cibitoke
+Gitega
+Kayanza
+Kirundo
+Makamba
+Muyinga
+Ngozi
+Rutana
+Ruyigi
+
+Bujumbura Lun
+Rumonge
+Alibori Department
+
+
+Borgou
+
+Couffo Department
+Donga Department
+Littoral Department
+Mono Department
+Ouémé Department
+
+
+
+Hamilton (Bermuuda)
+
+
+
+Bruunei-Muara
+
+
+Chuquisaca
+Cochabamba
+Beni
+La Paz
+Oruro
+Pando
+Potosí
+Santa Cruz
+Tarija
+
+Saaba
+
+
+
+
+
+
+
+Distrito Federal do Brasil
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bumthang
+Chukha
+Tsirang
+Dagana
+Sarpang
+Haa
+Lhuntse
+Mongar
+Paro
+Pemagatshel
+Punakha
+Samtse
+Samdrup Jongkhar
+Zhemgang
+Trashigang
+Thimphu
+Trongsa
+Wangdue Phodrang
+
+Trashiyangtse
+Central
+Ghanzi
+Kgalagadi
+Kgatleng
+Kweneng
+North-East
+South-East
+Southern
+North-West
+
+
+
+
+
+
+
+Brest
+Homelj
+Hrodna
+Minsk
+Minsk
+Mahiljou
+Witsebsk
+Belize
+Cayo
+Corozal
+Orange Walk
+Stann Creek
+Toledo
+
+
+
+New Brunswick
+Neufundland an Labrador
+
+
+Prince Edward Eilun
+Quebec
+
+
+Nuurdwaast-Teritoorien
+
+Équateur
+Kasaï-Oriental
+
+Kongo-Central
+Maniema
+Nord-Kivu
+Sud-Kivu
+Bas-Uele
+Haut-Katanga
+
+Haut-Uele
+
+Kasaï
+
+
+
+
+
+Mai-Ndombe
+
+Nord-Ubangi
+
+
+
+
+
+
+
+
+
+
+Kémo
+
+
+Nana-Mambéré
+
+
+Ouham-Pendé
+
+Nana-Grébizi
+Sangha-Mbaéré
+
+Bangui
+
+
+
+Bouenza Department
+Kouilou Department
+Lékoumou Department
+Likouala Department
+Niari Department
+Plateaux Department
+Sangha Department
+Pool Department
+Brazzaville
+Cuvette Department
+Cuvette-Ouest Department
+
+Aargau
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+Bern
+Basel-Landschaft
+Basel-Stadt
+Freiburg
+Genf
+Glarus
+Graubünden
+Jura
+Luzern
+Neuenburg
+Nidwalden
+Obwalden
+St. Gallen
+Schaffhausen
+Solothurn
+Schwyz
+Thurgau
+Tessin
+Uri
+Waadt
+Wallis
+Zug
+Zürich
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Región de Aysén
+
+
+
+Región del Bíobío
+
+
+Región de Magallanes y de la Antártica Chilena
+
+Región Metropolitana de Santiago
+
+
+
+Región de Los Ríos
+
+Est
+Littoral
+Nord-Ouest (Regiuun uun Kameruun)
+Ouest
+Sud-Ouest (Regiuun uun Kameruun)
+Adamaoua
+Centre
+Extrême-Nord
+Nord
+Sud
+
+
+
+
+
+
+
+Heilongjiang
+
+Hebei
+
+
+Xinjiang
+Autonoom Regiuun Tiibet
+
+Guangxi
+
+
+Baner Mongolei
+Ningxia
+
+Shanghai
+
+
+
+Tianjin
+
+
+
+
+Chongqing
+
+Antioquia
+Arauca
+Atlántico
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba (Department uun Kolumbien)
+Guaviare
+Guainía
+Huila
+La Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andres an Providencia
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
+Cundinamarca
+Bogotá
+Bolívar (Department uun Kolumbien)
+Boyacá
+Caldas
+Magdalena
+Alajuela
+Cartago
+Guanacaste
+Heredia
+Limón
+Puntarenas
+San José
+Pinar del Río
+
+Matanzas
+
+Camagüey
+Ciego de Ávila
+Cienfuegos
+Granma
+Guantánamo
+Holguín
+
+Sancti Spíritus
+Santiago de Cuba
+Villa Clara
+
+Mayabeque
+
+
+
+Paul
+Ribeira Grande
+
+
+Mosteiros
+Praia
+Santa Catarina
+Santa Cruz
+São Domingos
+São Filipe
+São Miguel
+Tarrafal
+Porto Novo
+Ribeira Brava
+Ribeira Grande de Santiago
+Santa Catarina do Fogo
+
+São Salvador do Mundo
+Tarrafal de São Nicolau
+Famagusta
+Distrikt Kyrenia
+Larnaka
+Nikosia
+Limassol
+Pafos
+
+Süüdmäärisk Regiuun
+Süüdböömisk Regiuun
+Vysočina
+Karlovy Vary
+Hradec Králové
+Liberec
+Olomouc
+Määrisk-Schleesisk Regiuun
+Pardubice
+Plzeň
+
+Ústí
+Zlín
+
+Bayern
+
+Hambörj
+
+Niidersaksen
+Nordrhin-Weestfåålen
+Rhinlönj-Pfalz
+Saarlönj
+Slaswik-Holstiinj
+Brandenbörj
+Mecklenburg-Föörpomern
+Saksen
+Saksen-Anhalt
+Tüüringen
+Berlin
+Ali Sabieh
+
+
+
+
+Arta
+Regiuun Hovedstaden
+Regiuun Midtjylland
+Regiuun Nordjylland
+Regiuun Sjælland
+Regiuun Syddanmark
+
+
+
+
+
+
+
+
+
+
+
+Bahoruco
+
+
+Duarte
+Espaillat
+
+La Altagracia
+
+
+María Trinidad Sánchez
+
+
+
+Hermanas Mirabal
+Samaná
+Sánchez Ramírez
+
+
+
+
+
+
+
+
+
+
+
+
+
+San José de Ocoa
+
+Algier
+Batna
+Constantine
+Médéa
+Mostaganem
+
+Saïda
+Sétif
+Tiaret
+Tizi Ouzou
+Tlemcen
+Béjaïa
+Biskra
+Blida
+
+Djelfa
+Guelma
+Djidjel
+Laghouat
+Muaskar
+M'Sila
+Oum el-Bouaghi
+Sidi Bel Abbès
+Skikda
+Tébessa
+
+Aïn Defla
+Aïn Témouchent
+
+Béchar
+Bordj Bou Arréridj
+Boumerdès
+Chlef
+
+
+El Taref
+Ghardaïa
+
+Khenchela
+Mila
+Naâma
+Ouargla
+Relizane
+Souk Ahras
+Tamanrasset
+Tindouf
+Tipaza
+Tissemsilt
+Béni Abbès
+
+
+
+
+
+
+
+
+
+Galápagos
+Azuay
+Bolívar (Prowins uun Ekwadoor)
+
+Carchi
+
+Cotopaxi
+El Oro
+Esmeraldas
+Guayas
+Imbabura
+Loja
+Los Ríos
+Manabí
+
+
+Pichincha
+
+
+Sucumbíos
+Napo
+
+Santa Elena
+Santo Domingo de los Tsáchilas
+Harju
+Hiiu
+Ida-Viru
+Järva
+Jõgeva
+Lääne
+Lääne-Viru
+Pärnu
+Põlva
+Rapla
+Saare
+Tartu
+Valga
+Viljandi
+Võru
+Dakahlijja
+Guwernement Ruad Sia
+Buhaira
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anseba
+Süüd
+Süüdelk Ruad Sia
+Gasch-Barka
+Sentraal
+Nuurdelk Ruad Sia
+Balearisk Eilunen
+
+Autonoom Gemianskap Madrid
+Murcia
+
+Astuurien
+Kantaabrien
+Andaluusien
+Aragoonien
+Kanaaren
+Kastiilien-La Mancha
+Kastiilien an León
+Kataloonien
+Ekstremaduura
+Galicien
+Autonoom Gemianskap Baskenlun
+Valencia
+
+
+Addis Abeba
+Afar
+Amhaara
+Benishangul-Gumuz
+Dire Dawa
+Gambela
+Harar
+Oromija
+Somaali
+Tigray
+
+
+Sidama
+
+
+Eegentelk Finlun
+
+
+
+Päijät-Häme
+
+Süüdkareelien
+Süüdsavo
+Nuurdsavo
+Nuurdkareelien
+Madelfinlun
+Süüdösterbotten
+Österbotten
+Madelösterbotten
+Nuurdösterbotten
+
+Lapplun
+Central
+Eastern
+Northern
+
+Western
+Kosrae
+Pohnpei
+Chuuk
+Yap
+Nuurd Eilunen
+
+Sandoy
+Streymoy
+Suðuroy
+Vágar
+
+
+
+
+
+
+
+
+
+Oksitaanien
+
+Provence-Alpes-Côte d’Azur
+
+
+Haut-Ogooué
+Moyen-Ogooué
+Ngounié
+Nyanga
+Ogooué-Ivindo
+Ogooué-Lolo
+Ogooué-Maritime
+Woleu-Ntem
+Ingelun
+Nuurdirlun
+Skotlun
+
+
+
+
+
+
+
+
+Abchaasien
+Adschaarien
+Tiflis
+Guurien
+Imereetien
+Kacheetien
+Liiger Kartlien
+Mtscheta-Mtianeetien
+Ratscha-Letschchumi an Liiger Swaneetien
+Mingreelien an Boower Swaneetien
+Samtsche-Dschawacheetien
+Baner Kartlien
+
+
+
+
+
+
+
+
+
+
+
+Greater Accra
+Ashanti
+Central
+Eastern
+Northern
+Volta Regiuun
+Western
+Upper East
+Upper West
+Ahafo Regiuun
+Bono Regiuun
+Bono East Regiuun
+North East Regiuun
+Oti Regiuun
+Savannah Regiuun
+Western North Regiuun
+
+
+
+
+
+
+
+Janjanbureh
+Basse
+Brikama
+
+Conakry
+Boké
+Kindia
+Faranah
+Kankan
+Labé
+Mamou
+Nzérékoré
+
+Annobón
+Bioko Norte
+Bioko Sur
+Centro Sur
+Kié-Ntem
+Litoral
+Wele-Nzas
+
+Moonkrepubliik Athos
+Uast-Makedoonien an Thraakien
+Madel-Makedoonien
+Waast-Makedoonien
+
+
+Ionisk Eilunen
+Waast-Grekenlun
+Madel-Grekenlun
+Peloponees
+Attika
+Nuurd-Egeeis
+Süüd-Egeeis
+Kreeta
+Alta Verapaz
+Baja Verapaz
+Chimaltenango
+Chiquimula
+El Progreso
+Escuintla
+Guatemaala
+Huehuetenango
+Izabal
+Jalapa
+Jutiapa
+Petén
+Quetzaltenango
+Quiché
+Retalhuleu
+Sacatepéquez
+San Marcos
+Santa Rosa
+Sololá
+Suchitepéquez
+Totonicapán
+Zacapa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oio
+
+Cacheu
+
+
+Bissau
+
+Barima-Waini
+Cuyuni-Mazaruni
+Demerara-Mahaica
+East Berbice-Corentyne
+Essequibo Islands-West Demerara
+Mahaica-Berbice
+Pomeroon-Supenaam
+Potaro-Siparuni
+Upper Demerara-Berbice
+Upper Takutu-Upper Essequibo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Atlántida
+Choluteca
+Colón
+Comayagua
+Copán
+Cortés
+El Paraíso
+Francisco Morazán
+Gracias a Dios
+Intibucá
+Islas de la Bahía
+La Paz
+Lempira
+Ocotepeque
+Olancho
+Santa Bárbara
+Valle
+Yoro
+Bjelovar-Bilogora
+Brod-Posavina
+Dubrovnik-Neretva
+Istrien
+Karlovac
+Koprivnica-Križevci
+Krapina-Zagorje
+Lika-Senj
+Međimurje
+Osijek-Baranja
+Požega-Slawoonien
+Primorje-Gorski Kotar
+Šibenik-Knin
+Sisak-Moslavina
+Split-Dalmaatien
+Varaždin
+Virovitica-Podravina
+Vukovar-Syrmien
+Zadar
+Zagreb lun
+
+
+Artibonite
+
+
+Nord-Est
+Ouest
+
+
+Grand’Anse
+Nippes
+Bács-Kiskun
+Baranya
+Békés
+Borsod-Abaúj-Zemplén
+
+
+Fejér
+Győr-Moson-Sopron
+
+Heves
+
+Nógrád
+Pest
+Somogy
+
+
+Tolna
+Vas
+Veszprém (Komitaat)
+Zala
+
+
+Bengkulu
+Jakarta
+Jambi
+Maden Jaawa
+Uast Jaawa
+
+Waast Kalimantan
+Süüd Kalimantan
+Maden Kalimantan
+Uast Kalimantan
+Lampung
+
+
+
+
+Sumatra Barat
+Sumatra Utara
+
+
+Waast Jaawa
+
+Sumatra Selatan
+
+Gorontalo
+Bangka-Belitung
+Papua
+Riau
+Sulawesi Selatan
+Papua Barat
+Kepulauan Riau
+Sulawesi Barat
+Nuurd Kalimantan
+Papua Barat Daya
+
+
+
+
+
+Munster (Irlun)
+
+Süüd
+Maden
+Nuurd
+
+Tel Aviv
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andamaanen an Nikobaaren
+Andhra Pradesh
+
+Chandigarh
+Delhi
+Gujarat
+Haryana
+Himachal Pradesh
+Jammu an Kashmir
+Kerala
+Lakadiiwen
+Maharashtra
+
+Meghalaya
+Karnataka
+Nagaland
+Odisha
+Puducherry
+Pandjab
+Rajasthaan
+Tamil Nadu
+
+Waastbengaalen
+
+Arunachal Pradesh
+
+
+Bihar
+
+
+Chhattisgarh
+Jharkhand
+Uttarakhand
+Telangana
+
+
+Al-Anbaar
+
+Al-Muthannaa
+
+
+
+
+
+
+
+
+
+
+
+
+
+An-Nadjaf
+
+
+Waast-Aserbaidschaan
+Tschahaar Mahaal an Bachtijaari
+Siistaan an Beluutschistaan
+Kohgiiluuje an Buujer Ahmad
+Faars
+Giilaan
+Hamadaan
+Iilaam
+Hormozgaan
+Kermaanschaah
+Chuuzestaan
+Kordestaan
+Buuschehr
+Lorestaan
+Semnaan
+Tehraan
+Esfahaan
+Kermaan
+Ardebiil
+Uast-Aserbaidschaan
+Markazii
+Maazandaraan
+Zandschaan
+Golestaan
+Qazwiin
+Qom
+Jazd
+Süüd Choraasaan
+Razawii-Choraasaan
+Nuurd Choraasaan
+Alborz
+
+Höfuðborgarsvæðið
+Norðurland eystra
+Norðurland vestra
+
+
+
+
+Abruzzen
+Basilikaata
+Kalaabrien
+Kampaanien
+
+Friaul-Juulisk Veneetien
+Latium
+Liguurien
+Lombardei
+Marken
+
+Piemont
+Apuulien
+Sardiinien
+Siziilien
+Toskaana
+Trentino-Süüdtirool
+Umbrien
+Aostadääl
+Veneetien
+
+
+
+
+Hanover
+
+
+
+Saint Ann
+
+
+
+
+
+
+
+
+
+Al-Karak
+
+
+
+
+
+
+Adschluun
+Aqaba
+
+
+Prefektuur Aichi
+Prefektuur Akita
+Prefektuur Aomori
+Chiba
+Prefektuur Ehime
+
+Fukuoka
+Prefektuur Fukushima
+
+Gunma
+Hiroshima
+
+
+
+Ishikawa
+Prefektuur Iwate
+Prefektuur Kagawa
+Prefektuur Kagoshima
+
+Prefektuur Kōchi
+Prefektuur Kumamoto
+Kyōto
+Mie
+Prefektuur Miyagi
+Prefektuur Miyazaki
+Nagano
+Prefektuur Nagasaki
+Nara
+Niigata
+Prefektuur Ōita
+Okayama
+Ōsaka
+Prefektuur Saga
+Saitama
+
+Shimane
+
+
+Prefektuur Tokushima
+Prefektuur Tokio
+
+Toyama
+
+Prefektuur Yamagata
+
+
+Prefektuur Okinawa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bischkek
+Tschüj
+Dschalalabat
+Naryn
+
+Ysyk-Sia
+Osch
+
+
+
+
+
+
+
+Kratié
+Mondulkiri
+
+
+
+
+
+Takéo
+
+
+
+
+
+
+Oddar Meanchey
+Sihanoukville
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Saint John Capisterre
+
+
+Saint Paul Capisterre
+
+
+
+
+
+Chagang
+Süüd Hamgyŏng
+Süüd Hwanghae
+Nuurd Hwanghae
+Kangwŏn
+Nuurd P'yŏngan
+Pjöngjang
+
+
+Süüd P'yŏngan
+Nuurd Hamgyŏng
+Rasŏn
+
+
+Jeollabuk-do
+
+Gangwon-do
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Almaty
+
+Aqmola
+Aqtöbe
+
+Atyrau
+Waastkasachstaan
+
+Mangghystau
+Süüdkasachstaan
+Pawlodar
+Qaraghandy
+
+
+
+Qostanai
+Qysylorda
+Uastkasachstaan
+
+Nuurdkasachstaan
+Schambyl
+Attapeu
+
+
+Oudomxay
+Sainyabuli
+Xieng Khouang
+Khammuan
+Luang Namtha
+Luang Prabang
+Phongsaalii
+Saalavan
+Savannakhet
+Bokeo
+Bolikhamsai
+Vientiane
+Sekong
+Vientiane
+Saysomboun
+
+
+
+
+
+
+Akkaar
+Ba'albek-Hermel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sentraal Prowins
+Nuurd-Sentraal Prowins
+Nuurdwaast Prowins
+Sabaragamuwa
+Süüd Prowins
+Uva
+Waast Prowins
+Uast Prowins
+Nuurd Prowins
+Bong
+Nimba
+Sinoe
+Grand Bassa
+Grand Cape Mount
+Maryland
+Montserrado
+Bomi
+Grand Kru
+Margibi
+Rivercess
+Grand Gedeh
+Lofa
+Gbarpolu
+River Gee
+
+
+Leribe
+Mafeteng
+
+Mohale's Hoek
+
+Qacha's Nek
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Esch an der Alzette
+
+Luksemborig
+
+Redingen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Riga
+
+
+
+
+
+
+
+Ādažu novads
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Marrakesch-Safi
+
+
+
+
+
+
+Gagausien
+
+
+
+
+
+Bender
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kolašin
+
+
+Nikšić
+Plav
+
+Plužine
+Podgorica (Gemeend)
+Rožaje
+Šavnik
+
+
+Žabljak
+
+
+
+
+Analamanga
+Vakinankaratra
+Itasy
+Bongolava
+Matsiatra-Ambony
+Amoron'i Mania
+Ihorombe
+Atsimo-Atsinanana
+
+
+Atsinanana
+Analanjirofo
+Alaotra-Mangoro
+Boeny
+Sofia (Regiuun uun Madagaskar)
+Betsiboka
+Melaky
+Atsimo-Andrefana
+Androy
+Anosy
+Menabe
+Diana
+Sava
+
+
+
+
+
+
+
+
+
+
+
+
+
+Majuro Atol
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bamako
+Kayes
+Mopti
+Ségou
+Sikasso
+Koulikoro
+Timbuktu
+Gao
+Kidal
+Taoudénit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Archangaj
+Bajanchongor
+Bajan-Ölgij
+Dornod
+Dornogow'
+Dundgow' Prowins
+Sawchan
+Gow'-Altaj
+Chentij
+Chowd
+Chöwsgöl
+Ömnögow'
+Öwörchangaj
+Selenge
+Süchbaatar
+Töw
+Uws
+
+
+Darchan-Uul
+Gow'sümber
+Orchon
+
+
+
+
+
+
+
+Hodh Ech Chargui
+Hodh El Gharbi
+
+
+
+Trarza
+
+
+
+
+
+
+
+
+Nouakchott-Sud
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Central
+Northern
+Southern
+Aguascalientes
+Baja California
+Baja California Sur
+Campeche
+Chiapas
+Chihuahua
+Coahuila de Zaragoza
+Colima
+Meksiko Stääd
+Durango
+Guanajuato
+Guerrero
+Hidalgo
+Jalisco
+Meksiko
+Michoacán
+Morelos
+Nayarit
+Nuevo León
+Oaxaca
+Puebla
+Querétaro
+Quintana Roo
+San Luis Potosí
+Sinaloa
+Sonora
+Tabasco
+Tamaulipas
+Tlaxcala
+Veracruz
+Yucatán
+Zacatecas
+
+
+
+
+
+
+
+
+Penang
+
+
+
+
+
+
+
+Cabo Delgado
+Gaza
+Inhambane
+Provinsje Maputo
+Sofala
+
+Niassa
+
+Zambézia
+Manica
+Maputo
+
+Zambezi
+
+
+ǁKaras
+
+
+
+
+
+
+
+Kavango East
+Kavango West
+
+
+
+
+
+Dosso
+
+
+
+
+Tillabéri
+Lagos
+
+Ogun
+Akwa Ibom
+Cross River
+Kaduna
+Katsina
+Anambra
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
+Adamawa
+Delta
+
+Jigawa
+Kebbi
+Kogi
+Osun
+Taraba
+Yobe
+Abia
+Bauchi
+Enugu
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
+Ebonyi
+Ekiti
+Gombe
+Nasarawa
+Zamfara
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelí
+Granada
+Jinotega
+León
+Madriz
+Managua-Departement
+Masaya
+Matagalpa
+Nueva Segovia
+Río San Juan
+Rivas
+
+
+Prowins Drenthe
+Weestfraschlönj
+Gelderlun
+Prowins Groningen
+Prowins Limburg
+Prowins Nuurdbrabant
+Prowins Nuurdholun
+Utrecht
+Prowins Sialun
+Prowins Süüdholun
+Prowins Overijssel
+Prowins Flevolun
+
+
+
+Møre og Romsdal
+Nordland
+
+
+Rogaland
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aiwo
+Anabar
+Anibare
+Baitsi
+Ijuw
+Uaboe
+
+
+
+
+
+
+
+Manawatuu-Wanganui
+
+
+
+
+
+
+
+Wellington Regiuun
+
+
+
+
+
+
+Maskat
+
+
+
+Buraimii
+
+
+Bocas del Toro
+Chiriquí
+Coclé
+Colón
+Darién
+Herrera
+Los Santos
+Prowins Panama
+
+Veraguas
+
+
+
+Amazonas
+Áncash
+Apurímac
+
+
+
+
+Cusco department
+
+
+
+
+
+
+Liima
+
+
+
+
+
+
+
+
+
+
+Liima
+
+
+
+Marquesas-Eilunen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Belutschistaan
+
+Pandjab
+
+Asad Kaschmir
+
+Hoodstäädregiuun Islamabad
+Niiderschleesien
+Kujaawien-Pomern
+Lodsch
+Lublin
+Leebus
+Letjpoolen
+Masoowien
+Oppeln
+Karpatenföörlun
+Podlachien
+Pomern
+Schleesien
+Haligkrüs
+Ermlun-Masuuren
+Gratpoolen
+Waastpomern
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gazastrimel
+Waastjordanlun
+Aveiro
+Beja
+Braga
+Bragança
+Castelo Branco
+Coimbra
+Évora
+
+Regiuun Madeira
+Guarda
+Leiria
+Lisabon
+Portalegre
+Porto
+Santarém
+Setúbal
+Viana do Castelo
+Vila Real
+Viseu
+Atsooren
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sonsorol
+Alto Paraná
+Amambay
+Caaguazú
+Caazapá
+Central
+Concepción
+Cordillera
+Guairá
+Itapúa
+Misiones
+Ñeembucú
+Paraguarí
+Presidente Hayes
+San Pedro
+Canindeyú
+
+Alto Paraguay
+Boquerón
+
+
+
+
+
+
+Ad-Daʿaajjan
+
+
+
+
+Argeș
+
+
+Bistrița-Năsăud
+Botoșani
+
+Brașov
+
+
+Caraș-Severin
+
+
+
+Dâmbovița
+
+Galați
+
+
+
+Ialomița
+Iași
+Maramureș
+Mehedinți
+Mureș
+Neamț
+
+
+
+
+
+
+
+Timiș
+
+
+
+
+Călărași
+
+
+Madel Serbien
+Vojvodina
+Adygeeja
+Altai
+Altai
+Amur
+Archangelsk
+Astrachan
+Baschkortostaan
+Belgorod
+Brjansk
+Burjaatien
+Tschetscheenien
+Tscheljabinsk
+Autonoom Kreis faan a Tschuktschen
+Tschuwaschien
+Dagestaan
+Inguscheetien
+Irkutsk
+Iwanowo
+Kabardiino-Balkaarien
+Oblast Kaliningrad
+Kalmükien
+Kaluga
+Karatschai-Tscherkesien
+Kareelien
+Kemerowo
+Chabarowsk
+Chakasien
+Autonoom Kreis faan a Chanten an Mansen
+Kirow
+
+Kostroma
+Krasnodar
+Kurgan
+Kursk
+Leeningrad
+Lipetsk
+Magadan
+Mari El
+Mordwiinien
+Moskau
+Moskau
+Murmansk
+Autonoom Kreis faan a Nentsen
+Nischni Nowgorod
+Nowgorod
+Nowosibirsk
+Omsk
+Orenburg
+Orjol
+Pensa
+Primorje
+Pskow
+Rostow
+Rjasan
+Sacha
+Sachalin
+Samara
+Sankt Petersburg
+Saratow
+Nuurdoseetien-Alaanien
+Smolensk
+Stawropol
+Swerdlowsk
+Tambow
+Tatarstaan
+Tomsk
+Tula
+Twer
+Tjumen
+Tuwa
+Udmuurtien
+
+Wladimir
+Wolgograd
+Wologda
+Woronesch
+Autonoom Kreis faan a Jamal-Nentsen
+Jaroslawl
+Jüüds Autonoom Prowins
+Perm
+Krasnojarsk
+Kamtschatka
+Transbaikaalien
+Uast
+Kigali
+Nuurd
+Waast
+Süüd
+
+
+
+
+
+
+
+
+
+
+
+
+
+Malaita
+Guadalcanal
+Isabel
+Makira-Ulawa
+Temotu
+Central
+Western
+
+Rennell an Bellona
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chartuum
+Ruad Sia
+Al-Dschasiira
+Al-Qadaarif
+Witj Niil
+Blä Niil
+Nuurd
+Waast Daarfuur
+Süüd Daarfuur
+Süüd Kurdufaan
+Kassalaa
+Niil Struum
+Nuurd Daarfuur
+Nuurd Kurdufaan
+Sannaar
+Uast Daarfuur
+Sentraal Daarfuur
+Waast Kurdufaan
+Blekinge
+Gävleborgs län
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+
+Södermanland
+Uppsala
+Värmland
+Västerbotten
+Västernorrland
+Västmanland
+Stockholms län
+Skåne
+Västra Götaland
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ptuj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Banská Bystrica
+
+Košice
+
+Prešov
+Trenčín
+
+Žilina
+Eastern
+Northern
+Southern
+
+North West
+Acquaviva
+
+Domagnano
+Faetano
+Fiorentino
+Borgo Maggiore
+San Marino
+Montegiardino
+
+
+
+
+Thiès
+
+
+
+Ziguinchor Regiuun
+
+
+
+Kaffrine
+Kédougou
+Sédhiou
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Brokopondo
+Commewijne
+Coronie
+Marowijne
+Nickerie
+Para
+Paramaribo
+Saramacca
+Sipaliwini
+Wanica
+
+
+
+
+
+
+
+
+
+
+
+
+Ahuachapán
+Cabañas
+Chalatenango
+Cuscatlán
+La Libertad
+La Paz
+La Unión
+Morazán
+San Miguel
+San Salvador
+Santa Ana
+San Vicente
+Sonsonate
+Usulután
+Al-Hasaka
+Latakia
+Al-Quneitra
+Ar-Raqqa
+As-Suwaida
+Daraa
+Deir Ez-Zor
+Rif Dimaschq
+Aleppo
+Hama
+Homs
+Idlib
+
+Tartus
+
+Lubombo
+
+Shiselweni
+Batha
+Wadi Fira
+Guéra
+Kanem
+Lac
+Logone Occidental
+Logone Oriental
+Ouaddaï
+Salamat
+Tandjilé
+Chari-Baguirmi
+Mayo-Kebbi Est
+Moyen-Chari
+
+
+Mayo-Kebbi Ouest
+
+Bahr El Ghazel
+Borkou
+
+Tibesti
+
+
+
+Kerguelen
+
+
+Regiuun Maritime
+Plateaux Regiuun
+Savanes Regiuun
+Mae Hong Son
+Chiang Mai
+Chiang Rai
+Nan
+Lamphun
+Lampang
+Phrae
+Tak
+Sukhothai
+Uttaradit
+Kamphaeng Phet
+Phitsanulok
+Phichit
+Phetchabun
+Uthai Thani
+Nakhon Sawan
+Nong Khai
+Prowins Loei
+Sakon Nakhon
+Khon Kaen
+Kalasin
+Maha Sarakham
+Roi Et
+Chaiyaphum
+Nakhon Ratchasima
+Buri Ram
+Surin
+Si Sa Ket
+Narathiwat
+Chai Nat
+Sing Buri
+Lop Buri
+Ang Thong
+Ayutthaya
+Saraburi
+Nonthaburi
+Pathum Thani
+
+Prowins Phayao
+Samut Prakan
+Nakhon Nayok
+Chachoengsao
+Chonburi
+Rayong
+Chanthaburi
+Trat
+Kanchanaburi
+Suphan Buri
+Ratchaburi
+Nakhon Pathom
+Samut Songkhram
+Samut Sakhon
+Phetchaburi
+Prachuap Khiri Khan
+Chumphon
+Ranong
+Surat Thani
+Phang Nga
+Phuket
+Krabi
+Nakhon Si Thammarat
+Trang
+Phatthalung
+Satun
+Songkhla
+Pattani
+Yala
+Yasothon
+Nakhon Phanom
+Prachin Buri
+Ubon Ratchathani
+Udon Thani
+Amnat Charoen
+Mukdahan
+Nong Bua Lamphu
+Sa Kaeo
+Bueng Kan
+
+
+Sogdien
+
+
+
+
+
+
+
+
+
+Cova Lima
+Dili
+
+Lautém
+
+
+
+
+
+
+
+Daşoguz
+
+
+Aşgabat
+Kasserine
+Kairouan
+Jendouba
+Kef
+Mahdia
+Monastir
+Béja
+Bizerte
+Nabeul
+Siliana
+Sousse
+Ben Arous
+Médenine
+Gabès
+Gafsa
+Kébili
+Sfax
+Sidi Bouzid
+
+Tozeur
+
+Zaghouan
+Ariana
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Elazığ
+
+
+
+
+
+
+
+Istanbul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hakkâri
+
+
+
+
+
+
+
+
+
+
+Adana (Prowins)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tobaago
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pwani
+Dodoma
+Iringa
+Kigoma
+Kilimandscharo
+Lindi
+Mara
+Mbeya
+Morogoro
+Mtwara
+Mwanza
+Pemba Nuurd
+Ruvuma
+Shinyanga
+Singida
+Tabora
+Tanga
+Kagera
+Pemba Süüd
+Unguja Süüd
+Unguja Nuurd
+Dar es Salaam
+Rukwa
+Unguja Waast
+Arusha
+Manyara
+Geita
+Katavi
+Njombe
+Simiyu
+
+Tscherkasy
+Tschernihiw
+Tscherniwtsi
+Dnipropetrowsk
+Donetsjk
+Iwano-Frankiwsjk
+Charkiw
+Cherson
+Chmeljnytsjkyj
+Kirowohrad
+Autonoom Republiik Krim
+
+Kiew
+Luhansjk
+Ljwiw
+Mykolajiw
+Odessa
+Poltawa
+Riwne
+
+Sumy
+Ternopilj
+Winnytsja
+Wolhynien
+Transkarpaatien
+Saporischschja
+Schytomyr
+Central
+Eastern
+Northern
+Western
+Howland Eilun
+
+
+Midway Eilunen
+Navassa
+Palmyra-Atol
+
+
+
+
+
+Kalifornien
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Artigas
+Canelones
+Cerro Largo
+Colonia
+Durazno
+Flores
+Florida
+Lavalleja
+Maldonado
+Montevideo
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
+San José
+Soriano
+Tacuarembó
+Treinta y Tres
+Prowins Andidjan
+Prowins Buchaaraa
+Prowins Ferghana
+Prowins Choresmien
+Prowins Namangan
+Prowins Nawoji
+Prowins Qaschqadarja
+Qaraqalpakistaan
+Prowins Samarkand
+Prowins Surschandarja
+Taschkent
+Taschkent
+Prowins Djissach
+Prowins Syrdarja
+
+
+
+
+
+
+Amazonas (Bundesstoot uun Weenesuela)
+Anzoátegui
+Apure
+Aragua
+Barinas
+Bolívar
+Carabobo
+Cojedes
+
+Falcón
+Guárico
+Lara
+Mérida
+
+Monagas
+Nueva Esparta
+Portuguesa
+Sucre (Bundesstoot uun Weenesuela)
+Táchira
+Trujillo
+Yaracuy
+Zulia
+
+
+Vargas
+
+
+
+
+Cao Bằng
+
+Điện Biên
+Lai Châu
+Sơn La
+
+
+Lạng Sơn
+Quảng Ninh
+
+
+
+
+
+Thanh Hóa
+Nghệ An
+Hà Tĩnh
+
+Huế
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ferizaj
+Gjakovë
+Gjilan
+Mitrovicë
+Pejë
+Prishtina
+Prizren
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Freistoot
+Uastkap
+
+
+Nuurdkap
+
+Nuurdwaast
+Waastkap
+
+Central
+Eastern
+Luapula
+Northern
+North-Western
+
+Copperbelt
+Lusaka
+Muchinga
+Manicaland
+Midlands
+Mashonaland Central
+Mashonaland East
+Mashonaland West
+Matabeleland North
+Matabeleland South
+Masvingo
+
+Harare

@@ -1,0 +1,14 @@
+[
+ {
+  "version": "2026.12.12+r01",
+  "dataVersion": 2026121201,
+  "tag": "v2026121201",
+  "date": "2026-12-12",
+  "zip": "world-places-2026121201.zip",
+  "url": "https://github.com/deltawaken/risetime-world-places/releases/download/v2026121201/world-places-2026121201.zip",
+  "size": 14637504,
+  "sha256": "8a73b6a217a89483b7a9ed638d89bc549afd557af63f3be7c36f37dd6ee90ea6",
+  "places": 290058,
+  "schema": "1.1"
+ }
+]

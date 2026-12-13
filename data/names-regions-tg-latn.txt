@@ -1,0 +1,3785 @@
+#RWP1 tg-latn 2026121201 3784
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Badaxşon
+Vilojati Bodƣis
+Vilojati Baƣlon
+Vilojati Bomijon
+Vilojati Faroh
+Vilojati Forijob
+Vilojati Ƣazni
+Vilojati Ƣuvr
+Vilojati Helmand
+Vilojati Hirot
+Vilojati Kobul
+Vilojati Kopiso
+
+
+Vilojati Nimrūz
+Vilojati Qandahor
+Vilojati Kundūz
+Vilojati Taxor
+Vilojati Vardak
+
+Vilojati Paktiko
+Vilojati Balx
+Vilojati Çūzçon
+Vilojati Samangon
+Vilojati Saripul
+Vilojati Kunar
+Vilojati Laƣmon
+Vilojati Paktijo
+Vilojati Xust
+Vilojati Nuriston
+Vilojati Urūzgon
+Vilojati Parvon
+Vilojati Dojkundī
+Vilojati Pançşer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Bie
+Vilojati Kabinda
+Vilojati Kvanzai Şimolī
+Vilojati Kvanzai Çanubī
+Vilojati Sunene
+
+Vilojati Huila
+
+Vilojati Namibe
+
+Vilojati Uige
+
+Vilojati Luandai Şimolī
+Vilojati Luandai Çanubī
+Vilojati Bengo
+Vilojati Luanda
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Oƣçabadi
+
+Aƣdaş
+Agstafa
+Aƣsu
+
+
+
+
+
+Bejloqan
+
+
+
+
+
+
+
+Gonço
+
+
+
+
+
+
+
+
+
+
+
+Mingocevir
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Şakī
+
+
+
+
+
+Sumqajit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Xaskovo
+
+
+
+
+
+
+
+Vilojati Plovdiv
+
+
+Vilojati Şumen
+
+
+
+Vilojati Sofija
+
+
+Vilojati Varna
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BR-RS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Bouenza
+Vilojati Kouilou
+Vilojati Lekoumou
+Vilojati Likouala
+
+
+
+Vilojati Pool
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Şarqī
+Vilojati Littoral
+Vilojati Şimoli Ƣarbī
+
+
+
+
+Vilojati Şimoli Durī
+Vilojati Şimolī
+Vilojati Çanubī
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Pinar del Rio
+
+Vilojati Matanzas
+
+Vilojati Kamaguej
+Vilojati Sjego de Avila
+Vilojati Sjenfuegos
+Vilojati Granma
+Vilojati Guantanamo
+Vilojati Holgin
+Vilojati Las Tunas
+Vilojati Sankti Spiritus
+Vilojati Santjago de Kuba
+Vilojati Vilja Klara
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Barahona
+Vilojati Daçabon
+
+
+
+Vilojati La Altagracia
+Vilojati Elias Pinja
+Vilojati La Romana
+Vilojati Maria Trinidad Sancez
+
+Vilojati Pedernales
+
+
+Vilojati Samana
+
+Vilojati San Xuan
+Vilojati San Pedro de Makoris
+Vilojati Santiago
+Vilojati Santiago Rodrigez
+Vilojati Valverde
+Vilojati El Sejbo
+
+
+
+Vilojati Monte Plata
+Vilojati San Kristobal
+
+Vilojati Peravia
+Vilojati San Xose de Okoa
+
+Vilojati Alçazoir
+Vilojati Botna
+Vilojati Qustantina
+Vilojati Madija
+Vilojati Mustaƣonim
+Vilojati Vuhron
+Vilojati Saida
+Vilojati Sitif
+Vilojati Tijoret
+Vilojati Tizi uzu
+Vilojati Tlemson
+Vilojati Baçoja
+Vilojati Biskra
+Vilojati Blida
+
+Vilojati Çelfa
+Vilojati Qolma
+Vilojati Çiçal
+Vilojati Aƣuot
+Vilojati Muaskar
+Vilojati Masila
+Vilojati Omm-al-Buoaƣī
+Vilojati Sidi Bil-Abbos
+Vilojati Skikda
+Vilojati Tabassa
+Vilojati Adror
+Vilojati Ajn-Difla
+Vilojati Ajn-Timuşint
+Vilojati Annoba
+Vilojati Bişor
+Vilojati Burç-Bu-Aririç
+Vilojati Bumardos
+Vilojati Şlef
+Vilojati Al-Bajaz
+Vilojati Al-Vodī
+Vilojati Al-Tarf
+
+Vilojati Illizi
+Vilojati Xinşila
+Vilojati Mila
+Vilojati Naoma
+Vilojati Varqla
+Vilojati Ƣilizon
+Vilojati Suq-Ahros
+Vilojati Tamanƣasset
+Vilojati Tinduf
+Vilojati Tiposa
+Vilojati Tissemsilt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Anbor
+Vilojati Basra
+Vilojati Musanno
+
+Vilojati Sulajmonija
+
+Vilojati Baƣdod
+Vilojati Dahuk
+Vilojati Zīqor
+Vilojati Dijola
+Vilojati Arbel
+Vilojati Karbalo
+Vilojati Tamim
+Vilojati Majson
+Vilojati Ninavo
+Vilojati Vosit
+Vilojati Naçaf
+Vilojati Salohaddin
+
+Ustoni Ozarbojconi ƣarbī
+Ustoni Cahormaholu Baxtijorī
+
+Ustoni Kuhgiluja u Bujir-Ahmad
+
+
+
+Ustoni Elom
+
+Ustoni Kirmonşoh
+
+Ustoni Kurdiston
+Ustoni Buşehr
+
+Ustoni Simnon
+
+
+Ustoni Kirmon
+Ustoni Ardabel
+
+Ustoni Markazī
+Ustoni Mozandaron
+
+Ustoni Guliston
+
+Ustoni Qum
+Ustoni Jazd
+Ustoni Xurosoni çanubī
+
+Ustoni Xurosoni şimolī
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Latein
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prefekturai Exime
+Prefekturai Fukui
+Prefekturai Fukuoka
+
+Prefekturai Gifu
+Prefekturai Gumma
+
+Prefekturai Hokkajdo
+Prefekturai Hjogo
+
+Prefekturai Isikava
+
+Prefekturai Kagava
+
+Prefekturai Kanagava
+Prefekturai Koti
+Prefekturai Kumamoto
+Prefekturai Kioto
+Prefekturai Mie
+
+Prefekturai Mijadzaki
+Prefekturai Nagano
+Prefekturai Nagasaki
+Prefekturai Nara
+Prefekturai Niigata
+Prefekturai Oita
+Prefekturai Okajama
+Prefekturai Osaka
+Prefekturai Saga
+Prefekturai Saitama
+Prefekturai Siga
+Prefekturai Simane
+Prefekturai Şizuoka
+
+Prefekturai Tokusima
+
+Prefekturai Tottori
+Prefekturai Tojama
+Prefekturai Vakajama
+Prefekturai Jamagata
+Prefekturai Jamaguti
+Prefekturai Jamanaşi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Cuj
+Vilojati Çalol-Obod
+Vilojati Narin
+
+Vilojati Issik-Kul
+Vilojati Oş
+Vilojati Batken
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Almatj
+
+Vilojati Aqmola
+Vilojati Aqtobe
+
+
+Vilojati Ƣarbi Qazoqiston
+
+
+
+Vilojati Pavlodar
+Vilojati Qaraƣandj
+
+
+
+Vilojati Qostanaj
+Vilojati Qjzjlorda
+
+
+Vilojati Şimoli Qazoqiston
+Vilojati Ƶambjl
+Vilojati Attapu
+Vilojati Campasak
+Vilojati Houapan
+Vilojati Oudomsai
+Vilojati Saignabouli
+Vilojati Siangxoang
+Vilojati Xammouan
+
+Vilojati Louangpabang
+Vilojati Pongsali
+
+Vilojati Savannaxet
+Vilojati Bokeo
+
+
+
+Vilojati Vientian
+
+Vilojati Bejrut
+Vilojati Kūhi Lubnon
+
+Vilojati Nabatie
+Vilojati Biqo'
+Vilojati Şimol
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Bomi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Paneveƶis
+Vilojati Şjauljaj
+Vilojati Taurage
+Vilojati Telşjaj
+Vilojati Utena
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Al-Çifora
+Vilojati Al Murgub
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Bitola
+Vilojati Bogdantsi
+Vilojati Bosilovo
+Vilojati Brvenitsa
+Vilojati Tsentar Ƶupa
+
+
+Vilojati Delcevo
+Vilojati Demir Kapija
+Vilojati Dolneni
+Vilojati Gevgelija
+Vilojati Gradsko
+
+Vilojati Karbintsi
+Vilojati Kicevo
+Vilojati Kocani
+Vilojati Konce
+Vilojati Kratovo
+Vilojati Kriva Palanka
+Vilojati Krivogaştani
+Vilojati Kruşevo
+Vilojati Lipkovo
+Vilojati Lozovo
+Vilojati Makedonska Kamenitsa
+Vilojati Negotino
+Vilojati Novo selo
+
+
+Vilojati Plasnitsa
+Vilojati Opştina Probiştip
+Vilojati Radoviş
+Vilojati Rankovtse
+
+Vilojati Rosoman
+Vilojati Sopişte
+
+Vilojati Ştip
+Vilojati Studenicani
+Vilojati Sveti Nikole
+Vilojati Teartse
+Vilojati Vasilevo
+
+Vilojati Vinitsa
+Vilojati Vrapcişte
+
+Vilojati Ƶelino
+
+
+Vilojati Caşka
+Vilojati Debar
+Vilojati Demir Xisar
+
+
+Vilojati Kavadartsi
+Vilojati Kumanovo
+Vilojati Makedonski Brod
+
+Vilojati Novatsi
+
+
+Vilojati Mavrovo i Rostuşa
+Vilojati Dojran
+
+Vilojati Strumitsa
+
+Vilojati Valandovo
+
+Vilojati Debartsa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Arxangaj
+Vilojati Bajanxongor
+Vilojati Bajan-Olgij
+Vilojati Dornod
+Vilojati Dornogov
+Vilojati Dundgov
+
+Vilojati Gov-Altaj
+Vilojati Xentij
+Vilojati Xovd
+Vilojati Xovsgol
+Vilojati Omnogov
+Vilojati Ovorxangaj
+Vilojati Selenge
+Vilojati Suxbaatar
+Vilojati Tov
+Vilojati Uvs
+
+Vilojati Bulgan
+
+Vilojati Gov-Sumber
+Vilojati Orxon
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Arad
+Vilojati Argeș
+Vilojati Bakau
+Vilojati Bihor
+Vilojati Bistritsa-Nasaud
+Vilojati Botoșan
+Vilojati Braīla
+Vilojati Brașov
+
+Vilojati Buzau
+Vilojati Karaș-Severin
+Vilojati Kluƶ
+Vilojati Konstantsa
+Vilojati Kovasna
+Vilojati Dambovitsa
+Vilojati Dolƶ
+Vilojati Galats
+Vilojati Gorƶ
+Vilojati Harƣita
+Vilojati Hunaduara
+Vilojati Jalomitsa
+Vilojati Jaș
+
+Vilojati Mehedints
+Vilojati Mureș
+Vilojati Neamts
+Vilojati Olt
+Vilojati Prahova
+Vilojati Salaƶ
+
+Vilojati Sibiju
+Vilojati Suceava
+Vilojati Teleorman
+Vilojati Timiș
+Vilojati Tulcea
+
+Vilojati Valcea
+Vilojati Vrancea
+Vilojati Kalaraș
+Vilojati Çjurçju
+Vilojati Ilfov
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+viloyati Kemerovo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Hasaka
+Vilojati Loziqija
+Vilojati Qunajtira
+Vilojati Raqqa
+Vilojati Suvajdo
+Vilojati Dar'a
+Vilojati Dajr-uz-Zavr
+Vilojati Rif Damişq
+Vilojati Halab
+Vilojati Hamoh
+vilojati Hims
+Vilojati Idlib
+
+Vilojati Tartus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Mae Hong Son
+Vilojati Ciang Mai
+Vilojati Ciang Rai
+Vilojati Nan
+Vilojati Lampun
+Vilojati Lampang
+Vilojati Prae
+Vilojati Tak
+Vilojati Suxotai
+Vilojati Uttaradit
+Vilojati Kampaeng Pet
+Vilojati Pitsanulok
+Vilojati Picit
+Vilojati Petcabun
+Vilojati Utai Tani
+Vilojati Naxon Sauan
+Vilojati Nong Xai
+Vilojati Loei
+Vilojati Sakon Naxon
+Vilojati Xon Kaen
+Vilojati Kalasin
+Vilojati Maha Saraxam
+Vilojati Roi Et
+Vilojati Caijapum
+Vilojati Naxon Ratcasima
+Vilojati Buri Ram
+Vilojati Surin
+Vilojati Sisaket
+Vilojati Naratiuat
+Vilojati Cainat
+Vilojati Sing Buri
+Vilojati Lopburi
+Vilojati Ang Tong
+Vilojati Ajuttaja
+Vilojati Saraburi
+Vilojati Nontaburi
+Vilojati Patum Tani
+
+Vilojati Pajao
+Vilojati Samut Prakan
+Vilojati Naxon Najok
+Vilojati Cacoengsao
+Vilojati Con Buri
+Vilojati Rajong
+Vilojati Cantaburi
+Vilojati Trat
+Vilojati Kancanaburi
+Vilojati Supanburi
+Vilojati Ratcaburi
+Vilojati Naxon Patom
+Vilojati Samut Songxram
+Vilojati Samut Saxon
+Vilojati Petcaburi
+Vilojati Pracuap Xiri Xan
+Vilojati Cumpon
+Vilojati Ranong
+Vilojati Surat Tani
+Vilojati Pang Nga
+
+Vilojati Krabi
+Vilojati Naxon Si Tammarat
+Vilojati Trang
+Vilojati Pattalung
+Vilojati Satun
+Vilojati Songxla
+Vilojati Pattani
+Vilojati Jala
+Vilojati Jasoton
+Vilojati Naxon Panom
+Vilojati Pracinburi
+Vilojati Ubon Ratcatani
+Vilojati Udon Tani
+Vilojati Amnat Caroen
+Vilojati Mukdahan
+
+Vilojati Sa Kaeo
+
+Vilojati Muxtori Kūhistoni Badaxşon
+Vilojati Xatlon
+Vilojati Suƣd
+
+Nohijahoi tobei çumhurī
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Balkan
+
+Vilojati Lebap
+Vilojati Marj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Elaziƣ
+Vilojati Erzindçan
+
+Vilojati Eskişexir
+Vilojati Gerisun
+
+
+
+
+
+Vilojati Kastamonu
+Vilojati Kajseri
+Vilojati Kirklareli
+Vilojati Kirşexir
+Vilojati Koçaeli
+Vilojati Kutahja
+Vilojati Malatija
+Vilojati Manisa
+Vilojati Qahramonmar'aş
+Vilojati Muƣla
+Vilojati Muş
+
+Vilojati Ordu
+Vilojati Rize
+
+Vilojati Samsun
+Vilojati Sinop
+Vilojati Sivas
+Vilojati Tekirdaƣ
+Vilojati Tokat
+
+Vilojati Tunceli
+
+Vilojati Uşak
+
+
+
+Vilojati Gjumjuşane
+Vilojati Hakari
+
+
+Vilojati Niƣde
+Vilojati Siirt
+
+
+Vilojati Bojburt
+Vilojati Karaman
+Vilojati Kirikale
+
+
+
+Vilojati Gaziantep
+
+
+
+
+Vilojati Iƣdir
+Vilojati Karabjuk
+Vilojati Kilis
+
+Vilojati Jalova
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Pvani
+Vilojati Dodoma
+Vilojati Iringa
+
+Vilojati Kilimançaro
+Vilojati Lindi
+Vilojati Mara
+Vilojati Mbeja
+Vilojati Morogoro
+Vilojati Mtvara
+Vilojati Mvanza
+Vilojati Şimoli Pemba
+Vilojati Ruvuma
+Vilojati Şinjanga
+Vilojati Singida
+Vilojati Tabora
+
+Vilojati Kagera
+Vilojati Çonubi Pemba
+Vilojati Markazī-Çanubī Zanzibar
+
+Vilojati Dorussalom
+Vilojati Rukua
+
+Vilojati Aruşa
+Vilojati Manjara
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vilojati Andiçon
+Vilojati Buxoro
+Vilojati Farƣona
+Vilojati Xorazm
+
+Vilojati Navoī
+Vilojati Qaşqadarjo
+Çumhuriji Qaraqalpoqiston
+Vilojati Samarqand
+Vilojati Surxondarjo
+
+Vilojati Toşkand
+Vilojati Çizzax
+Vilojati Sirdarjo
+
+
+
+
+
+
+Amazonas
+Anzoategi
+
+Ijoloti Aragua
+
+
+Karabobo
+Koxedes
+Delta Amakuro
+Falkon
+Guariko
+Lara
+
+
+Ijoloti Monagas
+Ijoloti Nueva Esparta
+Ijoloti Portugesa
+
+
+Ijoloti Truxilo
+Ijoloti Jarakuj
+
+
+
+Ijoloti Vargas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

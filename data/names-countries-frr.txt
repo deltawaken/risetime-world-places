@@ -1,0 +1,251 @@
+#RWP1 frr 2026121201 250
+Andora
+Ferianagt Araabisk Emiraaten
+Afghaanistaan
+Antiigua an Barbuuda
+
+Albaanien
+Armeenien
+Angoola
+Antarktis Ferdrach Regiuun
+Argentiinien
+Amerikoonsk Samoa
+Uasterrik
+Austraalien
+Aruuba
+Åland
+Aserbaidschan
+Bosnien an Herzegowina
+Barbaados
+Bangladesch
+Belgien
+Burkiina Faaso
+Bulgarien
+Bachrain
+
+Beniin
+St. Barths
+Bermuuda
+Bruunei
+Boliiwien
+BES-eilunen
+Brasiilien
+Bahaamas
+Bhuutaan
+Bouvet-Eilun
+
+Witjruslun
+
+Kanada
+Kokos-Eilunen
+Demokraatisk Republiik Kongo
+Madelaafrikoons Republiik
+Republiik Kongo
+Sweits
+Elfenbianküst
+Cook Eilunen
+Chiile
+Kameruun
+Sjiina
+Kolumbien
+
+Kuuba
+Kapwerden
+
+Jul-Eilun
+Zypern
+Tschechien
+Tjiisklun
+Dschibuuti
+Dånmark
+Domiinika
+Dominikaans Republiik
+Algeerien
+Ekwadoor
+Eestlun
+Egypten
+
+
+Spoonien
+Etioopien
+Finlun
+Fidschi
+Falkland-Eilunen
+Tupslööden Stooten faan Mikroneesien
+Fääröer
+Frankrik
+Gabuun
+Ferianigt Köningrik
+Grenaada
+Georgien
+Fransöösk-Guayana
+
+Ghaana
+Gibraltaar
+Greenlun
+
+
+
+Ekwatoriaal-Guinea
+Grekenlun
+Süüdgeorgien an Süüdelk Sandwich-Eilunen
+Guatemaala
+
+
+Guyaana
+Hongkong
+Heard an McDonald-Eilunen
+Honduuras
+Kroaatien
+
+Ungarn
+Indoneesien
+Republiik Irlun
+
+Eilun Man
+Indien
+Britisk Teritoorium uun a Indisk Oosean
+Iraak
+Iraan
+Islun
+Itaalien
+
+Jamaika
+Jordaanien
+Jaapan
+Keenia
+Kirgistaan
+Kambodscha
+Kiribaati
+Komooren
+St. Kitts an Nevis
+Nuurdkorea
+Süüdkorea
+
+Kaiman Eilunen
+Kasachstaan
+
+Liibanon
+St. Lucia
+
+
+Libeeria
+
+Litauen
+Luxemborj
+Letlun
+Libyen
+Marokko
+Monako
+Moldaawien
+Monteneegro
+Saint-Martin
+Madagaskar
+Marshall-Eilunen
+Nuurd-Matsedoonien
+Maali
+Mjanmaar
+Mongolei
+Macau
+Nuurdelk Mariaanen
+
+Mauretaanien
+
+
+Mauritsius
+Malediiwen
+Malaawi
+Meksiko
+
+Mosambik
+Namiibia
+Neikaledoonien
+Niiger
+Norfolk Eilun
+Nigeeria
+Nikaraagua
+Neederlunen
+Noorweegen
+Nepaal
+
+
+Nei-Sialun
+Omaan
+
+Peruu
+Fransöösk Polyneesien
+Papua-Nei-Guinea
+Filipiinen
+Pakistaan
+Poolen
+Saint-Pierre an Miquelon
+Pitcairn Eilunen
+Puerto Riko
+Palestiina
+
+Paalau
+
+Kataar
+Réunion
+Rumänien
+Serbien
+Ruslun
+Ruanda
+Saudi-Araabien
+Salomon Eilunen
+Seschelen
+Sudaan
+Sweeden
+Singapuur
+St. Helena, Ascension an Tristan da Cunha
+Sloweenien
+
+Slowakäi
+
+
+Seenegal
+Somaalia
+Suurinam
+Süüdsudaan
+São Tomé an Príncipe
+El Salwadoor
+
+Syrien
+
+Turks an Caicos Eilunen
+Tschad
+Fransöösk Süüd- an Antarktisregiuunen
+Toogo
+Thailun
+Tadjikistan
+
+Uast-Timor
+Turkmeenistaan
+Tuneesien
+
+Türkei
+Trinidad an Tobaago
+Tuwaalu
+
+Tansania
+
+
+
+Ferianigt Stooten faan Ameerikaa
+
+Usbekistaan
+Watikaanstääd
+St. Vincent an Grenadiinen
+Weenesuela
+Britisk Jongfoomen Eilunen
+Amerikoonsk Jongfoomen Eilunen
+Wjetnam
+Wanuaatuu
+Wallis an Futuna
+
+Kosowo
+Jemen
+
+Süüdafrikoo
+Sambia
+Simbabwe

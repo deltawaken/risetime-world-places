@@ -1,0 +1,251 @@
+#RWP1 lt 2026121201 250
+Andora
+Jungtiniai Arabų Emyratai
+Afganistanas
+Antigva ir Barbuda
+Angilija
+Albanija
+Armėnija
+
+Antarktis
+
+Amerikos Samoa
+Austrija
+Australija
+
+Alandų salos
+Azerbaidžanas
+Bosnija ir Hercegovina
+Barbadosas
+Bangladešas
+Belgija
+Burkina Fasas
+Bulgarija
+Bahreinas
+Burundis
+Beninas
+Sen Bartelemi
+
+Brunėjus
+Bolivija
+Karibų Nyderlandai
+Brazilija
+Bahamos
+Butanas
+Bouvet sala
+Botsvana
+Baltarusija
+Belizas
+Kanada
+Kokosų (Kilingo) Salos
+Kongas-Kinšasa
+Centrinės Afrikos Respublika
+Kongo Respublika
+Šveicarija
+Dramblio Kaulo Krantas
+Kuko salos
+Čilė
+Kamerūnas
+Kinija
+Kolumbija
+Kosta Rika
+Kuba
+Žaliasis Kyšulys
+Kiurasao
+Kalėdų sala
+Kipras
+Čekija
+Vokietija
+Džibutis
+Danija
+Dominika
+Dominikos Respublika
+Alžyras
+Ekvadoras
+Estija
+Egiptas
+Vakarų Sachara
+Eritrėja
+Ispanija
+Etiopija
+Suomija
+Fidžis
+Folklando Salos
+Mikronezija
+Farerų Salos
+Prancūzija
+Gabonas
+Jungtinė Karalystė
+
+Gruzija
+Prancūzijos Gviana
+Gernsis
+Gana
+Gibraltaras
+Grenlandija
+Gambija
+Gvinėja
+Gvadelupa
+Pusiaujo Gvinėja
+Graikija
+Pietų Džordžija ir Pietų Sandvičo salos
+Gvatemala
+Guamas
+Bisau Gvinėja
+Gajana
+Honkongas
+Herdo ir Makdonaldo Salos
+Hondūras
+Kroatija
+Haitis
+Vengrija
+Indonezija
+Airija
+Izraelis
+Meno Sala
+Indija
+Indijos vandenyno britų sritis
+Irakas
+Iranas
+Islandija
+Italija
+Džersis
+Jamaika
+Jordanija
+Japonija
+Kenija
+Kirgizija
+Kambodža
+Kiribatis
+Komorai
+Sent Kitsas ir Nevis
+Šiaurės Korėja
+Pietų Korėja
+Kuveitas
+Kaimanų salos
+Kazachstanas
+Laosas
+Libanas
+Šventoji Liucija
+Lichtenšteinas
+Šri Lanka
+Liberija
+Lesotas
+Lietuva
+Liuksemburgas
+Latvija
+Libija
+Marokas
+Monakas
+
+Juodkalnija
+Sen Martenas
+Madagaskaras
+Maršalo Salos
+Šiaurės Makedonija
+Malis
+Mianmaras (Birma)
+Mongolija
+Makao
+Marianos Šiaurinės Salos
+Martinika
+Mauritanija
+Montseratas
+
+Mauricijus
+Maldyvai
+Malavis
+Meksika
+Malaizija
+Mozambikas
+Namibija
+Naujoji Kaledonija
+Nigeris
+Norfolko sala
+Nigerija
+Nikaragva
+Nyderlandai
+Norvegija
+Nepalas
+
+Niujė
+Naujoji Zelandija
+Omanas
+
+
+Prancūzijos Polinezija
+Papua Naujoji Gvinėja
+Filipinai
+Pakistanas
+Lenkija
+Sen Pjeras ir Mikelonas
+Pitkerno salos
+Puerto Rikas
+Palestina
+Portugalija
+
+Paragvajus
+Kataras
+Reunjonas
+Rumunija
+Serbija
+Rusija
+Ruanda
+Saudo Arabija
+Saliamono salos
+Seišeliai
+Sudanas
+Švedija
+Singapūras
+Šv. Elenos Sala
+Slovėnija
+Svalbardas ir Janas Majenas
+Slovakija
+Siera Leonė
+San Marinas
+Senegalas
+Somalis
+Surinamas
+Pietų Sudanas
+San Tomė ir Prinsipė
+Salvadoras
+Sint Martenas
+Sirija
+Svazilandas
+Terkso ir Kaikoso Salos
+Čadas
+Prancūzijos Pietų sritys
+Togas
+Tailandas
+Tadžikija
+
+Rytų Timoras
+Turkmėnistanas
+Tunisas
+
+Turkija
+Trinidadas ir Tobagas
+
+Taivanas
+Tanzanija
+Ukraina
+
+Jungtinių Valstijų Mažosios Tolimosios Salos
+Jungtinės Amerikos Valstijos
+Urugvajus
+Uzbekistanas
+Vatikano miestas
+Šventasis Vincentas ir Grenadinai
+Venesuela
+Didžiosios Britanijos Mergelių salos
+Jungtinių Valstijų Mergelių Salos
+Vietnamas
+
+Volisas ir Futūna
+
+Kosovas
+Jemenas
+Mayotte’as
+Pietų Afrika
+Zambija
+Zimbabvė

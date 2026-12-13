@@ -1,0 +1,4 @@
+# Manual corrections to the generated names, applied last by scripts/build.py (see FORMAT.md section 10).
+# One line per fix: gid, lang (a language code or int), the correct name, where the correct name comes from, why the generated one is wrong, date added (YYYY-MM-DD).
+# Columns are separated by a TAB. A line is removed once the build reports "correction no longer needed: <gid> <lang>".
+gid	lang	name	source	reason	date

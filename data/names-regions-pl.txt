@@ -1,0 +1,3785 @@
+#RWP1 pl 2026121201 3784
+
+
+
+
+
+
+
+Abu Zabi
+Adżman
+Dubaj
+Emirat Fudżajra
+Emirat Ras al-Chajma
+Emirat Szardża
+Umm al-Kajwajn
+Badachszan
+Badghis
+Baghlan
+Bamian
+Farah
+Farjab
+Ghazni
+Ghor
+
+Herat
+Kabul
+Kapisa
+Logar
+Nangarhar
+Nimroz
+Kandahar
+
+Tachar
+
+Zabol
+Paktika
+Balch
+Dżozdżan
+Samangan
+Sar-e Pol
+Kunar
+Laghman
+Paktija
+Chost
+Nuristan
+Oruzgan
+Parwan
+Dajkondi
+Pandższir
+
+Saint George
+Saint John
+Saint Mary
+Saint Paul
+Saint Peter
+Saint Philip
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+obwód Berat
+obwód Dibra
+obwód Durrës
+obwód Elbasan
+Obwód Fier
+Obwód Gjirokastra
+Obwód Korcza
+Obwód Kukës
+Obwód Lezha
+Obwód Szkodra
+Obwód Tirana
+Obwód Wlora
+Prowincja Aragacotn
+Prowincja Ararat
+Prowincja Armawir
+Prowincja Gegharkunik
+Prowincja Kotajk
+Prowincja Lori
+Prowincja Szirak
+Prowincja Sjunik
+Prowincja Tawusz
+Prowincja Wajoc Dzor
+Erywań
+Prowincja Benguela
+Prowincja Bié
+Prowincja Kabinda
+Prowincja Kwanza Północna
+Prowincja Kwanza Południowa
+Prowincja Cunene
+Prowincja Huambo
+Prowincja Huíla
+Prowincja Malanje
+Prowincja Namibe
+Prowincja Moxico
+Prowincja Uíge
+Prowincja Zaire
+Prowincja Lunda Północna
+Prowincja Lunda Południowa
+Prowincja Bengo
+Prowincja Luanda
+
+
+
+
+Catamarca
+Chaco
+Chubut
+Córdoba
+Corrientes
+
+Entre Ríos
+Formosa
+Jujuy
+La Pampa
+La Rioja
+Mendoza
+Misiones
+Neuquén
+Río Negro
+Salta
+San Juan
+San Luis
+Santa Cruz
+Santa Fe
+Santiago del Estero
+Ziemia Ognista
+Tucumán
+Dystrykt Wschodni
+
+
+
+Dystrykt Zachodni
+
+Karyntia
+Dolna Austria
+Górna Austria
+
+Styria
+Tyrol
+
+Wiedeń
+Australijskie Terytorium Stołeczne
+Nowa Południowa Walia
+Terytorium Północne
+Queensland
+Australia Południowa
+Tasmania
+Wiktoria
+Australia Zachodnia
+
+Podregion Ålands landsbygd
+Podregion Ålands skärgård
+Rejon Abşeron
+Rejon Ağcabədi
+Rejon Ağdam
+Rejon Ağdaş
+Rejon Ağstafa
+Rejon Ağsu
+
+Rejon Astara
+Baku
+Rejon Balakən
+Rejon Bərdə
+Rejon Beyləqan
+Rejon Biləsuvar
+Rejon Cəbrayıl
+Rejon Cəlilabad
+Rejon Daşkəsən
+Rejon Dəvəçi
+Rejon Füzuli
+Rejon Gədəbəy
+Gandża
+Rejon Goranboy
+Rejon Göyçay
+Rejon Hacıqabul
+Rejon İmişli
+Rejon İsmayıllı
+Rejon Kəlbəcər
+Rejon Kürdəmir
+Rejon Laçın
+Rejon Lenkoran
+Rejon Lerik
+Rejon Masallı
+Mingeczaur
+
+Nachiczewan
+Rejon Neftçala
+Rejon Oğuz
+Rejon Qəbələ
+Rejon Qax
+Rejon Qazax
+Rejon Qobustan
+Rejon Quba
+Rejon Qubadlı
+Rejon Qusar
+Rejon Saatlı
+Rejon Sabirabad
+Rejon Şəki
+Şəki
+Rejon Salyan
+Rejon Şamaxı
+Rejon Şəmkir
+Rejon Samux
+Rejon Siyəzən
+Sumgait
+Rejon Şuşa
+Rejon Tərtər
+Rejon Tovuz
+Rejon Ucar
+Rejon Xaçmaz
+Rejon Göygöl
+Rejon Xızı
+Rejon Xocalı
+Rejon Xocavənd
+Rejon Yardımlı
+Rejon Yevlax
+Yevlax
+Rejon Zəngilan
+Rejon Zaqatala
+Rejon Zərdab
+Federacja Bośni i Hercegowiny
+Republika Serbska
+Dystrykt Brczko
+
+
+
+
+
+
+
+
+
+
+Dhaka
+Khulna
+
+Ćottogram
+Barisal
+Srihotto
+Rangpur
+Mojmonszinho
+Region Stołeczny Brukseli
+Region Flamandzki
+Walonia
+Region Boucle du Mouhoun
+Region Cascades
+Region Centre
+Region Centre-Est
+Region Centre-Nord
+Region Centre-Ouest
+Region Centre-Sud
+Region Est
+Region Hauts-Bassins
+Region Nord
+Region Plateau-Central
+Region Sahel
+Region Sud-Ouest
+Obwód Błagojewgrad
+Obwód Burgas
+Obwód Dobricz
+Obwód Gabrowo
+Obwód miejski Sofia
+Obwód Chaskowo
+Obwód Kyrdżali
+Obwód Kiustendił
+Obwód Łowecz
+Obwód Montana
+Obwód Pazardżik
+Obwód Pernik
+Obwód Plewen
+Obwód Płowdiw
+Obwód Razgrad
+Obwód Ruse
+Obwód Szumen
+Obwód Silistra
+Obwód Sliwen
+Obwód Smolan
+Obwód sofijski
+Obwód Stara Zagora
+Obwód Tyrgowiszte
+Obwód Warna
+Obwód Wielkie Tyrnowo
+Obwód Widin
+Obwód Wraca
+Obwód Jamboł
+Muhafazat al-Muharrak
+Muhafazat al-Asima
+Al-Muhafazat al-Dżanubijja
+Al-Muhafazat asz-Szimalijja
+Prowincja Bubanza
+Prowincja Bururi
+Prowincja Cankuzo
+Prowincja Cibitoke
+Prowincja Gitega
+Prowincja Kayanza
+Prowincja Kirundo
+Prowincja Makamba
+Prowincja Muyinga
+Prowincja Ngozi
+Prowincja Rutana
+Prowincja Ruyigi
+Prowincja Miasto Bużumbura
+Prowincja Bużumbura
+
+Departament Alibori
+Departament Atakora
+Departament Atlantique
+Departament Borgou
+Departament Collines
+Departament Kouffo
+Departament Donga
+Departament Littoral
+Departament Mono
+Departament Ouémé
+Departament Plateau
+Departament Zou
+Parafia Hamilton
+Hamilton
+Parafia Sandys
+Parafia Warwick
+Dystrykt Belait
+Dystrykt Brunei i Muara
+Dystrykt Temburong
+Dystrykt Tutong
+Chuquisaca
+Cochabamba
+Beni
+La Paz
+Oruro
+Pando
+Potosí
+Santa Cruz
+Tarija
+
+
+
+
+
+
+
+
+
+Dystrykt Federalny
+
+
+
+
+
+
+
+Parana
+
+
+
+
+
+
+
+
+
+
+
+
+Bimini
+
+Exuma
+
+
+
+Ragged Island
+Harbour Island
+
+Acklins
+Freeport
+Wyspy Berry
+San Salvador
+Black Point
+Central Abaco
+Central Andros
+Eleuthera Centralna
+Crooked Island
+East Grand Bahama
+Grand Cay
+Hope Town
+
+
+North Abaco
+North Andros
+Północna Eleuthera
+
+South Abaco
+
+Eleuthera Południowa
+Spanish Wells
+West Grand Bahama
+Dystrykt Bumthang
+Dystrykt Chukha
+Dystrykt Tsirang
+Daganang
+Dystrykt Sarpang
+Dystrykt Haa
+Dystrykt Lhuntse
+Dystrykt Mongar
+Dystrykt Paro
+Dystrykt Pemagatshel
+Dystrykt Punakha
+Dystrykt Samtse
+Dystrykt Samdrup Jongkhar
+Dystrykt Zhemgang
+Dystrykt Trashigang
+Thimphu
+Dystrykt Trongsa
+Dystrykt Wangdue Phodrang
+Dystrykt Gasa
+Dystrykt Trashiyangste
+Dystrykt Centralny
+Dystrykt Ghanzi
+Dystrykt Kgaladi
+Dystrykt Kgatleng
+Dystrykt Kweneng
+Dystrykt Północno-Wschodni
+Dystrykt Południowo-Wschodni
+Dystrykt Południowy
+Dystrykt Północno-Zachodni
+
+
+
+
+
+
+
+obwód brzeski
+obwód homelski
+obwód grodzieński
+Mińsk
+obwód miński
+obwód mohylewski
+obwód witebski
+Dystrykt Belize
+Dystrykt Cayo
+Dystrykt Corozal
+Dystrykt Orange Walk
+Dystrykt Stann Creek
+Dystrykt Toledo
+
+Kolumbia Brytyjska
+
+Nowy Brunszwik
+Nowa Fundlandia i Labrador
+Nowa Szkocja
+
+Wyspa Księcia Edwarda
+Quebec
+
+Jukon
+Terytoria Północno-Zachodnie
+
+Prowincja Równikowa
+Kasai Wschodnie
+
+Centralne Kongo
+Maniema
+Kiwu Północne
+Kiwu Południowe
+Dolne Uele
+Górna Katanga
+
+Górne Uele
+
+Kasai
+
+
+
+
+Lulua
+Mai-Ndombe
+
+Ubangi Północne
+
+
+
+
+
+Prefektura Bamingui-Bangoran
+Prefektura Basse-Kotto
+Prefektura Haute-Kotto
+Prefektura Mambéré-Kadéï
+Prefektura Haut-Mbomou
+Prefektura Kémo
+Prefektura Lobaye
+Prefektura Mbomou
+Prefektura Nana-Mambéré
+Prefektura Ouaka
+Prefektura Ouham
+Prefektura Ouham-Pendé
+Prefektura Vakaga
+Prefektura Ekonomiczna Nana-Grébizi
+Prefektura Ekonomiczna Sangha-Mbaéré
+Prefektura Ombella-M'Poko
+Bangi
+
+
+
+Departament Bouenza
+Departament Kouilou
+Departament Lékoumou
+Departament Likouala
+Departament Niari
+Departament Plateaux
+Departament Sangha
+Departament Pool
+Brazzaville
+Departament Cuvette
+Departament Cuvette-Ouest
+
+Argowia
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+Berno
+Bazylea-Okręg
+Bazylea-Miasto
+Fryburg
+Genewa
+Glarus
+Gryzonia
+Jura
+Lucerna
+Neuchâtel
+Nidwalden
+Obwalden
+St. Gallen
+Szafuza
+Solura
+Schwyz
+Turgowia
+Ticino
+Uri
+Vaud
+Valais
+Zug
+Zurych
+Dystrykt Bas-Sassandra
+Dystrykt Denguélé
+
+
+
+Dystrykt Savanes
+Dystrykt Vallée du Bandama
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaíso
+Aisén
+Antofagasta
+Araukania
+Atakama
+Biobío
+Coquimbo
+O’Higgins
+Magallanes
+Maule
+Region Metropolitalny
+Los Lagos
+Tarapacá
+Arica y Parinacota
+Los Ríos
+Ñuble
+Region Wschodni
+Region Nadmorski
+Region Północno-Zachodni
+Region Zachodni
+Region Południowo-Zachodni
+Adamawa
+Region Centralny
+Region Dalekiej Północy
+Region Północny
+Region Południowy
+
+
+
+
+
+
+
+Heilongjiang
+
+Hebei
+
+
+Sinciang
+Tybetański Region Autonomiczny
+
+Kuangsi
+Kuejczou
+
+Mongolia Wewnętrzna
+Ningxia
+
+Szanghaj
+
+Szantung
+
+Tiencin
+Junnan
+
+Hajnan
+Syczuan
+Chongqing
+
+Antioquia
+Arauca
+Atlántico
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba
+Guaviare
+Guainía
+Huila
+La Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andrés i Providencia
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
+Cundinamarca
+Bogota
+Bolívar
+Boyacá
+Caldas
+Magdalena
+Alajuela
+Cartago
+Guanacaste
+Heredia
+Limón
+Puntarenas
+San José
+Pinar del Río
+
+Prowincja Matanzas
+Isla de la Juventud
+Camagüey
+Prowincja Ciego de Ávila
+Prowincja Cienfuegos
+Prowincja Granma
+Prowincja Guantánamo
+Prowincja Holguín
+Prowincja Las Tunas
+Prowincja Sancti Spíritus
+Prowincja Santiago de Cuba
+Prowincja Villa Clara
+Prowincja Artemisa
+Prowincja Mayabeque
+Boa Vista
+Brava
+Maio (concelho)
+Paúl
+Ribeira Grande
+Sal
+São Vicente
+Mosteiros
+Praia
+Santa Catarina
+Santa Cruz
+São Domingos
+São Filipe
+São Miguel
+Tarrafal
+Porto Novo
+Ribeira Brava
+Ribeira Grande de Santiago
+Santa Catarina do Fogo
+
+São Salvador do Mundo
+Tarrafal de São Nicolau
+Dystrykt Famagusta
+Dystrykt Kirenia
+Dystrykt Larnaka
+Dystrykt Nikozja
+Dystrykt Limassol
+Dystrykt Pafos
+Praga
+Kraj południowomorawski
+Kraj południowoczeski
+
+Kraj karlowarski
+Kraj hradecki
+Kraj liberecki
+Kraj ołomuniecki
+Kraj morawsko-śląski
+Kraj pardubicki
+Kraj pilzneński
+Kraj środkowoczeski
+Kraj ustecki
+Kraj zliński
+Badenia-Wirtembergia
+Bawaria
+Brema
+Hamburg
+Hesja
+Dolna Saksonia
+Nadrenia Północna-Westfalia
+Nadrenia-Palatynat
+Saara
+Szlezwik-Holsztyn
+Brandenburgia
+Meklemburgia-Pomorze Przednie
+Saksonia
+Saksonia-Anhalt
+
+Berlin
+Region Ali Sabieh
+Region Obock
+Region Tadżura
+Region Dikhil
+
+Region Arta
+Region Stołeczny
+Jutlandia Środkowa
+Jutlandia Północna
+Zelandia
+Dania Południowa
+Parafia św. Andrzeja na Dominice
+Parafia św. Dawida na Dominice
+Parafia św. Jerzego na Dominice
+Parafia św. Jana na Dominice
+Parafia św. Józefa na Dominice
+Parafia św. Łukasza na Dominice
+Parafia św. Marka na Dominice
+Parafia św. Patryka na Dominice
+Parafia św. Pawła na Dominice
+Parafia św. Piotra na Dominice
+Prowincja Azua
+Prowincja Baoruco
+Prowincja Barahona
+
+Prowincja Duarte
+Prowincja Espaillat
+Prowincja Independencia
+Prowincja La Altagracia
+Prowincja Elías Piña
+Prowincja La Romana
+Prowincja María Trinidad Sánchez
+Prowincja Monte Cristi
+Prowincja Pedernales
+Prowincja Puerto
+Prowincja Hermanas Mirabal
+Prowincja Samaná
+Prowincja Sánchez Ramírez
+Prowincja San Juan
+
+Prowincja Santiago
+
+Dystrykt Valverde
+Prowincja El Seibo
+Prowincja Hato Mayor
+La Vega Province
+Prowincja Monseñor Nouel
+Prowincja Monte Plata
+Prowincja San Cristóbal
+
+Prowincja Peravia
+Prowincja San José de Ocoa
+Prowincja Santo Domingo
+Prowincja Algier
+Prowincja Batina
+Prowincja Konstantyna
+Prowincja Al-Midija
+Prowincja Mustaghanam
+Prowincja Oran
+Prowincja Saida
+Prowincja Satif
+Prowincja Tijarat
+Prowincja Tizi Wuzu
+Prowincja Tilimsan
+Prowincja Bidżaja
+Prowincja Biskira
+Prowincja Al-Bulajda
+Prowincja Al-Buwajra
+Prowincja Dżilfa
+Prowincja Kalima
+Prowincja Dżidżal
+Prowincja Al-Aghwat
+Prowincja Muaskar
+Prowincja Al-Masila
+Prowincja Umm al-Bawaki
+Prowincja Sidi Bu-l-Abbas
+Prowincja Sukajkida
+Prowincja Tibissa
+Prowincja Adrar
+Prowincja Ajn ad-Dafla
+Prowincja Ajn Tumuszanat
+Prowincja Annaba
+Prowincja Baszszar
+Prowincja Burdż Bu Urajridż
+Prowincja Bumardas
+Prowincja Asz-Szalif
+Prowincja Al-Bajad
+Prowincja Al-Wadi
+Prowincja At-Tarif
+Prowincja Ghardaja
+Prowincja Illizi
+Prowincja Chanszala
+Prowincja Mila
+Prowincja Naama
+Prowincja Warkala
+Prowincja Ghulajzan
+Prowincja Suk Ahras
+Prowincja Tamanrasset
+Prowincja Tinduf
+Prowincja Tibaza
+Prowincja Tisamsilt
+
+
+
+
+
+
+
+
+
+
+Prowincja Galápagos
+Prowincja Azuay
+Prowincja Bolívar
+Prowincja Cañar
+Prowincja Carchi
+Prowincja Chimborazo
+Prowincja Cotopaxi
+Prowincja El Oro
+Prowincja Esmeraldas
+Prowincja Guayas
+Prowincja Imbabura
+Prowincja Loja
+Prowincja Los Ríos
+Prowincja Manabí
+Prowincja Morona-Santiago
+Prowincja Pastaza
+Prowincja Pichincha
+Prowincja Tungurahua
+Prowincja Zamora-Chinchipe
+Prowincja Sucumbíos
+Prowincja Napo
+Prowincja Orellana
+Prowincja Santa Elena
+Prowincja Santo Domingo de los Tsáchilas
+
+
+Virumaa Wschodnia
+
+
+
+Virumaa Zachodnia
+Parnawa
+
+
+
+Tartu
+
+
+
+Ad-Dakahlijja
+Prowincja Morza Czerwonego
+Al-Buhajra
+Fajum
+Prowincja Zachodnia
+Aleksandria
+Ismailia
+Giza
+Al-Minufijja
+Al-Minja
+Kair
+Al-Kaljubijja
+Nowa Dolina
+Prowincja Wschodnia
+
+Asuan
+Asjut
+Bani Suwajf
+
+Damietta
+Kafr asz-Szajch
+Matruh
+Kina
+Sauhadż
+Synaj Południowy
+Synaj Północny
+Luksor
+Anseba
+Region Południowy
+Region Południowy Morza Czerwonego
+Gasz-Barka
+Region Centralny
+Region Północny Morza Czerwonego
+Baleary
+
+Madryt
+Murcja
+Nawarra
+Asturia
+Kantabria
+Andaluzja
+Aragonia
+Wyspy Kanaryjskie
+Kastylia-La Mancha
+Kastylia i León
+Katalonia
+Estremadura
+Galicja
+Kraj Basków
+Walencja
+
+
+Addis Abeba
+Afar
+Amhara
+Bienszangul-Gumuz
+Dire Daua
+Region Ludów Gambeli
+Region Ludu Hareri
+Oromia
+Somali
+Tigraj
+
+
+Strefa Sidama
+
+
+Finlandia Południowo-Zachodnia
+
+
+
+Päijät-Häme
+
+Karelia Południowa
+Sawonia Południowa
+
+Karelia Północna
+Finlandia Środkowa
+Etelä-Pohjanmaa
+Ostrobotnia
+Ostrobotnia Środkowa
+
+
+Laponia
+Dystrykt Centralny
+Dystrykt Wschodni
+Dystrykt Północny
+
+Dystrykt Zachodni
+
+Pohnpei
+Chuuk
+Yap
+Norðoyar
+
+Sandoy
+Streymoy
+Suðuroy
+Vágar
+
+Region Centralny-Dolina Loary
+Burgundia-Franche-Comté
+Normandia
+
+
+Kraj Loary
+Bretania
+Nowa Akwitania
+Oksytania
+Owernia-Rodan-Alpy
+Prowansja-Alpy-Lazurowe Wybrzeże
+
+
+Ogowe Górne
+Ogowe Środkowe
+Ngounié
+Nyanga
+Ogowe-Ivindo
+Ogowe-Lolo
+Ogowe Nadmorskie
+Woleu-Ntem
+Anglia
+Irlandia Północna
+Szkocja
+Walia
+
+
+
+
+
+
+
+Abchazja
+Adżaria
+Tbilisi
+
+Imeretia
+Kachetia
+Dolna Kartlia
+Mccheta-Mtianetia
+Racza-Leczchumi i Dolna Swanetia
+Megrelia i Górna Swanetia
+Samcche-Dżawachetia
+Wewnętrzna Kartlia
+
+St Peter's
+
+St Saviours
+
+St Martins
+St Andrew’s
+
+
+St Sampson’s
+
+Region Wielka Akra
+Region Aszanti
+Region Centralny
+Region Wschodni
+Region Północny
+Region Wolta
+Region Zachodni
+Górny Region Wschodni
+Górny Region Zachodni
+Region Ahafo
+Region Bono
+Region Bono Wschodnie
+Region Północno–Wschodni
+Region Oti
+Region Savannah
+Region Zachodnio-Północny
+
+
+
+Gmina Qeqertalik
+Gmina Avannaata
+Bandżul
+
+Central River Division
+Upper River Division
+Western Division
+North Bank Division
+Konakry
+Boké
+Kindia
+Faranah
+Kankan
+Labé
+Mamou
+Nzérékoré
+
+Prowincja Annobón
+Bioko Północne
+Bioko Południowe
+Prowincja Środkowo-Południowa
+Kié-Ntem
+Prowincja Nadmorska
+Wele-Nzas
+
+Athos
+Region Macedonia Wschodnia i Tracja
+Region Macedonia Środkowa
+Region Macedonia Zachodnia
+Tesalia
+Epir
+Region Wyspy Jońskie
+Region Grecja Zachodnia
+Region Grecja Środkowa
+Region Peloponez
+Region Attyka
+Region Wyspy Egejskie Północne
+Region Wyspy Egejskie Południowe
+Region Kreta
+Alta Verapaz
+Baja Verapaz
+Chimaltenango
+Chiquimula
+El Progreso
+Escuintla
+Gwatemala
+Huehuetenango
+Izabal
+Jalapa
+Jutiapa
+Petén
+Quetzaltenango
+Quiché
+Retalhuleu
+Sacatepéquez
+San Marcos
+Santa Rosa
+Sololá
+Suchitepéquez
+Totonicapán
+Zacapa
+Hagåtña Heights
+
+Asan-Maina
+Agat
+
+Chalan Pago-Ordot
+Dededo
+
+Mangilao
+Merizo
+Mongmong-Toto-Maite
+Piti
+
+
+
+Tamuning
+
+
+
+Region Bafatá
+Region Quinara
+Region Oio
+Region Bolama
+Region Cacheu
+Region Tombali
+Region Gabú
+Bissau
+Region Biombo
+Barima-Waini
+Cuyuni-Mazaruni
+Demerara-Mahaica
+East Berbice-Corentyne
+Essequibo Islands-West Demerara
+Mahaica-Berbice
+Pomeroon-Supenaam
+Potaro-Siparuni
+Upper Demerara-Berbice
+Upper Takutu-Upper Essequibo
+Central and Western
+
+
+
+
+
+
+
+
+Islands
+
+
+Sai Kung
+
+
+Tai Po
+Tsuen Wan
+Yuen Long
+Atlántida
+Choluteca
+Colón
+Comayagua
+Copán
+Cortés
+El Paraíso
+Francisco Morazán
+Gracias a Dios
+Intibucá
+Wyspy Bahia
+La Paz
+Lempira
+Department Ocotepeque
+Olancho
+Santa Bárbara
+Valle
+Yoro
+Żupania bielowarsko-bilogorska
+Żupania brodzko-posawska
+Żupania dubrownicko-neretwiańska
+Żupania istryjska
+Żupania karlowacka
+Żupania kopriwnicko-kriżewczyńska
+Żupania krapińsko-zagorska
+Żupania licko-seńska
+Żupania medzimurska
+Żupania osijecko-barańska
+Żupania pożedzko-slawońska
+Żupania primorsko-gorska
+Żupania szybenicko-knińska
+Żupania sisacko-moslawińska
+Żupania splicko-dalmatyńska
+Żupania varażdińska
+Żupania virowiticko-podrawska
+Żupania vukowarsko-srijemska
+Żupania zadarska
+Żupania zagrzebska
+
+Departament Północno-Zachodni
+Artibonite
+Departament Centralny
+Departament Północny
+Departament Północno-Wschodni
+Departament Zachodni
+Departament Południowy
+Departament Południowo-Wschodni
+Departament Grand'Anse
+Departament Nippes
+Komitat Bács-Kiskun
+Komitat Baranya
+Komitat Békés
+Komitat Borsod-Abaúj-Zemplén
+Budapeszt
+
+Komitat Fejér
+Komitat Győr-Moson-Sopron
+Komitat Hajdú-Bihar
+Komitat Heves
+Komitat Komárom-Esztergom
+Komitat Nógrád
+Komitat Pest
+Komitat Somogy
+Komitat Szabolcs-Szatmár-Bereg
+Komitat Jász-Nagykun-Szolnok
+Komitat Tolna
+Komitat Vas
+Komitat Veszprém
+Komitat Zala
+
+Bali
+Bengkulu
+Dżakarta
+Jambi
+Jawa Środkowa
+Wschodnia Jawa
+Yogyakarta
+Borneo Zachodnie
+Borneo Południowe
+Borneo Środkowe
+Borneo Wschodnie
+
+Małe Wyspy Sundajskie Zachodnie
+Małe Wyspy Sundajskie Wschodnie
+Celebes Środkowy
+Celebes Południowo-Wschodni
+Sumatra Zachodnia
+Sumatra Północna
+Moluki
+Moluki Północne
+Jawa Zachodnia
+Celebes Północny
+Sumatra Południowa
+
+Gorontalo
+Wyspy Bangka i Belitung
+Papua
+Riau
+Celebes Południowy
+Papua Zachodnia
+Wyspy Riau
+Celebes Zachodni
+Borneo Północne
+Papua Południowo-Zachodnia
+
+
+
+
+
+
+
+Dystrykt Południowy
+Dystrykt Centralny
+Dystrykt Północny
+Dystrykt Hajfy
+Dystrykt Tel Awiwu
+Dystrykt Jerozolimy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andamany i Nikobary
+Andhra Pradesh
+Asam
+Czandigarh
+Delhi
+Gudźarat
+Hariana
+Himachal Pradesh
+Dżammu i Kaszmir
+Kerala
+Lakszadiwy
+Maharasztra
+
+Meghalaya
+Karnataka
+Nagaland
+Orisa
+Puducherry
+Pendżab
+Radżastan
+Tamilnadu
+
+Bengal Zachodni
+
+Arunachal Pradesh
+
+
+Bihar
+
+
+Chhattisgarh
+Jharkhand
+Uttarakhand
+Telangana
+
+
+Al-Anbar
+Basra
+Al-Musanna
+Al-Kadisijja
+As-Sulajmanijja
+Babil
+Bagdad
+Dahuk
+Zi Kar
+Dijala
+Irbil
+Karbala
+Kirkuk
+Majsan
+Niniwa
+Wasit
+An-Nadżaf
+Salah Ad-Din
+Halabdża
+Azerbejdżan Zachodni
+Czahar Mahal wa Bachtijari
+Sistan i Beludżystan
+Kohgiluje wa Bujerahmad
+Fars
+Gilan
+Hamadan
+Ilam
+Hormozgan
+Kermanszah
+Chuzestan
+Kurdystan
+Buszehr
+Lorestan
+Semnan
+Teheran
+Isfahan
+Kerman
+Ardabil
+Azerbejdżan Wschodni
+Markazi
+Mazandaran
+Zandżan
+Golestan
+Kazwin
+Kom
+Jazd
+Chorasan Południowy
+Chorasan-e Rezawi
+Chorasan Północny
+Alborz
+Okręg Wschodni
+Höfuðborgarsvæðið
+Okręg Północno-Wschodni
+Okręg Północno-Zachodni
+Okręg Południowy
+Półwysep Reykjanes
+
+Okręg Zachodni
+Abruzja
+
+Kalabria
+Kampania
+Emilia-Romania
+Friuli-Wenecja Julijska
+Lacjum
+
+
+
+
+Piemont
+Apulia
+Sardynia
+Sycylia
+Toskania
+Południowy Tyrol
+
+Dolina Aosty
+Wenecja Euganejska
+
+
+
+
+Hanover
+
+
+
+Saint Ann
+
+
+
+
+
+
+
+
+Al-Balka
+Al-Karak
+At-Tafila
+Al-Mafrak
+Amman
+Az-Zarka
+
+Ma'an
+Adżlun
+Akaba
+Dżarasz
+Madaba
+Prefektura Aichi
+Prefektura Akita
+Prefektura Aomori
+Prefektura Chiba
+Prefektura Ehime
+Prefektura Fukui
+Prefektura Fukuoka
+Prefektura Fukushima
+Prefektura Gifu
+Prefektura Gunma
+Prefektura Hiroszima
+prefektura Hokkaido
+Prefektura Hyōgo
+Prefektura Ibaraki
+Prefektura Ishikawa
+Prefektura Iwate
+Prefektura Kagawa
+Prefektura Kagoshima
+Prefektura Kanagawa
+Prefektura Kōchi
+Prefektura Kumamoto
+Prefektura Kioto
+Prefektura Mie
+Prefektura Miyagi
+Prefektura Miyazaki
+Prefektura Nagano
+Prefektura Nagasaki
+Prefektura Nara
+Prefektura Niigata
+Prefektura Ōita
+Prefektura Okayama
+Prefektura Osaka
+Prefektura Saga
+Prefektura Saitama
+Prefektura Shiga
+Prefektura Shimane
+Prefektura Shizuoka
+Prefektura Tochigi
+Prefektura Tokushima
+Tokio
+Prefektura Tottori
+Prefektura Toyama
+Prefektura Wakayama
+Prefektura Yamagata
+Prefektura Yamaguchi
+Prefektura Yamanashi
+Prefektura Okinawa
+Hrabstwo Nairobi
+
+
+
+
+Wilaya ya Marakwet
+
+
+Wilaya ya Homa Bay
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Murang'a
+
+
+
+
+
+
+
+
+Taita-Taveta
+
+Tharaka-Nithi
+
+
+
+
+
+
+Biszkek
+Obwód czujski
+Obwód dżalalabadzki
+Obwód naryński
+Obwód tałaski
+Obwód issykkulski
+Obwód oszyński
+Obwód batkeński
+Prowincja Kampong Cham
+Prowincja Kampong Chhnang
+Prowincja Kampong Spoe
+Prowincja Kampong Thum
+Prowincja Kandal
+Prowincja Kaoh Kong
+Prowincja Krachen
+Prowincja Mondol Kiri
+Prowincja Pouthisat
+Prowincja Preah Vihear
+Prowincja Prey Veng
+Prowincja Stoeng Treng
+Prowincja Svay Rieng
+Prowincja Takev
+Prowincja Kampot
+
+Prowincja Rotanah Kiri
+Prowincja Siem Reap
+Prowincja Banteay Mean Cheay
+Keb
+Prowincja Otdar Mean Cheay
+Preah Seihanu
+Prowincja Battambang
+
+Tbong Khmŭm
+Wyspy Gilberta
+
+Feniks
+Anjouan
+Wielki Komor
+
+
+
+
+Gingerland
+
+Saint John Capisterre
+
+
+Saint Paul's
+
+
+
+
+
+Chagang
+Hamgyŏng Południowy
+Hwanghae Południowe
+Hwanghae Północne
+Kangwŏn
+P'yŏngan Północny
+Pjongjang
+
+
+P'yŏngan Południowy
+Hamgyŏng Północny
+Rasŏn
+
+Czedżu
+Jeolla Północna
+Ch'ungch'ŏng Północny
+
+Pusan
+Seul
+Inczon
+Gyeonggi
+Gyeongsang Północny
+
+Jeolla Południowa
+Chungcheong Południowy
+
+
+Gyeongsang Południowy
+
+Sedżong
+Al-Asima
+Al-Ahmadi
+Al-Dżahra
+Al-Farwanijja
+Hawalli
+Mubarak al-Kabir
+
+
+
+
+
+
+Obwód ałmacki
+
+Obwód akmolski
+obwód aktobski
+
+Obwód atyrauski
+Obwód zachodniokazachstański
+Bajkonur
+Obwód mangystauski
+obwód turkiestański
+obwód pawłodarski
+obwód karagandyjski
+Obwód abajski
+obwód żetyski
+Obwód ułytauski
+Obwód kustanajski
+Obwód kyzyłordyński
+obwód wschodniokazachstański
+
+Obwód północnokazachstański
+obwód żambylski
+Prowincja Attapu
+Prowincja Champasak
+Prowincja Houaphan
+Prowincja Oudômxai
+Prowincja Xaignabouli
+Prowincja Xieng Khouang
+Prowincja Khammouan
+Prowincja Louang Namtha
+Prowincja Louangphrabang
+Prowincja Phôngsali
+Prowincja Saravane
+Prowincja Savannakhét
+Prowincja Bokéo
+Prowincja Bolikhamxai
+Prefektura Wientian
+Prowincja Xékong
+Prowincja Wientian
+Prowincja Xaisômboun
+Gubernatorstwo Bejrut
+Gubernatorstwo Dżabal Lubnan
+Dystrykt Południowy
+Gubernatorstwo An-Nabatija
+Bekaa
+Dystrykt Północny
+
+
+Anse la Raye
+
+
+
+Gros Islet
+
+
+
+Vieux Fort
+
+
+
+
+
+
+
+
+
+
+
+Prowincja Centralna
+Prowincja Północno-Środkowa
+Prowincja Północno-Zachodnia
+Prowincja Sabaragamuwa
+Prowincja Południowa
+Prowincja Uwa
+Prowincja Zachodnia
+Prowincja Wschodnia
+Prowincja Północna
+Hrabstwo Bong
+Hrabstwo Nimba
+Hrabstwo Sinoe
+Grand Bassa
+Hrabstwo Grand Cape Mount
+Hrabstwo Maryland
+Hrabstwo Montserrado
+Hrabstwo Bomi
+Hrabstwo Grand Kru
+Hrabstwo Margibi
+Hrabstwo River Cess
+Grand Gedeh
+Hrabstwo Lofa
+Hrabstwo Gbarpolu
+Hrabstwo River Gee
+Dystrykt Berea
+Dystrykt Butha-Buthe
+Dystrykt Leribe
+Dystrykt Mafeteng
+Dystrykt Maseru
+Dystrykt Mohale's Hoek
+Dystrykt Mokhotlong
+Dystrykt Qacha's Nek
+Dystrykt Quthing
+Dystrykt Thaba-Tseka
+Okręg olicki
+okręg kowieński
+Okręg kłajpedzki
+Okręg mariampolski
+Okręg poniewieski
+Okręg szawelski
+Okręg tauroski
+Okręg telszański
+Okręg uciański
+Okręg wileński
+Kanton Diekirch
+Kanton Echternach
+Kanton Esch-sur-Alzette
+Kanton Grevenmacher
+Kanton Luksemburg
+Kanton Mersch
+Kanton Redange
+Kanton Remich
+Kanton Wiltz
+Okręg Aizkraukle
+Gmina Alūksnē
+Okręg Balvi
+Okręg Bauska
+Gmina Kieś
+Dyneburg
+Gmina Dobele
+Gmina Gulbene
+Gmina Jēkabpils
+Jełgawa
+Okręg jełgawski
+Jurmała
+Okręg krasławski
+Okręg Kuldīga
+Lipawa
+Okręg Limbaži
+Okręg lucyński
+Gmina Madona
+Gmina Ogre
+Gmina Preiļi
+Rzeżyca
+Gmina Rzeżyca
+Ryga
+Gmina Saldus
+Gmina Talsi
+Gmina Tukums
+Gmina Valka
+
+Windawa
+Gmina Windawa
+Gmina Ādaži
+Gmina Ķekava
+Gmina Līvāni
+Gmina Mārupe
+Gmina Olaine
+Górna Dźwina
+Gmina Ropaži
+Gmina Salaspils
+Gmina Saulkrasti
+Gmina Sigulda
+Gmina Smiltene
+Kurlandia Południowa
+Gmina Varakļāni
+Al-Dżabal al-Achdar
+Al-Dżufra
+Al-Kufra
+Al-Mardż
+An-Nukat al-Chams
+Az-Zawija
+Bengazi
+Darna
+Ghat
+Misrata
+Marzuk
+Nalut
+Sabha
+Syrta
+Trypolis
+Wadi asz-Szati
+Al-Butnan
+Al-Dżabal al-Gharbi
+Al-Dżifara
+Al-Marakib
+Al-Wahat
+Wadi al-Hajat
+
+Region Wschodni
+Fez-Meknes
+Rabat-Sala-Al-Kunajtira
+Bani Mallal-Chunajfira
+Casablanca-Sattat
+Marrakesz-Safi
+Dara-Tafilalt
+Sus-Massa
+Kulmim-Wad Nun
+Al-Ujun-As-Sakija al-Hamra
+Ad-Dachla-Wadi az-Zahab
+
+Gagauzja
+
+
+Rejon Anenii Noi
+Bielce
+Rejon Basarabeasca
+Bender
+Rejon Briceni
+Rejon Kaguł
+Rejon Cantemir
+Rejon Călărași
+Rejon Căușeni
+Rejon Cimișlia
+Rejon Criuleni
+Rejon Dondușeni
+Rejon Drochia
+Rejon Dubosary
+Rejon Edineţ
+Rejon Fălești
+Rejon Florești
+Rejon Glodeni
+Rejon Hîncești
+Rejon Ialoveni
+Rejon Leova
+Rejon Nisporeni
+Rejon Ocniţa
+Rejon Orgiejów
+Rejon Rezina
+Rejon Rîșcani
+Rejon Sîngerei
+Rejon Șoldănești
+Rejon Soroca
+Rejon Ștefan Vodă
+Rejon Strășeni
+Rejon Taraclia
+Rejon Telenești
+Rejon Ungheni
+Gmina Andrijevica
+Gmina Bar
+Gmina Berane
+Gmina Bijelo Polje
+Gmina Budva
+Gmina Cetynia
+
+Gmina Herceg Novi
+Gmina Kolašin
+Gmina Kotor
+Gmina Mojkovac
+Gmina Nikšić
+Gmina Plav
+Gmina Pljevlja
+Gmina Plužine
+Gmina Podgorica
+Gmina Rožaje
+Gmina Šavnik
+Gmina Tivat
+Gmina Ulcinj
+Gmina Žabljak
+Gmina Gusinje
+Gmina Petnjica
+Gmina Tuzi
+
+Analamanga
+Vakinankaratra
+Itasy
+Bongolava
+Haute Matsiatra
+Amoron'i Mania
+Ihorombe
+Atsimo-Atsinanana
+
+
+Atsinanana
+Analanjirofo
+Alaotra-Mangoro
+Boeny
+Sofia
+Betsiboka
+Melaky
+Atsimo-Andrefana
+Androy
+Anosy
+Menabe
+Diana
+Sava
+Ailinglaplap
+Ailuk
+Arno
+
+Ebon
+Atol Eniwetok
+Jabwot
+Jaluit
+Kili
+Kwajalein
+Lea
+Lib
+
+
+Maloelap
+
+Mili
+Namorik
+Namu
+
+Ujae
+
+
+
+Gmina Araczinowo
+Gmina Berowo
+Gmina Bitola
+Gmina Bogdanci
+Gmina Bosiłowo
+Gmina Brwenica
+Gmina Centar Żupa
+Gmina Czeszinowo-Obleszewo
+Gmina Czuczer-Sandewo
+Gmina Dełczewo
+Gmina Demir Kapija
+Powiat Dolneni
+Gmina Gewgelija
+Gmina Gradsko
+Gmina Ilinden
+
+Gmina Kičevo
+Gmina Koczani
+Gmina Konče
+Gmina Kratowo
+Gmina Kriwa Pałanka
+Gmina Kriwogasztani
+Gmina Kruševo
+Gmina Lipkovo
+Gmina Łozowo
+Gmina Makedonska Kamenica
+Gmina Negotino
+Gmina Novo Selo
+Gmina Pehčevo
+
+Gmina Plasnica
+Gmina Probištip
+Gmina Radoviš
+Gmina Rankovce
+Gmina Resen
+Gmina Rosoman
+Gmina Sopište
+Gmina Staro Nagoriczane
+Gmina Štip
+Gmina Studeničani
+Gmina Sveti Nikole
+Gmina Tearce
+Gmina Vasilevo
+Gmina Wewczani
+Gmina Winica
+Gmina Wrapcziszte
+Gmina Zelenikovo
+Gmina Želino
+Gmina Zrnovci
+Bogowińe
+Gmina Czaszka
+Gmina Debar
+Gmina Demir Hisar
+Gostiwar
+Gmina Jegunovce
+Gmina Kavadarci
+Gmina Kumanowo
+Dystrykt Makedonski Brod
+Gmina Mogiła
+Gmina Nowaci
+Gmina Ochryda
+Gmina Prilep
+Gmina Mawrowo-Rostusza
+Gmina Dojran
+Gmina Struga
+Gmina Strumica
+Gmina Tetowo
+Gmina Wałandowo
+
+Gmina Debarca
+
+Bamako
+Region Kayes
+Region Mopti
+Region Ségou
+Region Sikasso
+Region Koulikoro
+Region Timbuktu
+Region Gao
+Region Kidal
+
+
+Arakan
+Czin
+Irawadi
+Kaczin
+Karen
+Kaja
+Mandalaj
+Sikong
+Szan
+Taninthayi
+Mon
+Magwe
+Pegu
+Rangun
+Naypyidaw
+Ajmak północnochangajski
+Ajmak bajanchongorski
+Ajmak bajanolgijski
+Ajmak wschodni
+Ajmak wschodniogobijski
+Ajmak środkowogobijski
+Ajmak dzawchański
+Ajmak gobijsko-ałtajski
+Ajmak chentejski
+Ajmak kobdoski
+Ajmak chubsugulski
+Ajmak południowogobijski
+Ajmak południowochangajski
+Ajmak selengijski
+Ajmak suchebatorski
+Ajmak centralny
+Ajmak uwski
+
+Ajmak bulgański
+Ajmak darchański
+Ajmak gobijsko-sumberski
+Ajmak orchoński
+
+
+Northern Islands
+
+Saipan
+
+
+Haud asz-Szarki
+Haud al-Gharbi
+Al-Asaba
+Kurkul
+Al-Barakina
+At-Tarariza
+
+Dachlat Nawazibu
+Takant
+Ghidimagha
+Tiris Zammur
+Insziri
+
+
+
+Saint Anthony
+Saint Peter
+
+
+Birgu
+
+
+
+
+Floriana
+Fontana
+
+Għarb
+Għargħur
+Għaxaq
+Gudja
+Gżira
+Ħamrun
+Iklin
+Mdina
+Mġarr
+Mqabba
+Msida
+Mtarfa
+Isla
+Kalkara
+Kerċem
+
+
+
+Marsa
+
+
+Mellieħa
+Mosta
+Munxar
+Nadur
+Naxxar
+
+
+Pietà
+
+Qrendi
+
+
+San Ġwann
+St. Julian's
+San Lawrenz
+St Paul's Bay
+Santa Venera
+
+Siġġiewi
+Sliema
+Swieqi
+
+Ta' Xbiex
+
+Xagħra
+Xewkija
+Xgħajra
+Żabbar
+Żebbuġ
+Żebbuġ
+Żejtun
+Żurrieq
+Black River
+Flacq
+Grand Port
+Moka
+Pamplemousses
+Plaines Wilhems
+Port Louis
+Rivière du Rempart
+Savanne
+Wyspy Agalega
+
+
+Addu
+Laamu
+Alif Dhaal
+Alif Alif
+Baa
+Dhaalu
+Faafu
+Gaafu Alif
+Gaafu Dhaalu
+Haa Alif
+Haa Dhaalu
+Kaafu
+Lhaviyani
+Meemu
+Gnaviyani
+Noonu
+Raa
+Shaviyani
+Thaa
+Vaavu
+Region Cantralny
+Region Północny
+Region Południowy
+Aguascalientes
+Kalifornia Dolna
+Kalifornia Dolna Południowa
+Campeche
+Chiapas
+Chihuahua
+Coahuila
+Colima
+Meksyk
+Durango
+Guanajuato
+Guerrero
+Hidalgo
+Jalisco
+Meksyk
+Michoacán
+Morelos
+Nayarit
+Nuevo León
+Oaxaca
+Puebla
+Querétaro
+Quintana Roo
+San Luis Potosí
+Sinaloa
+Sonora
+Tabasco
+Tamaulipas
+Tlaxcala
+Veracruz
+Jukatan
+Zacatecas
+
+
+
+Malakka
+
+
+
+
+Penang
+
+
+
+
+
+
+
+Cabo Delgado
+Gaza
+Inhambane
+Prowincja Maputo
+Sofala
+
+Niasa
+
+Zambézia
+Manica
+Maputo
+
+Caprivi
+
+
+ǁKaras
+
+
+
+
+
+
+
+Okawango Wschodnie
+Okawango Zachodnie
+Prowincja Północna
+Prowincja Południowa
+Wyspy Lojalności
+
+
+Dosso
+
+Region Tahoua
+Region Zinder
+
+Region Tillabéri
+Lagos
+Federalne Terytorium Stołeczne
+Ogun
+Akwa Ibom
+Cross River
+Kaduna
+Katsina
+Anambra
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
+Adamawa
+Delta
+
+Jigawa
+Kebbi
+Kogi
+Osun
+Taraba
+Yobe
+Abia
+Bauczi
+Enugu
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
+Ebonyi
+Ekiti
+Gombe
+Nassarawa
+Zamfara
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelí
+Granada
+Jinotega
+León
+Madriz
+Departament Managua
+Masaya
+Matagalpa
+Nueva Segovia
+Río San Juan
+Rivas
+Region Autonomiczny Atlántico Norte
+Region Autonomiczny Atlántico Sur
+Drenthe
+Fryzja
+Geldria
+Groningen
+Limburgia
+Brabancja Północna
+Holandia Północna
+Utrecht
+Zelandia
+Holandia Południowa
+Overijssel
+Flevoland
+Akershus
+Buskerud
+Finnmark
+Møre og Romsdal
+Nordland
+
+Østfold
+Rogaland
+Telemark
+Troms
+Vestfold
+
+
+
+
+
+
+
+
+
+
+
+Aiwo
+Anabar
+Anibare
+Baiti
+Ijuw
+Uaboe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Al-Mintakat ad-Dachilijja
+Gubernatorstwo Dżanub al-Batina
+Al-Mintakat al-Wusta
+Prowincja Południowo-Wschodnia
+Muhafazat Maskat
+Muhafazat Musandam
+Muhafazat Zufar
+Muhafazat az-Zahira
+Muhafazat al-Burajmi
+Muhafazat Szamal al-Batina
+
+Bocas del Toro
+Chiriquí
+Coclé
+Colón
+Darién
+Herrera
+Los Santos
+Panama
+Kuna Yala
+Veraguas
+
+
+Panama Zachodnia
+Region Amazonas
+Region Ancash
+Region Apurímac
+Region Arequipa
+Region Ayacucho
+Region Cajamarca
+
+Region Cuzco
+Region Huancavelica
+Region Huánuco
+Region Ica
+Region Junín
+Region La Libertad
+Region Lambayeque
+Region Lima
+Region Loreto
+Region Madre de Dios
+Region Moquegua
+Region Pasco
+Region Piura
+Region Puno
+Region San Martín
+Region Tacna
+Region Tumbes
+Region Ukajali
+Prowincja Lima
+Wyspy Na Wietrze
+Wyspy Pod Wiatrem
+Iles Tuamotu-Gambier
+Markizy
+
+Prowincja Centralna
+Gulf
+Milne Bay
+Oro
+Southern Highlands
+Prowincja Zachodnia
+
+Simbu
+Eastern Highlands
+Nowa Brytania Wschodnia
+Sepik Wschodni
+Madang
+Manus
+Morobe
+Nowa Irlandia
+Western Highlands
+Nowa Brytania Zachodnia
+Sandaun
+Enga
+Dystrykt Stołeczny
+
+
+
+
+Luzon Środkowy
+Bicol Region
+
+
+
+
+Mindanao Północne
+
+
+
+Muzułmańskie Mindanao
+
+
+
+
+Beludżystan
+Chajber Pachtunchwa
+Pendżab
+
+Azad Dżammu i Kaszmir
+
+Stołeczne Terytorium Islamabadu
+Województwo dolnośląskie
+Województwo kujawsko-pomorskie
+Województwo łódzkie
+Województwo lubelskie
+województwo lubuskie
+Województwo małopolskie
+Województwo mazowieckie
+Województwo opolskie
+województwo podkarpackie
+Województwo podlaskie
+Województwo pomorskie
+Województwo śląskie
+Województwo świętokrzyskie
+Województwo warmińsko-mazurskie
+województwo wielkopolskie
+województwo zachodniopomorskie
+
+
+
+
+
+
+
+
+
+
+
+
+Bayamón
+Cabo Rojo
+Caguas
+
+Canóvanas
+Carolina
+Cataño
+Cayey
+
+
+Cidra
+Coamo
+
+Corozal
+
+
+Fajardo
+Florida
+
+
+Guayanilla
+Guaynabo
+
+
+
+Humacao
+Isabela
+
+Juana Díaz
+Juncos
+Lajas
+
+
+
+Loíza
+
+Manatí
+
+
+Mayagüez
+Moca
+
+Naguabo
+
+
+
+Peñuelas
+Ponce
+Quebradillas
+
+Río Grande
+
+Salinas
+San Germán
+
+San Lorenzo
+San Sebastián
+Santa Isabel
+
+Toa Baja
+Trujillo Alto
+Utuado
+
+Vega Baja
+Vieques
+
+
+Yauco
+Strefa Gazy
+Zachodni Brzeg
+Aveiro
+Beja
+Braga
+Bragança
+Castelo Branco
+Coimbra
+Évora
+Faro
+Madera
+Guarda
+Leiria
+Dystrykt Lizbona
+Portalegre
+
+Santarém
+Setúbal
+Viana do Castelo
+Vila Real
+Viseu
+Azory
+Aimeliik
+Airai
+Angaur
+Hatohobei
+Kayangel
+Koror
+Melekeok
+Ngaraard
+Ngarchelong
+Ngardmau
+Ngatpang
+Ngchesar
+Ngeremlengui
+Ngiwal
+Peleliu
+Sonsorol
+Górna Parana
+Amambay
+Caaguazú
+Caazapá
+Department Centralny
+Concepción
+Cordillera
+Guairá
+Itapúa
+Misiones
+Ñeembucú
+Paraguarí
+Presidente Hayes
+San Pedro
+Canindeyú
+
+Górny Paragwaj
+Boquerón
+Doha
+Al-Chaur
+
+
+Umm Salal
+Al-Wakra
+Ad-Da’ajin
+Asz-Szahanijja
+
+Okręg Alba
+Okręg Arad
+Okręg Ardżesz
+Okręg Bacău
+Okręg Bihor
+Okręg Bistrița-Năsăud
+Okręg Botoszany
+Okręg Braiła
+Okręg Braszów
+
+Okręg Buzău
+Okręg Caraș-Severin
+Okręg Kluż
+Okręg Konstanca
+Okręg Covasna
+Okręg Dymbowica
+Okręg Dolj
+Okręg Gałacz
+Okręg Gorj
+Okręg Harghita
+Okręg Hunedoara
+Okręg Jałomica
+Okręg Jassy
+Okręg Marmarosz
+Okręg Mehedinți
+Okręg Marusza
+Okręg Neamț
+Okręg Aluta
+Okręg Prahova
+Okręg Sălaj
+Okręg Satu Mare
+Okręg Sybin
+Okręg Suczawa
+Okręg Teleorman
+Okręg Temesz
+Okręg Tulcza
+Okręg Vaslui
+Okręg Vâlcea
+Okręg Vrancea
+Okręg Călărași
+Okręg Giurgiu
+Okręg Ilfov
+Serbia Centralna
+Wojwodina
+Adygeja
+Republika Ałtaju
+Kraj Ałtajski
+Obwód amurski
+Obwód archangielski
+Obwód astrachański
+Baszkortostan
+Obwód biełgorodzki
+Obwód briański
+Buriacja
+Czeczenia
+Obwód czelabiński
+Czukocki Okręg Autonomiczny
+Czuwaszja
+
+Inguszetia
+obwód irkucki
+Obwód iwanowski
+Kabardo-Bałkaria
+obwód królewiecki
+Kałmucja
+Obwód kałuski
+Karaczajo-Czerkiesja
+Karelia
+obwód kemerowski
+Kraj Chabarowski
+Chakasja
+
+Obwód kirowski
+Republika Komi
+Obwód kostromski
+Kraj Krasnodarski
+Obwód kurgański
+Obwód kurski
+Obwód leningradzki
+Obwód lipiecki
+Obwód magadański
+Mari El
+Mordowia
+Obwód moskiewski
+Moskwa
+Obwód murmański
+Nieniecki Okręg Autonomiczny
+Obwód niżnonowogrodzki
+Obwód nowogrodzki
+Obwód nowosybirski
+Obwód omski
+obwód orenburski
+Obwód orłowski
+Obwód penzeński
+Kraj Nadmorski
+Obwód pskowski
+Obwód rostowski
+Obwód riazański
+Jakucja
+Obwód sachaliński
+Obwód samarski
+Petersburg
+Obwód saratowski
+Osetia Północna-Alania
+Obwód smoleński
+Kraj Stawropolski
+Obwód swierdłowski
+Obwód tambowski
+
+obwód tomski
+Obwód tulski
+Obwód twerski
+Obwód tiumeński
+Tuwa
+Udmurcja
+Obwód uljanowski
+Obwód włodzimierski
+Obwód wołgogradzki
+Obwód wołogodzki
+Obwód woroneski
+Jamalsko-Nieniecki Okręg Autonomiczny
+Obwód jarosławski
+Żydowski Obwód Autonomiczny
+Kraj Permski
+Kraj Krasnojarski
+Kraj Kamczacki
+Kraj Zabajkalski
+Prowincja Wschodnia
+Kigali
+Prowincja Północna
+Prowincja Zachodnia
+Prowincja Południowa
+Al-Baha
+Medyna
+Prowincja Wschodnia
+Al-Kasim
+Rijad
+Asir
+Hail
+Mekka
+Północna Prowincja Graniczna
+Nadżran
+Dżizan
+Tabuk
+Al-Dżauf (prowincja)
+Prowincja Malaita
+Prowincja Guadalcanal
+Prowincja Isabel
+Prowincja Makira-Ulawa
+Prowincja Temotu
+Prowincja Centralna
+Prowincja Zachodnia
+Prowincja Choiseul
+Prowincja Rennell i Bellona
+
+
+
+
+
+
+Belombre
+
+
+Grand' Anse
+
+La Digue i Wyspy Wewnętrzne
+La Riviere Anglaise
+
+
+Chartum
+Prowincja Morza Czerwonego
+Al-Dżazira
+Al-Kadarif
+Nil Biały
+Nil Błękitny
+Prowincja Północna
+Darfur Zachodni
+Darfur Południowy
+Kordofan Południowy
+Kassala
+Nil
+Darfur Północny
+Kordofan Północny
+Sannar
+Darfur Wschodni
+Darfur Środkowy
+Kordofan Zachodni
+Blekinge län
+Gävleborg
+Gotland
+Hallands län
+Jämtlands län
+Jönköpings län
+Kalmar län
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanlands län
+Uppsala län
+Värmlands län
+Västerbotten
+Västernorrland
+Västmanland
+Sztokholm
+Skania
+Västra Götalands län
+
+
+
+Gmina Ajdovščina
+Gmina Beltinci
+Gmina Bled
+Gmina Bohinj
+Gmina Borovnica
+Gmina Bovec
+Gmina Brda
+Gmina Brežice
+Gmina Brezovica
+Gmina miejska Celje
+Gmina Cerklje na Gorenjskem
+Gmina Cerknica
+Gmina Cerkno
+Gmina Črenšovci
+Gmina Črna na Koroškem
+Gmina Črnomelj
+Gmina Divača
+Gmina Dobrepolje
+Gmina Dol pri Ljubljani
+Gmina Dornava
+Gmina Dravograd
+Gmina Duplek
+Gmina Gorenja vas-Poljane
+Gmina Gorišnica
+Gmina Gornja Radgona
+Gmina Gornji Grad
+Gmina Gornji Petrovci
+Gmina Grosuplje
+Gmina Hrastnik
+Gmina Hrpelje-Kozina
+Gmina Idrija
+Gmina Ig
+Gmina Ilirska Bistrica
+Gmina Ivančna Gorica
+Gmina Izola
+Gmina Juršinci
+Gmina Kanal ob Soči
+Gmina Kidričevo
+Gmina Kobarid
+Gmina Kobilje
+Komen
+Gmina miejska Koper
+Gmina Kozje
+Gmina miejska Kranj
+Gmina Kranjska Gora
+Gmina Krško
+Gmina Kungota
+Gmina Laško
+Gmina miejska Lublana
+Gmina Ljubno
+Logatec
+Gmina Loški Potok
+Gmina Lukovica
+Gmina Medvode
+Gmina Mengeš
+Metlika
+Gmina Mežica
+Gmina Mislinja
+Gmina Moravče
+Gmina Moravske Toplice
+Gmina Mozirje
+Gmina miejska Murska Sobota
+Gmina Muta
+Gmina Naklo
+Gmina Nazarje
+Nova Gorica
+Odranci
+Gmina Ormož
+Gmina Osilnica
+Gmina Pesnica
+Gmina Pivka
+Gmina Podčetrtek
+Gmina Postojna
+Gmina Puconci
+Gmina Rače-Fram
+Gmina Radeče
+Gmina Radenci
+Gmina Radlje ob Dravi
+Gmina Radovljica
+Gmina Rogašovci
+Gmina Rogaška Slatina
+Gmina Rogatec
+Gmina Semič
+Šenčur
+Gmina Šentilj
+Gmina Šentjernej
+Gmina Sevnica
+Gmina Sežana
+Gmina Škocjan
+Gmina Škofja Loka
+Gmina Škofljica
+Gmina miejska Slovenj Gradec
+Gmina Slovenske Konjice
+Gmina Šmarje pri Jelšah
+Gmina Šmartno ob Paki
+Gmina Šoštanj
+Gmina Starše
+Gmina Štore
+Gmina Sveti Jurij ob Ščavnici
+Gmina Tolmin
+Gmina Trbovlje
+Gmina Trebnje
+Gmina Tržič
+Gmina Turnišče
+Gmina miejska Velenje
+Gmina Velike Lašče
+Gmina Vipava
+Gmina Vitanje
+Vodice
+Vrhnika
+Gmina Vuzenica
+Gmina Zagorje ob Savi
+Gmina Zavrč
+Gmina Železniki
+Gmina Žiri
+Gmina Zreče
+Benedikt
+Gmina Bistrica ob Sotli
+Gmina Bloke
+Gmina Braslovče
+Gmina Cankova
+Gmina Cerkvenjak
+Gmina Destrnik
+Gmina Dobje
+Gmina Dobrna
+Gmina Dobrova-Polhov Gradec
+Gmina Dobrovnik
+Gmina Dolenjske Toplice
+Gmina Domžale
+Gmina Grad
+Gmina Hajdina
+Gmina Hoče-Slivnica
+Gmina Hodoš
+Gmina Horjul
+Gmina Jesenice
+Gmina Jezersko
+Gmina Kamnik
+Gmina Kočevje
+Gmina Komenda
+Gmina Kostel
+Gmina Križevci
+Gmina Kuzma
+Gmina Lenart
+Lendava
+Gmina Litija
+Gmina Ljutomer
+Gmina Loška dolina
+Gmina Lovrenc na Pohorju
+Gmina Luče
+Gmina Majšperk
+Gmina miejska Maribor
+Gmina Markovci
+Gmina Miklavž na Dravskem polju
+Gmina Miren-Kostanjevica
+Gmina Mirna Peč
+Gmina miejska Novo Mesto
+Gmina Oplotnica
+Piran (miasto)
+Gmina Podlehnik
+Gmina Podvelka
+Gmina Polzela
+Gmina Prebold
+Gmina Preddvor
+Gmina Prevalje
+Ptuj
+Ravne na Koroškem
+Gmina Razkrižje
+Gmina Ribnica
+Gmina Ribnica na Pohorju
+Gmina Ruše
+Šalovci
+Gmina Selnica ob Dravi
+Šempeter pri Gorici
+Gmina Šentjur
+Gmina Slovenska Bistrica
+Šmartno pri Litiji
+Gmina Sodražica
+Gmina Solčava
+Gmina Sveta Ana
+Gmina Sveti Andraž v Slovenskih goricah
+Gmina Tabor
+Gmina Tišina
+Gmina Trnovska vas
+Gmina Trzin
+Gmina Velika Polana
+Gmina Veržej
+Gmina Videm
+Vojnik
+Vransko
+Gmina Žalec
+Gmina Žetale
+Gmina Žirovnica
+Žužemberk
+Gmina Apače
+Gmina Cirkulane
+Gmina Gorje
+Gmina Kostanjevica na Krki
+Gmina Log-Dragomer
+Gmina Makole
+Gmina Mirna
+Gmina Mokronog-Trebelno
+Gmina Poljčane
+Rečica ob Savinji
+Gmina Renče-Vogrsko
+Šentrupert
+Gmina Šmarješke Toplice
+Središče ob Dravi
+Gmina Straža
+Gmina Sveta Trojica v Slovenskih goricah
+Gmina Sveti Jurij v Slovenskih goricah
+Gmina Sveti Tomaž
+Gmina Ankaran
+
+
+Kraj bańskobystrzycki
+kraj bratysławski
+Kraj koszycki
+Kraj nitrzański
+Kraj preszowski
+Kraj trenczyński
+Kraj trnawski
+Kraj żyliński
+Prowincja Wschodnia
+Prowincja Północna
+Prowincja Południowa
+Obszar Zachodni
+
+Acquaviva
+
+Domagnano
+Faetano
+Fiorentino
+Borgo Maggiore
+San Marino
+Montegiardino
+
+
+Regon Diourbel
+Region Tambacounda
+Thiès
+
+
+
+
+
+
+
+Kaffrine
+Kédougou
+Sédhiou
+Bakool
+Banaadir
+Bari
+Bay
+Galguduud
+Gedo
+Hiran
+Dżuba Środkowa
+Dżuba Dolna
+Mudug
+Sanaag
+Shabeellaha Dhexe
+Shabeellaha Hoose
+Nugal
+
+
+Awdal
+Sool
+Brokopondo
+Commewijne
+Coronie
+Marowijne
+Nickerie
+Para
+Paramaribo
+Saramacca
+Sipaliwini
+Wanica
+Ekwatoria Środkowa
+Ekwatoria Wschodnia
+
+
+Bahr el Ghazal Północny
+
+Nil Górny
+Warrap
+Bahr el Ghazal Zachodni
+Ekwatoria Zachodnia
+Wyspa Książęca
+Wyspa Świętego Tomasza
+Ahuachapán
+Cabañas
+Chalatenango
+Cuscatlán
+La Libertad
+La Paz
+La Unión
+Morazán
+San Miguel
+San Salvador
+Santa Ana
+San Vicente
+Sonsonate
+Usulután
+Al-Hasaka
+Latakia
+Al-Kunajtira
+Ar-Rakka
+As-Suwajda
+Dara
+Dajr az-Zaur
+Damaszek
+Aleppo
+Hama
+Hims
+Idlib
+Damaszek-Miasto
+Tartus
+Dystrykt Hhohho
+Dystrykt Lubombo
+Dystrykt Manzini
+Dystrykt Shiselweni
+Region Batha
+Region Wadi Fira
+Region Guéra
+Region Kanem
+Region Lac
+Region Logon Zachodni
+Region Logone Oriental
+Region Wadaj
+Region Salamat
+Region Tandjilé
+Region Szari-Bagirmi
+Region Mayo-Kebbi Est
+Region Szari Środkowe
+Region Hadjer-Lamis
+Region Mandoul
+Region Mayo-Kebbi Ouest
+
+Region Bahr El Gazel
+Region Borku
+Region Sila
+Region Tibesti
+
+
+
+Wyspy Kerguelena
+Region Centre
+Region Kara
+Region Maritime
+Region Plateaux
+Region Savanes
+Prowincja Mae Hong Son
+Prowincja Chiang Mai
+Prowincja Chiang Rai
+Prowincja Nan
+Prowincja Lamphun
+Prowincja Lampang
+Prowincja Phrae
+Prowincja Tak
+Prowincja Sukhothai
+Prowincja Uttaradit
+Prowincja Kamphaeng Phet
+Prowincja Phitsanulok
+Prowincja Phichit
+Prowincja Phetchabun
+Prowincja Uthai Thani
+Prowincja Nakhon Sawan
+Prowincja Nong Khai
+Prowincja Loei
+Prowincja Sakon Nakhon
+Prowincja Khon Kaen
+Prowincja Kalasin
+Prowincja Maha Sarakham
+Prowincja Roi Et
+Prowincja Chaiyaphum
+Prowincja Nakhon Ratchasima
+Prowincja Buri Ram
+Prowincja Surin
+Prowincja Sisaket
+Prowincja Narathiwat
+Prowincja Chainat
+Prowincja Sing Buri
+Prowincja Lopburi
+Prowincja Ang Thong
+Prowincja Ayutthaya
+Prowincja Saraburi
+Prowincja Nonthaburi
+Prowincja Pathum Thani
+
+Prowincja Phayao
+Prowincja Samut Prakan
+Prowincja Nakhon Nayok
+Prowincja Chachoengsao
+Prowincja Chonburi
+Prowincja Rayong
+Prowincja Chanthaburi
+Prowincja Trat
+Prowincja Kanchanaburi
+Prowincja Suphanburi
+Prowincja Ratchaburi
+Prowincja Nakhon Pathom
+Prowincja Samut Songkhram
+Prowincja Samut Sakhon
+Prowincja Phetchaburi
+Prowincja Prachuap Khiri Khan
+Prowincja Chumphon
+Prowincja Ranong
+Prowincja Surat Thani
+Prowincja Phang Nga
+Prowincja Phuket
+Prowincja Krabi
+Prowincja Nakhon Si Thammarat
+Prowincja Trang
+Prowincja Phatthalung
+Prowincja Satun
+Prowincja Songkhla
+Prowincja Pattani
+Prowincja Yala
+Prowincja Yasothon
+Prowincja Nakhon Phanom
+Prowincja Prachinburi
+Prowincja Ubon Ratchathani
+Prowincja Udon Thani
+Prowincja Amnat Charoen
+Prowincja Mukdahan
+Prowincja Nongbua Lamphu
+Prowincja Sa Kaeo
+Bueng Kan
+Górski Badachszan
+Wilajet chatloński
+Wilajet sogdyjski
+
+Rejony Administrowane Centralnie
+
+
+
+Dystrykt Aileu
+Dystrykt Ainaro
+Dystrykt Baucau
+Dystrykt Bobonaro
+Dystrykt Cova-Lima
+Dystrykt Dili
+Dystrykt Ermera
+Dystrykt Lautém
+Dystrykt Liquiçá
+Dystrykt Manufahi
+Dystrykt Manatuto
+Dystrykt Oecusse
+Dystrykt Viqueque
+Wilajet achalski
+Wilajet balkański
+Wilajet daszoguski
+Wilajet lebapski
+Wilajet maryjski
+Aszchabad
+Gubernatorstwo Al-Kasrajn
+Gubernatorstwo Kairuan
+Gubernatorstwo Dżunduba
+Gubernatorstwo Kaf
+Gubernatorstwo Al-Mahdija
+Gubernatorstwo Monastyr
+Gubernatorstwo Badża
+Gubernatorstwo Bizerta
+Gubernatorstwo Nabul
+Gubernatorstwo Siljana
+Gubernatorstwo Susa
+Gubernatorstwo Bin Arus
+Gubernatorstwo Madanijin
+Gubernatorstwo Kabis
+Gubernatorstwo Kafsa
+Gubernatorstwo Kibili
+Gubernatorstwo Safakis
+Gubernatorstwo Sidi Bu Zajd
+Gubernatorstwo Tatawin
+Gubernatorstwo Tauzar
+Gubernatorstwo Tunis
+Gubernatorstwo Zaghwan
+Gubernatorstwo Arjana
+Gubernatorstwo Manuba
+
+
+Vava'u
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Elazığ
+
+
+
+
+
+
+
+Stambuł
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prowincja Rize
+
+
+Synopa
+
+
+
+
+
+
+
+Wan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Korporacja Rio Claro-Mayaro
+
+
+
+
+Region Couva-Tabaquite-Talparo
+Region Diego Martin
+Region Penal-Debe
+Region Princes Town
+
+Region Sangre Grande
+Region Siparia
+Region San Juan-Laventille
+Region Tunapuna-Piarco
+
+
+
+
+
+
+
+
+Fujian
+
+Tajpej
+Tajwan
+Pwani
+Dodoma
+Iringa
+Kigoma
+Kilimandżaro
+Lindi
+Mara
+Mbeya
+Morogoro
+Mtwara
+Mwanza
+Pemba Północna
+Ruvuma
+Shinyanga
+Singida
+Tabora
+Tanga
+Kagera
+Pemba Południowa
+Zanzibar Południowy
+Zanzibar Północny
+Dar es Salaam
+Rukwa
+Zanzibar Zachodni
+Arusza
+Manyara
+Region Geita
+Region Katavi
+Region Njombe
+Region Simiyu
+
+Obwód czerkaski
+obwód czernihowski
+Obwód czerniowiecki
+Obwód dniepropetrowski
+obwód doniecki
+Obwód iwanofrankiwski
+obwód charkowski
+Obwód chersoński
+obwód chmielnicki
+Obwód kirowohradzki
+Republika Autonomiczna Krymu
+
+Obwód kijowski
+obwód ługański
+Obwód lwowski
+obwód mikołajowski
+obwód odeski
+obwód połtawski
+Obwód rówieński
+
+obwód sumski
+Obwód tarnopolski
+obwód winnicki
+obwód wołyński
+Obwód zakarpacki
+Obwód zaporoski
+Obwód żytomierski
+
+
+
+Region Zachodni
+Howland
+
+
+Midway
+Navassa
+Palmyra
+Wake
+
+
+
+
+Kalifornia
+Kolorado
+
+Dystrykt Kolumbii
+
+Floryda
+
+Hawaje
+
+
+
+
+
+
+Luizjana
+
+
+
+
+
+
+Missisipi
+
+Karolina Północna
+Dakota Północna
+
+
+
+Nowy Meksyk
+
+Nowy Jork
+
+
+
+Pensylwania
+
+Karolina Południowa
+Dakota Południowa
+
+Teksas
+
+Wirginia
+
+Waszyngton
+
+Wirginia Zachodnia
+
+Artigas
+Canelones
+Cerro Largo
+Colonia
+Durazno
+Flores
+Florida
+Lavalleja
+Maldonado
+Montevideo
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
+San José
+Soriano
+Tacuarembó
+Treinta y Tres
+Wilajet andiżański
+Wilajet bucharski
+Wilajet fergański
+Wilajet chorezmijski
+Wilajet namangański
+Wilajet nawojski
+Wilajet kaszkadaryjski
+Karakałpacja
+Wilajet samarkandzki
+Wilajet surchandaryjski
+Taszkent
+Wilajet taszkencki
+Wilajet dżyzacki
+Wilajet syrdaryjski
+Charlotte
+Saint Andrew
+Saint David
+Saint George
+Saint Patrick
+Grenadyny
+Amazonas
+Anzoátegui
+Apure
+Aragua
+Barinas
+Bolívar
+Carabobo
+Cojedes
+
+Falcón
+Guárico
+Lara
+Mérida
+
+Monagas
+Nueva Esparta
+Portuguesa
+Sucre
+Táchira
+Trujillo
+Yaracuy
+Zulia
+Dependencje Federalne
+Dystrykt Stołeczny
+Vargas
+
+
+
+
+Prowincja Cao Bằng
+
+Prowincja Điện Biên
+Prowincja Lai Châu
+Prowincja Sơn La
+
+
+Prowincja Lạng Sơn
+Prowincja Quảng Ninh
+
+
+
+
+
+Prowincja Thanh Hóa
+Prowincja Nghệ An
+Prowincja Hà Tĩnh
+
+Huế
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Torba
+Sanma
+Tafea
+Malampa
+Penama
+Shefa
+
+
+Uvea
+
+
+
+Fa'asaleleaga
+Gaga'emauga
+Va'a-o-Fonoti
+Gaga'ifomauga
+
+Satupa'itea
+
+
+
+
+Gnjilane
+Mitrovica
+Peć
+Prisztina
+Prizren
+Abjan
+Aden
+Al-Mahra
+Hadramaut
+Szabwa
+Al-Hudajda
+Al-Mahwit
+Zamar
+Marib
+Sada
+Sana
+Ad-Dali
+Amran
+Al-Bajda
+Al-Dżauf
+Hadżdża
+
+Lahidż
+Taizz
+
+Rajma
+muhafaza Sokotra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Wolne Państwo
+Prowincja Przylądkowa Wschodnia
+
+
+Prowincja Przylądkowa Północna
+
+Prowincja Północno-Zachodnia
+Prowincja Przylądkowa Zachodnia
+Prowincja Zachodnia
+Prowincja Centralna
+Prowincja Wschodnia
+Prowincja Luapula
+Prowincja Północna
+Prowincja Północno-Zachodnia
+Prowincja Południowa
+Prowincja Pasa Miedzionośnego
+Prowincja Lusaka
+Prowincja Muchinga
+Manicaland
+Midlands
+Maszona Środkowa
+Maszona Wschodnia
+Maszona Zachodnia
+Matabeleland Północny
+Matabeleland Południowy
+Masvingo
+
+

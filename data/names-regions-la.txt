@@ -1,0 +1,3785 @@
+#RWP1 la 2026121201 3784
+
+
+
+
+
+
+
+
+
+
+
+
+Šāriqa emiratus
+
+
+
+
+
+
+
+
+
+
+Aria
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Praefectura Antipatriensis
+Praefectura Deborensis
+Praefectura Dyrracena
+Praefectura Neocastrensis
+Fier
+Praefectura Argyrocastrensis
+Praefectura Coryzae
+Praefectura Cucesii
+Praefectura Alexiensis
+Praefectura Scodrensis
+Praefectura Tyranensis
+Praefectura Aulonitana
+
+
+
+
+
+
+
+
+
+
+Erivanum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Luanda
+
+
+
+Provincia Bonaëropolitana
+Catamarca
+Tzacum
+Ciubutum
+Provincia Cordubensis
+provincia Corrientensis
+
+provincia Inter Flumina
+provincia Formosae
+provincia Jujuyensis
+provincia Pampae
+provincia Rioiae
+Mendoza
+provincia Missionum
+Neuquén
+provincia Fluminis Nigri
+Salta
+provincia Sancti Ioannis
+provincia Sancti Ludovici
+provincia Sanctae Crucis
+provincia Sanctae Fidei
+provincia Sancti Iacobi de Estero
+provincia Terrae Ignium, Antarcticae et Insularum Atlantici Australis
+provincia Tucumanae
+
+
+
+
+
+Burgenlandia
+Carinthia
+Austria Inferior
+Austria Superior
+Salisburgum
+Styria
+Tirolis
+Cisarulana
+Vindobona
+Territorium Capitale Australianum
+Nova Cambria Australis
+Territorium Septentrionale
+Terra Reginae
+Australia Australis
+Tasmania
+Victoria
+Australia Occidentalis
+
+
+
+
+
+
+
+
+
+
+
+Bacua
+
+
+
+
+
+
+
+
+
+
+Gangia
+
+
+
+
+
+
+
+
+
+
+
+
+
+res publica autonoma Naxuana
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Foederatio Bosniae et Herzegovinae
+Res publica Serbica
+Districtus Breucus
+
+
+
+
+
+
+Sanctus Michael
+
+
+
+
+
+
+
+
+
+
+
+Regio Bruxellana Capitalis
+Flandria
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Scaptopara
+Pyrgos
+Dobroticapolis
+
+
+Hascovo
+Achridos
+Pautalia
+Melta
+Montana (provincia)
+Bessapara
+Perunopolis
+Plevenum
+Philippopolis
+Abritus
+Sexantaprista
+Simeonis
+Durostorum
+
+Smolenopolis
+
+Ulpia Augusta Traiana
+
+Odessus
+Ternobum
+Bidinum
+Valvae
+Diospolis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Insula Boni Aëris
+
+Sanctus Eustathius
+civitas Acrensis
+Alacunae
+civitas Amapaensis
+Amazonensis
+civitas Bahiensis
+civitas Siarensis
+Distritum Foederale
+Civitas Spiritus Sancti
+Silva Crassa Meridionalis
+Maragnanum
+Silva Crassa
+Civitas Minarum Generalium
+Paraensis
+civitas Paraibensis
+Parana
+Piauhy
+Flumen Ianuarii
+Flumen Magnum Septentrionale
+civitas Fluvii Magni Australis
+Rondonia
+
+Sancta Catharina
+Sanctus Paulus
+Sergipensis
+Goyas
+Pernambuci praefectura
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regio Brestensis
+Regio Homelensis
+Regio Grodnensis
+Minscum
+Regio Minscensis
+Regio Mohiloviensis
+Regio Vitebscensis
+
+
+
+
+
+
+
+Columbia Britannica
+
+Novum Brunsvicum
+Terra Nova et Terra Laboratoria
+
+
+Insula principis Eduardi
+Quebecum
+
+Iuconus
+Territoria Septentrio-Occidentalia
+
+
+
+
+
+Maniema
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bangui
+
+
+
+Bouenza
+
+
+
+
+
+
+
+Brazzapolis
+
+
+
+Argovia
+Abbatis Cella Interior
+Abbatis Cella Exterior
+Berna
+Pagus Basilia rus
+Pagus Basilia Urbs
+Friburgum
+Genava
+Glarona
+Grisonia
+Pagus Iura
+Lucerna
+Pagus Novicastrensis
+Subsilvania inferior
+Subsilvania superior
+Sanctogallum
+Scafusa
+Solodurum
+Suitia
+Turgovia
+Ticinum
+Urania
+Pagus Valdensis
+Valesia
+Tugium
+Turicensis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regio Vallis Paradisi
+regio Aysenensis
+Regio Antofagastensis
+Regio Araucana
+Regio Atacamensis
+Regio Biobioensis
+Coquimbo
+Libertador General Bernardo O'Higgins
+regio Magellanensis et Antarctica Chilensis
+Regio Maulensis
+Regio Metropolitana Iacobopolis
+Regio Lacustris seu Lacuum
+Regio Tarapacensis
+Arica y Parinacota
+Regio Fluminum
+regio Nublensis
+
+
+
+
+
+
+
+
+
+
+
+Cechiana
+Quiansia
+
+
+
+
+Heilongjiang
+Honania
+Hebei
+
+
+Xinjiang
+
+
+Quansia
+Queichea
+
+Mongolia Citerior
+Ningxia
+
+Sciamhaevum
+Xansia
+Xantonia
+Xensia
+Tiencinum
+Iunnania
+Quantunia
+Hainania
+Suchuen
+Chungkina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Putumayo
+
+
+
+
+
+
+
+
+
+
+
+Bogota
+
+
+
+
+
+Carthago
+
+
+
+
+
+
+
+
+
+
+
+
+Granma
+Guantanamensis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Portus Novus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vysotzina
+
+
+
+
+
+
+
+
+
+
+Badenia et Virtembergia
+
+Urbs Hanseatica Brema
+Gambrivium
+Hassia
+Saxonia Inferior
+Rhenania Septentrionalis et Vestfalia
+Rhenania et Palatinatus
+Saravia
+Slesvicum et Holsatia
+Brandenburgum
+Megapolis et Pomerania Citerior
+Saxonia
+Saxonia-Anhaltium
+
+Berolinum
+
+
+
+
+
+
+Urbs capitalis
+Iutia Centralis
+Iutia Septentrionalis
+Regio Silandiae
+Dania Meridiana
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cirta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Potamopolitana
+
+
+
+
+Milevum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Harria
+
+Vironia orientalis
+
+
+
+
+
+
+
+Osilia
+
+
+
+Voru
+Ad-Daqahliyya
+Al-Bahr al-ahma
+Al-Buhaira
+Al-Fayyum
+Al-Gharbiyya
+
+Al-Ismaʿiliyya
+Al-Dschiza
+Al-Minufiyya
+Al-Minyā
+Provincia Cairi
+Al-Qalyūbīya
+Al-Wādī al-ǧadīd
+Aš-Šarqīya
+As-Suwais
+Aswān
+Asyūṭ
+Banī Suwaif
+Portus Said
+Damietta
+Kafr aš-Šayḫ
+Matrūh
+Qinā
+Sawhāǧ
+Sinai Australis
+Sinai Septentrionalis
+Al-Uqsur
+
+
+
+
+
+
+Insulae Baliares
+Rioiia
+Autonoma Matriti Communitas
+Regio Murciae
+
+Principatus Asturiarum
+
+Baetica
+Aragonia
+Canariae Insulae
+Castella-Manica
+Castella et Legio
+Catalaunia
+
+Gallaecia
+Vasconia
+Communitas Valentiana
+
+Melila
+Neanthopolis
+
+
+
+Dire Dawa
+
+
+
+
+
+
+
+
+
+Nylandia
+Finnia Propria
+Satagundia
+
+Birkaria
+
+
+Carelia Meridionalis
+
+
+Carelia Septentrionalis
+Finnia Media
+
+
+
+
+Caiania
+Lapponia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Insula Franciae
+Centrum et Vallis Ligeris
+Burgundia et Liber Comitatus
+Normannia
+Septentrio Fretum et Picardia
+Magnus Oriens
+Pagi Ligeris
+Armorica
+Nova Aquitania
+Occitania
+Arvernia Rhodanus et Alpes
+Provincia Alpes Litus Lazuli
+
+
+
+
+
+
+
+
+
+
+Anglia
+Hibernia Septentrionalis
+Caledonia
+Cambria
+
+
+
+
+
+
+
+Abascia
+Azaria
+Tiphlis
+
+Imerethia
+Cachetia
+Carthlia Inferior
+Mestleta et Terra Montana
+Radscha-Letschkumia et Suania Inferior
+Mingrelia et Suania Superior
+Meschetia et Dzhavachetia
+Carthlia Interior
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Quiallecia
+
+
+
+
+Baniulum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Athos
+Macedonia Orientalis et Thracia
+Macedonia Media
+Macedonia Occidentalis
+Thessalia
+
+Insulae Ioniae
+Graecia Occidentalis
+Graecia Media
+Peloponnesus
+
+Aegaeum Boreale
+Aegaeum Australe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mangilaum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bissau
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lentulana-Bilogorensis
+Marsoniana-Posavina
+
+Histriana
+Carlostadiensis
+Copriunisana-Crisiensis
+Crapinensis-Sagoriensis
+Iapudiensis-Seniensis
+Muraniensis Mediana
+Mursana-Valeriana
+Posigiensis-Sclavonensis
+
+
+
+
+Varasdinensis
+Veruciensis-Podravinensis
+
+Iadrensis
+Zagrebiensis
+
+
+
+
+
+
+
+
+
+
+
+Comitatus Bácsiensis et Cumania Minor
+
+
+
+Budapestinum
+
+Albensis Comitatus
+Comitatus Jauriensis et Mosoniensis et Soproniensis
+Comitatus Hajdonicalis et Bihariensis
+
+
+
+Comitatus Pestiensis
+Comitatus Simigiensis
+
+
+
+Comitatus Castriferreus
+Comitatus Vesprimensis
+Comitatus Zaladiensis
+
+Balya
+
+Iacarta
+
+
+
+
+
+
+
+Calimantania Orientalis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Papua
+
+
+
+
+
+
+
+
+
+
+Connacia
+Lagenia
+Momonia
+Ultonia
+
+
+
+
+districtus Telavivi
+
+Regio Iudaeae et Samariae
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Insulae Andamanenses et Nicobarenses
+Andhra Pradesa
+Asama
+Candigarha
+Dellium
+Guzarata
+Hariyana
+Himācala Pradeśa
+Jammu et Casmiria
+Malabaria
+Lakshadweep
+Maharastra
+Manipura
+Meghalaya
+Carnatica
+Nagaland
+Orissa
+Pondicherium
+Panjaba
+Rajasthana
+Coromandela
+
+Bengala Occidentalis
+
+Arunacala Pradesa
+
+
+Bihara
+Madhya Pradesa
+Uttara Pradesa
+Chattisagarha
+Jharakhanda
+Uttarakhanda
+Telangana
+
+
+
+
+
+
+Suleimania
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Atropatene Occidentalis
+Chaharmahal et Bakhtiari
+Segestania et Baluchistania
+Kohgiluyeh et Boyer Ahmad
+Persis
+Gilania
+Hamadan
+Elam
+Harmozia
+Kermanshah
+Susiana
+Curdistania
+Bushehr
+Luristania
+Semnan
+Teheranum
+Provincia Isfahanensis
+Carmania
+Ardebilia
+Atropatene Orientalis
+Markazi
+Mazandarania
+Zengana
+Golestan
+Casbinum
+Comum
+provincia Iasdensis
+Chorasania Meridionalis
+Chorasania Razavi
+Chorasania Septentrionalis
+Ariobarzanes
+
+Höfuðborgarsvæðið
+Norðurland eystra
+Norðurland vestra
+
+
+
+
+Aprutium
+Lucania
+Bruttium
+
+Aemilia et Romania
+Forum Iulium et Venetia Iulia
+Latium
+
+Langobardia
+Marchia Anconitana
+Molisium
+Pedemontium
+Apulia
+Sardinia
+
+Tuscia
+Tirolum Meridionale
+
+Vallis Augustana
+Venetia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tiba
+
+Fukuiensis
+
+
+
+
+
+
+Hyogoensis
+
+Ishikawaensis
+
+
+
+
+
+
+Praefectura Kyotensis
+Mieum
+
+
+Naganum
+Nagasacium
+Nara
+Niigata
+Oita
+
+Osaka
+
+Saitamaënsis
+Siga
+
+
+
+
+Tokium
+
+
+Vacaiama
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Comitatus Maqueni
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pisphecum
+
+
+
+
+
+regio Oschensis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Insulae Gilbertinae
+
+Insulae Phoenicis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pyeongyang
+
+
+
+
+
+
+
+
+
+
+Pusanum
+Seulum
+
+
+
+
+
+
+Kuangiu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kazachstania Septentionalis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dulcis Vallis
+Provincia Centralis
+
+
+Sabaragamuva
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alytus
+Couna
+Memela
+Marijampolė
+
+Šiauliai
+Tauragė
+Telšiai
+Utena
+Vilna
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Duneburgum
+
+
+
+Mitavia
+
+Acta
+
+
+Liba
+
+
+
+
+
+
+
+Riga
+
+
+
+
+Woldemaria
+Vindovia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Casablanca et Settatum
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bender
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Castrum Novum
+
+Catharum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ialuit
+
+Kwajalein
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Stobi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Astibus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Draudacum
+
+
+
+
+
+
+
+
+
+
+
+Strumnitza
+
+
+
+
+
+Bamako
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cayia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Burgus
+Birchircara
+
+Birmula
+
+Floriana
+
+
+
+Għargħur
+Għaxaq
+Gudia
+Gżira
+Ħamrun
+Iklin
+Mdina
+Mġarr
+Mqabba
+Msida
+Mtarfa
+Senglea
+Kalkara
+
+
+
+
+
+Marzascala
+
+Mellieħa
+Mosta
+
+
+Naxxar
+
+Pembroke (Melitta)
+
+
+
+
+
+
+Portus Sancti Iuliani
+
+
+Santa Venera
+
+
+Cortina
+Swieqi
+
+
+
+Caccia
+
+
+Żabbar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aquae Caldae
+California Inferior
+California Inferior Meridionalis
+Campesis
+Chiapae
+Chihuahua
+Coahuila
+Colima
+Mexicopolis
+Durangum
+Guanahuatum
+Guerrero
+Hidalgum
+Xaliscum
+Civitas Mexici
+Mechoacana
+Morelum
+Naiaritis
+Nova Legio
+Guaxaca
+Puebla
+Queretarum
+Quintana Roo
+Sanctus Ludovicus Potosius
+Sinaloa
+Sonora
+Tabascum
+Tamaulipae
+Tlascala
+Veracrux
+Iucatania
+Zacatecae
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Maputo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cano
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Drenthia
+Frisia
+Geldria
+Groninga
+Limburgum
+Brabantia Septentrionalis
+Hollandia Septentrionalis
+Ultraiectum
+Zelandia
+Hollandia Australis
+Transisalania
+Flevolandia
+Aggerhusium
+Buskerudia
+Finmarchia
+Maeria et Raumsdalus
+Nordlandia
+
+Foldia orientalis
+Rogalandia
+Telemarchia
+Troms
+Foldia occidentalis
+Nidrosiana
+Terra Interior
+Agda
+Vestlandia
+
+
+
+
+
+
+
+Aivo
+
+
+
+
+
+
+
+Achelandia
+
+Cantuaria
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regio Amazonum
+Regio Ancashensis
+Regio Apurimacensis
+Regio Arequipensis
+Regio Aiacuchensis
+Regio Caiamarcensis
+Provincia Callaënsis
+Regio Cuscensis
+Regio Huancavelicensis
+Regio Huanucensis
+Regio Icensis
+Regio Iuninensis
+Regio Libertatis
+Regio Lambayequensis
+Regio Limensis
+Regio Laureti
+Regio Fluminis Matris Dei
+Regio Moqueguensis
+Regio Pascensis
+Regio Piurensis
+Regio Punensis
+Regio Sancti Martini
+Regio Tacnensis
+Regio Tumbensis
+Regio Ucaialensis
+
+Insulae Supra Ventum
+Insulae Infra Ventum
+
+Insulae Marchionis
+
+
+
+
+Provincia Oro
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regio Ilocana
+Vallis Cagayan
+Luconia Media
+Bicol Region
+Visayas Occidentalis
+Visayas Media
+Visayas Orientalis
+
+Mindanao Septemtrionalis
+Regiō Dabaēnsis
+
+
+Regio Mindanai Islamici Autonoma
+
+
+
+
+Baluchistania
+
+Pengabum
+Sindia
+Casmiria Libera
+Gilgit et Baltistania
+
+Palatinatus Silesiae Inferioris
+Palatinatus Cuiaviae et Pomeraniae
+Palatinatus Lodziensis
+Palatinatus Lublinensis
+Vaivodatus Lubucensis
+Palatinatus Poloniae Minoris
+Palatinatus Masoviae
+Palatinatus Opoliensis
+Palatinatus Subcarpaticus
+Palatinatus Podlachiae
+Palatinatus Pomeraniae
+Palatinatus Silesiae
+Palatinatus Sanctae Crucis
+Palatinatus Varmiae et Masuriae
+vaivodatus Poloniae Maioris
+Palatinatus Pomeraniae occidentalis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Urbs Sancti Ioannis de Portu Divite
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lacinia Gazetica
+Cisiordania
+Aviarum
+Districtus Pacensis seu Beiensis
+
+Brigantia
+Albicastrum
+Aeminium
+Ebora
+Ossonoba
+Insulae Materiae
+Custodia
+Collipo
+Olisipo
+Portus Alacer
+Portus Cale
+Scalabis
+Caetobriga
+
+Villa Regia
+Verurium
+
+
+
+
+Hatohobei
+
+Koror
+Melekeok
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Guaira
+
+Missiones
+
+
+
+
+
+Urbs Assumptionis
+
+
+Doha
+
+
+
+
+
+
+
+
+
+Aradinum
+Argeș
+
+
+Bistrița-Năsăud
+Botoșani
+
+Brașov
+
+
+Caraș-Severin
+Claudiopolis
+Constantia
+
+Dâmbovița
+
+Galați
+
+
+
+Ialomița
+Iassium
+Maramureș
+Mehedinți
+Mureș
+Neamț
+
+
+
+Satmarinum
+Cibinium
+
+
+Timiș
+
+
+
+
+Călărași
+
+
+
+Voivodina
+Adygeia
+Altai
+Territorium Altaicum
+Regio Amurensis
+Regio Archangelopolitana
+Regio Astrachanensis
+Baschkiria
+Regio Bielogrodensis
+regio Branscensis
+Buriatia
+Tsetsenia
+Regio Celiabinscensis
+Districtus autonomus Tschucoticus
+Tschuvassia
+Daghestania
+Ingussetia
+Regio Ircutensis
+Regio Analeptriana
+Kabardino-Balkaria
+Regio Kaliningradensis
+Calmuccia
+Regio Calugensis
+Karaczaevo-Circassia
+Res Publica Carelia
+Regio Kemerovensis
+Territorium Fortunianum
+Chakassia
+
+Regio Kirovensis
+
+Regio Costromensis
+Territorium Crasnodarianum
+Regio Kurganensis
+Regio Kurschensis
+Regio Leninopolitana
+Regio Aquitilietana
+Regio Magadanensis
+Mari El
+Mordovia
+Regio Moscuensis
+Moscua
+Regio Murmanica
+Districtus autonomus Neneticus
+Regio Novogardiensis Inferior
+Regio Novogardiensis
+Regio Novosibirscensis
+Regio Omiensis
+Regio Oropolitana
+Regio Orelensis
+Regio Pensensis
+territorium Maritimum
+Regio Pscoviensis
+Regio Rostoviensis
+Regio Resaniensis
+Iacutia
+Regio Sachalinensis
+Regio Samarensis
+Petropolis
+Regio Saratoviensis
+Ossetia Septentrionalis
+Regio Smolenscensis
+Territorium Stauropolitanum
+Regio Sverdloviensis
+Regio Tamboviensis
+Tatarstania
+Regio Tomensis
+Regio Tulensis
+Regio Tueriensis
+Regio Tumenensis
+Tuva
+Udmurtia
+Simbirium
+Regio Volodimiriensis
+Regio Volgogradensis
+Regio Vologdensis
+Regio Voronegiensis
+Districtus autonomus Iamalo-Neneticus
+Regio Iaroslaviensis
+Regio autonoma Iudaica
+Territorium Permicum
+Territorium Crasnoiarense
+territorium Camtschaticum
+Territorium Transbaicalicum
+
+Kigali
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nilus Albus
+
+
+
+
+Cordofania Australis
+
+
+
+Cordofania Borealis
+
+
+
+
+Blekingia
+Gävleborg Comitatus
+Gothlandiae Comitatus
+Hallandia
+
+Iunecopiae Comitatus
+Calmariae Comitatus
+Dalecarliae Comitatus
+Cronobergiae Comitatus
+Botnia septentrionalis
+Orebrogiae Comitatus
+Gothiae Orientalis Comitatus
+Sudermannia
+Upsaliae Comitatus
+Varmelandiae Comitatus
+Botniae Occidentalis Comitatus
+Norlandiae Occidentalis Comitatus
+Vestmanniae Comitatus
+Holmiae Comitatus
+Scaniae Comitatus
+Provincia Gothiae Occidentalis
+
+
+
+Castra ad Fluvium Frigidum
+
+
+
+
+Municipium Ampletii
+Collium
+
+
+Municipium urbanum Celeiae
+
+Municipium Circovii
+Municipium Circhinae
+
+Municipium Rivi Nigri in Carinthia
+
+
+
+
+
+Municipium Dravoburgi
+
+
+
+
+
+
+
+
+
+Municipium Hydriae
+
+Bistertia Illyrica
+
+Insulae
+
+Municipium Canalis Aesontini
+
+Municipium Caporeti
+
+
+Iustinopolis
+
+Municipium urbanum Carnioburgi
+
+Municipium Gurkfeldi
+
+
+Municipium urbanum Labaci
+
+Longaticum
+
+
+
+
+Metulum
+
+
+
+
+
+Municipium urbanum Belmurae
+
+
+
+Goritia Nova
+
+
+
+
+Municipium Sancti Petri super Piucha
+
+Arae Postumiae
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Municipium Sexanae
+
+
+
+Municipium urbanum Colationis
+
+
+
+
+
+
+
+Municipium Tulmini
+Municipium Tiuelis
+Municipium Praetorii Latobicorum
+Municipium Fori in Lubelino
+
+
+
+Municipium Vipacci
+
+
+Nauportus
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Municipium Lithopolis
+
+
+
+
+
+
+
+
+
+
+
+
+
+Municipium urbanum Marburgi
+
+
+
+
+Municipium urbanum Novae Urbis
+
+Piranum
+
+
+
+
+
+
+Poetovium
+Recta in Carinthia
+
+
+
+
+
+
+Municipium Sancti Petri et Vertoibae
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Municipium Ancariae
+
+
+Neosolium
+Posonium
+Cassovia
+Nitria
+Epuries
+Trenčín
+Tirnava
+Solna
+
+
+
+
+
+Aqua Viva
+Ecclesia Nova
+Domenianus
+Fagetanum
+Florentinum
+Burgus Maior
+Marinum
+Mons Viridarium
+Olnanum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gubernium Epiphaniensis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Insulae Sancti Pauli et Amstelodamum
+Kerguelen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bāncōcum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regio autonoma Badachschania Montana
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aschchabadum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pordonnium
+Acroenus
+Araratus
+Amasea
+Attalea
+
+
+
+
+
+
+Claudiopolis
+
+Prusa
+
+
+Hieropolis
+
+Hadrianopolis
+Elazığ
+
+
+
+Cerasus
+
+
+
+Constantinopolis
+Smyrna
+
+Caesarea in Cappadocia
+
+Macissus
+
+Cotyaeum
+Melitene
+
+
+
+
+
+
+
+Sangarius
+
+Sinope
+Sebastea
+
+Tocat
+Trapezus
+
+Edessa
+
+
+
+Ancyra
+
+Hakkâri
+Iconium
+
+
+
+
+
+
+
+
+
+
+Germanicopolis
+
+Chorzene
+
+
+
+Igdıria
+
+
+
+
+
+
+
+
+
+Tabacum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Taipeium
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Regio Circassiensis
+Regio Czernihoviensis
+Regio Czernovicensis
+Regio Dnepropetrovskensis
+Regio Donetskensis
+Regio Ivano-Frankivskensis
+Regio Charcoviensis
+Regio Chersonensis
+Regio Chmielniciensis
+Regio Kirovogradensis
+res publica autonoma Crimensis
+
+Regio Kioviensis
+Regio Luganskensis
+Regio Leopolitana
+Regio Nicolaopolitana
+Regio Odessana
+Regio Poltavensis
+Regio Rovnensis
+
+Regio Sumensis
+Regio Tarnopolitana
+Regio Vinniciensis
+Regio Volhyniensis
+Zakarpattia
+Regio Zaporizhiensis
+Regio Zitomiriensis
+
+
+
+
+Insula Howland
+
+
+
+Navassa Insula
+
+
+Alasca
+
+Arcansia
+
+
+Coloratum
+Connecticuta
+
+Delavaria
+
+
+Havaii
+Iova
+Idahum
+Illinoesia
+
+Cansia
+Kentukia
+Ludoviciana
+Massachusetta
+Terra Mariae
+Cenomannica
+Michigania
+
+Missuria
+Mississippia
+
+Carolina Septentrionalis
+Dacota Septentrionalis
+Nebrasca
+Nova Hantonia
+Nova Caesarea
+Novum Mexicum
+Nivata
+Novum Eboracum
+Ohium
+Oclahoma
+Oregonia
+Pennsilvania
+Rhodensis Insula
+Carolina Meridionalis
+Dacota Meridionalis
+Tennesia
+Texia
+Uta
+
+Mons Viridis
+Vasingtonia
+Visconsinia
+Virginia Occidentalis
+Vyomina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Karakalpakia
+
+
+Taskentum
+
+
+
+
+
+
+
+
+
+Amazones
+
+
+
+
+Civitas Bolivarensis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nghệ An
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aana
+
+
+Faasaleleaga
+Gagaemauga
+Vaa-o-Fonoti
+
+
+Satupaitea
+
+Itu Asau
+
+
+
+
+
+
+
+
+
+
+
+Muhafaza Sabua
+
+
+
+
+
+
+
+
+
+
+
+Ibbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Zuluvia-Nativitas
+Civitas Libera
+Promontorium Orientale
+
+
+Promontorium Septemtrionale
+Limpopoënsis
+Provincia boreoccidentalis
+Promontorium Occidentale
+
+
+
+
+
+
+
+
+
+
+Manica
+
+
+
+
+
+
+
+
+

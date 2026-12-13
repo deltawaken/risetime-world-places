@@ -1,0 +1,5 @@
+title: Risetime World Places
+description: An offline list of the world's inhabited places, built to cover the territory rather than to rank cities.
+theme: jekyll-theme-minimal
+include: [FORMAT.md, METHOD.md, ATTRIBUTION.md, CHANGELOG-DATA.md]
+exclude: [scripts/, data/, work/, inputs/, dist/, node_modules/, package.json, requirements.txt, bootstrap.sh, SOURCES.lock, BUILD.lock]

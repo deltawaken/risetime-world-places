@@ -1,0 +1,13 @@
+# SOURCES (generated from SOURCES.lock by build.py)
+
+Data version 2026.12.12+r01 (schema 1.1), inputs fetched 2026-12-12.
+
+- allCountries.zip: GeoNames daily dump | https://download.geonames.org/export/dump/allCountries.zip | sha256 59431e99c35ef8c4a3d8a870bb3737cb2252bca8748ee26381690c212da3ad66 | 422598449 bytes
+- alternateNamesV2.zip: GeoNames daily dump | https://download.geonames.org/export/dump/alternateNamesV2.zip | sha256 ecbdcfc83872a134c73a035143480d8c145f95a6bfdbcc8f6f629d7831e87b12 | 205223739 bytes
+- countryInfo.txt: GeoNames daily dump | https://download.geonames.org/export/dump/countryInfo.txt | sha256 79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04 | 32112 bytes
+- timezones.geojson.zip: timezone-boundary-builder 2026f (land) | https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026f/timezones.geojson.zip | sha256 2d160501c844d382233f30b0cd0db2533fe17f93a118a3d38959fe73e3ac20c3 | 52008272 bytes
+
+Parameters: H3 resolution 5, one place per cell (population, then feature rank, then distance to the cell centre, then GeoNames id), plus every PPLC and PPLA, every PPLA2 whose population is unknown or >= 5000, every place with population >= 15000, and every GeoNames class S site with feature code CMP STNB STNC STNE STNM STNR STNW that lies more than 100 km from every place kept by those rules; GeoNames feature codes dropped: PPLCH PPLH PPLQ PPLW PPLX; coordinates round(x*100); every language with at least 1000 non-empty names, and every regional file (pt-br, zh-tw...) with at least 100 non-empty names when its base language ships (145: am ar arz ast az azb ba be ber bg bn bo bpy br ca ce ceb ckb crh cs cv cy da de el en en-ca en-gb eo es et eu fa fi fr ga gan gan-hans gl glk gu ha he hi hr hsb ht hu hy hyw id it ja ja-hira ja-latn jv ka kk kk-arab kk-cn kk-cyrl kk-latn kk-tr kn ko ku ky la lld lt lv lzh mdf mg mhr mk ml mn mr mrj ms my mzn nan nb ne new nl nn no oc om or os pa pl pnb ps pt pt-br ro ru sah sco sh si sk sl so sq sr sr-ec sr-el sv sw szl ta te tg th tl tly tr tt ug uk ur uz vep vi war wuu xmf yi yue zh zh-cn zh-hans zh-hant zh-hk zh-mo zh-my zh-sg zh-tw zu).
+Regions (schema 1.1): GeoNames first-level administrative divisions (feature code ADM1) that own at least one kept place (3784 regions, 286737 places with a region); countries: the 250 codes of places.bin; names in every language with at least 1 non-empty names. No second-level divisions.
+Time zone: tz-boundary-builder land polygons, smallest polygon wins, nearest polygon when none contains the point.
+GeoNames data: CC BY 4.0, https://www.geonames.org. tz-boundary-builder: ODbL. Names added from OpenStreetMap (ODbL, (c) OpenStreetMap contributors) and Wikidata (CC0) are in the names/ tables.

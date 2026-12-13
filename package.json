@@ -1,0 +1,18 @@
+{
+  "name": "risetime-world-places",
+  "private": true,
+  "license": "MIT",
+  "description": "Regenerates, verifies, packages and publishes the Risetime world-places data files (no AI involved).",
+  "scripts": {
+    "bootstrap": "./bootstrap.sh",
+    "fetch": "./bootstrap.sh && .venv/bin/python -I scripts/fetch.py",
+    "build": "./bootstrap.sh && .venv/bin/python -I scripts/build.py",
+    "verify": "./bootstrap.sh && .venv/bin/python -I scripts/verify.py",
+    "check": "./bootstrap.sh && .venv/bin/python -I scripts/check.py",
+    "package": "./bootstrap.sh && .venv/bin/python -I scripts/package.py",
+    "pages": "./bootstrap.sh && .venv/bin/python -I scripts/pages.py",
+    "all": "npm run fetch && npm run build && npm run verify && npm run package && npm run pages",
+    "update": "npm run fetch -- --update-lock && npm run build && npm run verify && npm run package && npm run pages",
+    "dump": ".venv/bin/python -I scripts/dump.py"
+  }
+}

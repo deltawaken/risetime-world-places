@@ -1,0 +1,251 @@
+#RWP1 eo 2026121201 250
+Andoro
+Unuiĝintaj Arabaj Emirlandoj
+Afganujo
+Antigvo-Barbudo
+Angvilo
+Albanujo
+Armenujo
+Angolo
+Antarkto
+Argentino
+Usona Samoo
+Aŭstrujo
+Aŭstralio
+Arubo
+Alando
+Azerbajĝano
+Bosnio-Hercegovino
+Barbado
+Bangladeŝo
+Belgujo
+Burkino
+Bulgarujo
+Barejno
+Burundo
+Benino
+Saint-Barthélemy
+Bermudoj
+Brunejo
+Bolivio
+Kariba Nederlando
+Brazilo
+Bahamoj
+Butano
+Buvet-Insulo
+Bocvano
+Belorusujo
+Belizo
+Kanado
+Kokosinsuloj
+Demokratia Respubliko Kongo
+Centr-Afrika Respubliko
+Kongolo
+Svisujo
+Ebur-Bordo
+Kukinsuloj
+Ĉilio
+Kameruno
+Ĉinujo
+Kolombio
+Kostariko
+Kubo
+Kabo-Verdo
+Kuracao
+Kristnaskinsulo
+Kipro
+Ĉeĥujo
+Germanujo
+Ĝibutio
+Danujo
+Dominiko
+Domingo
+Alĝerio
+Ekvadoro
+Estonujo
+Egipto
+Okcidenta Saharo
+Eritreo
+Hispanujo
+Etiopujo
+Finnlando
+Fiĝoj
+Insuloj Falklandoj
+Mikronezio
+Ferooj
+Francujo
+Gabono
+Unuiĝinta Reĝlando
+Grenado
+Kartvelujo
+Franca Gviano
+Gernezejo
+Ganao
+Ĝibraltaro
+Gronlando
+Gambio
+Gvineo
+Gvadelupo
+Ekvatora Gvineo
+Grekujo
+Sud-Georgio kaj Sud-Sandviĉinsuloj
+Gvatemalo
+Gvamo
+Gvineo-Bisaŭo
+Gujano
+Honkongo
+Herda kaj Makdonaldaj Insuloj
+Honduro
+Kroatujo
+Haitio
+Hungarujo
+Indonezio
+Irlando
+Israelo
+Manksinsulo
+Hindujo
+Brita Hindoceana Teritorio
+Irako
+Irano
+Islando
+Italujo
+Ĵerzejo
+Jamajko
+Jordanio
+Japanujo
+Kenjo
+Kirgizistano
+Kamboĝo
+Kiribato
+Komoroj
+Sent-Kristofo kaj Neviso
+Nord-Koreo
+Sud-Koreo
+Kuvajto
+Kejmanoj
+Kazaĥstano
+Laoso
+Libano
+Sent-Lucio
+Liĥtenŝtejno
+Sri-Lanko
+Liberio
+Lesoto
+Litovujo
+Luksemburgo
+Latvujo
+Libio
+Maroko
+Monako
+Moldavujo
+
+Sankt-Marteno
+Madagaskaro
+Marŝaloj
+Nord-Makedonio
+Malio
+Mjanmao
+Mongolujo
+Makao
+Nord-Marianoj
+Martiniko
+Maŭritanujo
+Moncerato
+Malto
+Maŭricio
+Maldivoj
+Malavio
+Meksiko
+Malajzio
+Mozambiko
+Namibio
+Nov-Kaledonio
+Niĝero
+Norfolkinsulo
+Niĝerio
+Nikaragvo
+Nederlando
+Norvegujo
+Nepalo
+Nauro
+Niuo
+Nov-Zelando
+Omano
+Panamo
+Peruo
+Franca Polinezio
+Papuo-Nov-Gvineo
+Filipinoj
+Pakistano
+Pollando
+Sent-Piero kaj Mikelono
+Pitkarna Insulo
+Puerto-Riko
+Palestino
+Portugalujo
+Belaŭo
+Paragvajo
+Kataro
+Reunio
+Rumanujo
+Serbio
+Rusujo
+Ruando
+Saŭda Arabujo
+Salomonoj
+Sejŝeloj
+Sudano
+Svedujo
+Singapuro
+Sent-Heleno
+Slovenujo
+Svalbardo kaj Jan-Majen-insulo
+Slovakujo
+Siera-Leono
+San-Marino
+Senegalo
+Somalujo
+Surinamo
+Sud-Sudano
+Sao-Tomeo kaj Principeo
+Salvadoro
+Sankt-Marteno Nederlanda
+Sirio
+Svazilando
+Turkoj kaj Kajkoj
+Ĉado
+Francaj Sudaj kaj Antarktaj Teritorioj
+Togolo
+Tajlando
+Taĝikujo
+Tokelao
+Orienta Timoro
+Turkmenujo
+Tunizio
+Tongo
+Turkujo
+Trinidado kaj Tobago
+Tuvalo
+Tajvano
+Tanzanio
+Ukrajno
+Ugando
+Usonaj malgrandaj insuloj
+Usono
+Urugvajo
+Uzbekujo
+Vatikano
+Sent-Vincento kaj la Grenadinoj
+Venezuelo
+Britaj Virgulininsuloj
+Usonaj Virgulininsuloj
+Vjetnamo
+Vanuatuo
+Valiso kaj Futuno
+Samoo
+
+Jemeno
+Majoto
+Sud-Afriko
+Zambio
+Zimbabvo

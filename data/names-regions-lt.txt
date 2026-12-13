@@ -1,0 +1,3785 @@
+#RWP1 lt 2026121201 3784
+Kaniljas
+Enkampas
+La Masana
+Ordinas
+Sant Chulija de Lorija
+
+Eskaldesas-Engordanias
+Abu Dabio emyratas
+Adžmanas
+Dubajaus emyratas
+Fudžeira
+Ras al Chaima
+Šardža
+Um al Kuvainas
+Badachšanas
+Badgiso provincija
+Baglano provincija
+Bamijano provincija
+Faraho provincija
+Farjabo provincija
+Gaznio provincija
+Goro provincija
+Helmando provincija
+Herato provincija
+Kabulo provincija
+Kapisos provincija
+Logaro provincija
+Nangarharo provincija
+Nimrūzo provincija
+Kandaharo provincija
+Kundūzo provincija
+Tacharo provincija
+Vardako provincija
+Zabulio provincija
+Paktikos provincija
+Balcho provincija
+Džouzdžano provincija
+Samangano provincija
+Sari Pulio provincija
+Kunaro provincija
+Lagmano provincija
+Paktijos provincija
+Chosto provincija
+Nuristano provincija
+Urozgano provincija
+Parvano provincija
+Daikondžio provincija
+Pandžširo provincija
+
+Šv. Jurgio parapija
+Šv. Jono parapija
+Šv. Marijos parapija
+Šv. Pauliaus parapija
+Šv. Petro parapija
+Šv. Pilypo parapija
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Beračio apskritis
+Diberio apskritis
+Duresio apskritis
+Elbasanio apskritis
+Fierio apskritis
+Girokasterio apskritis
+Korčės apskritis
+Kukesio apskritis
+Ležės apskritis
+Škoderio apskritis
+Tiranos apskritis
+Vliorės apskritis
+Aragacotno sritis
+Ararato sritis
+Armaviro sritis
+Gegarkuniko sritis
+Kotaiko sritis
+Lorio sritis
+Širako sritis
+Siuniko sritis
+Tavušo sritis
+Vajocdzoro sritis
+Jerevanas
+Bengelos provincija
+Bijės provincija
+Kabinda
+Šiaurės Kvanza
+Pietų Kvanza
+Kunenės provincija
+Huambo provincija
+Huilos provincija
+Malanžės provincija
+Namibo provincija
+Mošiko provincija
+Uižės provincija
+Zairo provincija
+Šiaurės Lunda
+Pietų Lunda
+Bengo provincija
+Luandos provincija
+
+
+
+Buenos Airės
+Katamarkos provincija
+Čiako provincija
+Čiubuto provincija
+Kordobos provincija
+Korjenteso provincija
+
+Entre Rioso provincija
+Formosos provincija
+Chuchujaus provincija
+La Pampos provincija
+La Riochos provincija
+Mendosos provincija
+Misioneso provincija
+Neukeno provincija
+Rio Negro provincija
+Saltos provincija
+San Chuano provincija
+San Luiso provincija
+Santa Kruso provincija
+Santa Fė provincija
+Santjago del Estero provincija
+Ugnies Žemės
+Tukumano provincija
+
+
+Rozos atolas
+Sveino sala
+
+Burgenlandas
+Karintija
+Žemutinė Austrija
+Aukštutinė Austrija
+Zalcburgas
+Štirija
+Tirolis
+Forarlbergas
+Viena
+Australijos sostinės teritorija
+Naujasis Pietų Velsas
+Šiaurinė Teritorija
+Kvinslandas
+Pietų Australija
+Tasmanija
+Viktorija
+Vakarų Australija
+
+
+
+Abšerono apskritis
+Agdžabadžio apskritis
+Agdamo provincija
+Agdašo apskritis
+Akstafos apskritis
+Agsu apskritis
+
+Astaros apskritis
+Baku
+Balakano apskritis
+Bardos apskritis
+Bejlagano apskritis
+Bilasuvaro apskritis
+Džebrailo apskritis
+Džalilabado apskritis
+Daškesano apskritis
+Šabrano apskritis
+Fuzulio apskritis
+Gadabajaus apskritis
+Gendžė
+Goranbojaus apskritis
+Geochajaus apskritis
+Hadžigabulo apskritis
+Išmišlio apskritis
+Ismailio apskritis
+Kalbadžaro apskritis
+Kiurdamiro apskritis
+
+Lankarano apskritis
+Leriko apskritis
+Masalio apskritis
+Mingečevyras
+
+Nachičevanės autonominė respublika
+Neftchalos apskritis
+Oguzo apskritis
+Kabalos apskritis
+Kako apskritis
+Kazacho apskritis
+Gobustano apskritis
+Kubos apskritis
+Kubadlio apskritis
+Kusaro provincija
+Saatlio apskritis
+Sabirabado apskritis
+Šakio apskritis
+Šekis
+Saljano apskritis
+
+Šamkiro apskritis
+Samuko apskritis
+Siazano apskritis
+Sumgajitas
+Šušos apskritis
+Tartaro apskritis
+Tovuzo apskritis
+Udžaro apskritis
+Chačmazo apskritis
+
+
+Kojalio apskritis
+
+Jardimlio apskritis
+Jevlako apskritis
+Jevlachas
+Zangelano sritis
+Zakatala apskritis
+Zardabo sritis
+Bosnijos ir Hercegovinos Federacija
+Serbų respublika
+Brčko apygarda
+Kristaus bažnyčios parapija
+Šv. Andriejaus parapija
+Šv. Jokūbo parapija
+Šv. Jono parapija
+Šv. Juozapo parapija
+Šv. Liucijos parapija
+Šv. Mykolo parapija
+Šv. Petro parapija
+Šv. Pilypo parapija
+Šv. Tomo parapija
+Dakos sritis
+Khulnos sritis
+Radžšahio sritis
+Čitagongo sritis
+Barisalo sritis
+Silhato sritis
+Rangpuro sritis
+Maimensingho sritis
+Briuselio-sostinės regionas
+Flandrija
+Valonija
+Muhuno Kilpos regionas
+Kaskadų regionas
+Centrinis regionas
+Vidurio Rytų regionas
+Vidurio Šiaurės regionas
+Vidurio Vakarų regionas
+Vidurio Pietų regionas
+Rytų regionas
+Aukštutinių Baseinų regionas
+Šiaurės regionas
+Vidurio Plokščiakalnio regionas
+Sahelio regionas
+Pietvakarių regionas
+Blagojevgrado sritis
+Burgaso sritis
+Dobričo sritis
+Gabrovo sritis
+
+Chaskovo sritis
+Kirdžalų sritis
+Kiustendilo sritis
+Lovečo sritis
+Montanos sritis
+Pazardžiko sritis
+Perniko sritis
+Pleveno sritis
+Plovdivo sritis
+Razgrado sritis
+Rusės sritis
+Šumeno sritis
+Silistros sritis
+Sliveno sritis
+Smoliano sritis
+Sofijos sritis
+Stara Zagoros sritis
+Tergovištės sritis
+Varnos sritis
+Veliko Tirnovo sritis
+Vidino sritis
+Vracos sritis
+Jambolo sritis
+Muharako muchafaza
+Sostinės muchafaza
+Pietų muchafaza
+Šiaurės muchafaza
+Bubanzos provincija
+Bururio provincija
+Kankuzo provincija
+Kibitokės provincija
+Gitegos provincija
+Kajanzos provincija
+Kirundo provincija
+Makambos provincija
+Mujingos provincija
+Ngozio provincija
+Rutanos provincija
+Rujigio provincija
+Budžumbura Meri provincija
+Bužumbūros kaimiškoji provincija
+
+Aliborio departamentas
+Atakoros departamentas
+Atlanto departamentas
+Borgu departamentas
+Kalvų departamentas
+Kufo departamentas
+Dongos departamentas
+Pakrantės departamentas
+Mono departamentas
+Uemės departamentas
+Plynaukštės departamentas
+Zu departamentas
+Hamiltono parapija
+Hamiltonas
+Sendiso parapija
+Vorviko parapija
+Belaito rajonas
+Brunėjaus–Muaros rajonas
+Temburongo rajonas
+Tutongo rajonas
+Čukisakos departamentas
+Kočabambos departamentas
+Beni departamentas
+La Paso departamentas
+Oruro departamentas
+Pando departamentas
+Potosi departamentas
+Santa Kruso departamentas
+Tarichos departamentas
+Boneras
+
+Sint Eustatijus
+Akrė
+Alagoasas
+Amapa
+Amazonė
+Bahija
+Seara
+Federalinė sritis
+Espirito Santas
+Pietų Mato Grosas
+Maranjanas
+Mato Grosas
+Minas Žeraisas
+Para
+Paraiba
+Parana
+Piaujis
+Rio de Žaneiras
+Šiaurės Rio Grandė
+Pietų Rio Grandė
+Rondonija
+
+Santa Katarina
+San Paulas
+Seržipė
+Gojasas
+Pernambukas
+Tokantinsas
+Biminis
+Katės sala
+Eksuma
+
+Ilgoji sala
+
+Dantytoji sala
+Harboro sala
+
+Aklinsas
+Friportas
+Berio salos
+San Salvadoro sala
+Blek Pointas
+Centrinis Abakas
+Centrinis Androsas
+Centrinė Eleutera
+Kreivoji sala
+Rytų Didžioji Bahama
+Grand Kėjus
+Houp Taunas
+Mangrovė Kėjus
+
+Šiaurės Abakas
+Šiaurės Androsas
+Šiaurės Elutera
+
+Pietų Abakas
+Pietų Androsas
+Pietų Elutera
+Ispanų Velsas
+Vakarų Didžioji Bahama
+Bumtango rajonas
+Čukos apskritis
+
+
+
+Haa apskritis
+Luncės apskritis
+Mongaro apskritis
+Paro apskritis
+Pemagačelo apskritis
+Punakos apskritis
+Samtsės apskritis
+Samdrupo Džongcharo apskritis
+Džemgchango apskritis
+Trašigango apskritis
+Timfu regionas
+Trongsos apskritis
+Vangde Podrango apskritis
+Gasos rajonas
+Trašijangstės apskritis
+Centrinis rajonas
+Ganzio rajonas
+Kgalagadžio rajonas
+Kgatlengo rajonas
+Kvenengo rajonas
+Šiaurės rytų rajonas
+Pietryčių rajonas
+Pietų rajonas
+Šiaurės vakarų rajonas
+
+
+
+
+
+
+
+Bresto sritis
+Gomelio sritis
+Gardino sritis
+Minskas
+Minsko sritis
+Mogiliavo sritis
+Vitebsko sritis
+Belizo rajonas
+Kajo rajonas
+Korosalio rajonas
+Orendž Volko rajonas
+Stan Kryko rajonas
+Toledo rajonas
+
+Britų Kolumbija
+
+Naujasis Bransvikas
+Niufaundlandas ir Labradoras
+Naujoji Škotija
+Ontarijas
+Princo Edvardo sala
+Kvebekas
+Saskačevanas
+Jukonas
+Šiaurės Vakarai
+Nunavutas
+Ekvatorius
+Rytų Kasajus
+
+Žemutinis Kongas
+Maniema
+Šiaurės Kivu
+Pietų Kivu
+Žemutinė Uelė
+Aukštutinė Katanga
+
+Aukštutinė Uelė
+Ituris
+Kasajus
+Kvangas
+Kvilu
+
+
+Vidurinis Kasajus
+Mai Ndombės provincija
+
+Šiaurės Ubangis
+
+
+Tanganikos provincija
+Čopas
+Čuapa
+Bamingis-Bangoranas
+Žemutinis Kotas
+Aukštutinis Kotas
+Mamberė-Kadėjus
+Aukštutinis Mbomu
+Kemas
+Lobajė
+Mbomu
+Nana-Mamberė
+Uaka
+Uhamas
+Uhamas-Pendė
+
+Nana-Grebizis
+Sanga-Mbaerė
+Ombela-Mpokas
+Bangis
+
+
+
+Buenzos regionas
+Kvilu regionas
+Lekumu regionas
+Likualos regionas
+Niario regionas
+Plato regionas
+Sangos regionas
+Baseino regionas
+Brazavilis
+Kuvetės regionas
+Vakarų Kuvetės regionas
+
+Argau
+Apencelis-Inerodenas
+Apencelis-Auserodenas
+Berno kantonas
+Bazelio sritis
+Baselstadas
+Fribūro kantonas
+Ženevos kantonas
+Glaruso kantonas
+Graubiundenas
+Juros kantonas
+Liucernos kantonas
+Nešatelio kantonas
+Nidvaldenas
+Obvaldenas
+Sankt Galeno kantonas
+Šafhauzeno kantonas
+Zoloturno kantonas
+Švico kantonas
+Turgau
+Tičinas
+Uris
+Vo
+Valė
+Cugo kantonas
+Ciuricho kantonas
+Bas-Sasandros apskritis
+Dengelės apskritis
+
+
+
+Savaneso apskritis
+Vale du Bandamos apskritis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaiso regionas
+Aiseno regionas
+Antofagastos regionas
+Araukanijos regionas
+Atakamos regionas
+Bio Bijaus regionas
+Kokimbo regionas
+Išvaduotojo Generolo Bernardo O'Higinso regionas
+Magelano ir Čilės Antarktidos regionas
+Maulės regionas
+Santjago metropolinis regionas
+Los Lagoso regionas
+Tarapakos regionas
+Arikos ir Parinakotos regionas
+Los Rioso regionas
+Njublės regionas
+Rytų regionas
+Pakrantės regionas
+Šiaurės Vakarų regionas
+Vakarų regionas
+Pietvakarių regionas
+Adamavos regionas
+Centrinis regionas
+Tolimosios Šiaurės regionas
+Šiaurės regionas
+Pietų regionas
+
+Džedziangas
+Dziangsi
+Dziangsu
+Dzilinas
+Činghajus
+Fudzianas
+Heilongdziangas
+Henanas
+Hebei
+Hunanas
+Hubėjus
+Sindziangas
+Tibeto autonominis regionas
+
+Guangsi
+Guidžou
+Liaoningas
+Vidinė Mongolija
+Ningsia
+
+Šanchajus
+Šansi
+Šandongas
+Šaansi
+Tiandzinas
+Junanas
+Guangdongas
+Hainanas
+Sičuanas
+Čongčingas
+Amazonės departamentas
+Antiokijos departamentas
+Araukos departamentas
+Atlantiko departamentas
+Kaketos departamentas
+Kaukos departamentas
+Sesaro departamentas
+Čioko departamentas
+Kordobos departamentas
+Guavjarės departamentas
+Guainijos departamentas
+Uilos departamentas
+Gvachiros departamentas
+Metos departamentas
+Narinjo departamentas
+Šiaurės Santandero departamentas
+Putumajo departamentas
+Kindijo departamentas
+Risaraldos departamentas
+San Andresas ir Providensija
+Santandero departamentas
+Sukrės departamentas
+Tolimos departamentas
+Valje del Kaukos departamentas
+Vaupeso departamentas
+Vičados departamentas
+Kasanarės departamentas
+Kundinamarkos departamentas
+Bogota
+Bolivaro departamentas
+Bojakos departamentas
+Kaldaso departamentas
+Magdalenos departamentas
+Alachuelos provincija
+Kartago provincija
+Gvanakastės provincija
+Heredijos provincija
+Limono provincija
+Puntarenaso provincija
+San Chosė provincija
+Pinar del Rijo provincija
+
+Matansaso provincija
+
+Kamagvėjaus provincija
+Sjego de Avilos provincija
+Sjenfuegoso provincija
+Granmos provincija
+Gvantanamo provincija
+Holgino provincija
+Las Tunaso provincija
+Sankti Spirituso provincija
+Kubos Santjago provincija
+Vilja Klaros provincija
+Artemisos provincija
+Majabekės provincija
+Boa Vista
+Brava
+
+Paulio savivaldybė
+Ribeira Grandė
+Salas
+San Visentės savivaldybė
+Mosteiroso savivaldybė
+Praja
+Santa Katarinos savivaldybė
+Santa Kruso savivaldybė
+San Domingosas
+San Filipė
+San Migelis
+Tarafalis
+Porto Novas
+Ribeira Brava
+Santjago Ribeira Grandės savivaldybė
+Santa Katarinos savivaldybė
+San Lorenso dos Organjoso savivaldybė
+San Salvador do Mundas
+San Nikolau Tarafalis
+Famagustos apygarda
+Kirenijos apygarda
+Larnakos apygarda
+Nikosijos apygarda
+Limasolio apygarda
+Pafoso apygarda
+
+Pietų Moravijos kraštas
+Pietų Čekijos kraštas
+Vysočinos kraštas
+Karlovi Varų kraštas
+Hradec Kralovės kraštas
+Libereco kraštas
+Olomouco kraštas
+Moravijos-Silezijos kraštas
+Pardubicių kraštas
+Pilzeno kraštas
+Vidurio Čekijos kraštas
+Ūsčio kraštas
+Zlyno kraštas
+Badenas-Viurtembergas
+Bavarija
+Brėmenas
+Hamburgas
+Hesenas
+Žemutinė Saksonija
+Šiaurės Reinas-Vestfalija
+Reino kraštas-Pfalcas
+Saro kraštas
+Šlėzvigas-Holšteinas
+Brandenburgas
+Meklenburgas-Pomeranija
+Saksonija
+Saksonija-Anhaltas
+Tiuringija
+Berlynas
+Ali Sabiho regionas
+Oboko regionas
+Tadžuros regionas
+Dikilio regionas
+Džibučio regionas
+Artos regionas
+Sostinės regionas
+Vidurio Jutlandijos regionas
+Šiaurės Jutlandijos regionas
+Zelandijos regionas
+Pietų Danijos regionas
+Šv. Andriaus parapija
+Šv. Dovydo parapija
+Šv. Jurgio parapija
+Šv. Jono parapija
+Šv. Juozapo parapija
+Šv. Luko parapija
+Šv. Morkaus parapija
+Šv. Patriko parapija
+Šv. Pauliaus parapija
+Šv. Petro parapija
+Azua provincija
+Boruko provincija
+Baraonos provincija
+
+Duartės provincija
+Espailjato provincija
+Indepensijos provincija
+La Altagrasijos provincija
+Ilajaus Pinjo provincija
+La Romanos provincija
+Maria Trinidad Sančesas
+Monte Kristi provincija
+Pedernaleso provincija
+Puerto Platos provincija
+Hermanaso Mirabalo provincija
+Samanos provincija
+Sančeso Ramireso provincija
+San Chuano provincija
+San Pedro de Makoriso provincija
+Santjago provincija
+Santjago Rodrigezo provincija
+Valverdės provincija
+El Seibo provincija
+Hato Majoro provincija
+La Vegos provincija
+Monsenjoro Nuelio provincija
+Monte Platos provincija
+San Kristobalio provincija
+
+Peravijos provincija
+San Chose de Okovos provincija
+Santo Domingo provincija
+Alžyro vilaja
+Batnos vilaja
+Konstantinos vilaja
+Medėjos vilaja
+Mostaganemo vilaja
+Orano vilaja
+Saidos vilaja
+Setifo vilaja
+Tiareto vilaja
+Tizi Uzu vilaja
+Tlemseno vilaja
+Bedžajos vilaja
+Biskros vilaja
+Blidos vilaja
+Buiros vilaja
+Dželfos vilaja
+Gelmos vilaja
+Džidželio vilaja
+Laguato vilaja
+Maskaros vilaja
+Msilos vilaja
+Um el Buagio vilaja
+Sidi bel Abeso vilaja
+Skikdos vilaja
+Tebesos vilaja
+Adraro vilaja
+Ain Deflos vilaja
+Ain Temušento vilaja
+Anabos vilaja
+Bešaro vilaja
+Bordž Bu Areridžo vilaja
+Bumerdeso vilaja
+Šelifo vilaja
+Bajado vilaja
+Uedo vilaja
+Tarefo vilaja
+Gardajos vilaja
+Ilizio vilaja
+Chenšelos vilaja
+Milos vilaja
+Naamos vilaja
+Uarglos vilaja
+Relizano vilaja
+Suk Ahraso vilaja
+Tamanraseto vilaja
+Tindufo vilaja
+Tipazos vilaja
+Tisemsilto vilaja
+
+
+
+
+
+
+
+
+
+
+Galapagų provincija
+Asuajaus provincija
+Bolivaro provincija
+Kanjaro provincija
+Karčio provincija
+Čimboraso provincija
+Kotopaksio provincija
+El Oro provincija
+Esmeraldaso provincija
+Guajaso provincija
+Imbaburos provincija
+Lochos provincija
+Los Rioso provincija
+Manabi provincija
+Morona Santjago provincija
+Pastasos provincija
+Pičinčos provincija
+Tungurahvos provincija
+Samoros-Činčipės provincija
+Sukumbijoso provincija
+Napo provincija
+Oreljanos provincija
+Santa Elenos provincija
+Santo Domingo de los Cačilaso provincija
+Harju apskritis
+Hyju apskritis
+Rytų Viru apskritis
+Jervos apskritis
+Jegevos apskritis
+Lenės apskritis
+Vakarų Viru apskritis
+Pernu apskritis
+Pelvos apskritis
+Raplos apskritis
+Sarės apskritis
+Tartu apskritis
+Valgos apskritis
+Viljandžio apskritis
+Veru apskritis
+Dakahlijos muchafaza
+Raudonosios Jūros muchafaza
+Beheiros muchafaza
+Fajumo muchafaza
+Garbijos muchafaza
+Aleksandrijos muchafaza
+Ismailijos muchafaza
+Gizos muchafaza
+Minufijos muchafaza
+Minjos muchafaza
+Kairo muchafaza
+Kaljubijos muchafaza
+Naujojo Slėnio muchafaza
+Šarkijos muchafaza
+Sueco muchafaza
+Asuano muchafaza
+Asjuto muchafaza
+Beni Sueifo muchafaza
+Port Saido muchafaza
+Dumjato muchafaza
+Kafr eš Šeicho muchafaza
+Matruho muchafaza
+Kenos muchafaza
+Sohago muchafaza
+Pietų Sinajaus muchafaza
+Šiaurės Sinajaus muchafaza
+Luksoro muchafaza
+Anseba
+Debubas
+Pietinė Raudonoji Jūra
+Gaš Barka
+Maekelis
+Šiaurinė Raudonoji Jūra
+Balearų salos
+La Riocha
+Madridas
+Mursija
+Navara
+Astūrija
+Kantabrija
+Andalūzija
+Aragonas
+Kanarų salos
+Kastilija ir La Manča
+Kastilija ir Leonas
+Katalonija
+Estremadūra
+Galisija
+Baskija
+Valensija
+Seuta
+Melilja
+Adis Abeba
+Afarų regionas
+Amherų regionas
+Benišangul-Gumuzo regionas
+Diredava
+Gambelos regionas
+Hararių regionas
+Oromijos regionas
+Somalių regionas
+Tigrajų regionas
+
+
+Sidamų regionas
+
+Ūsima
+Pietvakarių Suomija
+
+Vidurio Hemė
+Pirkanma
+Peijenės Hemė
+Kiumenlaksas
+Pietų Karelija
+Pietų Savas
+Šiaurės Savas
+Šiaurės Karelija
+Vidurio Suomija
+Pietų Pohjanma
+Pohjanma
+Vidurio Pohjanma
+Šiaurės Pohjanma
+Kainū
+Lapija
+Centrinis Fidžio padalinys
+Rytinis Fidžio padalinys
+Šiaurinis Fidžio padalinys
+
+Vakarinis Fidžio padalinys
+
+Ponpėjaus valstija
+Čiukas
+Japas
+Norojaras
+
+Sandojus
+Streimojus
+Suvurojus
+Vagaras
+Il de Fransas
+Centras
+Burgundija–Franš Kontė
+
+Aukštutinė Prancūzija
+Grand Estas
+Luaros kraštas
+Bretanė
+Naujoji Akvitanija
+Oksitanija
+Overnė-Rona-Alpės
+Provansas-Alpės-Žydrasis Krantas
+
+Estuarijos provincija
+Aukštutinės Ogovės provincija
+Viduriniosios Ogovės provincija
+Ngunio provincija
+Niangos provincija
+Ogovės-Ivindo provincija
+Ogovės-Lolo provincija
+Pajūrio Ogovės provincija
+Volijo-Ntemo provincija
+Anglija
+Šiaurės Airija
+Škotija
+Velsas
+Šv. Andriaus parapija
+Šv. Dovydo parapija
+Šv. Jurgio parapija
+Šv. Jono parapija
+Šv. Morkaus parapija
+Šv. Patriko parapija
+
+Abchazija
+Adžarija
+Tbilisis
+Gurija
+Imeretija
+Kachetija
+Kvemo Kartlis
+Mccheta-Mtianetija
+Rača-Lečchumis ir Kvemo Svanetija
+Samegrelas - Zemo Svanetija
+Samcchė-Džavachetija
+Šida Kartlis
+
+Šv. Petro parapija (Gernsis)
+Tortevalo parapija
+Šv. Ksavero parapija
+Foresto parapija
+Šv. Martyno parapija
+Šv. Andriaus parapija (Gernsis)
+Sent Piter Portas
+Kastelo parapija
+Šv. Samsono parapija
+
+Didžiosios Akros regionas
+Ašančio regionas
+Vidurio regionas
+Rytų regionas
+Šiaurės regionas
+Voltos regionas
+Vakarų regionas
+Aukštutinis Rytų regionas
+Aukštutinis Vakarų regionas
+
+
+
+
+
+
+
+Kujalekas
+Kekata
+Semersukas
+
+Avanatos savivaldybė
+Bandžulis
+Žemutinės Upės padalinys
+Viduriniosios Upės padalinys
+Aukštutinės Upės padalinys
+Vakarinis padalinys
+Šiaurinio Kranto padalinys
+
+Bokės regionas
+Kindijos regionas
+Faranos regionas
+Kankano regionas
+Labės regionas
+Mamu regionas
+Nzerekorės regionas
+
+Anobono provincija
+Šiaurės Bioko provincija
+Pietų Bioko provincija
+Centro Pietų provincija
+Ke Ntemo provincija
+Litoralės provincija
+Vele Nzaso provincija
+
+Atonas (Graikija)
+Rytų Makedonijos ir Trakijos periferija
+Centrinės Makedonijos periferija
+Vakarų Makedonijos periferija
+Tesalija
+Epyro periferija
+Jonijos salų periferija
+Vakarų Graikijos periferija
+Centrinės Graikijos periferija
+Peloponeso periferija
+Atikos periferija
+Šiaurės Egėjo periferija
+Pietų Egėjo periferija
+
+Aukštutinio Verapaso departamentas
+Žemutinio Verapaso departamentas
+Čimaltenango departamentas
+Čikimulos departamentas
+El Progreso departamentas
+Eskuintlos departamentas
+Gvatemalos departamentas
+Huehuetenango departamentas
+Isabalio departamentas
+Chalapos departamentas
+Chutiapos departamentas
+Peteno departamentas
+Kecaltenango departamentas
+Kičės departamentas
+Retalhuleu departamentas
+Sakatepekeso departamentas
+San Markoso departamentas
+Santa Rosos departamentas
+Sololos departamentas
+Sučitepekeso departamentas
+Totonikapano departamentas
+Sakapos departamentas
+
+
+
+
+
+
+Dededas
+
+
+
+
+
+
+
+
+
+
+
+
+Bafatos regionas
+Kinaros regionas
+Ojo regionas
+Bolamos regionas
+Kašeu regionas
+Tombali regionas
+Gabu regionas
+Bisau
+Biombo regionas
+Barima-Vainis
+Kujunis-Mazarunis
+Demerara-Mahaika
+Rytų Berbisas-Koranteinas
+Esekibo salos-Vakarų Demerara
+Mahaika-Berbisas
+Pomeronas-Supenamas
+Potaras-Siparunis
+Aukštutinė Demerara-Berbisas
+Aukštutinis Takutu-Aukštutinis Esekibas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Atlantidos departamentas
+Čolutekos departamentas
+Kolono departamentas
+Komajagvos departamentas
+Kopano departamentas
+Korteso departamentas
+El Paraiso departamentas
+Fransisko Morasano departamentas
+Grasjas a Dioso departamentas
+Intibukos departamentas
+Bahijos salos
+La Paso departamentas
+Lempiros departamentas
+Okotepekės departamentas
+Olančo departamentas
+Santa Barbaros departamentas
+Valjės departamentas
+Joro departamentas
+Bjelovaro–Bilogoros apskritis
+Brodo–Posavinos apskritis
+Dubrovnikų–Neretvos apskritis
+Istrijos apskritis
+Karlovaco apskritis
+Koprivnicų–Križevcų apskritis
+Krapinos–Zagorjės apskritis
+Likos–Senio apskritis
+Medžimurjės apskritis
+Osijeko–Baranijos apskritis
+Požegos–Slavonijos apskritis
+Primorjės–Kalnų Kotaro apskritis
+Šibeniko–Knino apskritis
+Sisako–Moslavinos apskritis
+Splito–Dalmatijos apskritis
+Varaždino apskritis
+Viroviticos–Podravinos apskritis
+Vukovaro–Srijemo apskritis
+Zadaro apskritis
+Zagrebo apskritis
+
+Nord Vestas
+Artibonitas
+Centras
+Nordas
+Nord-Estas
+Vestas
+Sudas
+Sed Estas
+Grand Ansė
+Nipesas
+Bač Kiškūnas
+Barania
+Bėkėšas
+Boršodas-Abaujus-Zemplėnas
+Budapeštas
+
+Fejėras
+Dėras-Mošonas-Šopronas
+Haidū Biharas
+Hevešas
+Komaromas-Estergomas
+Nogradas
+Peštas
+Šomodis
+Sabolčas-Satmaras-Beregas
+Jasas-Nadkūnas-Solnokas
+Tolna
+Vašas
+Vesprėmas
+Zala
+Ačehas
+
+Benkulus
+Džakarta
+Džambis
+Centrinė Java
+Rytų Java
+Džokjakarta
+Vakarų Kalimantanas
+Pietų Kalimantanas
+Centrinis Kalimantanas
+Rytų Kalimantanas
+Lampungas
+Vakarų Nusa Tengara
+Rytų Nusa Tengara
+Centrinis Sulavesis
+Pietryčių Sulavesis
+Vakarų Sumatra
+Šiaurės Sumatra
+Molukai
+Šiaurės Molukai
+Vakarų Java
+Šiaurės Sulavesis
+Pietų Sumatra
+Bantenas
+Gorontalas
+Bankos-Belitungo salos
+Papua
+Riau
+Pietų Sulavesis
+Vakarų Papua
+Riau salos
+Vakarų Sulavesis
+Šiaurės Kalimantanas
+Pietvakarių Papua
+
+
+
+Konachtas
+Lensteris
+Mansteris
+Alsteris
+Pietų apskritis
+Centrinė apskritis
+Šiaurės apskritis
+Haifos apskritis
+Tel Avivo apskritis
+Jeruzalės apskritis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Andamanų ir Nikobarų salos
+Andhra Pradešas
+Asamas
+Čandigarchas
+Delis
+Gudžaratas
+Harjana
+Himačal Pradešas
+Džamu ir Kašmyras
+Kerala
+Lakšadvipas
+Maharaštra
+Manipuras
+Meghalaja
+Karnataka
+Nagalandas
+Orisa
+Pudučeris
+Pandžabas
+Radžasthanas
+Tamilnadas
+
+Vakarų Bengalija
+Sikimas
+Arunačal Pradešas
+Mizoramas
+
+Biharas
+Madhja Pradešas
+Utar Pradešas
+Čhatisgarhas
+Džharkhandas
+Utarakhandas
+Telangana
+
+
+Al Ambar gubernija
+Basra
+Al Mutanos gubernija
+Al Kadisijos gubernija
+Suleimanijos gubernija
+Babilono gubernija
+
+Dahuko muchafaza
+Di Karo gubernija
+Dijalos gubernija
+Erbilo gubernija
+Kerbelos gubernija
+Kirkuko gubernija
+Maisano gubernija
+Ninevijos muchafaza
+Vasito gubernija
+Nadžafo gubernija
+Saladino gubernija
+
+Vakarų Azerbaidžano provincija
+Čeharmehalio ir Bachtiarijos provincija
+Sistano ir Beludžistano provincija
+Kohgilujės ir Bojerahmedo provincija
+Farso provincija
+Gilano provincija
+Hamadano provincija
+Ilamo provincija
+Hormozgano provincija
+Kermanšaho provincija
+Chuzestano provincija
+Kurdistano provincija
+Bušehro provincija
+Lurestano provincija
+Semnano provincija
+Teherano provincija
+Isfahano provincija
+Kermano provincija
+Ardebilio provincija
+Rytų Azerbaidžano provincija
+Merkezio provincija
+Mazenderano provincija
+Zendžano provincija
+Golestano provincija
+Kazvino provincija
+Kumo provincija
+Jezdo provincija
+Pietų Chorasano provincija
+Rezavio Chorasano provincija
+Šiaurės Chorasano provincija
+Alborzo provincija
+Austurlandas
+Sostinės regionas
+Rytų Nordurlandas
+Vakarų Nordurlandas
+Sudurlandas
+Sudurnesas
+Vestfirdiras
+Vesturlandas
+Abrucai
+Bazilikata
+Kalabrija
+Kampanija
+Emilija-Romanija
+Friulis-Venecija Džulija
+Lacijus
+Ligūrija
+Lombardija
+Markė
+Molizė
+Pjemontas
+Apulija
+Sardinija
+Sicilija
+Toskana
+Trentinas-Alto Adidžė
+Umbrija
+Aostos Slėnis
+Venetas
+
+
+
+Klarendono parapija
+Hanoverio parapija
+Mančesterio parapija
+Portlando parapija
+Saint Endrius
+Šventosios Anos parapija
+Šventosios Katerinos parapija
+Šventosios Elžbietos parapija
+Saint Džeimso parapija
+Šventosios Marijos Parapija
+Švento Tomaso parapija
+Treloni parapija
+Vestmorelando parapija
+Kingstono parapija
+Balkos muchafaza
+Karako muchafaza
+Tafilos muchafaza
+Mafrako muchafaza
+Amano muchafaza
+Zarkos muchafaza
+Irbido muchafaza
+Maano muchafaza
+Adžluno muchafaza
+Akabos muchafaza
+Džarašo muchafaza
+Madabos muchafaza
+Aičio prefektūra
+Akitos prefektūra
+Aomorio prefektūra
+Čibos prefektūra
+Ehimės prefektūra
+Fukujaus prefektūra
+Fukuokos prefektūra
+Fukušimos prefektūra
+Gifu prefektūra
+Gunmos prefektūra
+Hirosimos prefektūra
+
+Hiogo prefektūra
+Ibarakio prefektūra
+Išikavos prefektūra
+Ivatės prefektūra
+Kagavos prefektūra
+Kagošimos prefektūra
+Kanagavos prefektūra
+Kočio prefektūra
+Kumamoto prefektūra
+Kioto prefektūra
+Mijės prefektūra
+Mijagio prefektūra
+Mijadzakio prefektūra
+Nagano prefektūra
+Nagasakio prefektūra
+Naros prefektūra
+Nijigatos prefektūra
+Oitos prefektūra
+Okajamos prefektūra
+Osakos prefektūra
+Sagos prefektūra
+Saitamos prefektūra
+Šigos prefektūra
+Šimanės prefektūra
+Šidzuokos prefektūra
+Točigio prefektūra
+Tokušimos prefektūra
+Tokijas
+Totorio prefektūra
+Tojamos prefektūra
+Vakajamos prefektūra
+Jamagatos prefektūra
+Jamagučio prefektūra
+Jamanašio prefektūra
+Okinavos prefektūra
+Nairobio sritis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Biškekas
+Ču sritis
+Džalal Abado sritis
+Naryno sritis
+Talaso sritis
+Isyk Kulio sritis
+Ošo sritis
+Batkeno sritis
+Kampong Čiamo provincija
+Kampong Čiango provincija
+Kampong Spu provincija
+Kampong Tomo provincija
+Kandalo provincija
+Kog Kongo provincija
+Kratės provincija
+Modulkirio provincija
+Pursuato provincija
+Prėja Vicharo provincija
+Prei Vengo provincija
+Sting Trengo provincija
+Svei Rengo provincija
+Tako provincija
+Kampoto provincija
+Pnompenis
+Ratanakirio provincija
+Sijem Ripo provincija
+Bantėj Mančėjaus provincija
+Kepo provincija
+Odaro Mičėjaus provincija
+Sianukvilis
+Batambango provincija
+Pailino provincija
+
+Gilberto salos
+
+Fenikso salos
+Anžuanas
+Grand Komoras
+Mohelis
+Nikola Tauno Kristaus Bažnyčios parapija
+Šventosios Onos Sendi parapija
+Šventojo Jurgio Bastero parapija
+Šventojo Jurgio Džindžerlendo parapija
+Šventojo Jokūbo Vindvordo parapija
+Šventojo Jono Kapistero parapija
+Šventojo Jono Figtri parapija
+Kajono Šventosios Marijos parapija
+Šventojo Pauliaus Kapistero parapija
+Saint Paulo Čarlestouno parapija
+Šventojo Petro Bastero parapija
+Šventojo Tomo Loulando parapija
+Šventojo Tomo Midl Ailendo parapija
+Šventosios Trejybės Palmeto Pointo parapija
+Čagango provincija
+Pietų Hamgiongo provincija
+Pietų Hvanghės provincija
+Šiaurės Hvanghės provincija
+Kangvono provincija
+Šiaurės Pchenjano provincija
+Pchenjanas
+Jangango provincija
+
+Pietų Pchenjano provincija
+Šiaurės Hamgiongo provincija
+Rasonas
+
+Čedžu
+Šiaurės Džolos provincija
+Šiaurės Čungčongo provincija
+Kangvono provincija
+Busanas
+Seulas
+Inčonas
+Kiongi provincija
+Šiaurės Kiongsango provincija
+Tegu
+Pietų Džolos provincija
+Pietų Čungčongo provincija
+Kvandžu
+Tedžonas
+Pietų Kiongsango provincija
+Ulsanas
+Sedžongas
+Al Asimos muchafaza
+Al Achmadžio muchafaza
+Al Džahros muchafaza
+Al Farvanijos muchafaza
+Havalio muchafaza
+Mubarak Al Kabiro muchafaza
+
+
+
+
+
+
+Almatos sritis
+
+Akmolos sritis
+Aktobės sritis
+
+Atyrau sritis
+Vakarų Kazachstano sritis
+Baikonyras
+Mangyštau sritis
+Turkestano sritis
+Pavlodaro sritis
+Karagandos sritis
+
+
+
+Kostanajaus sritis
+Kyzylordos sritis
+Rytų Kazachstano sritis
+
+Šiaurės Kazachstano sritis
+Žambylo sritis
+Atapu provincija
+Tiampasako provincija
+Huaphano provincija
+Udomsajaus provincija
+Sainjabulio provincija
+Siankuano provincija
+Kamuvanės provincija
+Luang Namtos provincija
+Luang Prabango provincija
+Fongsalio provincija
+Salavano provincija
+Savanaketo provincija
+Bokeo provincija
+Bolikamsajaus provincija
+Vientiano prefektūra
+Sekongo provincija
+
+
+Beiruto muchafaza
+Kalnų Libano muchafaza
+Pietų Libano muchafaza
+Nabatijos muchafaza
+Bekos muchafaza
+Šiaurės Libano muchafaza
+
+
+Ans Lavua
+Kastrio kvartalas
+Šuazelis
+Deneris
+Gros Ailetas
+Labori
+Mikudas
+Sufrieras
+Vju Fortas
+Balcersas
+Ešenas
+Gamprinas
+Maurenas
+Plankenas
+Rugelis
+Šanas
+Šelenbergas
+Tryzenas
+Tryzenbergas
+Vaducas
+
+
+
+
+
+
+
+
+
+Bongo apskritis
+Nimbos apskritis
+Sinoės apskritis
+Grand Basos apskritis
+Grand Keip Maunto apskritis
+Merilando apskritis
+Montserado apskritis
+Bomi apskritis
+Grand Kru apskritis
+Margibio apskritis
+River Seso apskritis
+Grand Gedeho apskritis
+Lofos apskritis
+Gbarpolu apskritis
+River Gi apskritis
+Berea rajonas
+Buta Butės rajonas
+Leribės rajonas
+Mafetengo rajonas
+Maseru rajonas
+Mohales Huko rajonas
+Mokotlongo rajonas
+Cgačas Neko rajonas
+Cgutingo rajonas
+Taba Cekos rajonas
+Alytaus apskritis
+Kauno apskritis
+Klaipėdos apskritis
+Marijampolės apskritis
+Panevėžio Apskritis
+Šiaulių apskritis
+Tauragės apskritis
+Telšių apskritis
+Utenos apskritis
+Vilniaus apskritis
+Dykircho kantonas
+Echternacho kantonas
+Ešo kantonas
+Grėvenmacherio kantonas
+Liuksemburgo kantonas
+Meršo kantonas
+Redanžo kantonas
+Rėmicho kantonas
+Vilco kantonas
+Aizkrauklės rajonas
+Alūksnės savivaldybė
+Balvų rajonas
+Bauskės rajonas
+Cėsių savivaldybė
+Daugpilis
+Duobelės savivaldybė
+Gulbenės savivaldybė
+Jėkabpilio savivaldybė
+
+Jelgavos rajonas
+
+Kraslavos rajonas
+Kuldygos rajonas
+Liepoja
+Limbažių rajonas
+Ludzos rajonas
+Maduonos savivaldybė
+Uogrės savivaldybė
+Preilių savivaldybė
+Rėzeknė
+Rėzeknės savivaldybė
+Ryga
+Saldaus savivaldybė
+Talsų savivaldybė
+Tukumo savivaldybė
+Valkos savivaldybė
+
+Ventspilis
+Ventspilio savivaldybė
+Adažių savivaldybė
+Kekavos savivaldybė
+Lyvanų savivaldybė
+Marupės savivaldybė
+Uolainės savivaldybė
+Aukštutinės Dauguvos savivaldybė
+Ruopažų savivaldybė
+Salaspilio savivaldybė
+Saulkrastų savivaldybė
+Siguldos savivaldybė
+Smiltenės savivaldybė
+Pietų Kuršo savivaldybė
+Varaklianų savivaldybė
+Džabal al Achdaro savivaldybė
+Džufros savivaldybė
+Kufros savivaldybė
+Mardžo savivaldybė
+Nukat al Chamso savivaldybė
+Zavijos savivaldybė
+
+Darnos savivaldybė
+Gato savivaldybė
+Misratos savivaldybė
+Murzuko savivaldybė
+Naluto savivaldybė
+Sabhos savivaldybė
+Surto savivaldybė
+Tripolio savivaldybė
+Vadi al Šati savivaldybė
+Butnano savivaldybė
+
+Džfaros savivaldybė
+Murgubo savivaldybė
+Vahato savivaldybė
+Vadi al Hajos savivaldybė
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gagaūzija
+Kišiniovo municipijus
+
+Naujųjų Anėnų rajonas
+Belcis
+Basarabiaskos rajonas
+
+Bričenio rajonas
+Kahulio rajonas
+Kantemyro rajonas
+Kelerašio rajonas
+Keušenio rajonas
+Čimišlijos rajonas
+Kriulenio rajonas
+Dondušenio rajonas
+Drokijos rajonas
+Dubosarų rajonas
+Jedineco rajonas
+Feleščio rajonas
+Floreščio rajonas
+Glodenio rajonas
+Hinčeščio rajonas
+Jalovenio rajonas
+Leovos rajonas
+Nisporenio rajonas
+Oknicos rajonas
+Orhėjaus rajonas
+Rezinos rajonas
+Raškanio rajonas
+Sindžerėjaus rajonas
+Šoldeneščio rajonas
+Sorokos rajonas
+Štefan Vodės rajonas
+Strešenio rajonas
+Taraklijos rajonas
+Teleneščio rajonas
+Ungenio rajonas
+Andrijevicos opština
+Baro opština
+Beranės opština
+Bijelo Polė
+Budvos opština
+Cetinės opština
+Danilovgrado opština
+Herceg Novis
+Kolašino opština
+Kotoras
+Moikovacas
+Nikšičiaus opština
+Plavo opština
+Plevlios opština
+Plužinės opština
+Podgoricos opština
+Rožajės opština
+Šavniko opština
+Tivato opština
+Ulcinio opština
+Žabliako opština
+
+
+
+
+Analamanga
+Vakinankaratra
+Isijo regionas
+Bongolava
+Haute Matsijatra
+Amaroni Manija
+Ihorombė
+Atsimo-Atsinanana
+
+
+Atsinanana
+Analandžirofas
+Alotra-Mangoras
+Boenis
+Sofijos regionas
+Betsiboka
+Melakis
+Atsimo-Andrefana
+Androjus
+Anosio regionas
+Menabė
+Dianos regionas
+Savos regionas
+Ailinglaplapas
+Ailukas
+Arnas
+
+Ebonas
+Enivetokas
+Džabatas
+Džaluitas
+Kilis
+Kvadžaleinas
+Laė
+Libas
+
+
+Maloelapas
+
+Milis
+Namdrikas
+Namu
+
+Udžaė
+
+
+
+Aračinovo savivaldybė
+Berovo savivaldybė
+Bitolos savivaldybė
+Bogdancio savivaldybė
+Bosiolovo savivaldybė
+Brvenicos savivaldybė
+Centrinės Župos savivaldybė
+Češinovo-Oblešovo savivaldybė
+Čučer-Sandevo savivaldybė
+Delčevo savivaldybė
+
+Dolnenio savivaldybė
+
+Gradsko savivaldybė
+Ilindeno savivaldybė
+Karbinčio savivaldybė
+Kičevo savivaldybė
+Kočanio savivaldybė
+Končės savivaldybė
+Kratovo savivaldybė
+Kriva Palankos savivaldybė
+Krivogaštanio savivaldybė
+Kruševo savivaldybė
+Lipkovo savivaldybė
+Lozovo savivaldybė
+Makedonijos Kamenicos provincija
+Negotino savivaldybė
+Novo Selo savivaldybė
+Pechčevo savivaldybė
+
+Plasnicos savivaldybė
+Probištipo savivaldybė
+Radovišo savivaldybė
+Rankovcės savivaldybė
+Reseno savivaldybė
+
+Sopištės savivaldybė
+
+Štipo savivaldybė
+Studeničanio savivaldybė
+Šventosios Nikolės savivaldybė
+Tercės savivaldybė
+Vasilevo savivaldybė
+
+Vinicos savivaldybė, Makedonija
+
+Zelenikovo savivaldybė
+Želino savivaldybė
+Zrnovcio savivaldybė
+Bogovinjės savivaldybė
+Čaškos savivaldybė
+Debaro savivaldybė
+
+Gostivaras
+Jegunovcės savivaldybė
+Kavadarčio savivaldybė
+Kumanovo savivaldybė
+Makedonijos Brodo savivaldybė
+
+
+Ochrido savivaldybė
+Prilepo savivaldybė
+Marvrovo ir Rostušos savivaldybė
+
+Strugos savivaldybė
+Strumicos savivaldybė
+Tetovo savivaldybė
+
+
+Debarcos savivaldybė
+
+Bamakas
+Kajeso regionas
+Mopčio regionas
+Segu regionas
+Sikaso regionas
+Kulikoro regionas
+Tombuktu regionas
+Gao regionas
+Kidalio regionas
+Taudenio regionas
+
+Rachinų valstija
+Činų valstija
+Ajejarvadžio regionas
+Kačinų valstija
+Kajinų valstija
+Kajahų valstija
+Mandalajaus regionas
+Sagaino regionas
+Šanų valstija
+Tanintajio regionas
+Monų valstija
+Magvės regionas
+Bago regionas
+Jangono regionas
+
+Archangajaus aimakas
+Bajanchongoro aimakas
+Bajan Ulegėjaus aimakas
+Dornodo aimakas
+Rytų Gobio aimakas
+Vidurinio Gobio aimakas
+Dzabchano aimakas
+Gobio Altajaus aimakas
+Chentėjaus aimakas
+Kobdo aimakas
+Chubsugulo aimakas
+Pietų Gobio aimakas
+Pietinio Changajaus aimakas
+Selengės aimakas
+Suche Batoro aimakas
+Tiobo aimakas
+Ubso aimakas
+
+Bulgano aimakas
+Darchan Ulo aimakas
+Gobisumbero aimakas
+Orchono aimakas
+
+
+
+
+
+
+
+Hod eš Šargio vilaja
+Hod el Garbis
+Asabos vilaja
+Gorgolo vilaja
+Braknos vilaja
+Trarzos vilaja
+Adraro vilaja
+Dachlet Nuadibu vilaja
+Tagantas
+Gidimakos vilaja
+Tiris Zemuro vilaja
+Inširio vilaja
+
+
+
+Saint Antonis
+Saint Piteris
+Atardas
+Balzanas
+Birgu
+
+Birzebudžia
+
+Dinglis
+Floriana
+Fontana
+Gajnsilemas
+Garbas
+Garguras
+Gašakas
+Gudža
+Gzira
+Hamrūnas
+Iklinas
+Mdina
+Mgaras
+Mkaba
+Msida
+Mtarfa
+Isla
+Kalkara
+Kercemas
+Kirkopas
+Lidža
+Luka
+Marsa
+
+Marsašlokas
+Meliha
+Mosta
+Munšaras
+Naduras
+Našaras
+
+Pembrukas
+Pieta
+Kormis
+Krendis
+Viktorija
+Safis
+San Gvanas
+Sent Džuliansas
+San Lavrencas
+San Polo Bėjus
+Santa Venera
+Sanatas
+Sidživis
+Slima
+Svikis
+Taršinas
+Tašbišas
+Valeta
+Šagra
+Šeukidža
+Šgaira
+Zabaras
+Zebudžas
+Zebudžas
+Zeitūnas
+Zurikas
+Blek Riverio rajonas
+Flako rajonas
+Gran Porto rajonas
+Mokos rajonas
+Pamplemuso rajonas
+Plen Vilemo rajonas
+Port Luiso rajonas
+Rivjer diu Ramparo rajonas
+Savano rajonas
+Agalega
+
+Rodrigesas
+Adū atolas
+Lamu atolas
+Alif Daalo atolas
+Alif Alifo atolas
+Ba atolas
+Dchalo atolas
+Faafu Atolas
+Gaafu Alifo atolas
+Gaafo Daalo atolas
+Ha Atifo atolas
+Haa Daalu atolas
+Kaafo atolas
+Lchavijanio atolas
+Memu atolas
+Gnavijanio atolas
+Nunu atolas
+Ra atolas
+Šavjano atolas
+
+Vaavu atolas
+Centrinis regionas
+Šiaurės regionas
+Pietų regionas
+Aguaskaljentesas
+Žemutinė Kalifornija
+Žemutinė Pietų Kalifornija
+Kampečė
+Čiapasas
+Čihuahua
+Koahuila
+Kolima
+Meksikas
+Durangas
+Guanachuatas
+Gereras
+Idalgas
+Chaliskas
+Meksikas
+Mičoakanas
+Morelosas
+Najaritas
+Nuevo Leonas
+Oachaka
+Puebla
+Keretaras
+Kintana Roo
+San Luis Potosi
+Sinaloa
+Sonora
+Tabaskas
+Tamaulipasas
+Tlaskala
+Verakrusas
+Jukatanas
+Sakatekas
+Džohoras
+Kedahas
+Kelantanas
+Malaka
+Negeri Sambilanas
+Pahangas
+Perakas
+
+Penangas
+Saravakas
+Selangoras
+Terenganu
+
+Labuanas
+Sabahas
+Putradžaja
+Kabo Delgado provincija
+Gazos provincija
+Injambanės provincija
+Maputu provincija
+Sofalos provincija
+Nampulos provincija
+Njasos provincija
+Tetės provincija
+Zambezijos provincija
+Manikos provincija
+Maputu
+Chomaso regionas
+Kaprivio regionas
+Erongo regionas
+Hardapo regionas
+Karaso regionas
+Kunenės regionas
+Ohangvenos regionas
+Omahekės regionas
+Omusačio regionas
+Ošanos regionas
+Išikoto regionas
+Očosondžiupos regionas
+Rytų Kavango regionas
+Vakarų Kavango regionas
+Šiaurės provincija (Naujoji Kaledonija)
+Pietų provincija (Naujoji Kaledonija)
+Ištikimybės salų provincija
+Agadezo regionas
+Difos regionas
+Doso regionas
+Maradžio regionas
+Tahovos regionas
+Zinderio regionas
+
+Tilaberio regionas
+Lagosas
+Federalinė sostinės teritorija
+Oguno valstija
+Ava Ibomo valstija
+Kros Riverso valstija
+Kadunos valstija
+Katsinos valstija
+Anambros valstija
+Benujės valstija
+Borno valstija
+Imo valstija
+Kano valstija
+Kvaros valstija
+Nigerio valstija
+
+Adamava
+Deltos valstija
+Edo valstija
+Džigavos valstija
+Kebio valstija
+Kogio valstija
+Osuno valstija
+Tarabos valstija
+Jobės valstija
+Abija
+Baučio valstija
+Enugo valstija
+Ondo valstija
+Plato valstija
+Riverso valstija
+Sokoto valstija
+Bajelsos valstija
+Ebondžo valstija
+Ekičio valstija
+Gombės valstija
+Nasaravos valstija
+Zamfaros valstija
+Boako departamentas
+Karaso departamentas
+Činandegos departamentas
+Čontaleso departamentas
+Esteli departamentas
+Granados departamentas
+Chinotegos departamentas
+Leono departamentas
+Madriso departamentas
+Managvos departamentas
+Masajos departamentas
+Matagalpos departamentas
+Nueva Segovijos departamentas
+Rio San Chuano departamentas
+Rivaso departamentas
+Šiaurės Atlantiko autonominis regionas
+Pietų Atlantiko autonominis regionas
+Drentė
+Fryzija
+Gelderlandas
+Groningeno provincija
+Limburgo provincija
+Šiaurės Brabantas
+Šiaurės Olandija
+Utrechto
+Zelandijos provincija
+Pietų Olandija
+Overeiselis
+Flevolandas
+Akershusas
+Biuskeriudas
+Finmarkas
+Miorė ir Rumsdalis
+Nordlandas
+
+Estfoldas
+Rugalandas
+Telemarkas
+Trumsas
+Vestfoldas
+Triondelagas
+
+Agderis
+Vestlandas
+
+
+
+
+
+
+
+Aivas
+Anabaras
+Anibaras
+Baitis
+Ijuvas
+Uabo
+Jarenas
+
+Oklando regionas
+Plenčio įlankos regionas
+Kanterburio regionas
+Gisborno apskritis
+Houkis Bėjaus regionas
+Manavatu-Vanganujis
+Mariburo regionas
+
+Nortlendo regionas
+Otagas
+Soutlando regionas
+Taranakio regionas
+Vaikato regionas
+Velingtono regionas
+Vakarinės pakrantės regionas
+Tasmano apskritis
+Dachilijos regionas
+Al Batino pietų gubernija
+Vustos regionas
+Aš Šarkijos pietinė gubernija
+Muskato gubernija
+Musandamas
+Dofaras
+Dahiros regionas
+Buraimis
+
+Aš Šarkijos šiaurinė gubernija
+Bokas del Toro provincija
+Čiriki provincija
+Koklės provincija
+Kolono provincija
+Darjeno provincija
+Hereros provincija
+Los Santoso provincija
+Panamos provincija
+Kuna Jala
+Veragvaso provincija
+Embera Vounaanas
+Ngobė Buglė
+Vakarų Panamos provincija
+Amazonės departamentas
+Ankašo departamentas
+Apurimako departamentas
+Arekipos departamentas
+Ajakučo departamentas
+Kachamarkos departamentas
+
+Kusko departamentas
+Huankavelikos departamentas
+Huanuko departamentas
+Ikos departamentas
+Chunino departamentas
+La Libertado departamentas
+Lambajekės departamentas
+Limos departamentas
+Loreto departamentas
+Madre de Dioso departamentas
+Mokegvos departamentas
+Pasko departamentas
+Piuros departamentas
+Puno departamentas
+San Martino departamentas
+Taknos departamentas
+Tumbeso departamentas
+Ukajalio departamentas
+Limos provincija
+Priešvėjinės salos
+Pavėjinės salos
+Tuamotu-Gambijė salos
+Markizų salos
+
+Centrinė provincija
+Galfas
+Milne Bėjaus provincija
+Oro provincija
+Pietinis Kalnų regionas
+Vakarų provincija
+Bugenvilio autonominis regionas
+Čimbu provincija
+Rytų Kanų provincija
+Rytinė Naujosios Britanijos provincija
+Rytų Sepiko provincija
+Madango provincija
+Manuso provincija
+Morobės provincija
+Naujosios Airijos provincija
+Rytų Kalniečių provincija
+Rytų Naujosios Britanijos provincija
+Sandauno provincija
+Engos provincija
+Nacionalinė sostinės teritorija
+Helos provincija
+Dživakos provincija
+Ilokoso regionas
+Kagajano Slėnis
+Centrinis Lusonas
+Bikolo regionas
+Vakarų Visajai
+Centriniai Visajai
+Rytų Visajai
+Zamboangos pusiasalis
+Šiaurinis Mindanao
+Davao regionas
+
+Karaga
+Mindanao musulmonų autonominis regionas
+Kordiljeros administracinis regionas
+
+
+
+Beludžistanas
+Chaiber Pachtunchva
+Pandžabas
+Sindas
+Laisvasis Kašmyras
+Gilgitas-Baltistanas
+
+Žemutinės Silezijos vaivadija
+Kujavijos Pamario vaivadija
+Lodzės vaivadija
+Liublino vaivadija
+Liubušo vaivadija
+Mažosios Lenkijos vaivadija
+Mazovijos vaivadija
+Opolės vaivadija
+Pakarpatės vaivadija
+Palenkės vaivadija
+Pamario vaivadija
+Silezijos vaivadija
+Švento Kryžiaus vaivadija
+Varmijos Mozūrų vaivadija
+Didžiosios Lenkijos vaivadija
+Vakarų Pamario vaivadija
+Mikelonas
+
+
+
+Agvadilja
+
+
+
+Aresibas
+
+
+
+Bajamonas
+
+Kaguasas
+
+
+Karolina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Guainabas
+
+
+
+
+Isabela
+
+
+
+
+
+
+
+
+
+
+
+
+Majaguesas
+Moka
+
+
+
+
+
+
+Ponsė
+
+
+
+
+
+
+San Chuanas
+
+
+
+
+
+
+
+
+
+Vjekesas
+
+
+
+Gazos Ruožas
+Vakarų Krantas
+Aveiro apskritis
+Bežos apskritis
+Bragos apskritis
+Bragansos apskritis
+Kastelo Branko apskritis
+Koimbros apskritis
+Evoros apskritis
+Faro apskritis
+
+Gvardos apskritis
+Leirijos apskritis
+Lisabonos apskritis
+Portalegrės apskritis
+Porto apskritis
+Santaremo apskritis
+Setubalo apskritis
+Vijanos de Kastelo apskritis
+Vila Realo apskritis
+Vizou apskritis
+Azorai
+Aimelikas
+Airajus
+Angauras
+Hatohobėjus
+Kajangelis
+Kororas
+Melekokas
+Ngarardas
+Ngarčelongas
+Ngardmau
+Ngatpangas
+Ngčesaras
+Ngaremlengujis
+Ngivalas
+Peleliu
+Sonsorolis
+Aukštutinės Paranos departamentas
+Amambajaus departamentas
+Kaaguasu departamentas
+Kaasapos departamentas
+Centrinis departamentas
+Konsepsjono departamentas
+Kordiljeros departamentas
+Gvairos departamentas
+Itapujos departamentas
+Misioneso departamentas
+Njembuku departamentas
+Paragvari departamentas
+Prezidento Hajeso departamentas
+San Pedro departamentas
+Kanindeju departamentas
+Asunsjonas
+Aukštutinio Paragvajaus departamentas
+Bokerono departamentas
+Doha
+Chauras
+
+
+Um Salalas
+Vakros savivaldybė
+Al Daajenas
+
+
+Albos apskritis
+Arado apskritis
+Ardžešo apskritis
+Bakeu apskritis
+Bihoro apskritis
+Bistricos-Neseudo apskritis
+Botošanio apskritis
+Breilos apskritis
+Brašovo apskritis
+
+Buzeu apskritis
+Karašo-Severino apskritis
+Klužo apskritis
+Konstancos apskritis
+Kovasnos apskritis
+Dimbovicos apskritis
+Dolžo apskritis
+Galacio apskritis
+Goržo apskritis
+Hargitos apskritis
+Hunedoaros apskritis
+Jalomicos apskritis
+Jasų apskritis
+Maramurešo apskritis
+Mehedincio apskritis
+Murešo apskritis
+Niamco apskritis
+Olto apskritis
+Prahovos apskritis
+Selažo apskritis
+Satu Marės apskritis
+Sibiu apskritis
+Sučavos apskritis
+Teleormano apskritis
+Timišo apskritis
+Tulčos apskritis
+Vaslujaus apskritis
+Vilčos apskritis
+Vrančos apskritis
+Kelerašio apskritis
+Džurdžu apskritis
+Ilfovo apskritis
+
+Voivodina
+Adygėja
+Altajaus Respublika
+Altajaus kraštas
+Amūro sritis
+Archangelsko sritis
+Astrachanės sritis
+Baškirija
+Belgorodo sritis
+Briansko sritis
+Buriatija
+Čečėnija
+Čeliabinsko sritis
+Čiukčių autonominė apygarda
+Čiuvašija
+Dagestanas
+Ingušija
+Irkutsko sritis
+Ivanovo sritis
+Kabarda-Balkarija
+Karaliaučiaus sritis
+Kalmukija
+Kalugos sritis
+Karačiajų Čerkesija
+Karelijos Respublika
+Kemerovo sritis
+Chabarovsko kraštas
+Chakasija
+Chantų Mansija
+Kirovo sritis
+Komijos Respublika
+Kostromos sritis
+Krasnodaro kraštas
+Kurgano sritis
+Kursko sritis
+Leningrado sritis
+Lipecko sritis
+Magadano sritis
+Marių Respublika
+Mordvija
+Maskvos sritis
+Maskva
+Murmansko sritis
+Nencų autonominė apygarda
+Žemutinio Naugardo sritis
+Novgorodo sritis
+Novosibirsko sritis
+Omsko sritis
+Orenburgo sritis
+Oriolo sritis
+Penzos sritis
+Primorės kraštas
+Pskovo sritis
+Rostovo sritis
+Riazanės sritis
+Jakutija
+Sachalino sritis
+Samaros sritis
+Sankt Peterburgas
+Saratovo sritis
+Šiaurės Osetija
+Smolensko sritis
+Stavropolio kraštas
+Sverdlovsko sritis
+Tambovo sritis
+Tatarstanas
+Tomsko sritis
+Tulos sritis
+Tverės sritis
+Tiumenės sritis
+Tuva
+Udmurtija
+Uljanovsko sritis
+Vladimiro sritis
+Volgogrado sritis
+Vologdos sritis
+Voronežo sritis
+Jamalo Nencų autonominė apygarda
+Jaroslavlio sritis
+Žydų autonominė sritis
+Permės kraštas
+Krasnojarsko kraštas
+Kamčiatkos kraštas
+Užbaikalės kraštas
+Rytų provincija
+Kigalis
+Šiaurės provincija
+Vakarų provincija
+Pietų provincija
+Al Bahos emyratas
+Medinos emyratas
+Rytų Provincija
+Kasimo emyratas
+
+Asiro emyratas
+Hailo emyratas
+Mekos emyratas
+Šiaurinio Krašto emyratas
+Nadžrano regionas
+Džizano provincija
+Tabuko emyratas
+Džaufo emyratas
+Malaitos provincija
+Gvadalkanalio provincija
+Isabelės provincija
+Makiros-Ulavos provincija
+Temotu provincija
+Centrinė provincija
+Vakarų provincija
+Šuazelio provincija
+Renelo ir Belonos provincija
+
+Anse Bualo
+Anse Rojal
+Be Lazarė
+Baje Saint Ana
+Bo Valonas
+Bel Ombrė
+Kaskada
+
+Grand Anse Praslinas
+
+La Digė ir vidinės salos
+La Rivjer Angles
+Port Glo
+Les Mamelesas
+Chartumas
+Raudonosios Jūros vilajetas
+Džezira
+Kadarifas
+Baltojo Nilo vilajetas
+Žydrojo Nilo vilajetas
+Šiaurės vilajetas
+Vakarų Darfūras
+Pietų Darfūras
+Pietų Kordofanas
+Kasala
+Nilo Upės vilajetas
+Šiaurės Darfūras
+Šiaurės Kordofanas
+Senaras
+Rytų Darfūras
+Vidurio Darfūras
+
+Blekingės lėnas
+Jevleborgas
+Gotlando apygarda
+Halando lėnas
+Jemtlando lėnas
+Jonšiopingo lėnas
+Kalmaro lėnas
+Dalarna
+Kronobergo lėnas
+Norbotenas
+Erebru lėnas
+Esterjotlando lėnas
+Siodermanlandas lėnas
+Upsalos lėnas
+Vermlando lėnas
+Vesterbotenas
+Vesternorlandas
+Vestmanlandas
+Stokholmo lenas
+Skonės lėnas
+Vestra Jotalando lėnas
+
+
+
+Aidovščina
+Beltincio savivaldybė
+Bledo savivaldybė
+Bochinio savivaldybė
+Borovnicos savivaldybė
+Boveco savivaldybė
+Brdos savivaldybė
+Brežicės savivaldybė
+Brezovicos savivaldybė
+Celjės miesto savivaldybė
+Cerkle na Gorenskjemo savivaldybė
+Cerknicos savivaldybė
+Cerknas
+Črenšovcio savivaldybė
+Črna na Koroškemo savivaldybė
+Črnomelio savivaldybė
+Divačos savivaldybė
+Dobrepolės savivaldybė
+Dol pri Liublianos savivaldybė
+Dornavos savivaldybė
+Dravogrado savivaldybė
+Dupleko savivaldybė
+Gorenja vas Poljanės savivaldybė
+Gorišnicos savivaldybė
+
+Gorni Grado savivaldybė
+Gornio Petrovco savivaldybė
+Grosuplės savivaldybė
+Hrastniko savivaldybė
+Hrpelje-Kozinos savivaldybė
+
+Igas
+Ilirska Bistrica
+Ivančna Gorica
+Izola
+Juršincio savivaldybė
+Kanal ob Sočis
+Kidričevas
+Kobarido savivaldybė
+Kobilės savivaldybė
+
+Koperis
+Kozjės savivaldybė
+Krandž Sičio savivaldybė
+Kranska Gora
+Krško savivaldybė
+Kungotos savivaldybė
+Laško savivaldybė
+
+Liubno savivaldybė
+Logatecas
+Loški Potoko savivaldybė
+Lukovicos savivaldybė
+Medvodės
+Mengešo savivaldybė
+Metlika
+
+Mislinja
+Moravčės savivaldybė
+Moravskės Toplisės savivaldybė
+Mozirjės savivaldybė
+Murska Sobotos savivaldybė
+Mutos savivaldybė
+Naklo savivaldybė
+Nazarjės savivaldybė
+Nova Gorica
+Odrancis
+
+
+Pesnicos savivaldybė
+Pivkos savivaldybė
+Podčetrteko savivaldybė
+Postoina
+
+Rače-Framo savivaldybė
+
+
+Radlio ob Dravio savivaldybė
+Radovlicos savivaldybė
+Ragašovcio savivaldybė
+Rogaška Slatina
+Rogateko savivaldybė
+Semičiaus savivaldybė
+Šenčūras
+Šentilio savivaldybė
+Šenternėjaus savivaldybė
+Sevnicos savivaldybė
+Sežanos savivaldybė
+Škocjano savivaldybė
+Škofja Lokos savivaldybė
+Škoflicos savivaldybė
+Slovėn Gradeco miesto savivaldybė
+Slovenske Kondžicė
+Šmare pri Jelša
+Šmartnas prie Pakos
+Šoštanio savivaldybė
+Staršės savivaldybė
+Štorės savivaldybė
+Šventasis Jurijus Ščavnicoje
+Tolminas
+Trbovlės
+Trebnės savivaldybė
+Trižčės savivaldybė
+
+
+Velike Laščės savivaldybė
+Vipavos savivaldybė
+Vitanė
+Vodicė
+
+Vuzenica
+
+Zavrčo savivaldybė
+Železnikai
+
+Zrečės savivaldybė
+Benedikt
+Bistricos ir Sotlio savivaldybė
+Blokės savivaldybė
+Braslovčės savivaldybė
+Cankovos savivaldybė
+Cerkveniako savivaldybė
+Destrniko savivaldybė
+Dobdžės savivaldybė
+Dobrnos savivaldybė
+Dobrova-Polchov Gradeco savivaldybė
+
+Dolenskės Toplicės savivaldybė
+
+Grado savivaldybė
+Hajdinos savivaldybė
+Hoče-Slivnicos savivaldybė
+Hodošo savivaldybė
+Chorjulo savivaldybė
+Jesenicės
+Ezersko savivaldybė
+Kamniko savivaldybė
+Kočevė
+Komendos savivaldybė
+Kostelo savivaldybė
+Križevcio savivaldybė
+Kuzmos savivaldybė
+Lenarto savivaldybė
+Lendava
+Litija
+
+Loškos Dolinos savivaldybė
+
+Lučės savivaldybė
+Majšperko savivaldybė
+Mariboro miesto savivaldybė
+Markovcio savivaldybė
+
+Miren-Kostanevicos savivaldybė
+Mirna Pečo savivaldybė
+Novo Mesto miesto savivaldybė
+Oplotnicos savivaldybė
+Piranas
+Podlechniko savivaldybė
+Podvelkos savivaldybė
+Polzelos savivaldybė
+Preboldo savivaldybė
+Predoro savivaldybė
+Prevalės
+Ptujus
+Ravnė na Koroškemas
+Razkrižės savivaldybė
+Ribnicos savivaldybė
+Ribnica na Pochordžu
+Rušės savivaldybė
+Šalovcis
+Selnica ob Dravis
+Šempeter-Vurtobos savivaldybė
+Šentjuro savivaldybė
+Slovenska Bistrica
+Šmartno pri Litidžis
+Dodražicos savivaldybė
+
+Šventosios Anos savivaldybė
+Šventojo Andriaus Slovėnų Kalnuose savivaldybė
+Taboro savivaldybė
+
+Trnovska Vaso savivaldybė
+
+Velika Polanos savivaldybė
+Veržėjaus savivaldybė
+
+
+Vranskas
+Žaleco savivaldybė
+Žetalės savivaldybė
+Žirovnicos savivaldybė
+Žužemberkas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Svalbardas
+
+Banska Bistricos kraštas
+Bratislavos kraštas
+Košicės kraštas
+Nitros kraštas
+Prešovo kraštas
+Trenčyno kraštas
+Trnavos kraštas
+Žilinos kraštas
+Rytų provincija
+Šiaurės provincija
+Pietų provincija
+Vakarų sritis
+
+Akvaviva
+Kjezanuova
+Domanjanas
+Faetanas
+Fiorentinas
+Borgo Madžorė
+San Marinas
+Montedžardinas
+Seravalė
+Dakaro regionas
+Diurbelio regionas
+Tambakundos regionas
+Tieso regionas
+Fatiko regionas
+Kaolako regionas
+Koldos regionas
+Ziginšoro regionas
+Lugos regionas
+Sen Lui regionas
+Matamo regionas
+Kafrinė
+Kedugu
+Sediju regionas
+Bakulas
+Benadiras
+Baris
+Baja
+Galgududas
+Gedas
+Hiranas
+Vidurinioji Džuba
+Žemutinė Džuba
+Mudugas
+
+Vidurio Šebelė
+Žamutinė Šebelė
+Nugalis
+
+
+
+
+Brokopondo apygarda
+Komeveino apygarda
+Korono apygarda
+Maroveino apygarda
+Nikerio apygarda
+Paros apygarda
+Paramaribo apygarda
+Saramakos apygarda
+Sipalivinio apygarda
+Vanikos apygarda
+Centrinė Ekvatorija
+Rytų Ekvatorija
+Džonglėjus
+Buhairatas
+Šiaurės Bahr al Gazalis
+Vakarų Aukštutinis Nilas
+Aukštutinis Nilas
+Varabas
+Vakarų Bahr al Gazalis
+Vakarų Ekvatorija
+Prinsipė
+San Tomė
+Auačapano departamentas
+Kabanjaso departamentas
+Čalatenango departamentas
+Kuskatlano departamentas
+La Libertado departamentas
+La Paso departamentas
+La Uniono departamentas
+Morasano departamentas
+San Migelio departamentas
+San Salvadoro departamentas
+Santa Anos departamentas
+San Visentės departamentas
+Sonsonatės departamentas
+Usulutano departamentas
+Hasekės muchafaza
+Latakijos muchafaza
+Kuneitros muchafaza
+Rakos muchafaza
+Suveidos muchafaza
+Daros muchafaza
+Deir az Zoro muchafaza
+Damasko muchafaza
+Alepo muchafaza
+Hamos muchafaza
+Homso muchafaza
+Idlibo muchafaza
+Damasko muchafaza
+Tartuso muchafaza
+Hhohho rajonas
+Lubombo rajonas
+Manzinio rajonas
+Šiselvenio rajonas
+Batos regionas
+Vadi Firos regionas
+Geros regionas
+Kanemo regionas
+Ežero regionas
+Vakarų Logonės regionas
+Rytų Logonės regionas
+Vadajaus regionas
+Salamato regionas
+Tandžilės regionas
+Šario–Bagirmio regionas
+Rytų Majo Kebio regionas
+Vidurio Šario regionas
+Hadžero–Lamiso regionas
+Mandulo regionas
+Vakarų Majo Kebio regionas
+
+Bahr El Gazelio regionas
+Borku regionas
+Silos regionas
+Tibesčio regionas
+
+
+
+Kergelenas
+Centrinis regionas
+Karos regionas
+Pajūrio regionas
+Plynaukštės regionas
+Savanų regionas
+Majė Hong Sonas
+Čiangmajus
+Čian Rajaus provincija
+Nanas
+Lamfuno provincija
+Lampangas
+Prė provincija
+Takas
+Sukotajus
+Utaradito provincija
+Kampeng Feto provincija
+Ficanulokas
+Finčitas
+Fečabunas
+Utai Tanis
+Nakon Savanas
+Nong Chajus
+Lėjaus provincija
+Sakon Nakonas
+Kon Kajeno provincija
+Kalasino provincija
+Maha Šarkamo provincija
+Roi Etas
+Čaijafumas
+Nachon Ratčasimos provincija
+Buri Ramas
+Surinas
+Sisaketas
+Narativato provincija
+Čainatas
+Sig Burio provincija
+Lopburis
+Ang Tongo provincija
+Fra Nakon Si Ajutaja regionas
+Saraburis
+Nontaburis
+Patum Tanio provincija
+Bankokas
+Fajao
+Samut Prakanas
+Nakon Najokas
+Čačengsao
+Čoburis
+Rajongas
+Čantaburis
+Trato provincija
+Kančanaburis
+Sufan Burio provincija
+Račaburis
+Nachon Patomo provincija
+Samut Sonkramo provincija
+Samut Sakonas
+Fečaburos
+Pračap Kiri Kano provincija
+Čumpono provincija
+Ranongo provincija
+Surat Tanis
+Fang Ngos provincija
+Puketas
+Krabis
+Nakon Si Tamaratas
+Trangas
+Fatalungo provincija
+Satuno provincija
+Songkchla
+Patanis
+Jala
+Jasotonas
+Nakon Fanomo provincija
+Pračinburio provincija
+Ubon Račatanio provincija
+Udon Tanio provincija
+Amnat Charoeno provincija
+Mukdahano provincija
+Nong Bua Lampu provincija
+Sa Keo
+Bung Kanas
+Kalnų Badachšano autonominė provincija
+Chatlono provincija
+Sugdo provincija
+
+Tiesioginio pavaldumo regionas
+
+Fakaofas
+
+Ailo apskritis
+Ainaro apskritis
+Baukau savivaldybė
+Bobonaro apskritis
+Kova Limos apskritis
+Dilio savivaldybė
+Ermeros apskritis
+Lautemo apskritis
+Likisos apskritis
+Manufagio apskritis
+Manatuto apskritis
+Ekusės savivaldybė
+Vikekės apskritis
+Ahalo velajatas
+Balkano velajatas
+Dašoguzo velajatas
+Lebapo velajatas
+Maro velajatas
+Ašchabadas
+Kaserinės gubernija
+
+Džendubos vilajetas
+Kefo gubernija
+Machdijos gubernija
+Monastiro gubernija
+Badžos vilajetas
+Bizertos vilajetas
+Nabulo gubernija
+Silianos gubernija
+Suso vilajetas
+Ben Aruso vilajetas
+Medeninos gubernija
+Gabeso vilajetas
+Gafsos vilajetas
+Kebilio gubernija
+Sfakso gubernija
+Sidi Buzido gubernija
+Tatujino gubernija
+Tozuro gubernija
+
+Zahvano gubernija
+Arianos vilajetas
+Manubos gubernija
+
+
+
+
+Niuasas
+
+Afjonkarachisaro provincija
+Agrio provincija
+Amasjos provincija
+Antalijos provincija
+Artvino provincija
+
+Balikesiro provincija
+Biledžiko provincija
+Bingelo provincija
+Bitliso provincija
+Bolo provincija
+Burduro provincija
+Bursos provincija
+Čanakalės provincija
+
+Denizlio provincija
+Dijarbakiro provincija
+Edirnės provincija
+Elazigo provincija
+Erzindžano provincija
+Erzurumo provincija
+Eskišehiro provincija
+Giresuno provincija
+Chatajus
+Mersino provincija
+Ispartos provincija
+Stambulo provincija
+Izmiro provincija
+Kastamono provincija
+Kaiserio provincija
+Kirklarelio provincija
+Kiršehiro provincija
+Kodžaelis
+Kutachjos provincija
+Malatajos provincija
+Manisos provincija
+Kahramanmarašo provincija
+Muglos provincija
+Mušo provincija
+Nevšechiro provincija
+Ordu provincija
+Rizės provincija
+Sakarajos provincija
+
+Sinopo provincija
+Sivaso provincija
+Tekirdago provincija
+Tokato provincija
+Trabzono provincija
+Tundželio provincija
+Šanliurfos provincija
+Ušako provincija
+Vano provincija
+Jozgato provincija
+
+
+Hakario provincija
+Konjos provincija
+Mardino provincija
+Nigdės provincija
+Siirto provincija
+Aksarajaus provincija
+Betmeno provincija
+Baiburto provincija
+Karamano provincija
+Kirikalės provincija
+Širnako provincija
+Adanos provincija
+Čankirio provincija
+Gaziantepo provincija
+
+Zonguldako provincija
+Ardahano provincija
+Bartino provincija
+
+Karabjuko provincija
+Kilio provincija
+Osmanijės provincija
+Jalovos provincija
+Diuzdžės apskritis
+
+Rio Klaro-Majaro regioninė korporacija
+
+
+Tobagas
+Čaguanasas
+Kuva-Tabakite-Talparo regioninė federacija
+Diego Martino regioninė korporacija
+Penal-Debės regioninė korporacija
+Prinses Taunas
+
+Sangre Grandės regioninė korporacija
+Siparijos regioninė korporacija
+San Chuano-Laventilės regioninė korporacija
+Tunapuna-Pijarko regioninė korporacija
+
+
+
+Nukulaelaė
+
+
+
+
+Fudzianas
+Gaosiongas
+Taipėjus
+Taivanas
+Pvanio regionas
+
+Iringos regionas
+Kigomos regionas
+Kilimandžaro regionas
+Lindžio regionas
+Maros regionas
+Mbejos regionas
+Morogoro regionas
+Mtvaros regionas
+Mvangos regionas
+Šiaurės Pembos regionas
+Ruvumos regionas
+Šinjangos regionas
+Singidos regionas
+Taboros regionas
+Tangos regionas
+Kageros regionas
+Pietinis Pembos regionas
+
+Šiaurinis Zanzibaro regionas
+Dar es Salamo regionas
+Rukvos regionas
+Zanzibaro vakarinis regionas
+Arušos regionas
+Manjaros regionas
+Geitos regionas
+Katavio regionas
+Njombės regionas
+Simijo regionas
+
+Čerkasų sritis
+Černigovo sritis
+Černivcių sritis
+Dniepropetrovsko sritis
+Donecko sritis
+Ivano Frankivsko sritis
+Charkovo sritis
+Chersono sritis
+Chmelnyckio sritis
+Kirovohrado sritis
+Krymo autonominė respublika
+
+Kijevo sritis
+Luhansko sritis
+Lvovo sritis
+Mykolajivo sritis
+Odesos sritis
+Poltavos sritis
+Rivnės sritis
+
+Sumų sritis
+Ternopilio sritis
+Vinycios sritis
+Voluinės sritis
+Užkarpatės sritis
+Zaporožės sritis
+Žytomyro sritis
+
+
+
+
+Houlando sala
+
+
+Midvėjaus atolas
+Navasa
+Palmyros atolas
+
+Aliaska
+
+Arkanzasas
+
+Kalifornija
+Koloradas
+Konektikutas
+Kolumbijos apygarda
+Delaveras
+
+Džordžija
+Havajai
+Ajova
+Aidahas
+Ilinojus
+
+Kanzasas
+Kentukis
+Luiziana
+Masačusetsas
+Merilandas
+Meinas
+Mičiganas
+Minesota
+Misūris
+Misisipė
+
+Šiaurės Karolina
+Šiaurės Dakota
+
+Naujasis Hampšyras
+Naujasis Džersis
+Naujoji Meksika
+
+Niujorko valstija
+Ohajas
+
+Oregonas
+Pensilvanija
+Rod Ailandas
+Pietų Karolina
+Pietų Dakota
+Tenesis
+Teksasas
+Juta
+Virdžinija
+Vermontas
+Vašingtonas
+Viskonsinas
+Vakarų Virdžinija
+Vajomingas
+Artigaso departamentas
+Kaneloneso departamentas
+Sero Largo departamentas
+Kolonijos departamentas
+Durasno departamentas
+Floreso departamentas
+Floridos departamentas
+Lavaljechos departamentas
+Maldonado departamentas
+Montevidėjo departamentas
+Paisandu departamentas
+Rio Negro departamentas
+Riveros departamentas
+Ročos departamentas
+Salto departamentas
+San Chosės departamentas
+Sorjano departamentas
+Takuarembo departamentas
+Treinta i Treso departamentas
+Andižano vilajetas
+Bucharos vilajetas
+Ferganos vilajetas
+Chorezmo vilajetas
+Namangano vilajetas
+Navojo vilajetas
+Kaškadarjos vilajetas
+Karakalpakija
+Samarkando vilajetas
+Surchandarjos vilajetas
+Taškentas
+Taškento vilajetas
+Džizako vilajetas
+Syrdarjos vilajetas
+Šarlotės parapija
+Šv. Andriaus parapija
+Šv. Dovydo parapija
+Šv. Jurgio parapija
+Šv. Patriko parapija
+Grenadinų parapija
+Amazonė
+Ansoategis
+Apūrė
+Aragva
+Barinasas
+Bolivaras
+Karabobas
+Kochedesas
+Amakuro Delta
+Falkonas
+Gvarikas
+Lara
+Merida
+
+Monagasas
+Nueva Esparta
+Portugesa
+Sukrė
+Tačira
+Truchiljas
+Jarakujus
+Sulija
+Federalinės valdos
+Venesuelos sostinės apygarda
+Vargasas
+
+
+
+Hanojus
+Kao Bangas
+
+Djenbjenas
+Lai Čau provincija
+Sonla
+
+
+Langšonas
+Kuang Nino provincija
+
+
+
+
+
+Tan Choa provincija
+Ngeanas
+Natino provincija
+
+Hujė
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Torba
+Sanma
+Tafea
+Malampa
+Penama
+Šefa
+
+
+Uveja
+Aana
+Aiga-i-le-Tajus
+
+Faasalelaga
+Gagajemauga
+Vao Fonotis
+Gagaifaumaga
+Palaulis
+Satupajitėja
+
+Vaisiganas
+Uroševaco sritis
+Džiakovicos sritis
+Gnilanės sritis
+Kosovo Mitrovicos sritis
+Pečo sritis
+Prištinos sritis
+Prizreno sritis
+Abjano gubernija
+
+Al Machros gubernija
+Hadramuto gubernija
+Šabvos gubernija
+Al Hudaidos gubernija
+Al Machvito gubernija
+Damaro gubernija
+Maribo gubernija
+Saados gubernija
+
+Ad Dalio gubernija
+Amrano gubernija
+Al Beidos gubernija
+Al Džafo gubernija
+Hadžos gubernija
+Ibo gubernija
+
+Taiz gubernija
+
+Raimos gubernija
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kvazulu-Natalis
+Fristeitas
+Rytų Kyšulys
+Gautengas
+
+Šiaurės Kyšulys
+Limpopas
+Šiaurės Vakarai
+Vakarų Kyšulys
+Vakarų provincija
+Centrinė provincija
+Rytų provincija
+Luapulos provincija
+Šiaurės provincija
+Šiaurės vakarų provincija
+Pietų provincija
+Vario Juostos provincija
+Lusakos provincija
+Mučingos provincija
+Manikalandas
+Midlandsas
+Vidurio Mašonalandas
+Rytų Mašonalandas
+Vakarų Mašonalandas
+Šiaurės Matabelelandas
+Pietų Matabelelandas
+Masvingo provincija
+
+
