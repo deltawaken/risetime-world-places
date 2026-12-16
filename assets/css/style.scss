@@ -1,0 +1,13 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Le SHA-256 fait 64 caractères sans aucune occasion de césure, et le thème pose
+   « table { width: 100% } » sans « table-layout », donc la cellule s'élargit jusqu'à
+   pousser le tableau des téléchargements hors du conteneur. On autorise la césure
+   dans le code en tableau : le hash tient sur deux ou trois lignes dans sa cellule,
+   reste entièrement lisible et se copie en entier, sur mobile comme sur bureau. */
+table code {
+  overflow-wrap: anywhere;
+}
