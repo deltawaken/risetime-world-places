@@ -39,7 +39,8 @@ A scheduled job checks GeoNames once a month, rebuilds when it changed (GeoNames
 ## Licences and attribution
 
 - **Data** (`data/`): [ODbL 1.0](LICENSE-DATA.md). It is a Derivative Database; the whole repository (data, scripts, input pins) is the alternative file that ODbL 4.6 asks for.
-- **Code** (`scripts/`): [MIT](LICENSE).
+- **Code** (`scripts/`, `world-map/lab/`): [MIT](LICENSE).
+- **World map file** (`world-map/map.bin` and its reference input): [ODbL 1.0](LICENSE-DATA.md), derived from timezone-boundary-builder; the method and the file are published in [world-map/](world-map/README.md) (ODbL 4.6). Natural Earth parts are public domain.
 - Places, coordinates, populations, feature and administrative codes, country names, alternate names: GeoNames (https://www.geonames.org), CC BY 4.0, modified.
 - Names: (c) OpenStreetMap contributors, ODbL; Wikidata labels, CC0; GeoNames alternate names, CC BY 4.0.
 - Time zones: computed from the boundaries of timezone-boundary-builder, ODbL (derived from OpenStreetMap).

@@ -29,6 +29,10 @@ Time zone boundaries from timezone-boundary-builder by Evan Siroky
 the Open Database License (ODbL). Boundaries derive from OpenStreetMap,
 © OpenStreetMap contributors.
 
+## World map file (world-map/)
+
+`world-map/map.bin` is a derived database of timezone-boundary-builder by Evan Siroky (ODbL; © OpenStreetMap contributors) and of Natural Earth 1:110m land and country border lines (public domain, https://www.naturalearthdata.com). It is published under the ODbL, with its generator and pinned inputs: see `world-map/README.md`.
+
 ## Software used to build the data
 
 Not part of the data: H3 (https://github.com/uber/h3, Apache License 2.0)

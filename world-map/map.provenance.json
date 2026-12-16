@@ -1,0 +1,57 @@
+{
+ "file": "world-map/map.bin",
+ "format": "RWM1",
+ "formatVersion": 1,
+ "dataVersion": 2026121301,
+ "toleranceDeg": 0.2,
+ "bytes": 65417,
+ "gzBytes": 51450,
+ "sha256": "9944353b56923e9a42df8336685e93586ade3648c197679637120011f760452a",
+ "tzIds": 419,
+ "zones": 418,
+ "sources": [
+  {
+   "name": "timezone-boundary-builder (land file, no oceans)",
+   "version": "2026f",
+   "sha256": "2d160501c844d382233f30b0cd0db2533fe17f93a118a3d38959fe73e3ac20c3",
+   "licence": "ODbL",
+   "file": "timezones.geojson.zip",
+   "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026f/timezones.geojson.zip"
+  },
+  {
+   "name": "Natural Earth 110m land",
+   "file": "ne_110m_land.zip",
+   "sha256": "1926c621afd6ac67c3f36639bb1236134a48d82226dc675d3e3df53d02d2a3de",
+   "licence": "public domain",
+   "url": "https://naciscdn.org/naturalearth/110m/physical/ne_110m_land.zip"
+  },
+  {
+   "name": "Natural Earth 110m admin 0 boundary lines land",
+   "file": "ne_110m_admin_0_boundary_lines_land.zip",
+   "sha256": "bb2954981570498a4b4344f8e83fa54caa5858e15e800094112407d2bd2f940d",
+   "licence": "public domain",
+   "url": "https://naciscdn.org/naturalearth/110m/cultural/ne_110m_admin_0_boundary_lines_land.zip"
+  },
+  {
+   "name": "previous map.bin (dataVersion 2026121201), sections b and c copied byte for byte",
+   "file": "ref/map-v1-2026121201.bin",
+   "sha256": "8a963fd934ab048261b1c6dfea2af944e9a858e0b78eecc85d709a2e15c82957",
+   "licence": "ODbL 1.0 (derivative database of timezone-boundary-builder)"
+  }
+ ],
+ "generator": {
+  "dir": "world-map/lab",
+  "entry": "map_zones_shared.py, then map_pack_shared.py (zones on shared arcs; sections b and c copied from the v1 file)",
+  "args": "map_zones_shared.py --work <dir> --tol 0.2 ; map_pack_shared.py --work <dir> --ref ref/map-v1-2026121201.bin --out <map.bin> --tol 0.2 --data-version 2026121301 --skip-grid",
+  "sha256": {
+   "map_layers.py": "e00d1ef1cfda268637f9d7ade24badfb2bb915fefe11e254243ff39b1c97fce3",
+   "map_pack.py": "d3f1709e9d9879df61c72c571bbc8b1111d75b1bf6168284749c9ba34f63caa9",
+   "map_pack_shared.py": "6b3dc1691022af1da28c1eac39710796de4bfa8e3d369f6b79ce68a2a684e976",
+   "map_zones_shared.py": "9f2fda04d77367e7fa64433bd90d81253565402aba79f8a9492876a0654b42b8",
+   "topology_build.py": "645dd5563fdf577acd0d783205a689c3b41f2f1058893829db6117ae600dcee0",
+   "zones_build.py": "211660b171b8e3f023a6fe6d693f18d135de797ac5afc615c7880c05a4d56925"
+  },
+  "reproducedWith": "python 3 / shapely 2.2.0 / numpy 2.5.5 / pyshp 3.1.14",
+  "note": "topology_build.py differs from the copy used to produce the file only in the line that sets the inputs directory (now --cache / RWP_CACHE / ~/.cache/risetime-world-places)"
+ }
+}
