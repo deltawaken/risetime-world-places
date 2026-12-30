@@ -22,6 +22,14 @@ Place, region and country names (labels) from Wikidata
 (https://www.wikidata.org), released under the Creative Commons CC0 1.0
 Universal Public Domain Dedication.
 
+## Unicode CLDR
+
+Region names of some countries, in the published data and in `corrections.tsv`,
+derive from the Unicode Common Locale Data Repository (CLDR,
+https://cldr.unicode.org), made available under the Unicode License v3
+(https://www.unicode.org/license.txt). Copyright © Unicode, Inc. The names have
+been modified: some were shortened or replaced.
+
 ## timezone-boundary-builder
 
 Time zone boundaries from timezone-boundary-builder by Evan Siroky
