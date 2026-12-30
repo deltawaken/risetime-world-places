@@ -115,11 +115,15 @@ check((BC.corrections_entry(BC.CORRECTIONS) or None) == man_in.get("corrections"
 rgids = [t[1] for t in rtab]
 try: cg = [BC.read_country_info(os.path.join(A.inputs, "countryInfo.txt")).get(c, (c, 0))[1] for c in cct]
 except OSError: cg = []
+_lines = {}
 def lines_of(nm):
-    with open(os.path.join(OUT, nm), encoding="utf-8", newline="") as fh: return fh.read().split("\n")[1:-1]
-def shown(kind, ids, g, L):
+    if nm not in _lines:
+        with open(os.path.join(OUT, nm), encoding="utf-8", newline="") as fh: _lines[nm] = fh.read().split("\n")[1:-1]
+    return _lines[nm]
+rows_of = {kind: {g: i for i, g in enumerate(idl) if g} for kind, idl in (("places", list(ids)), ("regions", rgids), ("countries", cg))}
+def shown(kind, g, L):
     """What a reader gets for (g, L): the language file, else the base file of a regional code, else int."""
-    i = ids.index(g); pre = "names-" if kind == "places" else f"names-{kind}-"
+    i = rows_of[kind][g]; pre = "names-" if kind == "places" else f"names-{kind}-"
     for code in (L, L.split("-")[0] if BC.region_base(L) else None, "int"):
         if code is None: continue
         fn = f"{pre}{code}.txt"
@@ -129,11 +133,9 @@ def shown(kind, ids, g, L):
     return ""
 ncorr = 0
 for g, L, n in corr:
-    if g in ids: kind, idl = "places", list(ids)
-    elif g in rgids: kind, idl = "regions", rgids
-    elif g in cg: kind, idl = "countries", cg
-    else: continue
-    got = shown(kind, idl, g, L) if L != "int" else lines_of({"places": "names-int.txt"}.get(kind, f"names-{kind}-int.txt"))[idl.index(g)]
+    kind = next((k for k, m in rows_of.items() if g in m), None)
+    if kind is None: continue
+    got = shown(kind, g, L) if L != "int" else lines_of({"places": "names-int.txt"}.get(kind, f"names-{kind}-int.txt"))[rows_of[kind][g]]
     check(got == n, f"corrections.tsv: {g} {L} shows {got!r}, expected {n!r}"); ncorr += 1
 print("corrections checked:", ncorr, "of", len(corr))
 # grid index + nearest
