@@ -1,4 +1,4 @@
-#RWP1 de-ch 2026121201 3784
+#RWP1 de-ch 2026121202 3784
 
 
 
@@ -455,11 +455,8 @@ Woblast Wizebsk
 
 
 
-New Brunswick
-Neufundland und Labrador
 
 
-Prince Edward Island
 
 
 
@@ -526,29 +523,32 @@ Prince Edward Island
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Kanton Aargau
+Kanton Appenzell Innerrhoden
+Kanton Appenzell Ausserrhoden
+Kanton Bern
+Kanton Basel-Landschaft
+Kanton Basel-Stadt
+Kanton Freiburg
+Kanton Genf
+Kanton Glarus
+Kanton Graubünden
+Kanton Jura
+Kanton Luzern
+Kanton Neuenburg
+Kanton Nidwalden
+Kanton Obwalden
+Kanton St. Gallen
+Kanton Schaffhausen
+Kanton Solothurn
+Kanton Schwyz
+Kanton Thurgau
+Kanton Tessin
+Kanton Uri
+Kanton Waadt
+Kanton Wallis
+Kanton Zug
+Kanton Zürich
 
 
 
@@ -621,7 +621,6 @@ Autonomes Gebiet Tibet
 
 
 
-Shanghai
 
 
 
@@ -630,7 +629,8 @@ Shanghai
 
 
 
-Chongqing
+
+
 
 
 
@@ -1468,6 +1468,12 @@ Autonome Region Sizilien
 
 
 
+Präfektur Aichi
+
+
+
+
+Präfektur Fukui
 
 
 
@@ -1491,6 +1497,7 @@ Autonome Region Sizilien
 
 
 
+Präfektur Ōita
 
 
 
@@ -1507,14 +1514,7 @@ Autonome Region Sizilien
 
 
 
-
-
-
-
-
-
-
-
+Präfektur Okinawa
 
 
 
@@ -2219,7 +2219,7 @@ Opština Mavrovo i Rostuše
 
 
 
-
+México
 
 
 
@@ -3574,7 +3574,7 @@ Zanzibar Central/South
 
 
 
-Pennsylvania
+
 
 
 

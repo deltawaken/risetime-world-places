@@ -1,4 +1,4 @@
-#RWP1 en 2026121201 3784
+#RWP1 en 2026121202 3784
 
 
 
@@ -348,7 +348,7 @@ Tarija Department
 
 
 
-Estado de Bahia
+
 
 
 
@@ -462,7 +462,7 @@ New Brunswick
 
 Quebec
 
-Yukon Territory
+
 
 
 Équateur Province
@@ -523,32 +523,32 @@ Brazzavile Department
 Cuvette Department
 Cuvette-Ouest Department
 Pointe-Noire Department
-Canton of Aargau
+Aargau
 Appenzell Innerrhoden
-Canton of Appenzell Ausserrhoden
-Canton of Bern
+Appenzell Ausserrhoden
+Bern
 Basel-Landschaft
-Canton of Basel-City
-Canton of Fribourg
-Canton of Geneva
-Canton of Glarus
+Basel-Stadt
+Fribourg
+Geneva
+Glarus
 Grisons
-Canton of Jura
-Canton of Lucerne
-Canton of Neuchâtel
-Canton of Nidwalden
-Canton of Obwalden
-Canton of St. Gallen
-Canton of Schaffhausen
-Canton of Solothurn
-Canton of Schwyz
+Jura
+Lucerne
+Neuchâtel
+Nidwalden
+Obwalden
+St. Gallen
+Schaffhausen
+Solothurn
+Schwyz
 Thurgau
-Canton Ticino
-Canton of Uri
-Canton of Vaud
+Ticino
+Uri
+Vaud
 Valais
-Canton of Zug
-Canton of Zurich
+Zug
+Zurich
 Bas-Sassandra District
 Denguélé District
 
@@ -617,20 +617,20 @@ Tibet
 
 Guangxi
 
-Liaoning Province
+
 Inner Mongolia
 Ningxia
-Beijing Municipality
-Shanghai Municipality
+Beijing
+Shanghai
 
 
 
-Tianjin Municipality
+Tianjin
 
 
-Hainan Province
 
-Chongqing Municipality
+
+Chongqing
 Amazonas Department
 Antioquia
 Arauca Department
@@ -1480,7 +1480,7 @@ Fukushima
 Gunma
 Hiroshima
 
-
+Hyogo
 
 Ishikawa
 
@@ -1500,9 +1500,9 @@ Niigata
 Oita
 Okayama
 Osaka
-Saga Prefecture
+Saga
 Saitama
-Shiga Prefecture
+
 Shimane
 
 
@@ -1628,23 +1628,23 @@ South P’yŏngan Province
 North Hamgyong
 
 
-
-Jeollabuk-do
+Jeju
+North Jeolla
 North Chungcheong
-Gangwon-do
 
 
 
 
+Gyeonggi
+North Gyeongsang
+
+South Jeolla
+South Chungcheong
 
 
+South Gyeongsang
 
-
-
-
-
-
-
+Sejong
 Al Asimah
 Al Ahmadi
 Al Jahra Governorate
@@ -3557,7 +3557,6 @@ Wake Island
 
 
 
-State of Maine
 
 
 
@@ -3586,7 +3585,8 @@ State of Maine
 
 
 
-State of Wyoming
+
+
 Artigas Department
 Canelones Department
 Cerro Largo Department

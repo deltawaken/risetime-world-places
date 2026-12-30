@@ -1,4 +1,4 @@
-#RWP1 es 2026121201 3784
+#RWP1 es 2026121202 3784
 
 
 
@@ -344,33 +344,33 @@ Departamento del Beni
 
 
 San Eustaquio
-Estado de Acre
-Estado de Alagoas
-Estado de Amapá
-Estado de Amazonas
+
+
+
+
 Bahía
-Estado de Ceará
+
 Distrito Federal
-Estado de Espírito Santo
+
 Mato Grosso del Sur
-Estado de Maranhão
-Estado de Mato Grosso
-Estado de Minas Gerais
-Estado de Pará
-Estado de Paraíba
-Estado de Paraná
-Estado de Piauí
-Estado de Río de Janeiro
-Estado de Río Grande del Norte
-Estado de Río Grande del Sur
-Estado de Rondonia
-Estado de Roraima
-Estado de Santa Catarina
-Estado de São Paulo
-Estado de Sergipe
-Estado de Goiás
-Estado de Pernambuco
-Estado de Tocantins
+
+
+
+
+
+
+
+Río de Janeiro
+Río Grande del Norte
+Río Grande del Sur
+Rondonia
+
+
+
+
+
+
+
 Bimini
 Isla Cat
 Exuma
@@ -456,7 +456,7 @@ Distrito de Toledo
 Columbia Británica
 
 Nuevo Brunswick
-New Foundland - Labrador
+Terranova y Labrador
 Nueva Escocia
 
 Isla del Príncipe Eduardo
@@ -528,27 +528,27 @@ Appenzell Rodas Interiores
 Appenzell Rodas Exteriores
 Berna
 Basilea-Campiña
-Cantón de Basilea-Ciudad
+Basilea-Ciudad
 Friburgo
 Ginebra
-Cantón de Glaris
-Cantón de los Grisones
+Glaris
+Grisones
 Jura
 Lucerna
 Neuchâtel
 Nidwalden
 Obwalden
-Cantón de San Galo
-Cantón de Schaffhausen
+San Galo
+Schaffhausen
 Soleura
 Schwyz
 Turgovia
-Cantón del Tesino
+Tesino
 Uri
 Vaud
 Valais
-Cantón de Zug
-Cantón de Zúrich
+Zug
+Zúrich
 Distrito de Bas-Sassandra
 
 Montañas
@@ -1468,53 +1468,53 @@ Gobernación de Ajlun
 Aqaba
 Gobernación de Gerasa
 Gobernación de Madaba
-Prefectura de Aichi
-Prefectura de Akita
-Prefectura de Aomori
-Prefectura de Chiba
-Prefectura de Ehime
-Prefectura de Fukui
-Prefectura de Fukuoka
-Prefectura de Fukushima
-Prefectura de Gifu
-Prefectura de Gunma
-Prefectura de Hiroshima
+Aichi
 
-Prefectura de Hyogo
-Prefectura de Ibaraki
-Prefectura de Ishikawa
-Prefectura de Iwate
-Prefectura de Kagawa
-prefectura de Kagoshima
-prefectura de Kanagawa
-Prefectura de Kōchi
-prefectura de Kumamoto
-Prefectura de Kioto
-Prefectura de Mie
-Prefectura de Miyagi
-prefectura de Miyazaki
-Prefectura de Nagano
-prefectura de Nagasaki
-Prefectura de Nara
-Prefectura de Niigata
-prefectura de Oita
-Prefectura de Okayama
-Prefectura de Osaka
-prefectura de Saga
-prefectura de Saitama
-Prefectura de Shiga
-Prefectura de Shimane
-Prefectura de Shizuoka
-Prefectura de Tochigi
-Prefectura de Tokushima
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroshima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
+Kochi
+
+Kioto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
 Tokio
-Prefectura de Tottori
-Prefectura de Toyama
-Prefectura de Wakayama
-Prefectura de Yamagata
-prefectura de Yamaguchi
-Prefectura de Yamanashi
-prefectura de Okinawa
+
+Toyama
+
+Yamagata
+
+
+
 
 Condado de Baringo
 Condado de Bomet
@@ -1628,23 +1628,23 @@ Piongan Meridional
 Hamgyong Septentrional
 Rasŏn
 
-
-Jeollabuk-do
+Jeju
+Jeolla del Norte
 Chungcheong del Norte
-Gangwon-do
+
 
 Seúl
 
+Gyeonggi
+Gyeongsang del Norte
+
+Jeolla del Sur
+Chungcheong del Sur
 
 
+Gyeongsang del Sur
 
-
-
-
-
-
-
-
+Sejong
 Al Asimah
 Ahmadí
 Yahra
@@ -2205,38 +2205,38 @@ Atolón Vaavu
 Región Central
 Región del Norte
 Región del Sur
+Aguascalientes
+Baja California
+Baja California Sur
+Campeche
+Chiapas
+Chihuahua
+Coahuila
+Colima
 
+Durango
+Guanajuato
+Guerrero
+Hidalgo
+Jalisco
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Estado de Querétaro de Arteaga
-
-
-
-
-
-
-
-
-
-
+Michoacán
+Morelos
+Nayarit
+Nuevo León
+Oaxaca
+Puebla
+Querétaro
+Quintana Roo
+San Luis Potosí
+Sinaloa
+Sonora
+Tabasco
+Tamaulipas
+Tlaxcala
+Veracruz
+Yucatán
+Zacatecas
 
 
 
@@ -3547,26 +3547,26 @@ Distrito de Columbia
 
 
 
-Hawai
+Hawái
 
 
 
 
 
 
+Luisiana
 
 
 
+Míchigan
 
-
-
-
-
+Misuri
+Misisipi
 
 Carolina del Norte
 Dakota del Norte
 
-Nueva Hampshire
+Nuevo Hampshire
 Nueva Jersey
 Nuevo México
 

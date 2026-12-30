@@ -1,4 +1,4 @@
-#RWP1 es 2026121201 290058
+#RWP1 es 2026121202 290058
 Base Amundsen-Scott
 
 
@@ -371,7 +371,6 @@ Base Alfred Faure
 
 
 
-Wyndham (Nueva Zelanda)
 
 
 
@@ -394,7 +393,8 @@ Wyndham (Nueva Zelanda)
 
 
 
-Clinton (Nueva Zelanda)
+
+
 
 
 
@@ -598,7 +598,7 @@ Doctor Atilio Oscar Viglione
 
 
 
-Cardrona (Nueva Zelanda)
+
 
 
 
@@ -2164,9 +2164,9 @@ El Boquerón
 
 
 
-Ellerslie (Victoria)
 
-Mortlake (Victoria)
+
+
 
 
 
@@ -2805,7 +2805,6 @@ Base Martin de Viviès
 
 
 
-Merino (Victoria)
 
 
 
@@ -3029,7 +3028,8 @@ Merino (Victoria)
 
 
 
-Edén (Australia)
+
+Edén
 
 
 
@@ -3833,7 +3833,7 @@ Kingston
 
 
 
-Bega, Nueva Gales del Sur
+
 
 
 
@@ -5416,9 +5416,9 @@ Bettysbaai
 
 
 
-Albertina (Sudáfrica)
 
-Riversdale (Sudáfrica)
+
+
 
 
 Mosselbaai
@@ -5523,7 +5523,7 @@ Bahía de Jeffreys
 
 
 
-Cummins, South Australia
+
 
 
 
@@ -6534,7 +6534,7 @@ Ciudad del Cabo
 
 
 
-Laingsburg (Sudáfrica)
+
 
 
 
@@ -6921,7 +6921,7 @@ Makhanda
 
 
 
-Wallaroo, South Australia
+
 
 
 
@@ -7167,7 +7167,7 @@ Sídney
 
 
 
-Brooklyn (Nueva Gales del Sur)
+
 
 
 
@@ -11732,7 +11732,7 @@ Pietermaritzburgo
 
 
 
-Howick (Sudáfrica)
+
 
 
 
@@ -12469,7 +12469,7 @@ Gobernador Virasoro
 
 
 
-chapada
+
 
 
 
@@ -12898,7 +12898,7 @@ Esporte Clube Água Santa
 
 
 
-Clarens (Sudáfrica)
+
 
 
 
@@ -15262,7 +15262,7 @@ Río das Antas
 
 
 
-Rio Negro (Paraná)
+
 
 
 
@@ -15773,7 +15773,7 @@ Ponta do Ouro
 
 
 
-Chinchilla (Australia)
+
 
 
 
@@ -16449,7 +16449,7 @@ Santa Fé del Paraná
 
 
 
-Río Azul (Paraná)
+Río Azul
 
 
 
@@ -16655,7 +16655,7 @@ Guaraquezaba
 
 
 
-Good Hope, Botswana
+
 
 
 
@@ -18908,7 +18908,6 @@ Azote'y
 
 
 
-Morumbi (distrito de São Paulo)
 
 
 
@@ -18987,7 +18986,8 @@ Morumbi (distrito de São Paulo)
 
 
 
-Japurá (Paraná)
+
+
 
 Rondón
 
@@ -20612,7 +20612,7 @@ Punta Porá
 
 
 
-Inajá (Paraná)
+
 
 
 
@@ -20982,7 +20982,7 @@ Río de Janeiro
 
 
 
-Acari (Río de Janeiro)
+
 
 
 
@@ -23353,7 +23353,7 @@ Behisatra
 
 
 
-Exmouth (Australia)
+
 
 
 
@@ -26204,7 +26204,7 @@ Mayor Pablo Lagerenza
 
 
 
-Redcliff, Zimbabue
+
 
 
 
@@ -35652,7 +35652,7 @@ San Miguel del Rio Apere
 
 
 
-Jamba (Angola)
+Jamba
 
 
 
@@ -35699,7 +35699,7 @@ Jamba (Angola)
 
 
 
-Longa (Angola)
+
 
 
 
@@ -44577,7 +44577,7 @@ Iniciativa Internacional de Transparencia en Ayuda
 
 
 
-Catete (Angola)
+
 
 
 
@@ -53142,7 +53142,7 @@ Yakarta
 
 
 Tonga
-Tokelau (Tuvalu)
+Tokelau
 Aldea Kulia
 
 Bayóvar
@@ -60767,7 +60767,7 @@ Buri Buri
 
 
 
-jutaijuait
+
 
 
 
@@ -68638,7 +68638,7 @@ Santo Tomé
 
 
 
-Maua (Kenia)
+
 
 
 
@@ -71691,7 +71691,7 @@ Olamze
 
 
 
-Oveng (Camerún)
+
 
 
 
@@ -87219,7 +87219,7 @@ Mogué
 
 
 
-La Ensenada (Panamá)
+
 
 
 
@@ -93833,7 +93833,7 @@ Lai
 
 
 
-Mendi (Etiopía)
+Mendi
 
 
 
@@ -116176,7 +116176,7 @@ Hội An
 
 
 
-Iba (Filipinas)
+
 
 
 
@@ -116752,7 +116752,7 @@ San Pedro Columbia
 
 
 
-Bella Vista, Belize
+
 
 
 Mango Creek
@@ -118706,7 +118706,7 @@ La Vang
 
 
 
-Oficina Administrativa de las Islas Xisha, Zhongsha y Nansha
+
 
 Alaminos de Pangasinán
 
@@ -119354,7 +119354,7 @@ Altamira
 
 
 Santa Martha
-Armenia, Belize
+
 
 
 Belmopán
@@ -121092,7 +121092,7 @@ Aratichanguío
 
 
 
-San Miguel Montecillos (Montecillos)
+
 
 
 
@@ -121548,7 +121548,7 @@ Kilómetro Sesenta y Cuatro
 
 
 
-Santo Domingo (El Sacrificio)
+
 
 
 Cinco de Mayo
@@ -122085,19 +122085,19 @@ Carlota Amalia
 
 
 
-Oeste Final, Anguilla
+Oeste Final
 Blowing Point
-Hill Sul, Anguilla
+Hill Sul
 Sandy Ground
-George Hill, Anguilla
-Hill Norte, Anguilla
+
+Hill Norte
 El Bariio
 El Valle
 Tierra pedregosa
 El Farrington
-Sandy Hill, Anguilla
-Lado Norte, Anguilla
-Isla Harbour, Anguilla
+
+Lado Norte
+Isla Harbour
 Ende Final, Angilla
 
 
@@ -124205,9 +124205,9 @@ Javier Rojo Gómez
 
 
 
-East End (Islas Caimán)
 
-North Side (Islas Caimán)
+
+
 
 
 
@@ -126089,7 +126089,7 @@ Huanimaro
 
 
 
-Cerro Gordo, Salamanca
+
 
 
 
@@ -126185,7 +126185,7 @@ El Tephe
 
 Santa María del Palmar
 
-Lázaro Cárdenas (Remedios)
+
 
 Zimapan
 
@@ -130725,7 +130725,7 @@ Lang Son
 
 
 
-Wuchuan (Zhanjiang)
+
 
 
 
@@ -133566,7 +133566,7 @@ Macao
 
 
 
-Nantou (Zhongshan)
+
 
 
 
@@ -133581,7 +133581,7 @@ Shunde
 
 Panyu
 
-Changping (Dongguan)
+
 
 
 
@@ -136387,7 +136387,7 @@ Saitual
 
 
 Machong
-Shijie (Dongguan)
+
 Huangpu
 
 
@@ -136767,7 +136767,7 @@ Carbonéras
 
 Juan Aldama
 
-Ejido la Ventana (El Carrizo)
+
 
 
 
@@ -136849,7 +136849,7 @@ Durango
 
 
 CEFERESO Número 1
-Antonio Amaro (Saucillo)
+
 
 
 
@@ -139849,8 +139849,8 @@ Campo Plata
 
 El Nio
 
-Gabriel Leyva Solano (Benito Juárez)
-Estación Bamoa (Campo Wilson)
+
+
 
 
 Juan Jose Rios
@@ -140061,7 +140061,7 @@ San Francisco del Barreal
 
 
 
-Venustiano Carranza (Hacienda de Hornos)
+
 
 
 
@@ -143521,7 +143521,7 @@ Ranchería Laguna Juanota
 
 
 
-Puerto Justo (Entronque a Balleza)
+Puerto Justo
 
 
 
@@ -143655,7 +143655,7 @@ Estanque del León
 
 
 
-San Pablo (Pozas Azules)
+San Pablo
 
 
 Los Belloc
@@ -143800,7 +143800,7 @@ Camargo
 
 
 
-Santa Anna (condado de Starr, Texas)
+
 
 
 
@@ -148806,7 +148806,7 @@ Bandikui
 Bairat
 
 
-Алвар
+
 
 
 
@@ -150381,7 +150381,7 @@ Ji'an
 
 
 
-Jizhou (Ji'an)
+
 
 
 
@@ -154727,7 +154727,7 @@ San Nicolas
 
 
 
-Campo 52 (Hoffnungsfeld)
+Campo 52
 
 
 
@@ -157756,7 +157756,7 @@ Luding
 
 
 
-Ciudad de Zhuoshui (ciudad de Chongqing)
+
 
 
 
@@ -158895,7 +158895,6 @@ Jim Brack
 
 
 
-Tow (Texas)
 
 
 
@@ -158966,7 +158965,6 @@ Tow (Texas)
 
 
 
-Gause (Texas)
 
 
 
@@ -158996,7 +158994,9 @@ Gause (Texas)
 
 
 
-Shiro (Texas)
+
+
+
 
 
 
@@ -159286,7 +159286,7 @@ St. Martin
 
 
 
-Midway (condado de Santa Rosa, Florida)
+
 
 
 
@@ -163123,7 +163123,7 @@ Colemano
 
 
 
-Priddy (Texas)
+
 
 
 
@@ -163439,7 +163439,6 @@ St. Joseph
 
 
 
-Hermanville (Misisipi)
 
 
 
@@ -163475,7 +163474,8 @@ Hermanville (Misisipi)
 
 
 
-Sharon (condado de Jones, Misisipi)
+
+
 
 
 
@@ -167261,7 +167261,7 @@ Carmen Serdán
 
 
 Ejido Héroes del Desierto
-Rancho El Compadre (Cukwapa:l)
+Rancho El Compadre
 
 
 
@@ -167625,7 +167625,7 @@ Málaga
 
 
 
-Fluvanna (Texas)
+
 
 
 
@@ -167714,7 +167714,7 @@ Carbón
 
 
 
-Santo (Texas)
+
 
 
 
@@ -168063,7 +168063,7 @@ Río Vista
 
 
 
-Hillsboro (Misisipi)
+
 
 
 
@@ -168439,7 +168439,7 @@ Hilton Head Island
 
 
 
-Lobeco (Carolina del Sur)
+
 
 
 
@@ -170979,7 +170979,7 @@ Hongyuan
 
 
 
-Hanbin (Ankang)
+
 
 
 
@@ -171350,7 +171350,7 @@ Huoqiu
 
 
 
-Shou (Huainan)
+Shou
 
 
 
@@ -172250,7 +172250,7 @@ Capitán
 
 
 
-Loving (Texas)
+
 
 
 
@@ -172528,7 +172528,7 @@ Providence
 
 
 
-Scott (Misisipi)
+
 
 
 
@@ -175409,7 +175409,7 @@ Luanchuan
 
 
 
-Ye (Pingdingshan)
+Ye
 
 
 
@@ -176171,7 +176171,7 @@ Los Ángeles
 
 
 
-Green Valley (condado de Los Ángeles, California)
+
 
 
 
@@ -177005,15 +177005,6 @@ New Houlka
 
 
 
-Waterford (Misisipi)
-
-
-
-
-
-
-
-Red Banks (Misisipi)
 
 
 
@@ -177052,7 +177043,16 @@ Red Banks (Misisipi)
 
 
 
-Jacinto (Misisipi)
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -177267,7 +177267,7 @@ La Fayette
 
 
 
-Longcreek (Carolina del Sur)
+
 
 
 
@@ -179009,7 +179009,7 @@ Dangam
 
 
 
-Topi (Pakistán)
+
 
 
 
@@ -180163,7 +180163,6 @@ Shuyang
 
 
 
-Xinyi (Xuzhou)
 
 
 
@@ -180233,7 +180232,8 @@ Xinyi (Xuzhou)
 
 
 
-Haizhou (Lianyungang)
+
+
 
 
 
@@ -181338,7 +181338,6 @@ New Cordell
 
 
 
-Fay (Oklahoma)
 
 
 
@@ -181381,7 +181380,6 @@ Fay (Oklahoma)
 
 
 
-Meridian (condado de Logan, Oklahoma)
 
 
 
@@ -181424,7 +181422,9 @@ Meridian (condado de Logan, Oklahoma)
 
 
 
-Lequire (Oklahoma)
+
+
+
 
 
 
@@ -181689,7 +181689,7 @@ Sand Hills
 
 
 
-Walnut Grove (condado de Hardin, Tennessee)
+
 
 
 
@@ -185487,7 +185487,7 @@ Gōtsu
 
 
 
-Kamikawa (Hyōgo)
+
 
 
 
@@ -186002,7 +186002,7 @@ Monterrey
 
 
 New Idria
-Five Points (condado de Fresno, California)
+
 
 
 
@@ -186055,7 +186055,7 @@ San Joaquín
 
 
 
-Rolling Hills (condado de Madera, California)
+
 
 
 
@@ -186181,7 +186181,7 @@ Piñón
 
 
 
-Cottonwood (condado de Apache, Arizona)
+
 
 
 
@@ -186351,7 +186351,7 @@ Ratón
 
 
 
-Waka (Texas)
+
 
 
 
@@ -190582,7 +190582,7 @@ Tai'an
 
 
 
-Changyi (Weifang)
+
 
 
 
@@ -191688,7 +191688,7 @@ Johnson City
 
 
 
-Piedmont (Kansas)
+
 
 
 
@@ -191758,7 +191758,6 @@ St. Paul
 
 
 
-Iantha (Misuri)
 
 
 
@@ -191851,7 +191850,8 @@ Iantha (Misuri)
 
 
 
-Montreal (Misuri)
+
+
 
 
 
@@ -192040,7 +192040,6 @@ Cave-In-Rock
 
 
 
-Saint Joseph (Kentucky)
 
 
 
@@ -192237,7 +192236,6 @@ Saint Joseph (Kentucky)
 
 
 
-McDowell (Kentucky)
 
 
 
@@ -192293,7 +192291,9 @@ McDowell (Kentucky)
 
 
 
-Arnett, condado de Raleigh (Virginia Occidental)
+
+
+
 
 
 
@@ -192567,7 +192567,7 @@ Freguesia de Zambujeira do Mar
 
 
 
-Faro (Portugal)
+
 
 
 
@@ -196006,7 +196006,7 @@ Aizuwakamatsu
 
 
 
-Nasu, Tochigi
+
 
 
 
@@ -196646,7 +196646,6 @@ St. John
 
 
 
-Centerville (Kansas)
 
 
 
@@ -196693,7 +196692,8 @@ Centerville (Kansas)
 
 
 
-Adrian (Misuri)
+
+
 
 
 
@@ -196824,7 +196824,7 @@ St. Martins
 
 
 
-Big Spring (Misuri)
+
 
 
 
@@ -197409,7 +197409,7 @@ Stafford Courthouse
 
 
 
-Woodlawn (condado de Fairfax, Virginia)
+
 
 
 
@@ -200537,7 +200537,7 @@ Isla Sado
 
 
 
-Oguni (Yamagata)
+
 
 
 
@@ -200937,7 +200937,7 @@ East Carbon
 
 
 
-Twin Lakes (condado de Lake, Colorado)
+
 
 
 
@@ -201017,7 +201017,7 @@ St. Mary's
 
 
 
-Parker (Colorado)
+
 
 
 
@@ -201154,7 +201154,6 @@ Lincoln Center
 
 
 
-Ionia (Kansas)
 
 
 
@@ -201170,7 +201169,8 @@ Ionia (Kansas)
 
 
 
-Wells (Kansas)
+
+
 
 
 
@@ -201963,7 +201963,7 @@ Bath
 
 
 
-Lisbon (Maryland)
+
 
 
 
@@ -202125,7 +202125,7 @@ Municipio de Pennsauken
 
 
 
-Dorothy (Nueva Jersey)
+
 
 
 
@@ -204666,7 +204666,7 @@ Yi
 
 
 
-Bazhou (Langfang)
+
 
 
 
@@ -206420,7 +206420,7 @@ Cádiz
 
 
 
-municipio de Upper St. Clair
+
 Municipio de Mt. Lebanon
 
 
@@ -206838,7 +206838,7 @@ Nueva Rochelle
 
 
 
-East Setauket CDP (Nueva York)
+
 
 
 
@@ -209674,7 +209674,7 @@ Huairou
 
 
 Chengdé
-Qian'an (Tangshan)
+Qian'an
 
 
 
@@ -209809,7 +209809,7 @@ Qian'an (Tangshan)
 
 
 
-Longgang (Huludao)
+
 
 
 
@@ -210634,7 +210634,7 @@ Odate
 
 
 
-Bayard (Nebraska)
+
 
 
 
@@ -211568,7 +211568,7 @@ St. Marys
 
 
 
-Liberty (condado de Tioga, Pensilvania)
+
 
 
 
@@ -211738,7 +211738,7 @@ Carmel
 
 
 
-Watertown (condado de Litchfield, Connecticut)
+
 
 
 
@@ -211763,7 +211763,7 @@ Winchester
 
 
 
-Waterford (condado de New London, Connecticut)
+
 
 
 
@@ -211777,7 +211777,7 @@ Montville
 
 
 
-Colchester (condado de New London, Connecticut)
+
 
 
 
@@ -211793,7 +211793,7 @@ Colchester (condado de New London, Connecticut)
 
 Mansfield
 
-Manchester (condado de Hartford, Connecticut)
+
 
 Storrs-Mansfield
 
@@ -213547,7 +213547,7 @@ Taskent
 
 
 
-Salar (Uzbekistán)
+Salar
 Kibray
 
 
@@ -215103,7 +215103,7 @@ Ch'ŏngjin
 
 
 
-Beatty (Oregón)
+
 
 
 
@@ -216159,7 +216159,7 @@ Búfalo
 
 
 
-Prattsburgh CDP (Nueva York)
+
 
 
 
@@ -216236,7 +216236,6 @@ Newfield
 
 
 
-Edmeston CDP (Nueva York)
 
 
 
@@ -216258,7 +216257,6 @@ Edmeston CDP (Nueva York)
 
 
 
-Prattsville CDP (Nueva York)
 
 
 
@@ -216267,7 +216265,6 @@ Prattsville CDP (Nueva York)
 
 
 
-Worcester CDP (Nueva York)
 
 
 
@@ -216378,7 +216375,10 @@ Worcester CDP (Nueva York)
 
 
 
-Spencer (condado de Worcester, Massachusetts)
+
+
+
+
 
 
 
@@ -217333,7 +217333,7 @@ Sofía
 
 
 
-Belovo (Bulgaria)
+
 
 
 
@@ -217890,7 +217890,7 @@ Uchquduq
 
 
 
-Pokrovka (Kirguistán)
+Pokrovka
 
 
 
@@ -219238,7 +219238,7 @@ Kyogoku
 
 
 
-Riverside (condado de Malheur, Oregón)
+
 
 
 
@@ -219474,7 +219474,7 @@ St. Anthony
 
 
 
-Municipio de Scenic (condado de Pennington, Dakota del Sur)
+
 
 
 
@@ -219871,7 +219871,7 @@ St. Charles
 
 
 
-Kingston (condado de Green Lake, Wisconsin)
+
 
 
 
@@ -220210,7 +220210,7 @@ Lucan Biddulph
 
 
 
-Ontario CDP (Nueva York)
+
 
 
 
@@ -220240,7 +220240,6 @@ Siracusa
 
 
 
-Henderson CDP (Nueva York)
 
 
 
@@ -220264,7 +220263,8 @@ Henderson CDP (Nueva York)
 
 
 
-Otter Lake (Nueva York)
+
+
 
 
 
@@ -220318,7 +220318,7 @@ St. Johnsville
 
 
 
-East Dorset (Vermont)
+
 
 
 
@@ -221515,7 +221515,7 @@ Tărgovište
 
 
 Zar Kaloján
-Senovo, Bulgaria
+
 
 
 
@@ -224111,7 +224111,7 @@ Mineápolis
 
 
 
-Rib Mountain (condado de Marathon, Wisconsin)
+
 Marathon City
 
 
@@ -224487,9 +224487,9 @@ DeKalb Junction
 
 
 
-Colton CDP (Nueva York)
 
-Parishville CDP (Nueva York)
+
+
 
 
 
@@ -224513,8 +224513,6 @@ Middlebury
 
 
 
-Willsboro CDP (Nueva York)
-Wilmington CDP (Nuevas York)
 
 
 
@@ -224531,7 +224529,6 @@ Wilmington CDP (Nuevas York)
 
 
 
-Chazy CDP (Nueva York)
 
 
 
@@ -224541,7 +224538,6 @@ Chazy CDP (Nueva York)
 
 
 
-Northfield (condado de Washington, Vermont)
 
 
 
@@ -224549,14 +224545,15 @@ Northfield (condado de Washington, Vermont)
 
 
 
-Waterbury (condado de Washington, Vermont)
+
+
+
+
+
 
 
 St. Johnsbury
-St. Johnsbury (condado de Caledonia, Vermont)
-Stowe (condado de Lamoille, Vermont)
-
-Hardwick (condado de Caledonia, Vermont)
+St. Johnsbury
 
 
 
@@ -224564,7 +224561,10 @@ Hardwick (condado de Caledonia, Vermont)
 
 
 
-Lowell (condado de Orleans, Vermont)
+
+
+
+
 
 
 
@@ -224678,7 +224678,7 @@ Swan's Island
 
 
 
-Blue Hill (condado de Hancock, Maine)
+
 
 
 
@@ -227672,7 +227672,7 @@ St. Helens
 
 
 
-Silver Star (Montana)
+
 
 
 
@@ -228118,7 +228118,7 @@ St. Francis
 
 
 
-Osceola (condado de Polk, Wisconsin)
+
 
 
 
@@ -228168,7 +228168,6 @@ St. Croix Falls
 
 
 
-Springbrook (CDP)
 
 
 
@@ -228208,7 +228207,6 @@ Springbrook (CDP)
 
 
 
-Harrison (condado de Lincoln, Wisconsin)
 
 
 
@@ -228218,11 +228216,8 @@ Harrison (condado de Lincoln, Wisconsin)
 
 
 
-Lake Tomahawk (condado de Oneida, Wisconsin)
-Minocqua (condado de Oneida, Wisconsin)
 
 
-Lac du Flambeau (condado de Vilas, Wisconsin)
 
 
 
@@ -228233,14 +228228,19 @@ Lac du Flambeau (condado de Vilas, Wisconsin)
 
 
 
-Lakewood (condado de Oconto, Wisconsin)
 
 
-Wabeno (condado de Forest, Wisconsin)
 
 
-Goodman (condado de Marinette, Wisconsin)
-Dunbar (condado de Marinette, Wisconsin)
+
+
+
+
+
+
+
+
+
 Argyle
 
 
@@ -228263,7 +228263,7 @@ Argyle
 
 
 
-Amberg (condado de Marinette, Wisconsin)
+
 
 
 
@@ -228495,7 +228495,7 @@ Municipio de Presque Isle
 
 
 
-Embrun (Canadá)
+
 
 
 
@@ -228627,7 +228627,6 @@ Saint-Lin–Laurentides
 
 
 
-Richford (condado de Franklin, Vermont)
 
 
 
@@ -228688,7 +228687,8 @@ Richford (condado de Franklin, Vermont)
 
 
 
-Disraeli (ciudad)
+
+
 
 
 
@@ -228902,7 +228902,7 @@ Grand Bay–Westfield
 
 
 
-Pugwash (Nueva Escocia)
+
 
 
 
@@ -232416,7 +232416,6 @@ LaCrosse
 
 
 
-Mahnomen (condado de St. Louis, Minnesota)
 
 
 
@@ -232426,7 +232425,6 @@ Mahnomen (condado de St. Louis, Minnesota)
 
 
 
-Cable (condado de Bayfield, Wisconsin)
 
 
 
@@ -232442,7 +232440,6 @@ Cable (condado de Bayfield, Wisconsin)
 
 
 
-Knife River (Minnesota)
 
 
 
@@ -232454,7 +232451,6 @@ Knife River (Minnesota)
 
 
 
-Marengo (condado de Ashland, Wisconsin)
 
 
 
@@ -232468,7 +232464,6 @@ Marengo (condado de Ashland, Wisconsin)
 
 
 
-Boulder Junction (condado de Vilas, Wisconsin)
 
 
 
@@ -232479,9 +232474,7 @@ Boulder Junction (condado de Vilas, Wisconsin)
 
 
 
-Ewen (Míchigan)
 
-Rockland CDP (Míchigan)
 
 
 
@@ -232518,7 +232511,6 @@ Rockland CDP (Míchigan)
 
 
 
-Rock (Míchigan)
 
 
 
@@ -232570,7 +232562,15 @@ Rock (Míchigan)
 
 
 
-Grand Marais (Míchigan)
+
+
+
+
+
+
+
+
+
 
 
 
@@ -232895,7 +232895,7 @@ Quebec
 
 
 
-Aroostook (Nuevo Brunswick)
+
 
 
 
@@ -233836,7 +233836,7 @@ Rogasovci
 
 Salovci
 Hodos
-Kuzma (Eslovenia)
+
 
 
 
@@ -234376,7 +234376,7 @@ Velikodolinske
 
 
 
-Fontanka (Ucrania)
+
 
 
 
@@ -236399,7 +236399,6 @@ St. Ignatius
 
 
 
-Brockway (Montana)
 
 
 
@@ -236722,7 +236721,8 @@ Brockway (Montana)
 
 
 
-Gay (Michigan)
+
+
 
 
 
@@ -238506,7 +238506,7 @@ Taràsivka
 
 
 Prishib
-Tokmak (Ucrania)
+
 Mijálivka
 
 
@@ -239351,7 +239351,7 @@ Zhezkazgan
 
 
 
-Altái (Sinkiang)
+Altái
 
 
 
@@ -239898,7 +239898,7 @@ Yi'an
 
 
 
-Yichun (Heilongjiang)
+
 
 
 
@@ -244549,7 +244549,7 @@ Sovetskaya Gavan
 
 
 
-Ceballos (Columbia Británica)
+Ceballos
 
 
 
@@ -244596,7 +244596,7 @@ Ceballos (Columbia Británica)
 
 
 
-Sechelt (Columbia Británica)
+
 
 
 
@@ -244629,7 +244629,7 @@ Ciudad de Langley
 
 
 
-Agassiz (Columbia Británica)
+
 
 
 
@@ -260502,7 +260502,7 @@ Srétensk
 
 
 
-Тахе
+
 
 
 
@@ -264676,7 +264676,7 @@ Ging̱olx
 
 
 
-Postville, Newfoundland e Labrador
+
 
 
 
@@ -281330,7 +281330,7 @@ Segalstad Bru
 
 
 
-Los (Suecia)
+
 
 
 

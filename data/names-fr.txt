@@ -1,4 +1,4 @@
-#RWP1 fr 2026121201 290058
+#RWP1 fr 2026121202 290058
 Base antarctique Amundsen-Scott
 
 
@@ -25,7 +25,7 @@ Base Antarctique McMurdo
 
 
 
-base antarctique Halley
+Base antarctique Halley
 Station Concordia
 
 
@@ -40,13 +40,13 @@ Base Antarctique Aboa
 Base Antarctique Troll
 
 
-station Princesse-Élisabeth
+Station Princesse-Élisabeth
 
 
 
-base antarctique Neumayer
+Base antarctique Neumayer
 
-base antarctique Neumayer
+Base antarctique Neumayer
 Base Antarctique Novolazarevskaya
 
 Base antarctique Mizuho
@@ -88,7 +88,7 @@ Base Navale Capitán Arturo Prat
 
 
 Base Antarctique Carlini
-villa Las Estrellas
+
 Base Antarctique Arctowski
 Base antarctique Machu Picchu
 
@@ -126,8 +126,8 @@ Ushuaïa
 
 
 
-base de l'île Macquarie
-base de l'île Macquarie
+Base de l'île Macquarie
+
 
 
 
@@ -276,7 +276,7 @@ Port Stanley
 Puerto San Julian
 
 
-villa O'Higgins
+Villa O'Higgins
 
 
 
@@ -368,16 +368,12 @@ villa O'Higgins
 
 
 
-Woodlands (Nouvelle-Zélande)
-Riverton (Nouvelle-Zélande)
 
-Wyndham (Nouvelle-Zélande)
 
 
 
 
 
-Winton (Nouvelle-Zélande)
 
 
 
@@ -394,8 +390,12 @@ Winton (Nouvelle-Zélande)
 
 
 
-Clinton (Nouvelle-Zélande)
-Milton (Nouvelle-Zélande)
+
+
+
+
+
+
 
 
 
@@ -470,7 +470,7 @@ Alto Rio Senguer
 
 
 
-Riversdale (Nouvelle-Zélande)
+
 
 
 
@@ -489,13 +489,11 @@ Frankton (Otago)
 
 
 
-Kelso (Nouvelle-Zélande)
 
 
 
 
 
-Roxburgh (Nouvelle-Zélande)
 
 
 
@@ -523,16 +521,13 @@ Roxburgh (Nouvelle-Zélande)
 
 
 
-Herbert (Nouvelle-Zélande)
 
 
 
 
-Ranfurly (Nouvelle-Zélande)
 
 
 
-Naseby (Nouvelle-Zélande)
 
 
 
@@ -613,7 +608,6 @@ Naseby (Nouvelle-Zélande)
 
 
 
-Duntroon (Nouvelle-Zélande)
 
 
 
@@ -640,9 +634,15 @@ Duntroon (Nouvelle-Zélande)
 
 
 
-Geraldine (Nouvelle-Zélande)
 
-Ealing (Nouvelle-Zélande)
+
+
+
+
+
+
+
+
 
 
 
@@ -691,7 +691,7 @@ Trevelín
 
 
 
-barrage Florentino Ameghino
+Barrage Florentino Ameghino
 
 
 
@@ -722,7 +722,7 @@ Dolavon
 
 
 
-Haast (Nouvelle-Zélande)
+
 
 
 
@@ -738,23 +738,19 @@ Fox Glacier (ville)
 Hari Hari
 
 
-Hinds (Nouvelle-Zélande)
 
 
 
 
 
-Valetta (Nouvelle-Zélande)
 
 
 
 
 
-Coalgate (Nouvelle-Zélande)
 
 
 
-Cass (Nouvelle-Zélande)
 
 
 
@@ -762,20 +758,16 @@ Cass (Nouvelle-Zélande)
 
 
 
-Duvauchelle (Nouvelle-Zélande)
 
 
 
 
-Sumner (Nouvelle-Zélande)
 
 
-West Melton (Nouvelle-Zélande)
 
 
 
 
-Oxford (Nouvelle-Zélande)
 
 
 
@@ -915,7 +907,15 @@ Oxford (Nouvelle-Zélande)
 
 
 
-Ross (Nouvelle-Zélande)
+
+
+
+
+
+
+
+
+
 
 Arthur's Pass
 
@@ -925,12 +925,6 @@ Arthur's Pass
 
 
 
-Moana (Nouvelle-Zélande)
-
-
-
-
-Blackball (Nouvelle-Zélande)
 
 
 
@@ -941,7 +935,13 @@ Blackball (Nouvelle-Zélande)
 
 
 
-Hawarden (Nouvelle Zélande)
+
+
+
+
+
+
+
 
 
 
@@ -949,7 +949,7 @@ Hawarden (Nouvelle Zélande)
 Springs Jonction
 
 
-Cheviot (Nouvelle-Zélande)
+
 
 
 
@@ -1159,7 +1159,7 @@ St Marys
 
 
 
-Charleston (Nouvelle-Zélande)
+
 
 
 
@@ -1167,7 +1167,7 @@ Charleston (Nouvelle-Zélande)
 Hector et Ngakawau
 
 
-Saint Arnaud (Nouvelle-Zélande)
+
 
 
 
@@ -1210,48 +1210,6 @@ Māpua
 
 
 
-Ward (Nouvelle-Zélande)
-
-
-
-
-
-
-
-Johnsonville (Nouvelle-Zélande)
-
-
-
-
-
-
-
-
-
-
-
-
-
-kaitoke (Nouvelle-Zélande)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Sources de Puyehue, Chili
 
 
 
@@ -1272,11 +1230,53 @@ Sources de Puyehue, Chili
 
 
 
-villa La Angostura
 
 
 
-villa Traful
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sources de Puyehue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1423,10 +1423,6 @@ Piedra del Aguila
 
 
 
-Collingwood (Nouvelle-Zélande)
-
-
-Marahau (Nouvelle-Zélande)
 
 
 
@@ -1444,7 +1440,6 @@ Marahau (Nouvelle-Zélande)
 
 
 
-Shannon (Nouvelle-Zélande)
 
 
 
@@ -1459,15 +1454,20 @@ Shannon (Nouvelle-Zélande)
 
 
 
-Marton (Nouvelle-Zélande)
-Kimbolton (Nouvelle-Zélande)
 
 
 
 
 
 
-Akitio (Nouvelle-Zélande)
+
+
+
+
+
+
+
+
 
 
 
@@ -1622,7 +1622,7 @@ Picun Leufu
 
 
 
-villa El Chocón
+
 
 Arroyito
 
@@ -1631,7 +1631,7 @@ Arroyito
 
 
 
-villa Regina
+
 
 
 
@@ -1717,7 +1717,7 @@ Villalonga (Buenos Aires)
 
 
 
-Inglewood (Nouvelle-Zélande)
+
 
 
 
@@ -1739,7 +1739,6 @@ Wanganui
 
 
 
-Jerusalem (Nouvelle-Zélande)
 
 
 
@@ -1754,8 +1753,8 @@ Jerusalem (Nouvelle-Zélande)
 
 
 
-Ōtāne (Nouvelle-Zélande)
 
+Ōtāne
 
 
 
@@ -1763,7 +1762,6 @@ Jerusalem (Nouvelle-Zélande)
 
 
 
-Bay View (Nouvelle-Zélande)
 
 
 
@@ -1772,7 +1770,6 @@ Bay View (Nouvelle-Zélande)
 
 
 
-Mohaka (Nouvelle-Zélande)
 
 
 
@@ -1858,7 +1855,10 @@ Mohaka (Nouvelle-Zélande)
 
 
 
-villa Pehuenia
+
+
+
+
 
 
 
@@ -2182,7 +2182,6 @@ Loberia
 
 
 
-Barongarook, Victoria
 
 
 
@@ -2296,7 +2295,8 @@ Barongarook, Victoria
 
 
 
-Piopio (Nouvelle-Zélande)
+
+
 
 
 
@@ -2313,7 +2313,6 @@ Piopio (Nouvelle-Zélande)
 
 
 
-Wairakei (Nouvelle-Zélande)
 
 
 
@@ -2332,7 +2331,8 @@ Wairakei (Nouvelle-Zélande)
 
 
 
-Tuai (Nouvelle-Zélande)
+
+
 
 
 
@@ -2762,7 +2762,7 @@ Colonel Vidal
 
 
 
-villa Gesell
+
 
 Édimbourg des Sept Mers
 
@@ -3059,7 +3059,7 @@ Te Mata (district de Thames-Coromandel)
 
 
 
-Tahuna (Nouvelle-Zélande)
+
 
 
 
@@ -3088,7 +3088,7 @@ Te kawhata
 
 
 
-Bethlehem (Nouvelle-Zélande)
+
 
 
 
@@ -3862,14 +3862,13 @@ Kingston
 
 
 
-Huai (Nouvelle-Zélande)
+Huai
 
 
 
 
 
 
-New Lynn (Nouvelle-Zélande)
 
 
 
@@ -3893,7 +3892,6 @@ New Lynn (Nouvelle-Zélande)
 
 
 
-Clevedon (Nouvelle-Zélande)
 
 
 
@@ -3903,7 +3901,6 @@ Clevedon (Nouvelle-Zélande)
 
 
 
-Colville (Nouvelle-Zélande)
 
 
 
@@ -3946,7 +3943,10 @@ Colville (Nouvelle-Zélande)
 
 
 
-villa Alegre
+
+
+
+
 
 
 
@@ -4740,7 +4740,6 @@ Territoire de la baie de Jervis
 
 
 
-Herekino (Nouvelle-Zélande)
 
 
 
@@ -4764,7 +4763,8 @@ Herekino (Nouvelle-Zélande)
 
 
 
-Waikare (Nouvelle-Zélande)
+
+
 
 
 
@@ -4916,7 +4916,7 @@ Réserve de biosphère de Ñacuñán
 
 
 
-villa Huidobro
+
 
 
 
@@ -5264,7 +5264,7 @@ Paso Carrasco
 
 Puntas de Valdez
 
-villa María
+
 
 
 
@@ -5523,7 +5523,7 @@ Groot Brakrivier
 
 
 
-Cummins, South Australia
+
 
 
 
@@ -5890,7 +5890,7 @@ Carthagène
 
 
 
-villa Alemana
+
 Valparaiso
 
 
@@ -6025,7 +6025,7 @@ Lujan de Cuyo
 
 
 
-villa Mercedes
+
 
 
 
@@ -6241,7 +6241,7 @@ Melincue
 
 
 
-villa Constitución
+
 
 
 
@@ -6294,7 +6294,6 @@ Médanos (Entre Ríos)
 
 
 
-villa Paranacito
 
 
 
@@ -6308,7 +6307,8 @@ villa Paranacito
 
 
 
-villa Soriano
+
+
 
 
 
@@ -6354,7 +6354,7 @@ Gualeguaychu
 
 
 
-villa Darwin
+
 
 
 
@@ -6378,7 +6378,7 @@ Trinité
 
 
 
-villa del Carmen
+
 
 
 
@@ -6647,7 +6647,7 @@ Uitenhage
 
 
 
-Kirkwood (Afrique du Sud)
+
 
 
 
@@ -6877,7 +6877,6 @@ Comté de Kojonup
 
 
 
-Lock, Australie
 
 
 
@@ -6921,7 +6920,8 @@ Lock, Australie
 
 
 
-Wallaroo, South Australia
+
+
 
 
 
@@ -7293,7 +7293,7 @@ Maipu
 
 
 
-villa General Roca
+
 
 
 
@@ -7649,7 +7649,7 @@ Novo Berlim
 
 
 Herrera (Entre Ríos)
-villa Mantero
+
 
 
 
@@ -7684,7 +7684,7 @@ La Constancia
 
 
 
-villa María
+
 
 
 
@@ -8461,23 +8461,23 @@ Media Agua
 
 
 
-villa Aberastain
 
 
-villa Krause
-villa Basilio Nievas
+
+
+
 
 
 Santa Lucia
 
 
-villa Paula Albarracín de Sarmiento
+Villa Paula Albarracín de Sarmiento
 
 
 
 
-villa General San Martín
-villa San Martín
+Villa General San Martín
+Villa San Martín
 
 
 
@@ -8837,7 +8837,7 @@ Santa Rosa de Rio Primero
 
 
 
-villa Dominguez
+Villa Dominguez
 
 
 
@@ -9291,7 +9291,7 @@ Port St Johns
 
 
 
-Seabird (Western Australia)
+
 
 
 
@@ -9633,7 +9633,7 @@ Bullabulling
 
 
 
-île Lord Howe
+
 
 
 
@@ -9684,7 +9684,6 @@ Ville Mercedes
 
 
 
-villa San Agustín
 
 
 
@@ -9696,7 +9695,8 @@ villa San Agustín
 
 
 
-villa Santa Rita de Catuna
+
+Villa Santa Rita de Catuna
 
 
 
@@ -9782,7 +9782,7 @@ Jésus-María
 Dean Funes
 
 
-villa Tulumba
+
 
 
 
@@ -10872,7 +10872,7 @@ Villa Union
 
 
 
-villa Sanagasta
+Villa Sanagasta
 
 
 Sanogasta
@@ -10975,7 +10975,7 @@ San Francisco del Chanar
 
 
 
-villa Ojo de Agua
+
 
 
 
@@ -11114,7 +11114,7 @@ Curuzu Cuatia
 
 
 
-Mariano Loza, Argentina
+Mariano Loza
 
 
 
@@ -11686,7 +11686,7 @@ Mabote, Berea
 
 
 
-Bulwer, Afrique du Sud
+
 
 
 
@@ -11987,7 +11987,7 @@ Angledool
 
 
 
-villa San José de Vinchina
+Villa San José de Vinchina
 
 
 
@@ -12163,7 +12163,7 @@ Arraga
 
 
 
-villa Atamisqui
+
 
 
 
@@ -12970,8 +12970,8 @@ Leribe
 
 
 
-Glencoe (Afrique du Sud)
-Dundee (Afrique du Sud)
+
+
 
 
 
@@ -13535,7 +13535,7 @@ Enrique Urién
 
 
 
-villa Berthet
+
 
 
 
@@ -14203,7 +14203,7 @@ Pântano do Sul
 
 
 
-Lindley (Afrique du Sud)
+
 
 
 
@@ -16188,7 +16188,7 @@ Asuncion
 
 
 
-villa Hayes
+
 
 
 
@@ -16815,7 +16815,7 @@ Middelburg (Mpumalanga)
 
 
 
-eMakhazeni
+EMakhazeni
 
 
 
@@ -20133,7 +20133,7 @@ Anakie Siding
 
 
 
-île Heron
+
 
 
 
@@ -20529,7 +20529,7 @@ San Carlos del Apa
 
 
 
-Cerro Corá (Paraguay)
+
 
 
 
@@ -21201,7 +21201,7 @@ Portuguesa
 
 
 Mokobeng
-poste frontière de Groblersbrug
+Poste frontière de Groblersbrug
 
 
 
@@ -23359,7 +23359,7 @@ Ilet à Bourse les Hauts
 
 
 
-mine Wodgina
+
 
 
 
@@ -23678,7 +23678,7 @@ Kedeigne
 
 
 
-villa Abecia
+
 
 
 
@@ -24664,7 +24664,7 @@ Sowa Town
 
 
 
-district de Mberengwa
+District de Mberengwa
 
 
 
@@ -25012,7 +25012,7 @@ Ambalapalso
 
 
 
-chemin Grenier
+
 Rivière-des-Anguilles
 
 
@@ -25053,7 +25053,7 @@ Riviere du Rempart
 
 
 
-Balgo (Australie-Occidentale)
+Balgo
 
 
 
@@ -25348,7 +25348,6 @@ Jokin
 
 
 
-Betanzos (Bolivie)
 
 
 
@@ -25417,7 +25416,8 @@ Betanzos (Bolivie)
 
 
 
-villa Serrano
+
+
 
 
 
@@ -26249,7 +26249,7 @@ Région géographique immédiate de Uberaba
 
 
 
-pont de Birchenough
+Pont de Birchenough
 
 
 
@@ -28442,7 +28442,7 @@ Wila Wilani
 
 
 
-Paria (Bolivie)
+
 
 
 
@@ -31671,7 +31671,7 @@ Maue
 
 
 
-collines de Bumi
+Collines de Bumi
 
 
 
@@ -32132,7 +32132,7 @@ Ambarindahy
 
 
 
-île Sainte-Marie
+Île Sainte-Marie
 
 
 
@@ -34259,7 +34259,7 @@ Kutuile
 
 
 
-île de Mozambique
+Île de Mozambique
 
 
 
@@ -45483,7 +45483,7 @@ Hato-Udo
 
 
 
-île Boigu
+
 
 
 
@@ -47399,9 +47399,9 @@ Makambako
 
 
 
-kabupaten de Trenggalek
+Kabupaten de Trenggalek
 
-kabupaten de Tulungagung
+Kabupaten de Tulungagung
 
 
 
@@ -47508,7 +47508,7 @@ Tanjung Benoa
 
 
 
-kabupaten de Klungkung
+Kabupaten de Klungkung
 
 
 
@@ -50222,7 +50222,7 @@ Moba
 
 Mojokerto City
 
-kabupaten de Sidoarjo
+Kabupaten de Sidoarjo
 
 
 
@@ -50235,7 +50235,7 @@ kabupaten de Sidoarjo
 
 
 
-kecamatan de Kebomas
+Kecamatan de Kebomas
 
 
 
@@ -50289,7 +50289,7 @@ Kota Sumenep
 
 
 
-kabupaten de Situbondo
+Kabupaten de Situbondo
 
 
 
@@ -52541,7 +52541,7 @@ Curug Wetan
 
 
 
-kabupaten de Cianjur
+Kabupaten de Cianjur
 
 
 
@@ -52624,7 +52624,7 @@ kabupaten de Cianjur
 
 
 
-kabupaten de Pemalang
+Kabupaten de Pemalang
 
 
 
@@ -55105,7 +55105,7 @@ Chake-Chake
 
 
 
-îles Karimun Jawa
+Îles Karimun Jawa
 
 
 
@@ -56465,7 +56465,7 @@ Tchinguémbéré
 
 
 
-masende
+Masende
 
 
 
@@ -62042,7 +62042,7 @@ Muhanga
 
 
 
-parc national des Chyulu Hills
+Parc national des Chyulu Hills
 
 
 
@@ -62529,7 +62529,7 @@ Pangkal Pinang
 
 
 
-kecamatan de Rantepao
+Kecamatan de Rantepao
 
 
 
@@ -62993,7 +62993,7 @@ Salinas de Tomabelas
 
 
 
-Mocha (Équateur)
+
 
 
 
@@ -66741,7 +66741,7 @@ Kismaayo
 
 
 Muaro Sijunjung
-kecamatan de Pariaman
+Kecamatan de Pariaman
 Parik Malintang
 
 
@@ -68654,7 +68654,7 @@ Kokola II
 
 
 
-parc national de Meru
+Parc national de Meru
 
 
 
@@ -69052,7 +69052,7 @@ Viligili
 
 
 
-kabupaten de Sintang
+Kabupaten de Sintang
 
 
 
@@ -69741,7 +69741,7 @@ San Lorenzo
 
 
 
-Porto Real (Sao Tomé-et-Principe)
+
 Santo Antonio
 
 
@@ -69769,7 +69769,7 @@ Mbini, ville
 
 
 
-Machinda, Guinée équatoriale
+
 
 
 
@@ -70408,7 +70408,7 @@ Dala
 
 
 
-sous-comté de Butebo
+Sous-comté de Butebo
 
 
 
@@ -70975,7 +70975,7 @@ Sembawang
 
 
 
-district de Lubok Antu
+District de Lubok Antu
 
 
 
@@ -71286,7 +71286,7 @@ Tabwakea
 
 
 
-villa Rica
+
 
 
 
@@ -72315,7 +72315,7 @@ Mahagi Port
 
 
 
-comté de Minakulu
+Comté de Minakulu
 
 
 
@@ -73134,7 +73134,7 @@ Terine, Tabuaeran
 
 
 
-villa Rica
+
 
 
 
@@ -74774,7 +74774,7 @@ Kelang
 
 
 
-grottes de Batu
+Grottes de Batu
 Bandar Baru Selayang
 
 
@@ -77072,7 +77072,7 @@ Malé
 
 
 
-kecamatan de Takengon
+Kecamatan de Takengon
 
 
 
@@ -77138,7 +77138,7 @@ kecamatan de Takengon
 
 
 
-île de Pangkor
+Île de Pangkor
 
 
 
@@ -77864,7 +77864,7 @@ Santa Rosalía
 
 
 
-fort Nassau
+
 
 
 
@@ -79894,7 +79894,7 @@ Ungoofaaru
 
 
 Air Itam
-Butterworth (Malaisie)
+
 
 
 
@@ -80119,7 +80119,7 @@ Victoria
 
 
 
-grottes de Gomantong
+Grottes de Gomantong
 
 
 
@@ -83434,7 +83434,7 @@ La Mesa (Panama, Los Santos)
 
 
 
-Jaqué (Panama)
+
 
 
 
@@ -87064,7 +87064,7 @@ Ciudad Cortés
 
 
 
-district de San Lorenzo
+District de San Lorenzo
 
 Guarumal (Panama, Chiriquí)
 
@@ -87161,7 +87161,7 @@ Llano Tugri
 
 
 
-Antón (Panama)
+
 
 
 
@@ -87170,7 +87170,6 @@ Antón (Panama)
 
 Alto de la Estancia
 
-La Pintada (Panama)
 
 
 
@@ -87190,7 +87189,8 @@ La Pintada (Panama)
 
 
 
-district de San Carlos
+
+District de San Carlos
 
 
 
@@ -87204,7 +87204,7 @@ district de San Carlos
 
 
 
-Ancón (Panama)
+
 
 
 
@@ -87222,7 +87222,7 @@ Panama
 
 
 
-La Palma (Panama)
+
 
 
 
@@ -87605,7 +87605,7 @@ San Juan de Colón
 
 
 
-Calderas (Venezuela)
+
 
 
 
@@ -87635,7 +87635,7 @@ Ciudad de Nutrias
 
 
 
-El Real (Venezuela)
+
 
 
 
@@ -91393,7 +91393,7 @@ Achutupu
 
 
 
-San Timoteo (Venezuela)
+
 
 
 
@@ -91419,22 +91419,6 @@ San Rafael de Carvajal
 
 
 
-Sabana Grande (Venezuela)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Carache (Venezuela)
 
 
 
@@ -91470,7 +91454,23 @@ Carache (Venezuela)
 
 
 
-villa Bruzual
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -95198,7 +95198,7 @@ Carthagène
 
 
 
-villa del Rosario
+Villa del Rosario
 
 
 
@@ -97147,7 +97147,7 @@ Bensékou
 
 
 
-Koza (Cameroun)
+
 
 
 
@@ -97502,7 +97502,7 @@ Buram
 
 
 
-Biem (Soudan du Sud)
+
 
 
 
@@ -101723,7 +101723,7 @@ Karamadai
 
 
 
-Wellington (Inde)
+
 
 
 
@@ -102219,7 +102219,7 @@ Memot
 
 
 
-district de Bảo Lâm
+District de Bảo Lâm
 
 
 
@@ -102265,7 +102265,7 @@ Phan Rang-Thap Cham
 
 
 
-district de Lâm Hà
+District de Lâm Hà
 
 
 
@@ -103437,7 +103437,7 @@ Poéssé
 Negyo
 Goussi
 
-tange
+Tange
 Sien
 
 
@@ -106131,7 +106131,7 @@ San Francisco Gotera
 
 
 
-Tenancingo (Salvador)
+
 
 
 
@@ -106325,13 +106325,13 @@ El Coperna
 
 
 
-Choiseul, Sainte Lucie
+
 
 Anse-la-Raye
 
 
 
-Dennery (Sainte-Lucie)
+
 
 
 
@@ -106558,7 +106558,7 @@ Malem Niani
 
 
 
-parc national du Niokolo-Koba
+Parc national du Niokolo-Koba
 
 
 Maleko
@@ -108397,7 +108397,7 @@ Umm kadada
 
 
 
-Bara (Soudan)
+Bara
 
 
 
@@ -109122,7 +109122,7 @@ Pileru
 
 
 
-mandal de Kalakada
+Mandal de Kalakada
 
 
 
@@ -109181,7 +109181,7 @@ Naidupet
 
 
 
-mont Saint-Thomas
+Mont Saint-Thomas
 
 
 
@@ -109717,7 +109717,7 @@ Stoeng Treng
 Quy Nhơn
 
 
-district d'An Nhơn
+District d'An Nhơn
 
 
 
@@ -110201,7 +110201,7 @@ Santa Rita
 
 
 
-villa de San Antonio
+
 
 
 
@@ -110380,7 +110380,7 @@ Sao Filipe
 Saly Portudal
 
 
-île de Gorée
+Île de Gorée
 
 
 
@@ -112711,7 +112711,7 @@ Kudligi
 
 
 
-mandal de Pulivendla
+Mandal de Pulivendla
 
 
 
@@ -113537,7 +113537,7 @@ Huatulco
 
 
 
-Villa Comaltitlán (ville)
+
 
 
 
@@ -115591,7 +115591,7 @@ Manvi
 
 
 
-mandal de Giddalur
+Mandal de Giddalur
 
 
 
@@ -116142,7 +116142,7 @@ Paksé
 Quang Ngai
 
 
-district de Sơn Tịnh
+District de Sơn Tịnh
 
 Sơn Mỹ
 
@@ -116161,7 +116161,7 @@ Sơn Mỹ
 
 
 
-district de Phú Ninh
+District de Phú Ninh
 Tam Ky
 
 
@@ -116571,14 +116571,14 @@ Tuxtla Gutiérrez
 
 
 
-Tzimol (ville)
+
 
 
 Comitán de Domínguez
 
 
 
-Venustiano Carranza (ville)
+
 
 
 
@@ -117992,7 +117992,7 @@ Devarakonda
 
 
 
-mandal d’Amangal
+Mandal d’Amangal
 
 
 
@@ -118224,7 +118224,7 @@ Bogalay
 
 
 
-canton de Botataung
+Canton de Botataung
 
 
 
@@ -118246,7 +118246,7 @@ Rangoun
 
 
 
-canton de Mingaladon
+Canton de Mingaladon
 
 
 
@@ -119361,7 +119361,7 @@ Camalote
 
 
 
-More Tomorrow, Belize
+
 
 
 
@@ -120155,7 +120155,7 @@ Farooqnagar
 
 
 
-mandal de Shamshabad
+Mandal de Shamshabad
 
 
 
@@ -120173,7 +120173,7 @@ mandal de Shamshabad
 
 
 
-mandal de Ghatkesar
+Mandal de Ghatkesar
 
 
 
@@ -120268,7 +120268,7 @@ Sangareddi
 
 
 
-mandal de Sathupalli
+Mandal de Sathupalli
 
 
 
@@ -120281,7 +120281,7 @@ mandal de Sathupalli
 
 Kothagudem
 
-mandal de Bayyaram
+Mandal de Bayyaram
 
 
 
@@ -120382,7 +120382,7 @@ Madugula
 
 
 
-mandal de Paravada
+Mandal de Paravada
 
 Anakapalli
 
@@ -121019,7 +121019,7 @@ Alamagan
 
 
 
-Villa Victoria (Michoacán)
+
 
 
 
@@ -121193,12 +121193,12 @@ Tonatico
 
 
 
-Almoloya de Alquisiras (ville)
+
 
 
 Yautepec de Zaragoza
 
-Texcaltitlán (ville)
+
 
 
 
@@ -121372,7 +121372,7 @@ Fortin de las Flores
 
 
 
-Cosamaloapan, Mexique
+
 
 
 
@@ -122659,7 +122659,7 @@ Kamareddy
 Sircilla
 
 
-mandal de Vemulavada
+Mandal de Vemulavada
 
 
 
@@ -122898,7 +122898,7 @@ Salur
 
 Palakonda
 
-mandal d’Hiramandalam
+Mandal d’Hiramandalam
 
 
 
@@ -123403,14 +123403,6 @@ Cửa Lò
 
 
 
-bourg de Jiusuo
-
-
-
-bourg de Jianfeng
-
-bourg de Banqiao
-bourg de Gancheng
 
 
 
@@ -123422,45 +123414,53 @@ bourg de Gancheng
 
 
 
-canton de Nanlin
-bourg de Yingzhou
-
-
-bourg de Sandao
-
-
-bourg de Xinzheng
-bourg de Qianjia
-bourg de Zhizhong
-bourg de Benhao
 
 
 
-bourg de Nansheng
-Changhao (Haïnan)
 
 
 
-canton de Maodao
 
 
-bourg de Fanyang
 
 
-canton de Shiyun
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Lingshui
 
 
-bourg de Nanqiao
-bourg de Dong'ao
+
+Dong'ao
 
 
-bourg de Changfeng
 
-bourg de Sangengluo
-bourg de Heping
 
-bourg de Shangen
+
+
+
+
 Batac
 
 
@@ -123597,18 +123597,6 @@ Villa Purificación
 
 
 
-villa de Álvarez
-
-
-
-
-
-
-
-
-
-
-Zapotitlán de Vadillo (ville)
 
 
 
@@ -123631,7 +123619,19 @@ Zapotitlán de Vadillo (ville)
 
 
 
-San José de Gracia (Michoacán)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -123911,7 +123911,7 @@ San Martín Texmelucan
 
 
 
-San Buenaventura (Mexico)
+
 
 
 Chiautempan
@@ -124207,7 +124207,7 @@ Boca del Río
 
 
 
-North Side (Îles Caïmans)
+
 
 
 
@@ -124657,7 +124657,7 @@ Tathlith
 
 
 Alkira
-Al Faw (Arabie saoudite)
+Al Faw
 
 
 
@@ -125778,95 +125778,95 @@ Thanh Hoa
 
 
 
-bourg de Donghe
 
 
 
 
 
-bourg de Changhua
 
-bourg de Haitou
+
+
+
 
 
 Qiongzhong
 
-canton de Nankai
+
 
 
 
 
 Baisha
-canton de Jinbo
-
-
-
-bourg de Da'an
-bourg de Qifang
-canton de Fulong
-bourg de Nankun
-bourg de Nanfeng
-
-canton de Rongbang
-bourg de Yaxing
-bourg de Lanyang
-bourg de Dacheng
-
-
-
-bourg de Heshe
-
-
-bourg de Wangwu
-
-bourg de Xinzhou
-bourg de Dongcheng
 
 
 
 
-bourg de Mutang
-
-
-bourg d'Eman
-
-
-bourg de Congying
-
-
-bourg de Zhongping
-bourg de Huishan
+Da'an
 
 
 
-bourg de Wupo
-
-bourg de Lingkou
-bourg de Changpo
 
 
-bourg de Dalu
-bourg de Chongxing
-
-bourg de Xinxing
 
 
-bourg de Jiale
-bourg de Longhu
 
 
-bourg de Xinzhu
-bourg de Dongge
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Ding'an
-bourg de Tanniu
-bourg de Sanmenpo
-bourg de Jinjiang
-bourg de Yongfa
 
-bourg de Zuntan
-bourg de Hongqi
-bourg de Baoluo
+
+
+
+
+
+
+
 
 
 
@@ -125956,38 +125956,6 @@ Honokaa
 
 
 
-Ameca (ville)
-
-Guachinango (ville)
-
-
-
-
-San Sebastián del Oeste (ville)
-
-
-
-
-
-
-
-
-
-
-Techaluta de Montenegro (ville)
-
-
-
-Tuxcueca (ville)
-
-
-
-
-
-
-
-
-Acatlán de Juárez (ville)
 
 
 
@@ -125999,7 +125967,39 @@ Acatlán de Juárez (ville)
 
 
 
-El Salto (Jalisco)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -126094,7 +126094,7 @@ Santa Fe del Rio
 
 
 
-Manuel Doblado (Guanajuato)
+Manuel Doblado
 
 
 
@@ -128170,21 +128170,6 @@ Hai Duong
 
 
 
-bourg de Maichen
-bourg de Xilian
-
-
-bourg de Beihe
-
-
-bourg de Tangjia
-
-
-bourg de Jijia
-district de Xiuying
-bourg de Jinshan
-bourg de Haixiu
-district de Qiongshan
 
 
 
@@ -128192,19 +128177,34 @@ district de Qiongshan
 
 
 
-sous-district de Xu Cheng
-
-bourg de Qianshan
-bourg de Xiaqiao
-bourg de Qujie
-
-bourg de Yingli
-bourg de Jinhe
-
-bourg de Tiaofeng
 
 
-bourg de Leigao
+
+
+
+
+
+
+
+
+
+
+
+
+
+Xu Cheng
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -128375,13 +128375,13 @@ Joint Base Pearl Harbor-Hickam
 
 
 
-Valle de Guadalupe (ville)
 
 
 
 
 
-Cañadas de Obregón (ville)
+
+
 
 
 
@@ -128448,7 +128448,7 @@ Comanja
 
 
 
-Vaquerías (Jalisco)
+
 
 
 
@@ -130497,7 +130497,7 @@ District de Hoan Kiem
 
 
 
-citadelle de Cổ Loa
+Citadelle de Cổ Loa
 
 
 
@@ -130677,21 +130677,17 @@ Fangcheng
 
 
 
-bourg de Caotan
 
-bourg de Jiepao
 
 
 
 
 
-bourg de Cheban
 
 
 
 
 
-xian de Hepu
 
 
 
@@ -130712,52 +130708,33 @@ xian de Hepu
 
 
 
-sous-district de Dong Jian
-bourg de Huguang
-bourg de Nansan
-bourg de Chengyue
 
-bourg de Qiantang
-bourg de Lingbei
 
 
 
-bourg de Suicheng
+Dong Jian
 
-bourg de Qinba
 
 
-bourg de Liangdong
 
 
-bourg de Qianshui
 
 
 
 
-sous-district de Shiwan
 
-bourg de Gongguan
-bourg de Shijing
 
 
 
-bourg de Tangpeng
-bourg de Linchen
 
 
 
 
-bourg de Caojiang
 
-sous-district de Nanhai
-bourg de Bohe
 
-bourg de Lingmen
 
 
 
-bourg de Xitou
 
 
 
@@ -130767,10 +130744,6 @@ bourg de Xitou
 
 
 
-bourg de Yuntan
-bourg de Xindong
-bourg de Bajia
-bourg de Shuangjie
 
 
 
@@ -130782,14 +130755,41 @@ bourg de Shuangjie
 
 
 
-bourg de Dongping
-bourg de Yashao
-bourg de Haiyan
 
-bourg de Xinzhou
-bourg de Beidou
 
-bourg de Beiguan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -130889,7 +130889,7 @@ San Miguel Huaixtita
 
 
 
-Mezquitic (ville)
+
 
 
 
@@ -131193,7 +131193,7 @@ San Diego de los Baños
 
 San Jose de las Lajas
 
-Cabañas (Cuba)
+
 
 
 
@@ -131510,7 +131510,7 @@ Al Qalah
 Nizwa
 Izki
 
-fort de Bahla
+Fort de Bahla
 
 
 
@@ -132456,7 +132456,7 @@ Arambag
 
 
 
-Canning (Inde)
+
 
 
 
@@ -132583,7 +132583,7 @@ Khulnâ
 
 
 
-union de Charamaddi
+Union de Charamaddi
 
 
 
@@ -132597,7 +132597,7 @@ union de Charamaddi
 
 
 Lakshmipur
-municipalité de Gaurnadi
+Municipalité de Gaurnadi
 
 
 
@@ -132738,12 +132738,12 @@ Bandarban
 
 
 
-Mahu (Birmanie)
 
 
 
 
-Kondo (Birmanie)
+
+
 
 
 Mogaung (Mingin)
@@ -132981,13 +132981,13 @@ Lancang
 
 
 
-bourg de Liushun
 
 
 
 
 
-district de Simao
+
+
 
 
 
@@ -133342,25 +133342,14 @@ Qinbei
 
 
 
-sous-district de Xiao Jiang
+Xiao Jiang
 
 
 
 
 
 
-sous-district de Ling Cheng
-
-
-
-
-
-
-
-
-
-
-bourg de Hengzhou
+Ling Cheng
 
 
 
@@ -133373,24 +133362,35 @@ bourg de Hengzhou
 
 
 
-bourg de Qiaoxu
-
-bourg de Pingding
 
 
 
 
-bourg de Wenlou
-
-
-bourg de Dong'an
 
 
 
-bourg de Hehua
 
 
-bourg de Dingbu
+
+
+
+
+
+
+
+
+
+
+
+
+Dong'an
+
+
+
+
+
+
+
 Luchuan
 
 
@@ -133422,52 +133422,47 @@ Luchuan
 
 
 
-bourg de Tangping
-bourg de Gangmei
-bourg de Tanshui
-bourg de Dapo
-
-
-
-
-bourg de Shenzhen
-bourg de Magui
-
-
-
-
-
-bourg de Guigang
-
-bourg de Xinbao
-bourg de Chunwan
 
 
 
 
 
 
-bourg de Helang
 
 
 
 
 
-bourg de Jiayi
 
 
-sous-district de Sulong
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Luoding
 
 
 
 
 
-bourg de Liantan
-
-bourg de Dafang
-
-bourg de Nalong
 
 
 
@@ -133476,41 +133471,46 @@ bourg de Nalong
 
 
 
-sous-district de En Cheng
-
-
-bourg de Xiangang
-
-bourg de Liangxi
-
-
-sous-district de Changsha
-
-
-bourg de Lidong
 
 
 
 
-bourg de Liuzu
-bourg de Shuitai
+
+En Cheng
 
 
 
 
 
 
-sous-district de Shaping
-bourg de Genghe
 
-bourg de Nansheng
-bourg de Gulao
-bourg de Mingcheng
-bourg de Yaogu
 
-sous-district de Antang
 
-bourg de Liantang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -133530,7 +133530,6 @@ Macao
 Doumen
 
 
-bourg de Tanzhou
 
 
 
@@ -133542,47 +133541,48 @@ bourg de Tanzhou
 
 
 
-bourg de Banfu
-
-
-
-
-sous-district de Nan Lang
 
 
 
 
 
-sous-district de Nantou
+
+Nan Lang
 
 
 
 
-sous-district de Xixiang
-
-sous-district de Xili
-bourg de Duruan
-
-sous-district de Fuyong
-
-bourg de Wanqingsha
-bourg de Nantou
-
-
-sous-district de Shajing
 
 
 
-bourg de Xingtan
-sous-district de Songgang
 
-bourg de Huangge
-sous-district de Da Liang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Da Liang
 
 Panyu
-bourg de Shilou
-bourg de Changping
-bourg de Nanzhuang
+
+
+
 
 
 
@@ -133668,7 +133668,7 @@ Niveaux intermédiaires
 
 
 
-île Tsing Yi
+Île Tsing Yi
 
 
 
@@ -133722,32 +133722,7 @@ Yuen Long
 
 
 
-sous-district de Nanao
-
-
-
-sous-district de Meisha
-sous-district de Dapeng
-
-
-
-sous-district de Guanlan
-district de Longgang
-
-bourg de Tieyong
-
-
-sous-district de Danshui
-
-sous-district d'Ebu
-bourg de Qingxi
-bourg de Huangjiang
-
-bourg de Yonghu
-bourg de Baihua
-bourg de Lilin
-sous-district de Pingshan
-sous-district de Zhe Lang
+Nanao
 
 
 
@@ -133756,17 +133731,42 @@ sous-district de Zhe Lang
 
 
 
-bourg de Meilong
-bourg de Ketang
-sous-district de Donghai
-bourg de Bomei
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Zhe Lang
+
+
+
+
+
+
+
+
+
+
+
+
 Haifeng
-bourg de Donggang
 
 
 
 
-bourg de Xixi
+
+
 
 
 
@@ -134111,7 +134111,7 @@ Municipalité de Suchil
 Tula
 
 
-Gomez Farías (Tamaulipas)
+Gomez Farías
 
 
 
@@ -135797,7 +135797,7 @@ Namkham
 
 
 
-bourg de Mengdong
+
 
 
 
@@ -135994,7 +135994,7 @@ Shiping
 
 
 
-bourg de Mabai
+
 
 
 
@@ -136011,7 +136011,6 @@ bourg de Mabai
 
 Wenshan
 
-sous-district de Kaihua
 
 
 
@@ -136092,7 +136091,8 @@ sous-district de Kaihua
 
 
 
-xian de Debao
+
+
 
 
 
@@ -136211,7 +136211,7 @@ Du'an
 
 
 
-sous-district de Qin Tang
+Qin Tang
 
 
 
@@ -136275,7 +136275,6 @@ sous-district de Qin Tang
 
 
 
-sous-district de Pingnan
 
 
 
@@ -136295,28 +136294,19 @@ sous-district de Pingnan
 
 
 
-bourg de Tongmen
 
-bourg de Baozhu
-sous-district de Decheng
 
 
 
 
-bourg de Ducheng
 
-bourg de Guanxu
 
-bourg de Gaoliang
-bourg de Pingfeng
 
 
 
 
-sous-district de Jiangkou
 
 
-bourg de Baigou
 
 
 
@@ -136329,7 +136319,6 @@ bourg de Baigou
 
 
 
-bourg de Jinzhuang
 
 
 
@@ -136337,135 +136326,145 @@ bourg de Jinzhuang
 
 
 
-bourg de Duyang
 
 
 
-bourg de Yuecheng
-bourg de Xiaoxiang
-district de Sanshui
-bourg de Lubu
 
 
 
-bourg de Bozhi
 
 
-bourg de Hetai
-bourg de Shigou
 
 
 
-bourg de Jianggu
-bourg de Jingkou
 
 
 
-bourg de Zhouzai
 
 
-bourg de Weizheng
 
-bourg de Gushui
 
 
-bourg de Luogang
 
 
 
 
-bourg de Longjing
 
 
-sous-district de Huai Cheng
-bourg de Heyun
 
 
 
-sous-district de Shiwanzhen
-bourg de Liaobu
 
 
-bourg de Machong
-bourg de Shijie
-sous-district de Dasha
 
-bourg de Shishan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Huai Cheng
+
+
+
+
+
+
+
+
+
+
+
+
+
 Canton
-sous-district de Changxing
-sous-district de Luo Gang
-bourg de Lishui
 
-bourg de Futian
-bourg de Leping
+Luo Gang
+
+
+
+
 
 
 Zengcheng
 
 
-bourg de Xiaolou
 
-bourg de Huashan
 
-bourg de Shiling
-bourg de Paitan
-bourg de Timian
-sous-district de Jiekou
 
-bourg de Yonghan
 
-bourg de Wenquan
+
+
+
+
+
+
+
+
 
 
 Qingcheng
-bourg de Liangkou
-
-bourg de Tangtang
 
 
-bourg de Lutian
 
 
+
+Lutian
 
 
 
 
 
 
-bourg de Duozhu
-bourg de Ma'an
 
 
-bourg de Lianghua
-sous-district de Long Xi Zhen
+
+Ma'an
+
+
+
+
 Boluo
 
 
-bourg de Huzhen
-
-
-
-bourg de Haoyi
-
-
-bourg de Lantang
-
-bourg de Yangqiao
-bourg de Mazha
-bourg de Guzhu
-bourg de Yirong
-bourg de Gongzhuang
-bourg de Shiba
 
 
 
 
 
 
-bourg de Baipu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Longmen
 Yuancheng
-bourg de Xinhuilong
 
 
 
@@ -136477,60 +136476,6 @@ bourg de Xinhuilong
 
 
 
-bourg de Bawan
-
-
-bourg de Gongping
-
-
-bourg de Baipenzhu
-
-bourg de Huangqiang
-bourg de Gaotan
-
-bourg de Chuanpu
-
-
-
-
-
-
-bourg de Qiankeng
-
-
-sous-district de Hepo
-
-
-
-bourg de Longwo
-
-
-bourg de Waxi
-
-
-
-
-bourg d'Anliu
-bourg de Zhongba
-
-
-bourg de Baxiangshan
-bourg de Kanghe
-
-
-
-
-
-
-bourg de Lankou
-bourg de Huangbu
-
-
-bourg de Jianghai
-bourg de Huicheng
-bourg de Hongchang
-
-bourg de Longtian
 
 
 
@@ -136541,21 +136486,65 @@ bourg de Longtian
 
 
 
-bourg de Guanbu
-bourg de Mianhu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Chenghai
-bourg de Huizhai
-bourg de Haishan
-
-bourg de Baita
-
-bourg de Yunlu
-bourg de Putian
-
-
-
-bourg de Yuhu
 
 
 
@@ -136563,30 +136552,41 @@ bourg de Yuhu
 
 
 
-bourg de Fushan
 
 
 
 
 
 
-bourg de Yun'ao
-bourg de Houzhai
-bourg de Shen'ao
-
-
-
-
-bourg de Xipu
 
 
 
 
 
-bourg de Gulei
 
 
-bourg de Duxun
+
+
+
+
+
+Yun'ao
+
+Shen'ao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -136598,7 +136598,7 @@ Magong
 
 
 
-district de Yongkang
+District de Yongkang
 
 
 
@@ -136614,7 +136614,7 @@ district de Yongkang
 
 
 
-district de Xinying
+District de Xinying
 
 
 
@@ -137627,7 +137627,7 @@ Sanchore
 
 
 
-tehsil de Chitalwana
+Tehsil de Chitalwana
 
 
 
@@ -138001,7 +138001,7 @@ Bijawar
 
 
 
-ensemble monumental de Khajuraho
+Ensemble monumental de Khajuraho
 
 
 
@@ -138760,7 +138760,7 @@ Muse
 
 
 
-xian de Yingjiang
+
 
 
 
@@ -138816,7 +138816,7 @@ Lianghe
 
 
 
-Xian de Tengchong
+
 Yongde
 
 
@@ -138938,10 +138938,10 @@ Changning
 
 
 
-bourg de Longwu
+
 Xinping
 
-bourg de Huanian
+
 
 Tonghai
 
@@ -138949,15 +138949,10 @@ Xingmeng
 Xian autonome yi d'Eshan
 
 
-bourg de Tadian
+
 Jiangchuan
 
 
-bourg de Qianwei
-
-bourg de Dianzhong
-bourg de Jiangcheng
-canton de Dalongtan
 
 
 
@@ -138966,63 +138961,68 @@ canton de Dalongtan
 
 
 
-sous-district de Longquan
-sous-district de Bajie
+
+
+
+
+
+
+
 Jinning
 
-sous-district de Jincheng
-
-
-sous-district de Haikou
-
-
-
-sous-district de Xian Jie
-
-sous-district de Longcheng
-
-
-sous-district de Lubiao
-canton de Panjiang
-
-
-
-
-bourg de Hongxi
-
-
-bourg de Panxi
-bourg de Xinshao
 
 
 
 
 
-sous-district de Miyang
-
-bourg de Xi'er
-
-bourg de Xisan
-bourg de Zhongshu
 
 
-
-canton de Dake
+Xian Jie
 
 
 
 
-bourg de Goujie
-
-sous-district de Shilin
 
 
 
 
-sous-district de Kuang Yuan
 
-sous-district de Tangchi
-bourg de Beigucheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kuang Yuan
+
+
+
 
 
 
@@ -139312,13 +139312,11 @@ Xian autonome yao de Jinxiu
 
 
 
-xian de Pingle
 
 
 
 
 
-bourg de Yangshuo
 
 
 
@@ -139332,7 +139330,6 @@ bourg de Yangshuo
 
 
 
-bourg de Lanzhong
 
 
 
@@ -139376,35 +139373,24 @@ bourg de Lanzhong
 
 
 
-bourg de Qiashui
 
 
 
 
 
 
-bourg de Shangshuai
-bourg de Xiaosanjiang
 
 
-bourg de Qigong
 
 
 
-bourg de Futang
 
-bourg de Dalang
 
-bourg de Damaishan
-bourg de Jiangying
-bourg de Libu
 
 
-bourg de Lingbei
 
 
 
-bourg de Huangben
 
 
 
@@ -139412,14 +139398,11 @@ bourg de Huangben
 
 
 
-bourg de Longping
 
 
 
-bourg de Xi'an
 
 
-bourg de Gaogang
 
 
 
@@ -139428,14 +139411,12 @@ bourg de Gaogang
 
 
 
-bourg de Qingtang
 
 
 
 
 
-bourg de Yinghong
-bourg de Hengshitang
+Xi'an
 
 
 
@@ -139447,17 +139428,35 @@ bourg de Hengshitang
 
 
 
-bourg d'Aizi
-bourg de Jiangwan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Qujiang
-bourg de Xiaokeng
 
-bourg de Dongping
+
+
 
 Ruyuan
 
-bourg de Fengwan
 
 
 
@@ -139466,153 +139465,140 @@ bourg de Fengwan
 
 
 
-bourg de Meikeng
 
-bourg de Banjiang
-bourg de Jiantou
-bourg de Luohu
-bourg de Shangguan
-bourg de Matou
 
-bourg de Chuantang
 
-bourg de Longjie
-bourg de Tianyuan
-bourg de Zhongxin
 
-bourg de Xishan
-bourg de Gaoguan
-bourg de Gongbai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Lianping
 
-bourg de Pitou
 
 
 
 
 
-bourg de Bazi
 
-bourg de Liyuan
-bourg de Shangling
-bourg de Dajishan
 
-bourg de Nanjing
-canton de Nanheng
-canton de Jiahu
+
+
+
+
+
+
+
+
 
 
 Quannan
 
-bourg de Chenglong
-
-bourg de Luoba
-
-canton de Taojiang
-bourg de Longyuanba
-
-
-bourg de Zhuanshui
-
-bourg de Tuocheng
-bourg de Dengyun
-
-
-
-bourg de Tiechang
-
-bourg de Lishi
-bourg de Sidu
-
-bourg de Longmu
-
-bourg de Shima
-
-bourg de Pengjiazhai
-bourg de Chiguang
-bourg de Huangbei
-bourg de Luogang
-bourg de Beidun
-bourg de Meixi
-bourg de Yanzhen
-
-bourg de Shizheng
-bourg de Luofu
-
-bourg de Beiling
-
-canton de Longting
-
-
-bourg de Liuche
-
-
-
-
-bourg de Chenguang
-
-
-bourg de Kongtian
-bourg de Guizhumao
-canton de Xiangshan
-
-
-bourg de Jianrao
 
 
 
 
 
-bourg de Xiuzhuan
-bourg de Guangde
-
-bourg de Zhourui
-
-bourg de Changsha
 
 
 
 
 
-canton de Xiufeng
-bourg de Huliao
 
 
 
-bourg de Shishan
-canton de Hushan
-bourg de Baidu
-bourg de Songkou
-bourg de Qingxi
-bourg de Chayang
 
-bourg de Snazhen
-bourg de Lanfang
-bourg de Taoyao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jiaoling
-bourg de Fengshi
-bourg de Qiling
-canton de Guzhu
+
+
+
 
 Yongding
 
-bourg de Hongshan
-
-bourg de Hulei
-bourg de Fushi
-
-canton de Xiaba
-
-canton de Hexi
-bourg de Peifeng
-bourg de Kanshi
-bourg de Zhongchi
-
-
-canton de Xiahe
 
 
 
@@ -139623,7 +139609,6 @@ canton de Xiahe
 
 
 
-canton de Nanpu
 
 
 
@@ -139631,7 +139616,22 @@ canton de Nanpu
 
 
 
-sous-district de Shima
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -139641,7 +139641,6 @@ sous-district de Shima
 
 Changtai
 
-bourg de Guankou
 
 
 
@@ -139657,25 +139656,13 @@ bourg de Guankou
 
 
 
-bourg de Gangwei
+
+
 
 Jincheng
 
 
 
-sous-district de Dadeng
-
-
-sous-district de Xindian
-bourg de Shijing
-
-
-
-
-
-
-
-bourg de Neikeng
 
 
 
@@ -139685,8 +139672,21 @@ bourg de Neikeng
 
 
 
-bourg de Yingdu
-bourg de Dongling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -140192,7 +140192,7 @@ El Carmen
 
 
 
-Cadereyta Jiménez (ville)
+
 
 
 
@@ -140416,7 +140416,7 @@ Mout
 
 
 
-el-Kharga Town
+El-Kharga Town
 
 
 
@@ -140719,7 +140719,7 @@ Fujaïrah
 
 
 Mirbah
-Manama (Émirats arabes unis)
+Manama
 
 Al Ghunah
 
@@ -141586,7 +141586,7 @@ Kabrai
 Bisanda Buzurg
 
 
-Banda (Inde)
+Banda
 
 
 
@@ -142511,7 +142511,7 @@ Midu
 
 
 
-sous-district de Majie
+
 
 
 
@@ -142754,7 +142754,6 @@ Luodian
 
 
 
-xian de Dushan
 
 
 
@@ -142791,20 +142790,21 @@ xian de Dushan
 
 
 
-bourg de Xishan
 
 
 
 
 
 
-bourg de Tingdong
 
 
 
 
 
-bourg de Pingjiang
+
+
+
+
 
 
 
@@ -142917,28 +142917,9 @@ Xing'an
 
 
 
-bourg de Baimangpu
-
-sous-district de Shun Ling
 
 
-
-
-
-
-
-
-
-
-bourg de Baijiaping
-
-
-
-
-
-
-
-bourg de Xingzi
+Shun Ling
 
 
 
@@ -142972,11 +142953,30 @@ bourg de Xingzi
 
 
 
-bourg de Shiyang
-bourg de Xinlong
 
 
-canton de Maoli
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Xintian
 
 
@@ -142984,19 +142984,6 @@ Xintian
 
 
 
-bourg de Shitang
-bourg de Shaping
-
-
-sous-district de Lecheng
-bourg de Wenshao
-
-
-
-bourg de Hongshan
-
-bourg de Chengkou
-bourg de Changjiang
 
 
 
@@ -143029,18 +143016,31 @@ bourg de Changjiang
 
 
 
-bourg de Beitou
-
-bourg de Jiangtou
 
 
-sous-district de Xiongzhou
 
 
-bourg de Baishun
 
 
-bourg de Lanhe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -143059,13 +143059,7 @@ Dayu
 
 
 
-sous-district de Rong Jiang
-
-
-
-
-
-bourg de Dongshan
+Rong Jiang
 
 
 
@@ -143077,134 +143071,122 @@ bourg de Dongshan
 
 
 
-canton de Minzhu
 
-canton de Sanbiao
-canton de Fenshan
 
-canton de Hushan
+
+
+
+
+
+
+
+
+
+
 Anyuan
-canton de Luoshan
-bourg de Dongliu
-canton de Xinlong
-
-canton de Qingxi
-bourg de Yunmenling
-
-canton de Caifang
-bourg de Banshi
-bourg de Gubei
-
-
-
-
-canton de Yonglong
-canton de Youshui
-bourg de Longbu
-canton de Changsha
-
-canton de Shuangyuan
-canton de Fucha
-canton de Xiaolong
-canton de Fucheng
-
-bourg de Wangmudu
-canton de Baying
-
-canton de Jingshi
-bourg de Qilushan
-
-bourg de Zhuangkou
-
-canton de Changluo
-bourg de Hefeng
-canton de Licun
-canton de Yunshishan
-canton de Xiaomi
-bourg de Shazhouba
-bourg de Luo'ao
-
-
-
-bourg de Zishan
-canton de Shaxin
-bourg de Chadi
-bourg de Shifang
-bourg de Hongfang
-
-
-xian de Wuping
-
-
-
-bourg de Jiangshan
-
-
-bourg de Caixi
-canton de Buyun
 
 
 
 
 
-canton de Yanggu
 
 
 
 
-canton de Hongshan
-bourg de Zhuotian
-
-
-bourg de Xuanhe
-
-canton de Quxi
-
-
-bourg de Wenheng
 
 
 
-canton de Jiele
 
 
-bourg de Tongfang
-bourg de Beituan
-bourg de Tingzhou
 
 
-bourg de Lingdi
 
 
-bourg de Changxiao
-canton d’Anjie
 
-bourg de Rentian
 
-bourg de Xiandu
-bourg de Lutian
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Luo'ao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Montagnes centrales
 
 
 
-canton de Hulin
-
-
-
-canton de Xianghua
-bourg de Gongqiao
-bourg de Yanshi
-canton de Futian
-
-bourg de Gande
-
-bourg de Suban
-
-
-canton de Taozhou
-
-
-canton de Hengkou
 
 
 
@@ -143213,83 +143195,41 @@ canton de Hengkou
 
 
 
-bourg de Shuangyang
-
-
-canton de Chunmei
-xian de Datian
-bourg de Xiaotao
 
 
 
-bourg de Xiyang
 
-bourg de Hongtian
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
 Yong'an
-canton de Shangping
-
-
-bourg de Huainan
-
-bourg de Shengxin
-
-bourg de Honglai
-
-
-
-bourg de Jingu
-
-
-
-bourg de Fengting
-canton de Bailai
-canton de Hongshan
-bourg de Dapu
-
-canton de Waishan
-
-bourg de Gaiwei
-
-bourg de Duwei
-bourg de Jindou
-bourg de Xunzhong
-canton de Shexing
-bourg de Longmentan
-
-bourg de Leifeng
-
-canton de Shicang
-canton de Guobao
-
-bourg de Nancheng
-
-bourg de Shangyong
-bourg de Wutong
-
-canton de Wukou
-canton de Tangtou
-canton de Linglu
-
-canton de Fuquan
-bourg de Gekeng
-
-bourg de Changqing
-canton de Xiaba
-
-bourg de Zhongxian
-
-bourg de Shenghuang
-
-
-bourg de Pinghai
-
-bourg de Nanri
-
-bourg de Dongqiao
 
 
 
@@ -143298,31 +143238,91 @@ bourg de Dongqiao
 
 
 
-bourg d'Aodong
 
-bourg de Xincuo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Pingtan
-bourg de Jiangjing
-
-canton de Luyang
-canton de Dongxue
-canton de Dalian
-canton de Baiqing
 
 
 
-canton de Dayang
 
 
 
-bourg de Jiangtian
 
 
-bourg de Nantong
-bourg de Shouzhan
 
 
-canton de Danyun
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -143330,7 +143330,7 @@ canton de Danyun
 
 Nouveau Taipei
 
-district de Neihu
+District de Neihu
 
 
 
@@ -143991,8 +143991,8 @@ Tasawah
 
 
 
-bin harith
-al Hamira
+Bin harith
+Al Hamira
 
 Muzqiwin
 Ghadduwah
@@ -146121,7 +146121,6 @@ Heqing
 
 
 
-sous-district de Dadukou
 
 
 
@@ -146168,8 +146167,9 @@ sous-district de Dadukou
 
 
 
-xian de Huidong
-Xian de Huili
+
+
+
 
 
 
@@ -146195,7 +146195,6 @@ Miyi
 
 
 
-canton de Luna
 
 
 
@@ -146214,7 +146213,6 @@ canton de Luna
 
 
 
-bourg de Mashu
 
 
 
@@ -146352,7 +146350,6 @@ bourg de Mashu
 
 
 
-bourg de Supu
 
 
 
@@ -146361,10 +146358,10 @@ bourg de Supu
 
 
 
-sous-district de Xiao Wei Zhai
 
 
 
+Xiao Wei Zhai
 
 
 
@@ -146443,14 +146440,11 @@ sous-district de Xiao Wei Zhai
 
 
 
-bourg de Yongcong
 
 
 
 
-bourg de Zhongchao
 
-bourg de Boyang
 
 
 
@@ -146458,14 +146452,20 @@ bourg de Boyang
 
 
 
-canton de Longli
 
 
-bourg de Qimeng
 
 
 
-bourg de Tonggu
+
+
+
+
+
+
+
+
+
 
 
 
@@ -146474,7 +146474,6 @@ Jinping
 
 
 
-bourg de Benchu
 
 
 
@@ -146483,8 +146482,8 @@ bourg de Benchu
 
 
 
-sous-district de Bang Dong
 
+Bang Dong
 
 
 
@@ -146498,7 +146497,6 @@ sous-district de Bang Dong
 
 
 
-bourg de Baimaoping
 
 
 
@@ -146509,10 +146507,7 @@ bourg de Baimaoping
 
 
 
-bourg de Baisha
-canton de Wantang
 
-canton de Qingjiangqiao
 
 
 
@@ -146523,9 +146518,6 @@ canton de Qingjiangqiao
 
 
 
-bourg de Lixiqiao
-bourg de Tangjiafang
-bourg de Wantouqiao
 
 
 
@@ -146560,7 +146552,6 @@ bourg de Wantouqiao
 
 
 
-sous-district de Wuxi
 
 
 
@@ -146616,7 +146607,6 @@ sous-district de Wuxi
 
 
 
-sous-district de Hong Qiao
 
 
 
@@ -146624,10 +146614,20 @@ sous-district de Hong Qiao
 
 
 
-bourg de Xidu
 
 
-sous-district de Tang Dong
+Hong Qiao
+
+
+
+
+
+
+
+
+
+
+Tang Dong
 
 
 
@@ -146660,7 +146660,7 @@ Yongxing
 
 
 
-canton de Taokeng
+
 
 
 
@@ -146709,229 +146709,229 @@ Wan'an
 
 
 
-bourg de Xiaping
 
 
 
-bourg de Chengjiang
+
+
 
 
 
 
 Yongxin
 
-bourg de Jibu
-bourg de Lingbei
-
-
-
-canton de Shefu
-bourg de Ruilin
-canton de Shunfeng
-
-canton de Bailu
-
-canton de Dingbei
-
-canton de Baoshan
-canton de Longping
-canton de Dongcun
-canton de Changgang
-
-bourg de Gaoxing
-bourg de Qingtang
-canton de Chayuan
-canton de Xingjiang
-
-canton de Shuicha
-
-canton de Chongxian
-
-bourg de Liangcun
-canton de Nankeng
-
-canton d’Anfu
-
-
-
-canton de Dagu
-
-bourg de Guanxi
-
-bourg de Yuanqian
-
-canton de Sanfang
-
-canton de Shangxi
-
-bourg de Zhixia
-bourg de Futan
 
 
 
 
 
-canton de Dayou
-
-bourg de Longjin
 
 
 
-xian de Ninghua
-bourg de Songxi
-bourg de Changsheng
-
-
-bourg de Hucun
-canton de Tianbu
 
 
 
-bourg de Gaotian
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ningdu
 
 
-canton de Huitong
-bourg de Yiqian
-canton de Xiafang
-
-
-
-
-
-bourg de Chishui
-
-canton de Jianfeng
-bourg de Toubei
-bourg de Lixin
-
-bourg de Xujiang
-canton de Shuinanxu
-bourg de Luokou
-
-canton de Qianshan
-canton de Dongshao
-
-
-canton de Huangfang
-bourg d'Ansha
-
-bourg de Qitao
-bourg de Gongchuan
-
-
-canton de Huyuan
-
-
-bourg de Guanqian
-bourg de Hufang
-
-
-
-canton de Nanxia
-
-canton de Shaxi
-xian de Mingxi
-canton de Nanyang
-
-canton de Xiayang
-bourg de Gaosha
-bourg de Fukou
-
-
-bourg de Qingzhou
-
-
-bourg de Xiamao
-
-canton de Wanquan
-
-canton de Moyuan
-
-
-
-
-canton de Kaishan
-bourg de Yuankeng
-
-bourg de Xiayang
-bourg de Gaotang
-
-
-canton de Yufang
-
-canton de Dalong
-bourg de Pushang
-canton de Lanxia
-bourg de Zhukou
-bourg de Hongdun
-canton de Shanglian
-canton de Baiyun
-
-
-canton de Taixi
-bourg de Chiyuan
-canton de Tangchuan
-canton de Sanxi
-
-
-bourg de Jinsha
-canton de Xiwei
 
 
 
 
 
 
-bourg de Shuikou
-bourg de Youxikou
-
-
-
-bourg de Luxia
-canton de Chimen
-canton de Panyang
-bourg de Xiqin
 
 
 
 
-bourg de Yanghou
-canton de Fengpu
-bourg de Mangdang
-
-bourg de Dikou
-
-bourg de Daheng
 
 
 
-canton de Gaoyang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Pingnan
-canton de Luxia
 
 
 
-bourg de Tantou
 
-bourg de Tingjiang
+
+
+
 
 Gulou
 
-bourg de Xindian
-bourg de Guantou
 
 
-bourg de Xiao'ao
-
-bourg de Dongdai
 
 
-bourg de Huangqi
+Xiao'ao
 
-canton de Rixi
-bourg de Danyang
+
+
+
+
+
+
+
 
 
 
@@ -146939,44 +146939,44 @@ bourg de Danyang
 
 
 Luoyuan
-canton de Tingping
-canton de Hongyang
-
-
-bourg de Jianjiang
-bourg de Feiluan
-bourg de Xiahu
-canton de Zhuoyang
-bourg de Dajia
-
-bourg de Shanyang
-bourg de Zhangwan
-
-bourg de Xinan
-
-canton de Xiling
-
-bourg de Xiabaishi
-bourg de Huotong
 
 
 
 
 
 
-bourg de Xibing
-
-
-canton de Haidao
 
 
 
-sous-district de Songcheng
-
-bourg de Sansha
 
 
-bourg de Yacheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -147075,7 +147075,7 @@ Izenajima
 
 
 
-San Ignacio (Mexique)
+
 
 
 Santa Rosalia
@@ -147457,7 +147457,7 @@ Santa Rosa de Múzquiz
 
 
 
-Juárez (Coahuila)
+
 
 
 
@@ -147892,7 +147892,7 @@ Nuayriyah
 
 
 
-al-Jubayl
+Al-Jubayl
 
 
 
@@ -149392,7 +149392,7 @@ Zhemgang
 
 
 
-gewog d'Ura
+Gewog d'Ura
 
 Tongsa
 
@@ -149694,11 +149694,6 @@ Makum
 
 
 
-canton de Kangpu
-
-
-bourg de Yezhi
-canton de Wujing
 
 
 
@@ -149707,7 +149702,12 @@ canton de Wujing
 
 
 
-canton de Badi
+
+
+
+
+
+
 
 
 
@@ -149938,7 +149938,6 @@ Zhenxiong
 
 
 
-préfecture de Bijie
 
 
 
@@ -149964,8 +149963,6 @@ préfecture de Bijie
 
 
 
-canton de Gaotian
-bourg de Luobu
 
 
 
@@ -150059,17 +150056,13 @@ bourg de Luobu
 
 
 
-bourg de Yangping
 
 
 
-bourg de Siyang
 
-bourg de Duping
 
 
 
-bourg de Zhujiachang
 
 
 
@@ -150084,14 +150077,10 @@ bourg de Zhujiachang
 
 
 
-bourg de Bapan
 
 
-bourg de Dabachang
 
 
-bourg de Taoying
-bourg de Xujiaba
 
 
 
@@ -150103,7 +150092,6 @@ bourg de Xujiaba
 
 
 
-bourg de Tuokou
 
 
 
@@ -150113,26 +150101,38 @@ bourg de Tuokou
 
 
 
-canton de Xiaoping
 
 
 
-bourg de Zhongfang
 
 
 
-bourg de Luojiu
 
 
 
 
-bourg de Huangjin'ao
-bourg de Jiangkouxu
-bourg de Bahuang
-préfecture de Tongren
 
-bourg de Guogongping
-bourg de Chatian
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Huangjin'ao
+
+
+
+
+
+
 
 
 
@@ -150145,69 +150145,6 @@ Mayang
 
 
 
-bourg de Zhushi
-sous-district de Taohua Ping
-
-bourg de Hengbanqiao
-
-
-
-
-
-
-
-bourg de Liuduzhai
-canton de Matangshan
-
-
-bourg de Qijiang
-
-
-bourg de Simenqian
-
-
-bourg de Xiaoshajiang
-
-canton de Xiaohenglong
-bourg de Luyang
-
-
-
-
-
-
-
-
-bourg d'Anping
-
-canton de Xiaojiangkou
-
-
-
-bourg de Tanwan
-
-
-
-
-
-
-
-
-bourg de Zhouwang
-
-
-
-
-
-
-
-
-
-
-
-
-
-bourg de Gaoping
 
 
 
@@ -150222,7 +150159,70 @@ bourg de Gaoping
 
 
 
-sous-district de Shang Mei
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shang Mei
 
 
 
@@ -150254,7 +150254,6 @@ Hengshan
 
 
 
-sous-district de Yongfeng
 
 
 
@@ -150269,7 +150268,6 @@ sous-district de Yongfeng
 
 
 
-bourg de Yisuhe
 
 
 
@@ -150281,10 +150279,12 @@ bourg de Yisuhe
 
 
 
-canton de Batuan
 
 
-bourg de Qinting
+
+
+
+
 
 
 
@@ -150325,100 +150325,67 @@ Liling
 
 
 
-canton d’Antang
-canton de Longtian
 
 
-canton de Lianzhou
+
+
+
 Ji'an
-canton de Guantian
-bourg de Meitang
+
+
 Ji'an
-canton de Xiangxing
-canton de Yangmen
-bourg de Zhouhu
-bourg de Gujiang
 
 
-canton de Hushang
-canton de Liaotang
-canton de Zhujiang
 
-canton de Dachong
-canton de Qianshan
+
+
+
+
+
+
+
+
+
 Anfu
 
-bourg de Futian
-bourg de Yangshimu
 
-canton de Zhangjiafang
-canton de Zhangzhuang
-canton de Chigu
 
 
-canton de Jinjiang
 
-canton de Jiulongshan
 
-bourg de Liangshan
 
-bourg de Nanmiao
 
 
-bourg de Zhushan
 
-bourg de Fenyi
 
 
 
 
-bourg de Hongtang
-bourg de Jinrui
 
 
-bourg de Luotian
 
 
 
-canton de Guanshan
-district de Jizhou
-bourg de Tianyu
 
-canton de Luobei
-bourg de Dingjiang
 
 
 
-canton de Qidu
 
-canton de Nancun
 
 
 
 
 
-canton de Lugang
 
 
-canton de Tonglin
 
-bourg de Luotian
 
 
 
 
-canton de Geping
 
-canton de Chengshang
-canton de Shenzhengqiao
 
-canton de Jiaokeng
 
-canton de Taoxi
-canton de Shijiang
-canton de Sanshan
-bourg de Luofang
-bourg de Huangtugang
 
 
 
@@ -150426,7 +150393,6 @@ bourg de Huangtugang
 
 
 
-canton de Xiaotian
 
 
 
@@ -150438,34 +150404,14 @@ canton de Xiaotian
 
 
 
-canton de Dongping
 
 
-bourg de Lita
-canton de Gugang
-bourg de Shangtang
 
-bourg d'Erdu
-bourg de Tangyin
-canton de Nanyuan
-bourg de Hongmen
 
-bourg de Fenggang
-bourg de Xiangshan
-xian de Nancheng
-canton de Maopai
-bourg de Lixi
 
 
-bourg de Longxi
-bourg de Tengqiao
 
 
-canton de Shimen
-canton de Hebu
-canton de Liujiaqiao
-bourg de Dongguan
-bourg de Qiuxi
 
 
 
@@ -150473,7 +150419,6 @@ bourg de Qiuxi
 
 
 
-canton de Yangdun
 
 
 
@@ -150518,113 +150463,144 @@ canton de Yangdun
 
 
 
-canton d’Erkou
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Jian'ou
 
-bourg de Dongfeng
-
-
-
-bourg de Dongyou
-canton de Shuiyuan
-bourg de Xushi
-
-canton de Longcun
-canton de Chuanshi
-
-
-bourg de Xiaohu
-canton de Waitun
-
-sous-district de Xiong Shan
-
-bourg de Shuiji
-
-canton de Lingyao
-
-
-canton de Longgong
-bourg de Xingtian
-
-sous-district de Song Yuan
-canton de Haocun
-bourg de Wufu
-
-
-canton de Zudun
-bourg de Shuibeijie
-bourg de Shibei
-
-bourg de Weitian
-
-canton de Xidong
-
-
-canton de Shanxia
-
-bourg de Xiaomei
-
-
-
-bourg de Shangyang
 
 
 
 
-canton de Limen
-bourg de Muyang
+
+
+
+
+
+
+
+
+
+
+
+Xiong Shan
+
+
+
+
+
+
+
+
+
+Song Yuan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fu'an
 
-bourg de Shicheng
-canton de Zhaizhong
-canton de Yangyuan
-canton de Siqiao
 
 
 
-bourg de Chunchi
-
-canton de Fankeng
-canton de Chengyuan
 
 
-bourg de Shiyang
 
-canton de Liufeng
-canton de Xiadang
 
-canton de Da'an
-bourg d'Aoyang
+
+
+
+
+
+
+
+
+
+
+
+Da'an
+
 
 
 
 Taishun
-canton de Kengdi
-
-xian de Qingyuan
-
-bourg de Zuoxi
-
-
-
-
-canton de Maoyang
-canton de Jiadi
-canton de Daji
-bourg de Pingnan
-bourg de Yingchuan
-
-
-
-
-bourg de Nantian
-
-canton de Dajun
-
-
-canton de Zhengkeng
 
 
 
@@ -150637,7 +150613,31 @@ canton de Zhengkeng
 
 
 
-bourg de Jinxiang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -150716,7 +150716,6 @@ Iheya-jima
 
 
 
-baie des Anges
 
 
 
@@ -150837,7 +150836,8 @@ baie des Anges
 
 
 
-Yécora (Sonora)
+
+
 
 
 
@@ -150963,7 +150963,7 @@ Delicias
 
 
 
-Aldama (ville, Chihuahua)
+Aldama
 
 
 
@@ -152794,7 +152794,7 @@ Gularia
 
 
 
-district de Bardiya
+District de Bardiya
 
 
 
@@ -152916,7 +152916,7 @@ Jomoson
 
 
 
-district de Lamjung
+District de Lamjung
 
 
 
@@ -153090,18 +153090,6 @@ Khampa Dzong
 
 
 
-monastère de Sakya
-
-
-
-
-
-
-
-
-
-
-canton de Gala
 
 
 
@@ -153113,27 +153101,38 @@ canton de Gala
 
 
 
-canton de Nyêrudoi
-bourg de Kangmar
-canton de Jaggyê
-canton de Zhöntreng
-canton de Kamru
 
 
 
-canton de Nyêrumai
-
-canton de Gabug
 
 
-canton de Chêngring
 
 
-canton de Changra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gyantsé
 
 
-canton de Mak
 
 
 
@@ -153155,14 +153154,12 @@ canton de Mak
 
 
 
-canton de Pumaqangtang
 
 
 
 
 
 
-canton de Ralung
 
 
 
@@ -153176,9 +153173,7 @@ canton de Ralung
 
 
 
-canton de Painba
 
-canton de Quchomo
 
 
 
@@ -153198,7 +153193,6 @@ canton de Quchomo
 
 
 
-canton de Lhunboxoi
 
 
 
@@ -153209,14 +153203,12 @@ canton de Lhunboxoi
 
 
 
-canton de Kardag
 
 
 
 
 
 
-canton de Qayü
 
 
 
@@ -153240,7 +153232,6 @@ canton de Qayü
 
 
 
-canton de Dêm
 
 
 
@@ -153265,7 +153256,16 @@ canton de Dêm
 
 
 
-canton de Gyêmdong
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -153363,7 +153363,6 @@ Walong
 
 
 
-bourg de Zhowagoin
 
 
 
@@ -153382,7 +153381,6 @@ bourg de Zhowagoin
 
 
 
-canton de Yunling
 
 
 
@@ -153396,26 +153394,6 @@ canton de Yunling
 
 
 
-canton de Foshan
-
-
-
-
-
-
-
-
-
-
-canton de Nixi
-
-
-
-
-
-
-
-bourg de Benzilan
 
 
 
@@ -153429,7 +153407,29 @@ bourg de Benzilan
 
 
 
-canton de Dongwang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -153444,7 +153444,7 @@ canton de Dongwang
 
 
 Xiangcheng
-canton de Yangla
+
 
 
 
@@ -153574,7 +153574,6 @@ Ganluo
 
 
 
-bourg de Mugan
 
 
 
@@ -153595,7 +153594,8 @@ bourg de Mugan
 
 
 
-bourg de Zhongcheng
+
+
 
 
 
@@ -153613,16 +153613,6 @@ Mabian
 
 Muchuan
 
-bourg de Jili
-
-bourg de Dousha
-
-
-bourg de Yanjing
-
-
-
-bourg de Pu'er
 
 
 
@@ -153632,14 +153622,24 @@ bourg de Pu'er
 
 
 
-bourg de Xunchang
+Pu'er
 
 
 
 
 
 
-bourg de Huiyi
+
+
+
+
+
+
+
+
+
+
+
 Xiangjiaba
 
 
@@ -153670,10 +153670,8 @@ Xiangjiaba
 
 
 
-bourg de Gusong
 
 
-bourg de Yuanhou
 
 
 
@@ -153699,85 +153697,87 @@ bourg de Yuanhou
 
 
 
-bourg de Shima
 
 
 
 
 
 
-bourg de Huaqiu
-bourg de Taiping
-sous-district de Loushanguan
-bourg de Tongmin
-bourg de Sangmu
 
 
 
 
-canton de Shuanglong
 
 
 
-bourg de Wenshui
 
 
 
-bourg de Songkan
 
-bourg de Datong
-bourg de Changqi
 
 
 
 
-bourg de Yangdeng
-bourg de Bailin
-bourg de Ganshui
-bourg de Dongxi
-bourg de Fubao
-bourg de Guanba
-bourg de Xiantan
 
 
 
 
 
-bourg de Caijia
-bourg de Shijiao
 
 
-bourg de Nantong
 
-sous-district de Wansheng
-bourg de Yongxin
-bourg de Yongxing
 
 
 
-canton de Dalucao
-bourg de Mashan
-bourg de Jianba
 
-bourg de Wangcao
-bourg de Suiyang
 
-bourg de Pingle
 
-bourg de Tuping
 
 
-bourg de Huangyang
-bourg de Liudu
 
 
 
 
-bourg de Lejian
 
 
 
-bourg de Xiya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Wuchuan
 Zheng'an
@@ -153785,124 +153785,76 @@ Zheng'an
 
 
 
-bourg de Nigao
-bourg de Bifeng
-
-bourg de Xianshan
-
-bourg de Shixi
-
-bourg de Guhua
-
-
-
-
-bourg de Toudu
-
-bourg de Dayou
-
-
-
-bourg de Muhuang
-bourg de Wuluo
-
-bourg de Chaodi
-bourg de Shanshu
-
-canton de Shiliang
-bourg de Lanqiao
-sous-district de Qinglong
-
-bourg de Qiaojia
-
-
-bourg d'Aikou
-
-
-sous-district de Qingxi Chang
-bourg de Banchang
-
-bourg de Qitan
-
-bourg de Quanba
-bourg de Rongxi
-bourg de Lixi
-bourg de Guanzhou
-
-canton de Guanqing
 
 
 
 
 
 
-bourg de Tonggu
 
-bourg de Jiaoba
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Qingxi Chang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Youyang
-canton de Yiju
-bourg de Mawang
-bourg de Gongtan
-
-bourg de Panxin
 
 
-bourg de Shanjiang
-bourg de Xianglong
-canton de Xiaozhang
-canton de Lianglin
+
+
+
+
+
+
+
+
+
 Xian autonome miao de Songtao
-bourg de Heku
-sous-district de Shuang Tang
-bourg de Hexi
-bourg de Meijiang
 
-canton de Buchou
-bourg de Changxingbu
-sous-district de Qian Zhou
-bourg d'Aizhai
-bourg de Shiye
-
-bourg de Pingba
-sous-district de Ping Kai Zhen
-
-bourg de Malichang
-
-bourg de Morong
-bourg de Hong'an
-
-sous-district de Guan Zhuang
-bourg d'Erong
-canton de Tuzha
-
-bourg de Longchi
-
-
-
-canton de Datuo
-
-
-bourg de Shidi
-
-
-bourg de Zejia
-bourg de Purong
-bourg de Longtou
-canton de Neixi
-canton de Fuzhi
-bourg de Miao'ertan
-bourg de Youchou
-
-canton de Shanxi
-
-canton de Shuitianzhuang
-bourg de Pushi
-canton de Muxi
-canton de Chuanxi
-
-
-bourg de Baisha
+Shuang Tang
 
 
 
@@ -153913,7 +153865,14 @@ bourg de Baisha
 
 
 
-canton de Shanzao
+
+
+
+
+
+Hong'an
+
+Guan Zhuang
 
 
 
@@ -153922,8 +153881,6 @@ canton de Shanzao
 
 
 
-canton de Chenjiatan
-bourg de Mingxikou
 
 
 
@@ -153932,9 +153889,52 @@ bourg de Mingxikou
 
 
 
-canton de Langxi
-canton de Siduping
-canton de Xiejiaya
+
+
+Miao'ertan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -153962,39 +153962,39 @@ Anhua
 
 
 
-canton de Guniushan
-
-bourg de Cha'snpu
-
-canton de Luhuatan
-
-canton de Siping
-bourg de Huangtudian
 
 
 
 
 
 
-bourg de Xiajiapu
+
+
+
+
+
+
+
+
+
 Taoyuan
 
 
-bourg de Guangyinsi
-
-canton de Shejiaping
 
 
 
 
 
-bourg de Lianhua
+
+
+
+
 
 Yujia'ao xiang
-sous-district de Leifeng
 
 
-sous-district de Wang Yue
+
+Wang Yue
 
 Ningxiang
 
@@ -154002,8 +154002,8 @@ Ningxiang
 
 Wangcheng
 
-bourg de Cangshuipu
-bourg d'Oujiangcha
+
+
 
 
 
@@ -154013,19 +154013,19 @@ bourg d'Oujiangcha
 
 
 Ziyang
-bourg de Bazishao
 
 
 
 
-bourg de Junshanpu
-sous-district de Yanzhi Hu
 
-bourg de Dongtang
 
-bourg de Jiangjiazui
-sous-district de Qiong Hu
-canton de Qingtan
+
+
+
+
+
+Qiong Hu
+
 
 
 
@@ -154037,7 +154037,7 @@ canton de Qingtan
 Tianxin
 
 
-sous-district de Guankou
+
 
 
 
@@ -154073,154 +154073,80 @@ Pingjiang
 
 
 
-bourg de Cihua
-canton de Dongcun
-
-canton de Lingdong
 
 
 
 
 
 
-canton de Baishui
-bourg de Bailiang
-canton de Zhendu
+
+
+
+
+
+
+
 Shanggao
 
 
-canton de Xianyuan
-
-
-bourg de Fangxi
-
-bourg de Chengtang
-bourg de Paibu
 
 
 
 
-canton de Tianbao
-canton de Huaqiao
-bourg de Tanshan
-
-
-canton de Gaoqiao
-
-canton de Huangjindong
-
-bourg de Qiping
-
-
-
-bourg de Shangfeng
-canton de Zaoxi
-
-
-canton de Manjiang
-
-canton de Zhongyuan
-
-
-canton de Donggang
-
-bourg de Shimenlou
-
-canton de Yanghu
 
 
 
 
-bourg de Liugongmiao
-bourg de Jianshan
-bourg de Tuochuan
-bourg de Bajing
-sous-district de Jianguang
-bourg de Baitu
-bourg de Xinjiebu
-bourg de Dongjia
-bourg de Huibu
 
-bourg de Huangshagang
-canton de Tongtian
-bourg de Yangxu
-bourg de Shinao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gao'an
 
-bourg de Shigang
-
-
-canton de Wangjiaxu
-bourg de Dacheng
-
-bourg de Wuqiao
-sous-district de Dong Xin
-canton de Qiaole
-
-
-
-sous-district de Chang Leng
-
-
-
-bourg de Meiling
-
-bourg de Ganzhou
-bourg de Qiaoshe
-
-
-
-bourg de Xiangshan
-bourg de Makou
-bourg de Tanxi
-canton de Lufang
-
-
-
-bourg de Luozhen
-bourg de Gangshanji
-bourg de Maxu
-bourg de Maquan
-bourg de Wangqiao
-
-
-bourg de Zhanxu
-
-canton de Baiwei
-bourg de Zhongtong
-canton de Xiabuji
-canton de Huangma
-bourg de Yangqiaodian
-
-
-bourg de Shegeng
-canton de Nantai
-
-
-
-bourg de Jiulong
-
-
-
-
-canton de Daxi
-canton de Jiangbu
-canton de Baimaqiao
-Bourg de Qingyun
-
-canton de Lusigang
-bourg de Jiangxiang
-
-canton de Datang
-
-canton de Huyun
-
-
-bourg de Lefeng
-
-canton de Kangshan
-
-canton de Lutian
 
 
 
@@ -154228,36 +154154,102 @@ canton de Lutian
 
 
 
-bourg de Wenfang
-bourg de Shangqing
-canton de Zixi
-canton de Pengwan
+Dong Xin
 
 
-canton de Yingjiang
 
-canton de Jiaxuan
-bourg de Luohe
-bourg de Dieshan
 
-canton de Huangshanling
-canton de Hongqiao
+Chang Leng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Yanshan
-bourg de Guifeng
-bourg de Hongtang
 
-bourg de Chating
 
 
 
-canton de Sipu
-canton de Wanli
 
-bourg de Huaqiao
-bourg de Zhoufang
-canton de Zhongfan
 
 
 
@@ -154269,20 +154261,14 @@ canton de Zhongfan
 
 
 
-bourg de Zongbu
 
 
-bourg de Lilin
 
-bourg de Zhenqiao
-canton de Luci
 
-canton de Lonhtoushan
 
 
 
 
-bourg de Xianyang
 
 
 
@@ -154290,32 +154276,25 @@ bourg de Xianyang
 
 
 
-canton de Tieshan
 
 
 
 
 
-bourg de Quanbo
-sous-district de Dashi
 
 
 
 
 
-sous-district de Lingxi
 
 
 
 
-canton de Xiatang
 
-canton de Liudu
 
 
 
 
-bourg de Tanshi
 
 
 
@@ -154323,9 +154302,7 @@ bourg de Tanshi
 
 
 
-bourg de Zihu
 
-canton de Sanqing
 
 
 
@@ -154345,8 +154322,6 @@ canton de Sanqing
 
 
 
-bourg de Bihu
-bourg de Lakou
 
 
 
@@ -154373,7 +154348,6 @@ bourg de Lakou
 
 
 
-bourg de Huajie
 
 
 
@@ -154381,26 +154355,15 @@ bourg de Huajie
 
 
 
-bourg de Renzhuang
-bourg de Temgqiao
 
 
 
 
-xian de Qingtian
-xian de Yongjia
 
 
-zhen de Qiaoxia
-canton de Gaoshi
-bourg de Chuanliao
 
 
-canton de Lingdi
-canton de Huangyang
-canton de Wanshan
 
-canton de Haixi
 
 
 
@@ -154409,42 +154372,77 @@ canton de Haixi
 
 
 
-canton de Huangcheng
 
-canton de Huyuan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Jinyun
-canton de Danzhu
-canton de Shangzhang
 
 
 
 
-canton de Qianlu
 
-canton de Shuangmiao
-bourg de Zhoushan
 
-bourg de Kuocang
+
+
+
+
+
+
 Yongkang
 
 
 
 
-canton de Guangdu
 
 
 
-canton de Jishan
+
+
 Yuhuan
 
 
 
 
 
-Bourg de Yandang
-bourg de Shiqiaotou
 
 
 
@@ -154453,27 +154451,29 @@ bourg de Shiqiaotou
 
 
 
-canton de Pingtian
-bourg de Pengjie
 
-canton de Yutou
+
+
+
+
+
 Huangyan
 
 
 
-bourg de Youxi
 
 
 
 
-bourg de Xiaozhi
 
 
 
 
-bourg de Huaqiao
-bourg de Dongcheng
-bourg de Huixi
+
+
+
+
+
 
 
 Setouchi
@@ -154923,7 +154923,7 @@ Ojinaga
 
 
 
-camp Wood
+
 
 
 
@@ -155012,7 +155012,7 @@ D’Hanis
 
 
 
-Redwood, Texas
+
 
 
 
@@ -155177,7 +155177,7 @@ Thériot
 
 
 
-Harvey, Louisiana
+
 
 
 
@@ -155361,7 +155361,7 @@ Aday
 
 
 
-Aïn Reggada (Maroc)
+Aïn Reggada
 
 
 
@@ -156528,7 +156528,7 @@ Nagina
 Mandawar
 Kiratpur
 
-parc national Jim Corbett
+Parc national Jim Corbett
 
 Najibabad
 
@@ -156632,7 +156632,7 @@ Dharchula
 
 
 
-district de Kalikot
+District de Kalikot
 
 
 
@@ -156900,15 +156900,6 @@ Shigatsé
 
 
 
-bourg de Dê'gyiling
-
-canton de Lhain
-canton de Benxung
-canton de Nyamo
-
-canton de Jangdam
-
-canton de Car
 
 
 
@@ -156920,48 +156911,44 @@ canton de Car
 
 
 
-canton de Sogqên
-
-
-
-canton de Ratang
-
-canton de Margyang
-
-
-
-canton de Lhabupu
-
-
-canton de Karlung
 
 
 
 
-canton de Ramba
 
 
 
 
-canton de Bartang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gongkar
 
 
 
 
-canton de Karru
-
-
-
-canton de Nam
-
-
-
-
-
-
-
-sous-district de Dongga
 
 
 
@@ -156978,14 +156965,26 @@ sous-district de Dongga
 
 
 
-canton de Pozhang
 
 
-Bourg de Changzhug
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Nédong
-canton de Chaqi
 
 
 
@@ -156993,7 +156992,8 @@ canton de Chaqi
 
 
 
-canton de Sodruk
+
+
 
 
 
@@ -157030,7 +157030,7 @@ Lhassa
 
 
 
-bourg de Norbusa
+
 
 
 
@@ -157062,8 +157062,8 @@ Nang
 
 
 
-canton de Nelung
-bourg d'Orong
+
+
 
 
 
@@ -157096,8 +157096,8 @@ Bêba
 
 
 
-bourg de Mainling
-canton de Tashi Rabten
+
+
 
 
 
@@ -157327,11 +157327,9 @@ Markam
 
 
 
-bourg de Gaocheng
 
 
 
-bourg de Gaer
 
 
 
@@ -157407,7 +157405,9 @@ bourg de Gaer
 
 
 
-xian de Luding
+
+
+
 
 
 
@@ -157499,297 +157499,279 @@ Jingyan
 
 
 
-bourg de Zhutuo
 
 
-bourg de Zhuyang
 
 
-bourg de Hegeng
 
-bourg de Xianlong
 
-bourg de Ji'an
+
+
+
+
+Ji'an
 Fushun
-bourg de Wujian
 
 
 
-bourg de Laisu
 
-bourg de Baofeng
+
+
+
 
 
 Longchang
 
-sous-district de Nandajie
-bourg de Honglu
-
-
-
-sous-district de Guangshun
-
-
-bourg de Shuangshi
-
-
-
-
-bourg de Ronglong
-bourg de Guchang
-sous-district de Shuanglu
-bourg de Sanjiao
-
-bourg de Renyi
-bourg de Banqiao
-
-bourg de Yulong
-bourg de Hebao
-bourg de Longshui
-
-
-bourg de Baoxing
-bourg de Wujia
-bourg de Shima
-bourg de Sanqu
-sous-district de Zhi Feng
-
-bourg de Wangu
-
-sous-district de Longgang
-
-
-
-bourg de Yongxi
-
-bourg de Zhong'ao
 
 
 
 
 
-bourg de Lüfeng
-bourg de Wofo
-
-bourg de Xinsheng
-bourg de Xiaodu
-
-bourg de Shaoyun
-sous-district de Gunan
-
-bourg de Conglin
-bourg de Sanjiao
-
-bourg de Ciyun
-
-bourg de Longsheng
-
-bourg de Shimen
-
-
-bourg de Jiasi
-bourg de Xiaba
-
-
-bourg de Longhua
-bourg de Xianfeng
-
-bourg de Jielong
 
 
 
-sous-district de Degan
 
-bourg de Shilong
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Zhi Feng
+
+
+
+
+
+
+
+
+
+Zhong'ao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jiangjin
 
-bourg de Guangpu
-bourg de Luohuang
-
-
-sous-district de Yudong
-sous-district de Long Zhou Wan
-
-
-sous-district de Ding Jia
-
-bourg de Zhengxing
-
-
-sous-district de Qing Gang
-
-sous-district de Xin Shancun
-bourg de Jinlong
-bourg de Zengfu
-
-
-bourg de Yongjia
-
-
-sous-district de Huxi
-bourg de Damiao
-
-sous-district de Yuanyang
-bourg de Tongjiaxi
-sous-district de Lijia
-sous-district de Hui Xing
-
-bourg de Maliuzui
-
-bourg de Hufeng
-
-
-bourg de Yufengshan
-bourg de Luoqi
-sous-district de Dalu
-
-sous-district de Cai Jia Gang
-sous-district de Xiema
 
 
 
-sous-district de Shuitu
-bourg de Mu'er
-sous-district de Pulü
 
 
 
-sous-district de Dongyang
-bourg de Batang
+
+
+Ding Jia
+
+
+
+
+Qing Gang
+
+Xin Shancun
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hui Xing
+
+
+
+
+
+
+
+
+
+
+Cai Jia Gang
+
+
+
+
+
+Mu'er
+
+
+
+
+
+
 
 Tongliang
-sous-district de Jiuxian
-bourg de Tongjing
-bourg de Chengjiang
-bourg de Tianfu
-
-
-bourg de Dasheng
-
-bourg de Jingguan
-bourg de Tuchang
-
-bourg de Liuyin
-
-bourg de Qingping
-bourg d'Anju
-district de Hechuan
-bourg de Cizhu
-
-
-
-canton de Runxi
-
-sous-district de Dongcheng
-
-
-
-canton de Huangying
-
-bourg de Shuijiang
-
-bourg de Mingyu
-Xian de Wulong
-bourg de Changba
-bourg de Pingqiao
-
-
-
-
-bourg de Yajiang
-bourg de Tongle
-bourg de Qingyang
 
 
 
 
 
 
-bourg de Damu
-bourg de Xinmiao
-sous-district de Linshi
-bourg de Xiannühu
-
-bourg de Nantianhu
 
 
-bourg de Shituo
-bourg de Jiaoshi
 
 
-bourg de Baoluan
-sous-district de Jiangnan
-bourg de Qingxi
-bourg de Baisheng
-canton de Sanjian
-sous-district de Yanjia
-sous-district de Fengcheng
 
-bourg de Nantuo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fengdu
-sous-district de Duzhou
 
 
-sous-district de Bake
-bourg de Zhenxi
-
-bourg de Huwei
 
 
-sous-district de Xinshi
 
-bourg de Xingyi
-bourg de Shetan
-bourg de Shuren
-bourg de Cangling
-canton de Shuangquan
-bourg de Heishui
-canton de Shuanglong
-canton de Maoba
-bourg de Huangjia
-bourg d'Anzi
-bourg d'Aoengjiang
-bourg de Meiziya
 
-bourg de Xintian
 
-sous-district de Dian Shui
-bourg de Sangzhe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dian Shui
+
 Pengshui
-bourg de Zhuoshui
 
 
-sous-district de Feng Jia
-bourg de Gaogu
 
-bourg de Baojia
-bourg de Longxi
-bourg de Longshe
-bourg de Yushan
-district de Qianjiang
-sous-district de Zhou Bai
-bourg de Shihui
+Feng Jia
 
-bourg de Zhongtang
-bourg de Puzi
-bourg de Lianhu
-canton de Taipingba
 
-bourg de Huangxi
 
 
 
-bourg de Huanghe
 
 
-canton de Liutang
+Zhou Bai
 
-sous-district de Xia Lu Zhen
 
-canton de Pianbai
 
 
-bourg de Wufu
 
 
 
@@ -157807,19 +157789,14 @@ bourg de Wufu
 
 
 
-canton de Tongche
-canton de Da'an
 
 
 
-bourg de Lijiahe
 
 
 
 
-bourg de Tangya
 
-bourg de Gaoluo
 
 
 
@@ -157834,44 +157811,67 @@ bourg de Gaoluo
 
 
 
-bourg de Wangjiaping
 
-bourg de Houping
 
-canton de Dongxi
-canton de Cheping
 
 
 
-canton de Shadi
-canton de Hezuoqiao
 
 
-canton de Nanshanping
 
 
-canton de Zhonghu
 
 
 
 
-canton de Kongkeshu
-canton de Mihu
 
 
 
-canton de Shataping
-canton de Guluoshan
 
 
-canton de Zhuangta
-canton de Kuzhuping
-canton de Xilian
-canton de Changtanping
-canton de Baishi
 
-canton de Luoping
-canton de Yanchi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Hefeng
@@ -157879,34 +157879,34 @@ Hefeng
 
 
 
-bourg de Yanzi
 
 
-bourg de Niubitan
-canton de Wuxihe
-
-canton de Taipingqiao
-
-bourg de Hangongdu
-
-bourg de Qihe
-
-bourg de Pantang
-canton de Changlinggang
 
 
-bourg d'Erfangping
-bourg de Taifu
-
-canton de Tanghua
-canton de Baizhi
-bourg de Mengquan
 
 
-canton de Fenghuo
 
-canton de Lijiapu
-canton de Yangliupu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Shimen
 
 
@@ -157916,43 +157916,43 @@ Shimen
 
 
 
-canton de Chexi
-bourg de Mengxi
-
-bourg de Fangshiping
-canton de Sansheng
-
-
-bourg de Zhangzhuangpu
 
 
 
 
 
 
-bourg de Zhoukou
-
-
-canton de Huangzhuzhou
 
 
 
 
 
-bourg de Haozigang
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Maheou
 
 
-canton de Tuanzhou
+
 Nan Xian
-canton d’Anyu Xiang
-
-canton de Xinhe
 
 
-canton d’Anning
-bourg de Meitianhu
+
+
+
+
+
 
 
 
@@ -157970,11 +157970,11 @@ Shishou
 
 
 
-bourg de Zhakou
 
 
-bourg de Shizikou
-canton de Xintangxiang
+
+
+
 
 
 
@@ -157984,20 +157984,20 @@ canton de Xintangxiang
 Yueyang
 
 
-bourg de Magang
-
-
-
-
-
-bourg de Shinan
 
 
 
 
 
 
-bourg de Shaping
+
+
+
+
+
+
+
+
 
 
 
@@ -158016,7 +158016,6 @@ Linxiang
 
 
 
-sous-district de Xindi
 
 
 
@@ -158026,31 +158025,21 @@ sous-district de Xindi
 
 
 
-canton de Zhuping
+
+
 Xiushui
 
-bourg de Ma'ao
-bourg de Bailing
-canton de Luoxi
-canton de Shanghang
+Ma'ao
 
-canton de Qingjiang
 
-canton de Donglin
-bourg de Chuantan
-bourg de Lixi
 
-canton de Futian
 
-canton de Bujia
-canton de Shangtang
 
 
 
 
 
 
-canton de Dadong
 
 
 
@@ -158063,7 +158052,6 @@ canton de Dadong
 
 
 
-bourg de Guihua
 
 
 
@@ -158075,7 +158063,6 @@ bourg de Guihua
 
 
 
-bourg de Henggouqiao
 
 
 
@@ -158083,139 +158070,152 @@ bourg de Henggouqiao
 
 
 
-bourg d'Aicheng
 
-bourg de Baicha
-bourg de Luoping
 
 
 
 
 
-bourg de Cheqiao
-bourg de Hualin
 
-bourg de Nieqiao
-canton de Henglu
 
-bourg de Luxi
-canton d’Aimin
-bourg de Nanyi
-canton de Linquan
-canton de Leyuan
-bourg de Henggang
 
-bourg de Fan
-sous-district de Shahe
-canton de Hongyi
 
 
 
-canton de Nanyang
-bourg de Baiyang
-bourg de Gangkou
 
 
-bourg de Chengzi
 
 
 
 
 
-bourg de Shifosi
-canton de Changyi
 
 
 
 
-bourg de Gaojialing
 
 
 
-bourg de Nanfeng
 
-bourg de Sanchagang
-canton de Wangdun
-canton de Zhegang
-canton de Shishan
 
-canton de Duobao
 
-canton de Jiantianjie
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Lushan
-bourg de Xiejiatan
-canton de Sushan
-
-canton de Houjiagang
-
-bourg de Dagang
-
-
-bourg de Gutang
-canton de Lianhuashan
-bourg de Yangzi
-bourg de Longquan
-canton de Fulong
-
-
-
-canton de Taipingguan
-
-
-canton de Huangling
-canton de Liuzuo
-bourg de Huikou
-
-canton de Haoshan
-xian de Pengze
-bourg de Guangang
-
-bourg de Xiaxin
-
-bourg de Madang
-
-canton de Lizhai
-bourg de Lingang
-bourg de Hongyan
-bourg de Taqian
-
-
-
-bourg de Yongshan
-bourg de Huanggang
 
 
 
 
 
 
-bourg de Fuchun
-bourg de Xianghu
-bourg de Jinpanling
-
-bourg de Sikou
 
 
 
 
 
-canton de Zheyuan
-canton de Duanshen
-canton de Huangtan
-
-
-canton de Banqiao
-bourg de Zhitan
 
 
 
-canton de Qihong
 
-canton de Luxi
 
-bourg de Jinggongqiao
-canton de Jiangcun
-canton de Muta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Qimen
 
 
@@ -158223,8 +158223,6 @@ Qimen
 
 
 
-canton de Guxi
-canton de Datan
 
 
 
@@ -158234,21 +158232,12 @@ canton de Datan
 
 
 
-bourg de Xiachuan
+
+
+
 Kaihua
 
 
-bourg de Suzhuang
-
-
-
-
-
-
-bourg de Majin
-
-
-bourg de Fengshuling
 
 
 
@@ -158257,23 +158246,34 @@ bourg de Fengshuling
 
 
 
-bourg de Wucheng
-
-
-canton de Changgai
 
 
 
-canton de Songcun
-bourg de Jiekou
-canton de Sencun
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Xiuning
-bourg de Qiyunshan
-district de Huizhou
 
 
-canton de Changxi
+
+
+
 
 
 
@@ -158283,68 +158283,30 @@ Longyou
 
 
 
-bourg de Lipu
-
-
-
-canton de Shifo
-
-bourg de Caozhai
-
-
-bourg de Yiting
-
-
-
-
-bourg de Datong
-canton de Baishe
 
 
 
 
 
-sous-district de Puyang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jiande
 
-bourg de Meicheng
-
-
-canton de Yuzhai
-
-
-
-
-
-
-canton de Xinhe
-bourg de Fuchunjiang
-canton de Zuokou
-
-
-sous-district de Jiuxian
-canton de Huyuan
-bourg de Linqi
-bourg de Baijiang
-
-
-bourg de Changkou
-
-
-bourg de Xindeng
-bourg de Dapan
-
-
-bourg de Fangqian
-sous-district de Anwen
-
-
-
-
-bourg de Huxi
-
-bourg de Baihe
-bourg de Dongyangjiang
 
 
 
@@ -158352,101 +158314,139 @@ bourg de Dongyangjiang
 
 
 
-bourg de Ru'ao
-
-bourg de Huangzhai
 
 
 
-bourg de Meizhu
-bourg de Chenzhai
-bourg de Shihuang
-bourg de Tongshan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anwen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ru'ao
+
+
+
+
+
+
+
+
+
 
 Shengzhou
-bourg de Paitou
 
 
 
-bourg de Wuxie
-bourg de Gulai
-
-
-bourg de Jidong
-
-bourg de Zhangzhen
-bourg de Yingdianjie
-bourg de Jiangzao
-
-bourg de Pingshui
-
-bourg de Diankou
-bourg de Lizhu
-
-sous-district de Liang Hu
-bourg de Tingpang
 
 
 
-bourg de Jiantiao
 
-bourg de Tantou
+
+
+
+
+
+
+
+
+
+
+
+
+Liang Hu
+
+
+
+
+
+
+
 Tiantai
-sous-district de Shaliu
-bourg de Hepu
-bourg de Sangzhou
-
-
-
-
-bourg de Changjie
-
-
-bourg de Liyang
-
-bourg de Sizhoutou
-bourg de Xiaojiang
-bourg de Shenzhen
-bourg de Dajiahe
-sous-district de Danxi
-sous-district de Juexi
-bourg de Xizhou
-
-bourg de Dayan
-bourg de Shaxi
-bourg de Tuci
-
-bourg de Beizhang
-bourg de Xianxiang
-
-bourg de Song'ao
-sous-district de Shang Tian
-district de Fenghua
-
-bourg de Xianxiang
-
-
-bourg de Simingshan
-bourg de Jiangshan
-
-
-
-
-bourg de Xiaguan
-
-
-sous-district de Bai Feng
-
-
-bourg de Yonghe
 
 
 
 
 
 
-bourg de Liuheng
-bourg de Xiazhi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Song'ao
+Shang Tian
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bai Feng
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -159034,7 +159034,7 @@ Paquimé
 
 
 
-Warren (comté de Tyler, Texas)
+
 
 
 
@@ -159465,7 +159465,7 @@ St. Marks
 
 
 
-base aérienne de Moody
+
 
 
 
@@ -160992,7 +160992,6 @@ Kedarnath
 
 
 
-bourg de Burang
 
 
 
@@ -161149,7 +161148,6 @@ bourg de Burang
 
 
 
-canton de Rindü
 
 
 
@@ -161163,11 +161161,9 @@ canton de Rindü
 
 
 
-canton de Xênkyêr
 
 
 
-canton de Tarma
 
 
 
@@ -161203,7 +161199,6 @@ canton de Tarma
 
 
 
-canton de Boqê
 
 
 
@@ -161256,23 +161251,19 @@ canton de Boqê
 
 
 
-canton de Codoi
 
 
 
-canton de Zabbe
 
 
 
 
 
 
-canton de Xarma
 
 
 
 
-canton de Lingti
 
 
 
@@ -161302,12 +161293,9 @@ canton de Lingti
 
 
 
-canton de Jaggong
 
 
-bourg de Lhari
 
-canton de Kochung
 
 
 
@@ -161327,12 +161315,24 @@ canton de Kochung
 
 
 
-canton de Nyiwu
 
 
 
 
-canton de Jiling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -161342,7 +161342,7 @@ canton de Jiling
 
 Banbar
 
-canton de Marxog
+
 
 
 
@@ -161385,7 +161385,7 @@ Dzito
 
 
 
-bourg de Baima
+
 
 
 
@@ -161579,7 +161579,6 @@ Zhag'yab
 Xinlong
 
 
-Xian de Kangding
 
 
 
@@ -161614,7 +161613,8 @@ Xian de Kangding
 
 
 
-Bourg de Zhanggu
+
+
 
 
 
@@ -161691,8 +161691,6 @@ Qiónglái
 Wenjiang
 
 
-bourg de Guansheng
-sous-district de Xipu
 
 
 
@@ -161700,7 +161698,9 @@ sous-district de Xipu
 
 
 
-sous-district de Tian Peng
+
+
+Tian Peng
 Renshou
 
 
@@ -161740,13 +161740,12 @@ Longquanyi
 
 
 
-sous-district de Zhao Zhen
+Zhao Zhen
 
 
 
 Guanghan
 
-bourg de Tangba
 
 
 
@@ -161754,23 +161753,24 @@ bourg de Tangba
 
 
 
-bourg de Chongkan
-bourg de Shanghe
 
 
 
 
 
-bourg de Longxing
-bourg de Huayan
+
+
+
+
+
 Lezhi
-bourg de Yuxi
-bourg de Guxi
 
 
 
 
-bourg de Mixin
+
+
+
 
 
 
@@ -161796,36 +161796,36 @@ Shehong
 
 
 
-bourg de Tongxi
-
-forteresse de Diaoyu
-
-
-bourg de Shuangfeng
-
-bourg de Weituo
-
-bourg de Shitan
 
 
 
 
 
-bourg de Xiaomian
-
-bourg de Gulou
-bourg de Qiantang
-bourg de Laitan
-bourg de Shuanghuai
-bourg de Longxing
 
 
-bourg de Sanmiao
 
-bourg de Xianglong
-bourg de Longfeng
-bourg de Xiaojia
-bourg de Yanwo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -161846,7 +161846,6 @@ Yuechi
 
 
 
-district de Gaoping
 
 
 
@@ -161860,64 +161859,65 @@ district de Gaoping
 
 
 
-bourg de Gaojia
-
-
-
-bourg de Shizhi
-
-bourg de Shiyan
-
-
-bourg de Yantai
-
-canton de Qinglong
-bourg de Chengxi
-bourg de Wudong
 
 
 
 
 
-bourg de Gao'an
-bourg de Changlong
-bourg de Bashan
-bourg de Baishi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gao'an
+
+
+
 Dianjiang
 
 
 
 
 
-bourg de Zhoujia
-bourg de Shaping
-bourg de Pushun
 
 
 
-bourg de Yunlong
 
 
-bourg de Yinping
-bourg de Helin
-
-bourg de Pingjin
-
-bourg de Jukui
-bourg de Panlong
 
 
-sous-district de Ren Xian
 
-bourg de Lirang
 
-bourg de Mingda
 
-sous-district de Hexing
-bourg de Bishan
-bourg de Longmen
-bourg de Hucheng
-bourg de Yujia
+
+
+
+
+
+
+
+
+Ren Xian
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -161929,7 +161929,6 @@ bourg de Yujia
 Shizhu
 
 
-bourg de Shazi
 
 
 
@@ -161937,68 +161936,42 @@ bourg de Shazi
 
 
 
-bourg de Yuelai
-bourg de Huangshui
-bourg de Fengmu
+
+
+
+
 
 
 Zhong Xian
 
-bourg de Xituo
-bourg de Linxi
 
 
 
-bourg de Ruxi
-bourg de Wuling
-bourg de Luotian
-bourg de Guocun
 
 
-bourg de Baitu
-bourg de Longju
 
-bourg de Xiangshui
 
-canton de Lishu
 
 
 
 
 
-bourg de Fenshui
-canton de Zhushan
-bourg de Changtan
-sous-district de Shuang Hekou
 
-sous-district de Bai An Ba
 
 
-sous-district de Wuqiao
-canton de Jiuchi
-sous-district de Pailou
 
 
-bourg de Lihe
 
-sous-district de Taibai
 
-sous-district de Zhonggulou
 
-bourg de Houshan
 
-sous-district de Zhoujia Ba
-bourg de Danzi
 
-canton de Pu'an xiang
-bourg de Xiongjia
-bourg de Yuexi
-canton de Huangbo
-bourg de Nanmen
 
 
 
+Shuang Hekou
 
+Bai An Ba
 
 
 
@@ -162006,7 +161979,6 @@ bourg de Nanmen
 
 
 
-canton de Yuanbu
 
 
 
@@ -162015,8 +161987,8 @@ canton de Yuanbu
 
 
 
+Zhoujia Ba
 
-bourg de Huaping
 
 
 
@@ -162027,23 +161999,14 @@ bourg de Huaping
 
 
 
-bourg de Changliang
-bourg de Tuxiang
 
-bourg de Qinglong
 
 
-canton de Fengping
-bourg de Wuma
 
-bourg de Miaoyu
-bourg de Jiagao
 
 
-bourg d'Anping
 
 
-bourg de Hongshi
 
 
 
@@ -162051,54 +162014,37 @@ bourg de Hongshi
 
 
 
-bourg de Changleping
 
 
-canton de Niuzhuang
 
 
 
-canton de Jinguoping
 
 
-bourg de Duzhenwan
-bourg de Yuxiakou
 
 
-bourg de Qingtaiping
 
 
-canton de Huoshaoping
 
 
 
-bourg de Hejiaping
-bourg de Yesanguan
 
 
-bourg de Dazhiping
 
 
 
 
-canton de Moping
 
 
 
 
 
-bourg de Guojiaba
-canton de Duping
-bourg de Baolong
 
 
 
 
-bourg de Renheping
-bourg de Songmuping
 
 
-bourg de Wangjiafan
 
 
 
@@ -162110,10 +162056,8 @@ bourg de Wangjiafan
 
 
 
-bourg de Baiyang
 
 
-sous-district de Gulao Bei
 
 
 
@@ -162121,14 +162065,11 @@ sous-district de Gulao Bei
 
 
 
-bourg de Lianghe
 
 
 
-bourg de LongQuan
 
 
-bourg de Huanghua
 
 
 
@@ -162139,7 +162080,6 @@ bourg de Huanghua
 
 
 
-bourg de Yangjiachang
 
 
 
@@ -162148,12 +162088,8 @@ bourg de Yangjiachang
 
 
 
-bourg de Cenhe
-bourg de Buhe
 
-bourg de Libu
 
-bourg de Luochang
 
 
 
@@ -162162,7 +162098,6 @@ bourg de Luochang
 
 
 
-bourg de Chuandian
 
 
 
@@ -162173,16 +162108,12 @@ bourg de Chuandian
 
 
 
-bourg de Yanmenkou
 
 
-bourg de Shilong
-bourg de Macheng
-bourg de Zhanghe
-district de Duodao
 
 
 
+Gulao Bei
 
 
 
@@ -162194,10 +162125,10 @@ district de Duodao
 
 
 
+LongQuan
 
 
 
-bourg de Xiliu
 
 
 
@@ -162206,28 +162137,18 @@ bourg de Xiliu
 
 
 
-bourg de Yanglingou
-bourg de Tian'erhe
-bourg de Makou
 
-sous-district de Xiannüshan
-sous-district de Jingling
 
 
 
 
-bourg de Xinyan
 
-bourg de Shijiahe
 
 
 
 
-bourg de Qianchang
-bourg de Chenhe
 
 
-sous-district de Chengzhong
 
 
 
@@ -162239,7 +162160,6 @@ sous-district de Chengzhong
 
 
 
-sous-district de Fasi
 
 
 
@@ -162247,22 +162167,102 @@ sous-district de Fasi
 
 
 
-district de Jiangxia
 
 
 
-district d'Echeng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tian'erhe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ezhou
 
 
-sous-district de Zhangjiawan
-sous-district de Guanshan
 
 
 
-district de Caidian
 
-sous-district de Shuang Liu
+
+
+
+Shuang Liu
 
 Dongxihu
 
@@ -162273,34 +162273,34 @@ Dongxihu
 
 
 
-sous-district de Cangbu
-
-sous-district de Jiujie
-
-district de Huangpi
 
 
 
 
 
 
-bourg de Siwang
-bourg de Qizhou
 
 
 
 
-bourg de Wuzu
-sous-district de Cheng Yue
+
+
+
+
+
+
+
+
+
 
 
 Qichun
 
 
-bourg de Pengsi
-bourg de Liuhe
-bourg de Hengche
-canton de Xiangqiao
+
+
+
+
 
 
 
@@ -162309,40 +162309,35 @@ Xishui
 
 
 
-bourg de Tanlin
-canton de Lüyang
 
 
 
 
 
-bourg de Luotuo'ao
-bourg de Kuanghe
 
 
-bourg de Tuanpi
+Luotuo'ao
 
 
-bourg de Yangliuwan
-bourg de Sanlifan
-bourg de Dahe'an
 
 
-canton de Taojiahe
 
-bourg de Fuzihe
-bourg de Yantianhe
-bourg de Shitouzui
+
+
+
+Dahe'an
+
+
+
+
+
+
+
 
 
 
 
 Wangjiang
-bourg de Fuyu
-
-
-
-xian de Huangmei
 
 
 
@@ -162371,7 +162366,12 @@ xian de Huangmei
 
 
 
-bourg de Gaohe
+
+
+
+
+
+
 
 
 Yuexi
@@ -162410,11 +162410,6 @@ Shitai
 
 
 
-bourg de Rongcheng
-
-
-
-xian de Zongyang
 
 
 
@@ -162423,43 +162418,48 @@ xian de Zongyang
 
 
 
-bourg de Yijin
 
 
 
 
-canton de Fuxi
 
 
 
 
-bourg de Tangkou
-bourg de Shangzhuang
 
 
 
-bourg de Tanjiaqiao
-
-bourg de Baidi
-bourg de Gecheng
-canton de Jiapeng
 
 
 
-bourg de Gantang
-
-canton de Xinming
-bourg de Hule
 
 
-bourg de Jialu
-canton de Xinhua
 
 
-canton de Fangtang
 
-bourg de Xiaxi
-bourg de Maolin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -162471,7 +162471,7 @@ Ningguo
 
 
 
-bourg de Gangkou
+
 
 
 
@@ -162484,8 +162484,6 @@ bourg de Gangkou
 Nanling
 
 
-bourg de Zhongming
-bourg de Honglin
 
 
 
@@ -162493,7 +162491,9 @@ bourg de Honglin
 
 
 
-canton de Chunjian
+
+
+
 
 
 
@@ -162508,35 +162508,6 @@ Lin'an
 
 
 
-canton de Nanji
-
-
-
-
-
-
-
-bourg de Zhongxi
-
-
-
-
-
-
-
-sous-district de Xiao Yuan
-
-
-
-
-canton de Kuntong
-
-
-
-
-
-bourg de Si'an
-bourg de Taozhou
 
 
 
@@ -162545,73 +162516,83 @@ bourg de Taozhou
 
 
 
-sous-district de Daoxu
-
-bourg de Yiqiao
-sous-district de Hutang
-bourg de Moushan
-sous-district de Qixian
-sous-district de Lihai
-bourg de Gaibei
-
-bourg de Yinong
 
 
 
 
-sous-district de Xiasha
 
 
 
-bourg de Yuanhua
-sous-district de Lin Ping
 
-sous-district de Qinshan
-bourg de Xucun
-sous-district de Renhe
 
-bourg de Leidian
+
+
+
+
+
+
+
+
+
+
+Si'an
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lin Ping
+
+
+
+
+
+
 Haiyan
-bourg de Chongfu
-
-bourg de Yucheng
-
-bourg de Wangdian
+Chongfu
 
 
-bourg de Daixi
-bourg de Honghe
-bourg de Shanlian
-bourg de Linghu
 
 
-bourg de Dayun
-bourg de Taoyuan
 
-bourg de Jiuguan
+
+
+
+
+
+
+
+
+
+
+
 Jiashan
 
 
 
-bourg de Zhenze
-
-bourg de Taozhuang
-
-
-
-bourg de Xiepu
-
-
-
-bourg de Zhangqi
-sous-district de Lang Xia
-
-
-
-bourg de Fuhai
-
-bourg d'Andong
-bourg de Chongshou
 
 
 
@@ -162619,26 +162600,45 @@ bourg de Chongshou
 
 
 
-bourg de Xindai
+
+
+
+
+Lang Xia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Fengxian
 
-bourg de Zhujing
-
-
-
-
-
-sous-district de Yan Cang
 
 
 
 
 
 
-bourg de Gaoting
-bourg de Changtu
+Yan Cang
+
+
+
+
+
+
+
+
 
 
 
@@ -163390,7 +163390,7 @@ Alexandrie
 
 
 
-Spokane (Louisiane)
+
 
 
 
@@ -163673,7 +163673,6 @@ Bakerhill
 
 
 
-Putney, Georgia
 
 
 
@@ -163784,7 +163783,6 @@ Putney, Georgia
 
 
 
-île de Jekyll
 
 
 
@@ -163792,11 +163790,9 @@ Putney, Georgia
 
 
 
-Sterling (Géorgie)
 
 
 
-île de Sapelo
 
 
 
@@ -163827,11 +163823,11 @@ Sterling (Géorgie)
 
 
 
-centre urbain de Smimou
 
 
 
 
+Centre urbain de Smimou
 
 
 
@@ -163839,7 +163835,11 @@ centre urbain de Smimou
 
 
 
-centre urbain d'Ounagha
+
+
+
+
+Centre urbain d'Ounagha
 
 
 
@@ -163868,7 +163868,7 @@ Lalla Takerkoust
 
 
 
-centre urbain de Tameslohte
+Centre urbain de Tameslohte
 
 
 
@@ -163976,7 +163976,7 @@ Tamzergout
 
 
 
-centre urbain d'Alnif
+Centre urbain d'Alnif
 
 
 
@@ -164032,7 +164032,7 @@ Rissani
 
 
 
-centre urbain d'Aufous
+Centre urbain d'Aufous
 
 
 Ouled Aissa
@@ -164386,7 +164386,7 @@ Umm Ghitha
 
 
 
-alShinafiyah
+AlShinafiyah
 
 
 
@@ -164475,7 +164475,7 @@ Qalat Sukar
 
 
 
-سلف الكوليه
+
 
 Al-Qurnah
 
@@ -165552,7 +165552,7 @@ Gangotrî
 
 
 
-canton de Daxung
+
 
 
 
@@ -165639,20 +165639,6 @@ Nyima
 
 
 
-canton de Mepa
-
-
-
-
-
-
-
-
-
-
-
-
-canton de Mentang
 
 
 
@@ -165672,7 +165658,21 @@ canton de Mentang
 
 
 
-canton de Qinglung
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -165694,7 +165694,6 @@ Phukpa
 
 
 
-canton de Machen
 
 
 
@@ -165749,12 +165748,10 @@ canton de Machen
 
 
 
-Bourg de Zharen
 
 
 
 
-canton de Mitika
 
 
 
@@ -165771,7 +165768,6 @@ canton de Mitika
 
 
 
-préfecture de Nagchu
 
 
 
@@ -165809,20 +165805,13 @@ préfecture de Nagchu
 
 
 
-bourg de Biru
-canton de Shamchu
-canton de Lenchu
-canton de Tsachu
 
 
 
 
-canton de Drogta
 
 
 
-canton de Qagzê
-canton de Zala
 
 
 
@@ -165832,7 +165821,6 @@ canton de Zala
 
 
 
-canton de Dowa
 
 
 
@@ -165842,15 +165830,12 @@ canton de Dowa
 
 
 
-canton de Sadêng
-canton de Karmo
 
 
 
 
 
 
-canton de Chakda
 
 
 
@@ -165880,7 +165865,22 @@ canton de Chakda
 
 
 
-canton de Rayü
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -165955,7 +165955,6 @@ Riwoqê
 
 
 
-canton de Chichu
 
 
 
@@ -166023,7 +166022,8 @@ canton de Chichu
 
 
 
-bourg de Jomda
+
+
 
 
 
@@ -166154,7 +166154,6 @@ Karzé
 
 
 
-bourg de Meixing
 
 
 
@@ -166193,7 +166192,8 @@ bourg de Meixing
 
 
 
-Xian de Barkam
+
+
 
 
 
@@ -166238,7 +166238,7 @@ Maoxian
 
 
 
-bourg de Se'ergu
+Se'ergu
 
 
 
@@ -166317,7 +166317,7 @@ Zitong
 
 
 
-Xian de Cangxi
+
 
 
 
@@ -166365,7 +166365,7 @@ Nanbu
 
 
 
-District de Bazhou
+
 
 
 
@@ -166418,100 +166418,98 @@ Pingchang
 
 
 
-bourg de Changsha
-canton de Shuikou
-bourg de Tieqiao
-bourg de Ping'an
-bourg de Nanya
-
-
-bourg de Gaoyang
-
-bourg de Zhuxi
-sous-district de Zhengan
 
 
 
-bourg de Jiulongshan
-sous-district de Zhen Dong
-sous-district de Fengle
-
-
-
-bourg de Luyang
-canton de Sanhuikou
-sous-district de Baihe
-
-bourg de Guojia
-bourg de Dunhao
-
-bourg de Heyan
-
-
-bourg de Nongba
-canton de Zishui
-bourg de Heqian
-canton de Maliu
-bourg de Jianshan
+Ping'an
 
 
 
 
-bourg de Dajin
-
-bourg de Xuebaoshan
-bourg de Manyue
 
 
 
-bourg de Xianyi
-canton de Mingzhong
-canton de Houping
-
-bourg de Mingtong
-
-
-canton de Heyu
-bourg de Xiuqi
-
-
-canton de Lantian
-
-bourg de Gaoyan
-sous-district de Ge Cheng
-bourg de Yongle
-xian de Fengjie
-
-
-xian de Wushan
-bourg de Caotang
-canton de Longjing
-bourg de Kangle
-
-canton de Liangping
-bourg de Gongping
-
-bourg de Fenhe
 
 
 
-bourg de Futian
-bourg de Qinglian
-bourg de Dachang
-bourg de Zhuyuan
-bourg de Longxi
+
+Zhen Dong
 
 
 
-bourg de Guanyang
 
-bourg de Wenfeng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ge Cheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Wuxi
 
 
-canton de Dangyang
-canton de Changgui
 
 
 
@@ -166519,10 +166517,6 @@ canton de Changgui
 
 
 
-bourg de Xujia
-canton de Wulong
-canton de Yulin
-canton de Xiangba
 
 
 
@@ -166530,23 +166524,18 @@ canton de Xiangba
 
 
 
-bourg de Fengxi
 
 
 
 
 
 
-xian de Badong
 
 
-canton de Sanxi
 
 
 
-bourg de Luoping
 
-canton de Gaoqiao
 
 
 
@@ -166558,19 +166547,16 @@ canton de Gaoqiao
 
 
 
-Bourg de Muyu
 
 
 
 
 
 
-Bourg de Hongping
 
 
 
 
-bourg de Yangri
 
 
 
@@ -166582,22 +166568,16 @@ bourg de Yangri
 
 
 
-bourg de Hualinsi
 
-canton de Xiabaoping
 
 
 
 
 
-bourg de Mahe
 
 
-bourg de Yangping
 
 
-bourg de Lixi
-bourg de Zhangcunping
 
 
 
@@ -166611,15 +166591,35 @@ bourg de Zhangcunping
 
 
 
-bourg de Xueping
 
 
 
 
-bourg de Houping
 
-bourg de Chengguan
-bourg de Changping
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -166628,7 +166628,6 @@ Baokang
 
 
 
-bourg de Guoduwan
 
 
 
@@ -166643,7 +166642,6 @@ bourg de Guoduwan
 
 
 
-bourg de Yangzi
 
 
 
@@ -166655,15 +166653,12 @@ bourg de Yangzi
 
 
 
-bourg de Changgang
-bourg de Kongwan
 
 
 
 
 
 
-sous-district de Yan Cheng
 
 
 
@@ -166678,86 +166673,59 @@ sous-district de Yan Cheng
 
 
 
-bourg de Tiandian
 
-sous-district de Xinshi
 
 
 
 
 
-bourg de Songhe
-canton de Huaxi
 
 
 
-bourg de Lulin
 
-bourg de Pingba
 
 
 
 
 
 
-bourg de Sanligang
-bourg de Changling
 
-bourg de Luodian
-sous-district de Shili
 
-bourg de Junchuan
+Lulin
 
-bourg de Xihe
 
 
 
 
-bourg d'Anju
 
 
 
-bourg de Lishan
 
-canton de Tanjiahe
 
 
 
 
-bourg de Tangxian
-sous-district de Pan Tang
 
 
-bourg de Zhougang
 
-canton de Mulan
 
-bourg de Zhongguanyi
 
-canton de Doushan
 
 
 
 
-sous-district de Cai Dian
 
-bourg de Shunhe
 
 
-bourg de Chengmagang
-xian de Hong'an
 
-bourg de Qiliping
-bourg de Yangzhai
 
 
 
 
 
 
-canton de Gaodian
-sous-district de Guangshui
 
+Pan Tang
 
 
 
@@ -166771,6 +166739,7 @@ sous-district de Guangshui
 
 
 
+Cai Dian
 
 
 
@@ -166778,27 +166747,18 @@ sous-district de Guangshui
 
 
 
-bourg de Baimiaohe
 
 
 
-bourg de Zhangjiafan
 
 
-bourg de Shengli
-bourg de Jiuzihe
 
-bourg de Muzidian
 
-bourg de Yanjiahe
 
 
 
 
-bourg de Sanhekou
 
-canton de Guoziyuan
-bourg de Huangtugang
 
 
 
@@ -166815,10 +166775,8 @@ bourg de Huangtugang
 
 
 
-bourg de Meishan
 
 
-sous-district de Chicheng
 
 
 
@@ -166844,7 +166802,6 @@ sous-district de Chicheng
 
 
 
-canton de Quedian
 
 
 
@@ -166853,11 +166810,54 @@ canton de Quedian
 
 
 
-bourg de Chengguan
 
 
 
-canton de Hengtanggang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -166895,9 +166895,6 @@ Lu'an
 
 
 
-bourg de Lucheng
-
-bourg de Wucheng
 
 
 
@@ -166920,7 +166917,10 @@ bourg de Wucheng
 
 
 
-bourg de Shangpai
+
+
+
+
 
 
 
@@ -166934,151 +166934,126 @@ Feidong
 
 
 
-bourg de Guquan
 
-bourg de Fanyang
 
-bourg de Digang
+
+
+
 
 Wanzhi
 
-canton de Zhaoqiao
-
-district de Sanshan
-bourg de Liqiao
-bourg de Shuiyang
-bourg de Wuxi
-
-Xian de Gaochun
-
-
-bourg de Dougou
-sous-district de Qiqiao
-bourg de Yuncao
-sous-district de Yu Xikou
 
 
 
 
-bourg de Gushu
 
 
-bourg de Taochang
-bourg de Laoqiao
-sous-district de Shiqiu
+
+
+
+
+
+
+
+Yu Xikou
+
+
+
+
+
+
+
+
+
+
 Ma'anshan
 
 
 
 
 
-sous-district de Zhe Tang
-
-bourg de Xibu
+Zhe Tang
 
 
 
 
 
-bourg de Shiyang
-
-
-bourg d'Erlangkou
-district de Yuhuatai
-
-sous-district de Zhi Cheng
-
-bourg de Xinhang
-canton de Huaikan
-bourg de Jiapu
 
 
 
 
 
-bourg de Lingda
-
-
-bourg de Dingshu
-bourg de Zhangzhu
-bourg de Xizhu
-sous-district de Dongba
-
-bourg de Shezhu
-sous-district de Yicheng
-sous-district de Yaxi
-bourg de Xushe
-sous-district de Fang Qiao
-bourg de Licheng
-
-
-bourg de Yangxiang
-bourg de Wanshi
-
-bourg de Jingqiao
-bourg de Hutang
-
-
-bourg de Zhiqian
-bourg de Huangli
-
-bourg de Jiaze
-
-bourg de Zhulin
-
-
-bourg de Huangtang
-
-bourg de Houbai
-district de Xinbei
 
 
 
-bourg de Yanling
-bourg d'Erling
+Zhi Cheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fang Qiao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Jurong
-bourg de Baitu
-
-sous-district de Heng Shan
-
-bourg de Dongshan
 
 
-
-sous-district de Heng Jing
-
-sous-district de Songling
-sous-district de Xiangshan
-
-
-
-sous-district de Sheng Pu
-bourg de Xushuguan
-
-
-
-
-bourg de Bacheng
-
-sous-district de Hua Zhuang
-bourg de Xueyan
-bourg d'Ehu
+Heng Shan
 
 
 
 
 
-bourg de Luoshe
-
-bourg de Dongbang
-bourg de Xibei
+Heng Jing
 
 
-bourg de Haiyu
 
-bourg de Xu Xiake
-bourg de Changjing
+
+
+
+Sheng Pu
 
 
 
@@ -167086,7 +167061,7 @@ bourg de Changjing
 
 
 
-bourg de Leyu
+Hua Zhuang
 
 
 
@@ -167094,7 +167069,6 @@ bourg de Leyu
 
 
 
-bourg de Pujiang
 
 
 
@@ -167102,9 +167076,35 @@ bourg de Pujiang
 
 
 
-bourg de Dianshanhu
 
-bourg de Huacao
+Xu Xiake
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Shanghaï
@@ -167116,7 +167116,6 @@ Shanghaï
 
 
 
-bourg de Jinqiao
 
 
 
@@ -167128,9 +167127,6 @@ bourg de Jinqiao
 
 
 
-sous-district de Jiading Zhen
-district de Baoshan
-bourg de Luodian
 
 
 
@@ -167141,27 +167137,31 @@ bourg de Luodian
 
 
 
-bourg de Fuqiao
-
-
-
-
-bourg de Yanyang
-
-
-bourg de Lühua
-
-
-bourg de Huilong
 
 
 
 
 
-sous-district de San Chang
 
 
-bourg de Zhangzhishan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+San Chang
+
+
+
 
 
 
@@ -167360,7 +167360,6 @@ Mount Laguna
 
 
 
-bataille de Stanwix Station
 
 
 
@@ -167624,7 +167623,8 @@ bataille de Stanwix Station
 
 
 
-Mesquite (comté de Borden, Texas)
+
+
 
 
 
@@ -168239,7 +168239,7 @@ Lac-de-la-Providence
 
 
 
-camp Hill
+
 
 
 
@@ -168285,7 +168285,7 @@ LaFayette
 
 
 
-Salem, Georgia
+
 
 
 
@@ -168490,7 +168490,7 @@ Had Herrara
 
 
 
-centre urbain de Loualidia
+Centre urbain de Loualidia
 
 
 
@@ -168530,11 +168530,11 @@ Sidi Smaïl
 
 
 
-centre urbain de Oulad Frej
+Centre urbain de Oulad Frej
 
 
 El Kelaâ des Sraghna
-centre urbain de Bzou
+Centre urbain de Bzou
 
 
 
@@ -168626,7 +168626,7 @@ Tirrhist
 
 
 Tounfite
-centre urbain d'Aghbala
+Centre urbain d'Aghbala
 
 
 
@@ -168639,7 +168639,7 @@ centre urbain d'Aghbala
 El Kbab
 
 
-centre urbain de Kerrouchen
+Centre urbain de Kerrouchen
 
 
 
@@ -168655,7 +168655,7 @@ Khénifra
 Er-Rich
 
 
-centre urbain de Gourrama
+Centre urbain de Gourrama
 
 
 
@@ -168697,7 +168697,7 @@ Beni Yatti
 
 
 
-centre urbain de Talsint
+Centre urbain de Talsint
 
 
 
@@ -169115,7 +169115,7 @@ Kazim Muhsin
 Iskandariyah
 As Suwayrah
 
-عركوب الغنامية
+
 
 
 Afak
@@ -170303,7 +170303,6 @@ Keylong
 
 
 
-canton de Rongma
 
 
 
@@ -170347,7 +170346,8 @@ canton de Rongma
 
 
 
-canton de Gangnyi
+
+
 
 
 
@@ -170453,34 +170453,27 @@ Amdo
 
 
 
-canton de Dompa
 
 
 
 
-canton de Suruk
 
-canton de Drokshok
 
 
 
 
-canton de Chitö
 
 
 
 
-canton de Namsé
 
 
 
 
 
 
-canton d’Adoi
 
 
-canton de Nyakla
 
 
 
@@ -170490,9 +170483,7 @@ canton de Nyakla
 
 
 
-Xian de Nangqên
 
-canton de Mdrong
 
 
 
@@ -170504,7 +170495,6 @@ canton de Mdrong
 
 
 
-canton de Gyobrag
 
 
 
@@ -170513,7 +170503,6 @@ canton de Gyobrag
 
 
 
-canton de Ratö
 
 
 
@@ -170533,7 +170522,6 @@ canton de Ratö
 
 
 
-canton de Zurmang Chungwa
 
 
 
@@ -170546,7 +170534,6 @@ canton de Zurmang Chungwa
 
 
 
-Canton de Batang
 
 
 
@@ -170615,11 +170602,9 @@ Canton de Batang
 
 
 
-canton de Pönkor Mema
 
 
 
-canton de Pönkor Töma
 
 
 
@@ -170634,7 +170619,6 @@ canton de Pönkor Töma
 
 
 
-xian de Zamtang
 
 
 
@@ -170647,20 +170631,35 @@ xian de Zamtang
 
 
 
-canton de Drupchen
-canton de Dimda
 
 
 
 
 
-canton de Gyimkar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Baima
 
 
-canton de Tamkhar
 
 
 
@@ -170680,14 +170679,15 @@ canton de Tamkhar
 
 
 
-canton de Rong'an
+
+Rong'an
 
 
 
 
-canton de Kehe
 
-canton de Kuasha
+
+
 
 
 
@@ -170696,7 +170696,6 @@ canton de Kuasha
 
 Ngaba
 
-canton de Dege
 
 
 
@@ -170717,7 +170716,8 @@ canton de Dege
 
 
 
-xian de Hongyuan
+
+
 
 
 
@@ -170817,11 +170817,6 @@ Wen
 
 
 
-bourg de Xiasi
-canton de Qifo
-canton de Magong
-
-canton de Suhe
 
 
 
@@ -170831,12 +170826,6 @@ canton de Suhe
 
 
 
-Xian de Qingchuan
-
-
-
-
-bourg de Shazhou
 
 
 
@@ -170845,44 +170834,55 @@ bourg de Shazhou
 
 
 
-bourg de Yanzibian
 
 
 
-bourg de Shima
 
 
-bourg de Dongxi
-bourg de Xialiang
-bourg de Zhanghua
-bourg de Zhangchi
-bourg de Dahe
-bourg de Jiachuan
-
-bourg de Huangyang
-bourg de Puji
-bourg de Xingma
-bourg de Dongyu
-bourg de Daliang
-bourg de Wuquan
-
-bourg de Ganchang
 
 
-bourg de Yangba
-bourg de Guohua
-bourg de Yingcui
-canton de Wangjia
-canton de Shangliang
-bourg de Yanhe
-canton de Linxi
 
-bourg de Guanba
-bourg de Zengjia
 
-bourg de Zhongzi
-bourg de Maobahe
-canton de Zhuandou
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -170890,10 +170890,10 @@ canton de Zhuandou
 Ningqiang
 
 
-bourg de Hongmiao
 
 
-bourg de Hujiaba
+
+
 
 
 
@@ -170935,16 +170935,16 @@ Zhenba
 
 
 
-bourg de Xiangshui
 
 
 
 
 
 
-canton de Yanhe
 
-bourg de Bashan
+
+
+
 
 
 
@@ -170963,7 +170963,7 @@ Langao
 
 
 
-bourg de Chengguan
+
 
 
 
@@ -170979,39 +170979,35 @@ bourg de Chengguan
 
 
 Hanyin
-district de Hanbin
 
 
 
 
 
 
-canton de Tianbao
-
-
-
-bourg de Bingying
-
-bourg de Huiwan
-
-
-bourg de Xinzhou
-canton d’Eping
 
 
 
 
-bourg de Shuiping
+
+
+
+
+
+
+
+
+
+
+
+
+
 Zhuxi
 
 
 
 
 
-canton de Zhuping
-
-
-canton de Damiao
 
 
 
@@ -171034,8 +171030,12 @@ canton de Damiao
 
 
 
-bourg de Qingfeng
-bourg de Hualongyan
+
+
+
+
+
+
 
 
 
@@ -171058,7 +171058,6 @@ Zhushan
 
 
 
-bourg de Dachuan
 
 
 
@@ -171073,7 +171072,8 @@ bourg de Dachuan
 
 
 
-bourg de Jiahe
+
+
 
 
 
@@ -171086,14 +171086,6 @@ Yunxi
 
 
 
-bourg de Miaotan
-
-
-
-
-
-
-bourg de Chengguan
 
 
 
@@ -171109,14 +171101,22 @@ bourg de Chengguan
 
 
 
-bourg de Longshan
 
 
 
 
 
 
-bourg de Haoping
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -171130,7 +171130,6 @@ bourg de Haoping
 
 
 Xiangfan
-bourg de Juwan
 
 
 
@@ -171154,12 +171153,6 @@ bourg de Juwan
 
 
 
-sous-district de Hancheng
-
-
-
-
-sous-district de Hua Zhou
 
 
 
@@ -171178,13 +171171,6 @@ sous-district de Hua Zhou
 
 
 
-bourg de Yindian
-
-
-
-
-bourg de Caodian
-bourg de Wanhe
 
 
 
@@ -171192,7 +171178,21 @@ bourg de Wanhe
 
 
 
-xian de Tongbai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -171278,7 +171278,7 @@ Queshan
 
 
 
-sous-district de Ding Cheng
+
 
 
 Gushi
@@ -171343,16 +171343,16 @@ Huoqiu
 
 
 
-bourg de Yaokou
 
 
 
 
 
 
-xian de Shou
 
-bourg de Shencheng
+
+
+
 
 
 Fengtai
@@ -171414,7 +171414,7 @@ Fengtai
 
 
 
-bourg de Liufu
+
 
 
 
@@ -171423,31 +171423,16 @@ bourg de Liufu
 Fengyang
 
 
-bourg de Liucheng
 
 
-sous-district de Xiao Ling Wei
+
+Xiao Ling Wei
 
 
 
 Nankin
 
 
-sous-district de Qixia
-
-
-
-
-
-
-
-bourg de Daying
-
-
-
-district de Luhe
-bourg de Dushan
-sous-district de Maan
 
 
 
@@ -171456,7 +171441,13 @@ sous-district de Maan
 
 
 
-bourg de Zhuzhen
+
+
+
+
+
+
+Maan
 
 
 
@@ -171464,144 +171455,153 @@ bourg de Zhuzhen
 
 
 
-bourg de Shiliang
-
-bourg de Zhangpu
 
 
 
-bourg de Jiupu
 
 
 
-bourg de Huanghuatang
-
-bourg de Mudian
-bourg de Maba
-
-bourg de Fangxian
-bourg de Menghe
 
 
-bourg de Danbei
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Dantu
-sous-district de Longtan
+
 Runzhou
 
-bourg de Gaoqiao
+
 
 
 Yizheng
 
 Gaogang
 
-bourg de Hangji
+
 
 Hanjiang
 
 
 
 
-bourg de Wuqiao
-
-
-
-bourg de Jinji
-bourg de Dinggou
-
-bourg de Qinlan
-bourg de Fanchuan
-
-
-
-bourg de Guoji
-
-
-bourg de Tangzhuang
-
-
-
-
-sous-district de Mapeng
-bourg de Minqiao
-bourg de Hengjing
 
 
 
 
 
 
-sous-district de Ren Gang
 
 
 
 
 
 
-bourg de Xingren
-bourg de Shizhuang
-
-
-
-bourg de Baipu
-bourg de Gaoming
-
-
-bourg de Huzhuang
-
-
-bourg de Gugao
-bourg de Dingyan
-
-
-bourg de Chaiwan
-bourg de Xue'an
-
-bourg de Qutang
-bourg de Suchen
-
-
-
-bourg de Yuxi
-
-bourg de Nanmo
-
-
-bourg de Tangyang
-bourg de Fu'an
-
-bourg de Shiyan
-bourg de Xuhe
-
-bourg de Jianggang
-
-bourg de Nanshenzao
-
-bourg de Dongtai
-bourg de Diduo
 
 
 
 
 
-bourg de Caoyan
 
 
-bourg de Yudong
 
-bourg de Liuhao
+
+
+
+
+
+
+
+
+
+Ren Gang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Xue'an
+
+
+
+
+
+
+
+
+
+
+
+
+Fu'an
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Tongzhou
-bourg de Dongshe
 
 
 
 
 
-bourg de Matang
-sous-district de Jue Gang
-sous-district de Juzhen
+
+
+Jue Gang
+
 
 
 
@@ -171676,13 +171676,13 @@ Yamato
 
 
 
-arrondissement de Kōtō
+Kōtō
 
 
 
 
 
-Ōzu (Kumamoto)
+
 
 Ueki
 
@@ -171948,7 +171948,6 @@ Mira Loma
 
 
 
-Arlington (Arizona)
 
 
 
@@ -171997,7 +171996,8 @@ Arlington (Arizona)
 
 
 
-cave Creek
+
+
 
 
 
@@ -172828,7 +172828,7 @@ Slate Springs
 
 
 
-villa Rica
+
 
 
 
@@ -173059,10 +173059,10 @@ St. Stephen
 
 
 
-Garden City, Caroline du Sud
 
 
-Bucksport, South Carolina
+
+
 
 
 
@@ -173182,13 +173182,13 @@ Témara
 
 
 
-centre urbain d'Aguelmous
+Centre urbain d'Aguelmous
 M'rirt
 
 
 Timahdite
 
-centre urbain de Ain Leuh
+Centre urbain de Ain Leuh
 
 
 
@@ -173213,7 +173213,7 @@ Oulmès
 
 
 Meknès
-centre urbain de Ain Cheggag
+Centre urbain de Ain Cheggag
 Sabaa Aïyoun
 
 Ain Taoujdate
@@ -173251,7 +173251,7 @@ Séfrou
 
 
 
-centre urbain de Ouled Tayeb
+Centre urbain de Ouled Tayeb
 
 
 
@@ -173276,7 +173276,7 @@ El Orjane
 Ahl Admer
 
 
-douar Tachrift
+Douar Tachrift
 
 
 
@@ -173501,7 +173501,7 @@ Al Walid
 Khirbat Ra's al Wa`r
 
 
-al-Routbah
+Al-Routbah
 
 
 
@@ -173587,9 +173587,9 @@ Al Khalis
 Qariya Dauriya
 Doujaïl
 Al Khalis
-شهريان
+
 Abbas Khad
-قرية سلمان داود
+
 Abu Tabah
 Mahmud an Nayal
 Mouqdadiyah
@@ -174578,7 +174578,7 @@ Kukernag
 
 
 
-tehsil de Tral
+Tehsil de Tral
 
 
 
@@ -174638,7 +174638,6 @@ Padum
 
 
 
-bourg de Rudok
 
 
 
@@ -174661,7 +174660,6 @@ bourg de Rudok
 
 
 
-canton de Chabug
 
 
 
@@ -174700,7 +174698,6 @@ canton de Chabug
 
 
 
-canton de Garco
 
 
 
@@ -174724,14 +174721,17 @@ canton de Garco
 
 
 
-canton de Mukzhung
 
 
 
 
 
 
-canton de Zaqen
+
+
+
+
+
 
 
 
@@ -174758,22 +174758,6 @@ Zhiduo
 
 
 
-bourg de Rongbo
-
-
-
-
-
-
-canton d’Atro
-
-
-
-
-
-canton de Lixin
-
-canton de Gatö
 
 
 
@@ -174781,7 +174765,23 @@ canton de Gatö
 
 
 
-canton de Bagön
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gyêgu
 
 
@@ -174790,9 +174790,6 @@ Gyêgu
 
 
 
-canton de Drönda
-
-canton de Lab
 
 
 
@@ -174826,45 +174823,26 @@ canton de Lab
 
 
 
-canton de Boiba
-
-
-canton de Sangruma
 
 
 
 
 
 
-canton de Kongdoi
-canton de Taktok
+
+
+
+
+
+
+
+
+
 
 Gadê
 
 
 
-canton de Dogongma
-
-
-
-canton de Pelyül
-
-canton de Marzhing
-canton de Barzhi
-
-canton de Dêrnang
-
-
-
-
-canton de Drasar
-
-canton de Ganglung
-
-
-
-canton d’Andou
-bourg de Gemo
 
 
 
@@ -174874,15 +174852,37 @@ bourg de Gemo
 
 
 
-canton de Qiujima
 
 
 
 
-canton de Murqêg
 
 
-canton de Mintang
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174997,7 +174997,7 @@ Nzhugqu
 
 
 
-bourg de Yangba
+
 
 
 
@@ -175044,21 +175044,21 @@ Cheng
 
 
 
-Xian de Nanzheng
-bourg de Daijiaba
 
 
 
-bourg de Xinpu
-
-bourg de Jinquan
-
-bourg de Zhoujiashan
-bourg de Lesuhe
-bourg de Xiakouyi
 
 
-bourg de Jieguanting
+
+
+
+
+
+
+
+
+
+
 Lüeyang
 
 
@@ -175070,7 +175070,7 @@ Lüeyang
 
 
 
-bourg de Wuguanyi
+
 
 
 
@@ -175091,7 +175091,6 @@ Liangdang
 Feng Xian
 
 
-bourg de Fengzhou
 
 
 
@@ -175101,7 +175100,8 @@ bourg de Fengzhou
 
 
 
-sous-district de Yang Zhou
+
+Yang Zhou
 
 
 
@@ -175133,10 +175133,10 @@ Foping
 
 
 
-bourg de Pingkan
 
 
-bourg de Pingmu
+
+
 
 
 
@@ -175231,7 +175231,6 @@ Zhashui
 
 
 
-canton de Daliu
 
 
 
@@ -175316,7 +175315,6 @@ canton de Daliu
 
 
 
-xian de Luanchuan
 
 
 
@@ -175331,21 +175329,16 @@ xian de Luanchuan
 
 
 
-bourg de Chaobei
+
+
+
 Sheqi
 
-bourg de Luyi
-bourg de Pushan
-bourg de Laozhuang
 
-bourg de Gaoqiu
 
-bourg de Mashankou
 
 
-bourg de Guangyang
 
-canton de Shimen
 
 
 
@@ -175364,41 +175357,33 @@ canton de Shimen
 
 
 
-bourg de Xiatang
 
 
 
 
 
 
-bourg de Liangwa
 
 
 
 
 
 
-canton de Muzhijie
 
-bourg de Haozhai
 
 
-bourg de Zhushi
 
 
 
 
-bourg de Xiaoshidian
 
 
 
-bourg de Shenzhai
 
 
 
 
 
-bourg de Shiling
 
 
 
@@ -175409,34 +175394,26 @@ bourg de Shiling
 
 
 
-xian de Ye
 
 
-bourg de Zhangliang
 
 
 
 
-bourg de Taichen
-canton de Huangdimiao
 
 
 
 
 
-canton de Guxiang
 
 
 
-bourg de Zhongtou
-bourg de Zhangpan
 
 
 
 
 
 
-xian de Suiping
 
 
 
@@ -175457,7 +175434,6 @@ xian de Suiping
 
 
 
-xian de Shangshui
 
 
 
@@ -175470,7 +175446,31 @@ xian de Shangshui
 
 
 
-sous-district de Wa Cheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -175503,7 +175503,6 @@ Taihe
 
 
 
-bourg de Huaidian
 
 
 
@@ -175514,7 +175513,8 @@ bourg de Huaidian
 
 
 
-sous-district de Xincheng
+
+
 
 
 
@@ -175548,7 +175548,7 @@ Luyi
 
 
 
-sous-district de Chengguan
+
 
 
 
@@ -175583,9 +175583,9 @@ Guoyang
 
 
 
-bourg de Suixi
 
-sous-district de Yan Jizhen
+
+
 
 
 
@@ -175634,7 +175634,7 @@ Lingbi
 
 
 
-sous-district de Sui Cheng
+Sui Cheng
 
 
 
@@ -175679,9 +175679,8 @@ sous-district de Sui Cheng
 
 
 
-bourg de Guiren
-sous-district de Zhong Xing
 
+Zhong Xing
 
 
 
@@ -175700,7 +175699,6 @@ sous-district de Zhong Xing
 
 
 
-sous-district de Wang Ying Zhen
 
 
 
@@ -175713,7 +175711,6 @@ sous-district de Wang Ying Zhen
 
 
 
-bourg de Qinnan
 
 
 
@@ -175755,16 +175752,19 @@ bourg de Qinnan
 
 
 
-bourg de Caomiao
 
 
-bourg de Xinduo
 
 
 
 
-sous-district de Da Zhong
-bourg de Xinfeng
+
+
+
+
+
+Da Zhong
+
 
 
 
@@ -175784,7 +175784,7 @@ Yandu
 
 
 
-bourg de Hede
+
 
 
 
@@ -176026,7 +176026,7 @@ Konan
 
 Kami
 
-arrondissement de Shinagawa
+
 
 
 
@@ -176171,7 +176171,7 @@ Topanga Canyon
 
 
 
-Green Valley (comté de Los Angeles, Californie)
+
 
 
 
@@ -176426,7 +176426,7 @@ White Mountain Lakes
 
 
 
-Alamo, New Mexico
+
 
 
 
@@ -177144,7 +177144,7 @@ New Houlka
 
 
 
-New Market, Alabama
+
 
 
 
@@ -177279,7 +177279,6 @@ Long Creek
 
 
 
-Mount Carmel, South Carolina
 
 
 
@@ -177303,7 +177302,6 @@ Mount Carmel, South Carolina
 
 
 
-Centerville, South Carolina
 
 
 
@@ -177321,7 +177319,9 @@ Centerville, South Carolina
 
 
 
-Berea, South Carolina
+
+
+
 
 
 
@@ -177622,12 +177622,12 @@ Aïn Dorij
 
 
 
-centre urbain de Zoumi
+Centre urbain de Zoumi
 
 
 
 
-centre urbain de Brikcha
+Centre urbain de Brikcha
 Fès
 
 
@@ -177924,7 +177924,7 @@ El Mezzouna
 
 
 
-délégation d'Essaïda
+Délégation d'Essaïda
 Shkira
 Graïba
 Mahrès
@@ -178123,7 +178123,7 @@ Tabilat Kinash
 At Tahiyat
 As Sufi
 Al Mutijah
-ام الوحوش
+
 Ad Daigani
 Qabr Sabghah
 Buyut Khalifah Juwah
@@ -178591,7 +178591,7 @@ Sangan
 
 
 
-préfecture de Taybad
+Préfecture de Taybad
 
 
 
@@ -179129,7 +179129,7 @@ Bandipore
 
 
 
-grottes d'Amarnath
+Grottes d'Amarnath
 
 
 
@@ -179230,17 +179230,6 @@ Songxi
 
 
 
-canton de Chumar Ho
-
-
-
-
-
-
-
-
-canton de Chikdril
-canton de Yuge
 
 
 
@@ -179258,24 +179247,22 @@ canton de Yuge
 
 
 
-canton de Huanghe
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Madoi
 
-canton de Tanglag
-
-canton de Yikzhung
-
-
-canton de Domkhok
-
-canton de Gangri
-canton de Tsangkor
-
-canton de Kyangché
-
-préfecture autonome tibétaine de Golog
 
 
 
@@ -179287,13 +179274,26 @@ préfecture autonome tibétaine de Golog
 
 
 
-canton de Kosag
-
-canton de Ngüraxoima
 
 
 
-canton de Dosum
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -179311,7 +179311,6 @@ Maqe
 
 
 
-Bourg de Langmusi
 
 
 
@@ -179324,7 +179323,8 @@ Bourg de Langmusi
 
 
 
-canton de Sêrlung
+
+
 
 
 
@@ -179396,13 +179396,13 @@ Tanchang
 
 
 
-bourg de Taoping
 
 
-bourg de Lichuan
 
 
-bourg de Lüjing
+
+
+
 
 
 
@@ -179410,7 +179410,6 @@ bourg de Lüjing
 Min
 
 
-canton de Yan'an
 
 
 
@@ -179421,16 +179420,17 @@ canton de Yan'an
 
 
 
-bourg de Shandan
 
 
 
 
 
-bourg de Hualin
 
 
-bourg de Yupan
+
+
+
+
 
 
 
@@ -179469,8 +179469,8 @@ Li
 
 
 
-bourg de Taijing
-sous-district de Beidao Bu
+
+
 
 
 
@@ -179507,7 +179507,7 @@ Gangu
 
 
 
-bourg de Tangzang
+
 
 
 
@@ -179544,13 +179544,6 @@ Qingshui
 
 
 
-bourg de Chengguan
-
-
-
-
-
-bourg de Zhangjiachuan
 
 
 
@@ -179558,40 +179551,44 @@ bourg de Zhangjiachuan
 
 
 
-bourg de Yingtou
-
-bourg de Hengqu
-
-sous-district de Shoushan
 
 
 
-bourg de Bayu
 
 
 
-bourg de Jiashi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Qishan
 
 
 
 
-bourg de Xiangong
-
-bourg de Yaojiagou
 
 
 
-xian de Qianyang
+
+
+
+
 
 Linyou
 
 
 
 
-bourg de Liangting
-
-bourg de Cuimu
 
 
 
@@ -179599,9 +179596,12 @@ bourg de Cuimu
 
 
 
-sous-district de Yuxia
-bourg de Mazhao
-bourg de Jixian
+
+
+
+
+
+
 
 
 
@@ -179610,50 +179610,22 @@ Zhouzhi
 
 
 
-bourg de Sang
+
 Xi'an
-district de Yangling
-
-
-
-
-
-sous-district de Shuang Zhao
-bourg de Xuelu
-sous-district de Beidu
-
-
-
-
-sous-district de Jing Gan
-bourg de Fenghuo
-
-bourg de Liangshan
-bourg de Zhugan
-
-
-
-sous-district de Jianjun
-
-
-
-bourg de Fangli
 
 
 
 
 
 
-bourg de Longgao
+Shuang Zhao
 
 
 
 
 
 
-
-
-sous-district de Lan Guan
+Jing Gan
 
 
 
@@ -179665,7 +179637,6 @@ sous-district de Lan Guan
 
 
 
-district de Lintong
 
 
 
@@ -179673,7 +179644,36 @@ district de Lintong
 
 
 
-sous-district de Huazhou
+
+
+
+
+
+
+
+
+
+Lan Guan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gaoling
 
 
@@ -179695,7 +179695,7 @@ Fuping
 
 
 
-bourg de Xuezhen
+
 
 
 
@@ -179993,7 +179993,7 @@ Minquan
 
 
 
-xian de Chengwu
+
 
 
 
@@ -180016,34 +180016,6 @@ Xiayi
 
 
 
-bourg de Chezhan
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-xian de Pei
 
 
 
@@ -180072,7 +180044,35 @@ xian de Pei
 
 
 
-Xian de Tongshan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -180145,7 +180145,6 @@ Weishan
 
 
 
-xian de Shuyang
 
 
 
@@ -180171,7 +180170,8 @@ xian de Shuyang
 
 
 
-sous-district de Niu Shan
+
+Niu Shan
 
 
 
@@ -180199,46 +180199,31 @@ Linshu
 
 
 
-sous-district de Dong Kan
+Dong Kan
 
 
 
-bourg de Yitao
-canton de Huayuan
 
 
 
-bourg de Baju
 
 
 
-bourg de Changmao
+
+
+
+
 
 
 
 Guanyun
-canton de Wudui
 
-bourg de Gaoxu
-canton de Baixian
-bourg de Tuhe
-bourg de Chenjiagang
-bourg de Tongxing
 
-bourg de Weifeng
-bourg de Yanweigang
 
-bourg de Banpu
 
 
-sous-district de Nancheng
 
-district de Haizhou
 
-sous-district de Yunshan
-sous-district de Gao Gong Dao
-bourg de Dunshang
-sous-district de Lianyun
 
 
 
@@ -180251,6 +180236,7 @@ sous-district de Lianyun
 
 
 
+Gao Gong Dao
 
 
 
@@ -180285,17 +180271,14 @@ sous-district de Lianyun
 
 
 
-district de Haenam
 
 
 
 
-district de Jangheung
 
 
 
 
-district de Yeongam
 
 
 
@@ -180309,7 +180292,6 @@ district de Yeongam
 
 
 
-district de Muan
 
 
 
@@ -180338,7 +180320,6 @@ district de Muan
 
 
 
-district de Boseong
 
 
 
@@ -180369,7 +180350,26 @@ district de Boseong
 
 
 
-district de Goseong
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -181071,7 +181071,6 @@ Whitecone
 
 
 
-Twin Lakes, New Mexico
 
 
 
@@ -181096,7 +181095,6 @@ Twin Lakes, New Mexico
 
 
 
-Torreon, Sandoval County, New Mexico
 
 
 
@@ -181112,7 +181110,9 @@ Torreon, Sandoval County, New Mexico
 
 
 
-Placitas, New Mexico
+
+
+
 
 
 
@@ -181605,7 +181605,7 @@ St. Paul
 
 
 
-cave City
+
 
 
 
@@ -181870,7 +181870,6 @@ St. Joseph
 
 
 
-Hopewell, Bradley County, Tennessee
 
 
 
@@ -181933,7 +181932,8 @@ Hopewell, Bradley County, Tennessee
 
 
 
-Seymour, Tennessee
+
+
 Fairgarden
 
 
@@ -182019,7 +182019,6 @@ Fairgarden
 
 
 
-Stony Point, North Carolina
 
 
 
@@ -182047,7 +182046,8 @@ Stony Point, North Carolina
 
 
 
-Westport, North Carolina
+
+
 
 
 
@@ -182120,7 +182120,7 @@ Fort Liberty
 
 
 
-Vander, Caroine du Nord
+
 
 
 
@@ -182846,7 +182846,7 @@ Imgarr
 San Pawl il-Bahar
 Mellieha
 Paleóchora
-monastère de Chrysoskalitissa
+Monastère de Chrysoskalitissa
 
 
 
@@ -184246,34 +184246,34 @@ Cheker
 
 
 
-canton de Madoi
-
-
-
-
-canton de Tso Gyaling
-
-
-
-
-canton de Barun
-canton de Xang
 
 
 
 
 
 
-canton de Guru
-
-
-
-canton de Tawo Zhölma
 
 
 
 
-canton de Wenquan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -184285,7 +184285,6 @@ Xinghai
 
 
 
-canton de Xoima
 
 
 
@@ -184294,25 +184293,25 @@ canton de Xoima
 
 
 
-canton de Zhongtie
 
 
 
-canton de Lungsang
 
 
 
-canton de Böngya
 
 
 
-canton de Tangnag
+
+
+
+
+
 
 
 Guinan
 
 
-canton de Mangra
 
 
 
@@ -184325,9 +184324,6 @@ canton de Mangra
 
 
 
-canton de Chisa
-
-canton de Dokarmo
 
 
 
@@ -184338,22 +184334,26 @@ canton de Dokarmo
 
 
 
-canton de Tsenmo
-
-
-canton de Lönché
 
 
 
 
 
-bourg de Gomangxung
-
-canton de Nangkog
 
 
-canton de Donggou
-canton de Gya'gya
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -184362,7 +184362,6 @@ canton de Gya'gya
 
 
 Sangqe
-canton de Damê
 
 
 
@@ -184374,34 +184373,27 @@ canton de Damê
 
 
 
-canton de Zhongchi
-
-
-canton de Hornak
 
 
 
 
 
 
-bourg de Chuimatan
 
 
-bourg de Dahejia
-canton de Chahandusi
+
+
+
+
+
+
+
+
 Xunhua
 
-canton de Zhongchuan
-canton de Nangra
+
+
 Jainca
-canton de Dehenglong
-
-canton de Gangou
-
-
-
-
-canton de Zogetodma
 
 
 
@@ -184413,7 +184405,15 @@ canton de Zogetodma
 
 
 
-bourg de Fucheng
+
+
+
+
+
+
+
+
+
 
 Lintao
 Hezheng
@@ -184435,10 +184435,6 @@ Xian autonome Dongxiang
 
 
 
-canton de Xiaoling
-
-
-Bourg de Liujiaxia
 
 
 
@@ -184446,7 +184442,11 @@ Bourg de Liujiaxia
 
 
 
-bourg de Qingyuan
+
+
+
+
+
 
 
 
@@ -184489,22 +184489,22 @@ Yuzhong
 
 
 
-bourg de Wuying
-
-
-
-bourg de Weidian
 
 
 
 
-bourg de Pingxiang
 
 
 
 
-bourg de Nanhu
-canton de Xindian
+
+
+
+
+
+
+
+
 
 
 
@@ -184532,7 +184532,7 @@ Huining
 
 
 
-canton de Xiaohe
+
 
 
 
@@ -184565,7 +184565,7 @@ canton de Xiaohe
 
 
 Jingyuan
-canton de Shanhe
+
 
 
 
@@ -184594,29 +184594,7 @@ Pengyang
 
 
 
-sous-district de Zhao Ren
-
-
-
-
-bourg de Jinping
-
-bourg de Chengguan
-
-
-
-
-
-
-bourg de Xinning
-
-
-
-
-
-
-
-xian de Zhenyuan (Gansu)
+Zhao Ren
 
 
 
@@ -184635,7 +184613,29 @@ xian de Zhenyuan (Gansu)
 
 
 
-sous-district de Chengguan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -184780,7 +184780,6 @@ Xiangning
 
 
 
-sous-district de Anyi
 
 
 
@@ -184790,27 +184789,23 @@ sous-district de Anyi
 
 
 
-bourg de Peishe
+
+
 Yuanqu
 
 
-canton de Hougong
-canton de Shenbai
 
 
 
-bourg de Xuedian
 
-bourg de Liyuan
+
+
+
+
 
 
 Xinjiang
 Houma
-canton de Beidong
-
-
-
-bourg de Zhaokang
 
 
 
@@ -184818,13 +184813,18 @@ bourg de Zhaokang
 
 
 
-canton de Jingmao
 
 
 
 
-bourg de Dengzhuang
-canton de Nanxindian
+
+
+
+
+
+
+
+
 Fushan
 
 
@@ -184833,13 +184833,6 @@ Fushan
 
 
 
-bourg de Xixiang
-
-
-
-
-
-canton de Changping
 
 
 
@@ -184853,7 +184846,14 @@ canton de Changping
 
 
 
-bourg de Beishidian
+
+
+
+
+
+
+
+
 
 
 
@@ -184876,7 +184876,7 @@ Qinshui
 
 
 
-bourg de Yuanwu
+
 
 
 
@@ -185016,15 +185016,14 @@ Dongming
 
 
 
-bourg de Chengguan
 
 
 
 
 
 
-sous-district de Zhongyuan Lu
 
+Zhongyuan Lu
 
 
 
@@ -185054,11 +185053,9 @@ sous-district de Zhongyuan Lu
 
 
 
-xian de Juye
 
 
 
-xian de Jiaxiang
 
 
 
@@ -185073,7 +185070,6 @@ xian de Jiaxiang
 
 
 
-xian de Wenshang
 
 
 
@@ -185085,11 +185081,11 @@ xian de Wenshang
 
 
 
-sous-district de Zhou Cheng
 
 
 
 
+Zhou Cheng
 
 
 
@@ -185124,7 +185120,11 @@ sous-district de Zhou Cheng
 
 
 
-xian de Sishui
+
+
+
+
+
 
 
 
@@ -185184,7 +185184,6 @@ Yinan
 
 
 
-xian de Yishui
 
 
 
@@ -185233,7 +185232,6 @@ xian de Yishui
 
 
 
-sous-district de Yinzhu
 
 
 
@@ -185245,12 +185243,10 @@ sous-district de Yinzhu
 
 
 
-sous-district de Changjianglu
 
 
 
 
-district de Hwasun
 
 
 
@@ -185263,14 +185259,11 @@ district de Hwasun
 
 
 
-district de Jangseong
 
-district de Damyang
 
 
 
 
-district de Gochang
 
 
 
@@ -185283,7 +185276,14 @@ district de Gochang
 
 
 
-district de Buan
+
+
+
+
+
+
+
+
 
 
 Gimje
@@ -185297,7 +185297,6 @@ Gimje
 
 
 
-district de Hadong
 
 
 
@@ -185327,7 +185326,6 @@ district de Hadong
 
 
 
-district de Imsil
 
 
 
@@ -185340,7 +185338,9 @@ district de Imsil
 
 
 
-district de Wanju
+
+
+
 
 
 
@@ -185377,7 +185377,7 @@ Gimhae
 
 
 
-district de Changnyeong
+
 
 
 
@@ -185602,7 +185602,7 @@ Fuso
 
 
 
-mont Ibuki
+
 
 
 
@@ -185794,7 +185794,7 @@ Kōfu
 Aikawa
 
 
-arrondissement d'Ōta
+
 
 
 Sagamihara
@@ -185833,7 +185833,7 @@ Asagaya
 
 Nishitōkyō
 
-arrondissement de Katsushika
+
 Ichikawa
 
 
@@ -185842,7 +185842,7 @@ Ichikawa
 
 
 
-arrondissement de Kita
+
 
 
 
@@ -186061,7 +186061,6 @@ New Idria
 
 
 
-camp Nelson
 
 
 
@@ -186070,7 +186069,8 @@ camp Nelson
 
 
 
-Hartland (Californie)
+
+
 
 
 
@@ -187086,7 +187086,6 @@ Mudlick
 
 
 
-Mulberry, North Carolina
 
 
 
@@ -187168,7 +187167,8 @@ Mulberry, North Carolina
 
 
 
-Woodlawn, Caroline du Nord
+
+
 
 
 
@@ -187912,7 +187912,7 @@ Skala
 
 
 
-dème de Viés
+Dème de Viés
 
 Gefyra (Monemvasia)
 
@@ -188033,7 +188033,7 @@ Ialyssos
 
 
 
-district de Serik
+District de Serik
 
 
 
@@ -188338,7 +188338,7 @@ Qaryat Sharji ar Rawi
 
 
 
-خربة اعريضة
+
 
 Biski
 
@@ -189489,7 +189489,6 @@ Khandud
 
 
 
-canton de Nur
 
 
 
@@ -189505,31 +189504,14 @@ canton de Nur
 
 
 
-canton d’Aoyituogelake
+
+
 
 
 Keriya
 
 
 
-canton de Damiku
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-canton de Yeyik
 
 
 
@@ -189556,7 +189538,6 @@ canton de Yeyik
 
 
 
-canton d’Urt Moron
 
 
 
@@ -189567,7 +189548,26 @@ canton d’Urt Moron
 
 
 
-canton de Dagur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -189604,16 +189604,6 @@ Chahanwusu
 
 
 
-bourg de Xireg
-
-
-
-
-
-
-
-
-canton de Qoijê
 
 
 
@@ -189639,20 +189629,29 @@ canton de Qoijê
 
 
 
-canton de Tiegai
-canton de Sazhubxi
+
+
+
+
+
+
+
+
+
+
+
+
 Gonghe
 
 
 
 
 
-bourg de Jiangxigou
-canton de Qinghaihu
+
+
 
 
 Guide
-canton de Hedong
 
 
 
@@ -189660,45 +189659,22 @@ canton de Hedong
 
 
 
-canton de Garing
 
 
 
 
 
-Bourg de Lushar
-sous-district de Xiao Xia
+
+
+
+Xiao Xia
 
 
 Xīníng
 Duōbā
-canton de Dongxia
+
 Huángyuán
 
-canton de Bayan
-canton de Xishan
-
-bourg de Shangwuzhuang
-
-
-
-bourg de Nanmenxia
-
-
-
-
-
-
-
-
-bourg de Haishiwan
-
-
-
-
-préfecture de Haidong
-
-district de Ping'an
 
 
 
@@ -189715,7 +189691,31 @@ district de Ping'an
 
 
 
-sous-district de Fulilu
+
+
+
+
+
+
+
+Ping'an
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -189851,36 +189851,26 @@ Tongxin
 
 
 
-canton de Zhonghe
-canton de Caomiao
 
 
 
-bourg de Wangwa
-canton de Xiaocha
 
 
 
 
-canton de Luowa
 
 
 
 
-canton de Lujiawan
-canton de Tanshan
 
 
 
-bourg de Qiying
 
 
 
-bourg de Hudong
 
 
 
-canton de Xiaonangou
 
 
 
@@ -189888,32 +189878,19 @@ canton de Xiaonangou
 
 
 
-canton de Luoshanchuan
 
 
-canton de Magaozhuang
-canton de Nanqiu
 
 
 
 
-bourg de Tongchuan
 
 
-canton de Caijiamiao
-canton de Nanzhuang
 
 
-bourg de Sapu
-canton de Caikouji
-canton de Dijiahe
-canton de Yanwu
 
-bourg de Maling
-canton de Wangzuizi
 
 
-bourg de Hedao
 
 
 
@@ -189921,20 +189898,14 @@ bourg de Hedao
 
 
 
-bourg de Wujiao
 
 
-canton de Bazhu
 
-bourg de Huancheng
-bourg de Fanjiachuan
 
 
 
-bourg de Hongde
 
 
-canton de Qiaochuan
 
 
 
@@ -189946,7 +189917,6 @@ canton de Qiaochuan
 
 
 
-bourg de Tiebiancheng
 
 
 
@@ -189989,7 +189959,37 @@ bourg de Tiebiancheng
 
 
 
-sous-district de Baoan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Baoan
 
 
 
@@ -190118,7 +190118,7 @@ Pu Xian
 
 
 
-bourg de Xinzhi
+
 
 
 
@@ -190197,7 +190197,7 @@ Wuxiang
 
 
 
-sous-district de Han Dian
+Han Dian
 
 
 
@@ -190222,10 +190222,10 @@ Lucheng
 
 
 Licheng
-bourg de Guhan
 
 
-xian de She
+
+
 
 
 
@@ -190341,7 +190341,7 @@ Guan Xian
 
 
 
-bourg de Xinmatou
+
 Linqing
 
 
@@ -190363,7 +190363,6 @@ Linqing
 
 
 
-xian de Pingyin
 
 
 
@@ -190380,7 +190379,6 @@ xian de Pingyin
 
 
 
-Xian de Chiping
 
 
 
@@ -190391,8 +190389,10 @@ Xian de Chiping
 
 
 
-xian de Qihe
-xian de Gaotang
+
+
+
+
 
 
 
@@ -190444,7 +190444,6 @@ Tai'an
 
 
 
-sous-district de Mingshui
 
 
 
@@ -190458,19 +190457,6 @@ sous-district de Mingshui
 
 
 
-Xian de Jiyang
-
-
-
-
-
-
-
-
-
-
-
-sous-district de Nan Ma Zhen
 
 
 
@@ -190484,7 +190470,21 @@ sous-district de Nan Ma Zhen
 
 
 
-sous-district de Ye Yuan Zhen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190588,12 +190588,12 @@ Huantai
 
 
 
-bourg de Liutuan
 
 
 
 
-sous-district de Shazikou
+
+
 
 
 
@@ -190658,15 +190658,6 @@ Haiyang
 
 
 
-bourg de Dagushan
-
-bourg de Xiaoguan
-
-
-
-
-bourg de Zeku
-sous-district de Ningjin
 
 
 
@@ -190694,12 +190685,21 @@ sous-district de Ningjin
 
 
 
-district de Hongseong
 
 
 
 
-district de Yesan
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190808,7 +190808,7 @@ Chongju
 
 
 
-district de Yecheon
+
 
 
 
@@ -191004,7 +191004,7 @@ Tsukiyono
 
 
 
-Yuzawa (Niigata)
+
 
 
 Ina
@@ -191347,7 +191347,7 @@ Chalfant
 
 
 
-Central (Utah)
+
 
 
 
@@ -192289,14 +192289,14 @@ Cave-In-Rock
 
 
 
-Crab Orchard, West Virginia
 
 
 
 
 
 
-Bradley, West Virginia
+
+
 
 
 
@@ -192417,7 +192417,7 @@ Pamplin City
 
 
 
-Palmyra (Virginie)
+
 
 
 
@@ -192612,7 +192612,7 @@ Freguesia de Zambujeira do Mar
 
 
 
-ville de Huelva
+Ville de Huelva
 
 
 
@@ -193022,7 +193022,7 @@ Aria
 Argos
 Vytina
 Levídi
-dème de Mycènes
+Dème de Mycènes
 
 Daras
 Némée
@@ -194561,16 +194561,6 @@ Tashkurgan
 
 Kargilik
 
-canton de Yilkiqi
-
-
-
-
-
-
-
-
-canton de Zangguy
 
 
 
@@ -194586,7 +194576,17 @@ canton de Zangguy
 
 
 
-canton de Layka
+
+
+
+
+
+
+
+
+
+
+
 Khotan
 
 
@@ -194597,7 +194597,6 @@ Khotan
 
 
 
-xian de Karakash
 
 
 
@@ -194615,12 +194614,13 @@ xian de Karakash
 
 
 
-xian de Chira
 
 
 
 
-xian de Lop
+
+
+
 
 
 
@@ -194681,7 +194681,7 @@ Minfeng
 
 
 
-canton de Koramlik
+
 
 
 
@@ -194728,8 +194728,6 @@ Comité administratif de Da Qaidam
 
 
 
-bourg de Hurleg
-canton de Suj
 
 
 
@@ -194738,22 +194736,17 @@ canton de Suj
 
 
 
-canton de Karmar
 
 
-canton de Yangkêng
 
 
-canton de Ji'ermeng
 
 
 
-bourg de Xinyuan
 
 
 
 
-canton de Zhugkyung
 
 
 
@@ -194764,7 +194757,6 @@ canton de Zhugkyung
 
 
 
-bourg de Shaliuhe
 
 
 
@@ -194772,14 +194764,10 @@ bourg de Shaliuhe
 
 
 
-bourg de Muri
 
 
-bourg d'Ebao
 
 
-bourg de Xinzhuang
-bourg de Duolin
 
 
 
@@ -194814,7 +194802,19 @@ bourg de Duolin
 
 
 
-xian de Gulang
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -195021,7 +195021,6 @@ Zhongning
 
 
 
-bourg de Huamachi
 
 
 
@@ -195059,7 +195058,8 @@ bourg de Huamachi
 
 
 
-sous-district de Zhangjia Pan
+
+Zhangjia Pan
 
 
 
@@ -195355,7 +195355,7 @@ Heshun
 
 Ningjin
 
-xian de Zanhuang
+
 
 
 
@@ -195395,7 +195395,6 @@ Gucheng
 
 
 
-xian de Zaoqiang
 
 
 
@@ -195433,7 +195432,8 @@ xian de Zaoqiang
 
 
 
-xian de Pingyuan
+
+
 
 
 
@@ -195473,27 +195473,6 @@ Wuqiao
 
 
 
-bourg de Dengmingsi
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-xian de Shanghe
 
 
 
@@ -195534,7 +195513,28 @@ xian de Shanghe
 
 
 
-xian de Guangrao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -195599,68 +195599,54 @@ Shahezhen
 
 
 
-bourg de Nashu
-bourg de Hetoudian
-bourg de Malianzhuang
 
 
 
 
-bourg de Tangezhuang
-
-
-bourg de Guanli
-bourg de Biguo
-
-bourg de Yidao
 
 
 
-bourg de Pinglidian
+
+
+
+
+
+
+
+
+
+
+
 Qixia
-bourg de Sikou
 
 
 
 
-bourg de Fushan
 
-bourg de Jincheng
-bourg de Sujiadian
 
-bourg de Zangjiazhuang
 
-bourg de Huangshanguan
-bourg de Qijia
-bourg de Cunliji
 
-bourg de Beima
-bourg de Xiaomenjia
-bourg de Langao
+
+
+
+
+
+
+
+
+
+
+
 
 Longkou
 
-bourg de Chaoshui
+
 
 
 
 Quartier de Dengzhou
 
 
-canton de Heishan
-canton de Beichangshan
-
-
-
-
-
-
-bourg de Wuji
-
-
-
-bourg de Gejia
-bourg de Wanggezhuang
 
 
 
@@ -195670,19 +195656,32 @@ bourg de Wanggezhuang
 
 
 
-bourg de Huili
-
-bourg de Zhanggezhuang
-sous-district de Ninghai
 
 
 
 
-sous-district de Qing Yang
-sous-district de Fuxin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Qing Yang
+
 Zhifu
 
-sous-district de Zhifudao
 
 
 
@@ -195690,19 +195689,20 @@ sous-district de Zhifudao
 
 
 
-bourg de Datuan
 
 
-bourg de Dashuibo
+
+
+
 
 
 
 Wendeng
-bourg de Qiaotou
 
 
 
-bourg de Boyu
+
+
 
 Huancui
 
@@ -195810,7 +195810,7 @@ Wonju
 Seongnam
 
 
-district de Yangpyeong
+
 
 
 
@@ -195830,7 +195830,7 @@ Uijeongbu
 
 
 
-district de Gapyeong
+
 
 
 
@@ -195858,7 +195858,7 @@ Taebaek
 
 
 
-comté de Pyeongchang
+
 
 
 
@@ -196184,7 +196184,6 @@ Suisun City
 
 
 
-Bear Valley, Alpine County, California
 
 
 
@@ -196228,7 +196227,8 @@ Bear Valley, Alpine County, California
 
 
 
-Kingsbury, Nevada
+
+
 
 
 
@@ -197421,7 +197421,7 @@ Spotsylvania Court House
 
 
 
-Rose Hill, Fairfax County
+
 
 
 
@@ -197503,7 +197503,7 @@ St. Charles
 
 
 
-camp Springs
+
 
 
 
@@ -198086,7 +198086,7 @@ Páleros
 Leucade
 Vonitza
 Prévéza
-dème de Mouríki
+Dème de Mouríki
 
 
 Chalandritsa
@@ -199453,19 +199453,19 @@ Murghab
 
 
 
-canton d’Egizyer
-canton de Qizil
-
-
-
-xian de Yengisar
 
 
 
 
 
 
-xian de Poskam
+
+
+
+
+
+
+
 
 
 
@@ -199497,7 +199497,6 @@ Yarkand
 
 
 
-canton de Yantak
 
 
 
@@ -199508,7 +199507,6 @@ canton de Yantak
 
 
 
-bourg de Qiemo
 
 
 
@@ -199542,7 +199540,6 @@ bourg de Qiemo
 
 
 
-bourg de Huatugou
 
 
 
@@ -199593,7 +199590,10 @@ bourg de Huatugou
 
 
 
-canton de Yeniugou
+
+
+
+
 
 
 
@@ -199611,50 +199611,6 @@ Sunan
 
 
 
-canton de Zamar
-
-
-
-
-bourg de Hongshui
-
-bourg de Shunhua
-
-bourg de Xintian
-
-
-
-
-canton de Huazhai
-
-
-bourg de Liuba
-
-
-
-bourg de Daman
-canton de Longqu
-bourg de Dongle
-
-
-
-bourg de Ganjun
-
-
-
-
-
-
-
-bourg de Xinchengzi
-
-
-
-
-
-
-
-bourg de Huocheng
 
 
 
@@ -199665,7 +199621,51 @@ bourg de Huocheng
 
 
 
-bourg de Weiqi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -199683,7 +199683,7 @@ Shandan
 
 
 
-bourg de Chengguan
+
 
 
 
@@ -199798,7 +199798,7 @@ Lingwu
 
 
 
-bourg de Xigang
+
 
 
 
@@ -199961,7 +199961,7 @@ Bannière avant d'Otog
 
 
 
-canton de Xinbao
+
 
 
 
@@ -200016,9 +200016,6 @@ Xinfu
 
 
 
-canton de Huaidao
-canton de Dongmafang
-bourg de Ninghua
 
 
 
@@ -200053,7 +200050,6 @@ bourg de Ninghua
 
 
 
-bourg de Mengjiazhuang
 
 
 
@@ -200078,8 +200074,6 @@ bourg de Mengjiazhuang
 
 
 
-bourg de Tanshang
-bourg de Tianchang
 
 
 
@@ -200087,59 +200081,53 @@ bourg de Tianchang
 
 
 
-canton de Bailuquan
 
 
-bourg de Zhengding
 
-canton de Nanxing
 
 
-bourg de Nanniu
-bourg de Nangang
 
-canton de Xidawu
 
 
 
 
-canton de Goutai
 
-canton d’Anxiang
 
-canton de Sujiazhuang
-canton de Mucun
 
 
-canton de Beitanzhuang
 
-bourg de Shangfang
-bourg de Yanzhao
-canton de Zhaitou
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Quyang
-canton de Jiukouzi
-bourg de Chande
 
 
-bourg de Beiluo
 
 
-canton de Dayang
 
-bourg de Lingshan
 
 
 
-canton de Fanjiazhuang
-canton de Shijiazhai
-canton de Taiyu
-bourg de Juncheng
 
-canton de Datai
-canton de Yangjiao
-bourg de Shennan
 
 
 
@@ -200153,7 +200141,6 @@ bourg de Shennan
 
 
 
-xian de Raoyang
 
 
 
@@ -200177,7 +200164,6 @@ xian de Raoyang
 
 
 
-sous-district de Gaoyangxian Jinhua
 
 
 
@@ -200241,14 +200227,27 @@ sous-district de Gaoyangxian Jinhua
 
 
 
-bourg de Chenguantun
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Wen'an
 
 
 
 
 
-bourg de Jinghai
 
 
 
@@ -200287,14 +200286,15 @@ bourg de Jinghai
 
 
 
-bourg de Xiaowangzhuang
-bourg de Xizhaizhuang
 
 
 
 
-bourg de Tuanbo
-bourg de Xiaozhan
+
+
+
+
+
 
 
 
@@ -200455,12 +200455,12 @@ Goksan-eup
 
 
 
-district de Hwacheon
-district de Yanggu
 
 
 
-district de Cheorwon
+
+
+
 
 
 
@@ -200532,7 +200532,7 @@ Hoeyang-up
 
 
 
-port de Ryōtsu
+
 
 
 
@@ -200591,7 +200591,7 @@ Shōnai
 
 
 
-Ōsaki (Miyagi)
+
 Oishida
 
 
@@ -201662,12 +201662,10 @@ Broad Ripple Village
 
 
 
-Forestville, Ohio
 
 
 
 
-White Oak, Ohio
 
 
 
@@ -201745,7 +201743,9 @@ White Oak, Ohio
 
 
 
-Northridge, Clark County
+
+
+
 
 Middlleport
 
@@ -201787,7 +201787,6 @@ Middlleport
 
 
 
-Harbor Hills, Ohio
 
 
 
@@ -202027,7 +202026,8 @@ Harbor Hills, Ohio
 
 
 
-Essex, Maryland
+
+
 
 
 
@@ -202149,7 +202149,7 @@ Philadelphie
 
 
 
-township de Mount Holly
+
 
 
 
@@ -202655,7 +202655,7 @@ Santa Maria di Leuca
 Corfou
 
 Ágios Geórgios
-communauté démotique de Mathráki
+Communauté démotique de Mathráki
 Othoní
 Érikousa
 
@@ -203646,7 +203646,7 @@ Aydın
 
 
 
-n°126
+N°126
 
 
 
@@ -204011,39 +204011,6 @@ Ulugqat
 
 
 
-canton d’Aqqik
-
-
-xian de Yopurga
-
-bourg d'Eshme
-
-
-bourg de Qizilboyi
-
-
-xian de Peyziwat
-
-
-
-
-
-
-canton d’Azak
-
-
-canton de Katyaylak
-canton de Gulluk
-
-
-préfecture autonome kirghiz de Kizilsu
-
-
-
-
-canton de Bayawat
-
-canton d’Axunluqum
 
 
 
@@ -204054,7 +204021,40 @@ canton d’Axunluqum
 
 
 
-canton d’Ordeklik
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -204098,7 +204098,6 @@ Tumushuke
 
 
 
-xian de Ruoqiang
 
 
 
@@ -204154,7 +204153,6 @@ xian de Ruoqiang
 
 
 
-canton de Shibaocheng
 
 
 
@@ -204179,7 +204177,6 @@ canton de Shibaocheng
 
 
 
-bourg de Laojunmiao
 
 
 
@@ -204192,17 +204189,11 @@ bourg de Laojunmiao
 
 
 
-bourg de Jinfosi
 
 
 
-bourg de Dongdong
 
-bourg de Xiaheqing
-bourg de Xidong
-bourg de Zongzhai
 
-bourg de Wenshu
 
 
 
@@ -204221,24 +204212,19 @@ bourg de Wenshu
 
 
 
-bourg de Xinba
 
 
 
 
 
-bourg de Chengguan
 
 
-bourg de Qingshui
 
 
-bourg de Heiquan
 
 
 
 
-bourg de Luocheng
 
 
 
@@ -204250,7 +204236,21 @@ bourg de Luocheng
 
 
 
-bourg de Shajing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Linze
 
 
@@ -204258,7 +204258,6 @@ Linze
 
 
 
-bourg de Banqiao
 
 
 
@@ -204339,9 +204338,10 @@ bourg de Banqiao
 
 
 
-district de Wuda
 
-sous-district de Ka Bu Qi
+
+
+
 Haibowan
 
 
@@ -204377,7 +204377,6 @@ Hangjin
 
 
 
-district de Dongsheng
 
 
 
@@ -204417,19 +204416,16 @@ district de Dongsheng
 
 
 
-canton de Hezhi
 
 
 
 
 
-canton de Changzhen
 
 
 
 
 
-canton de Liebao
 
 
 
@@ -204455,110 +204451,107 @@ canton de Liebao
 
 
 
-canton de Hubei
+
+
+
+
+
 Ningwu
 
 
 
 
 Shenchi
-bourg de Yangfangkou
 
 
 
-canton de Shalenghe
 
 
 
-canton de Fushanzhuang
-canton de Zhangjiazhuang
-canton de Zirun
-
-canton de Housuo
-
-canton de Mayingzhuang
-canton de Xiaopingyi
-
-canton de Taocun
-canton de Xiamujiao
-
-
-bourg de Daiyue
-canton de Heshengbao
-canton de Xialaba
-canton de Xiangyangbao
-canton de Shuangnian
-canton de Wumaying
-canton de Xishuijie
 
 
 
-canton de Zuhu
-canton de Xinjiayuan
-bourg de Fenghuangcheng
-bourg de Wujiayao
-canton de Gaojiabao
-bourg de Yuanpuzi
-canton de Gaoshizhuang
-
-canton de Madaotou
-canton de Shuiyao
 
 
-canton de Yaerya
-canton de Dingjiayao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Yaerya
+
 Youyu
-bourg de Dianwan
 
 
 
 
 
 
-canton de Shentangbao
-bourg d'Ekou
-
-
-
-canton de Xingyuan
-
-canton de Huyu
-canton de Jiyizhuang
-bourg de Shahe
-bourg de Pingxingguan
-
-canton de Baijiazhuang
 
 
 
 
 
-bourg de Xiashe
 
-canton de Guan'er
-canton de Dahuangwei
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Guan'er
+
 
 Ying Xian
-canton de Tuofeng
-canton de Peicun
 
-bourg de Daciyao
-canton de Huanghuatan
+
+
+
+
 Hunyuan
-canton de Qinhe
 
-canton de Hetou
 
-canton de Wanghu
+
+
+
 Huairen
 
-canton de Jijiazhuang
-
-
-bourg de Maojiazao
-
-bourg de Youzai
-canton d’Aoshi
 
 
 
@@ -204576,7 +204569,14 @@ canton d’Aoshi
 
 
 
-bourg de Donghenan
+
+
+
+
+
+
+
+
 
 
 
@@ -204628,7 +204628,6 @@ Xushui
 
 
 
-xian de Yi
 
 
 
@@ -204645,13 +204644,6 @@ xian de Yi
 
 
 
-canton de Xiayunling
-
-canton de Puwa
-sous-district de Xiangyang
-
-
-canton de Shijiaying
 
 
 
@@ -204662,7 +204654,15 @@ canton de Shijiaying
 
 
 
-bourg de Duliu
+
+
+
+
+
+
+
+
+
 
 
 
@@ -204710,16 +204710,6 @@ Xian autonome hui de Dachang
 Shijingshan
 
 Pékin
-sous-district de Chaowai
-
-
-bourg de Songzhuang
-sous-district de Haidian
-
-district de Tanggu
-
-
-bourg de Zhangjiawo
 
 
 
@@ -204728,50 +204718,25 @@ bourg de Zhangjiawo
 
 
 
-bourg de Beicang
-bourg de Xiaodian
-district de Hangu
-bourg de Beihuaidian
 
-bourg de Yangjiabo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Wuqing
-bourg de Meichang
-
-bourg de Datangzhuang
-bourg de Miaozhuang
-
-
-
-
-
-
-bourg de Fengtai
-
-
-
-
-bourg de Lintingkou
-
-
-
-
-
-
-bourg de Xiacang
-
-
-
-
-xian de Yutian
-
-bourg de Sangzi
-
-
-
-
-bourg de Bangjun
 
 
 
@@ -204790,7 +204755,42 @@ bourg de Bangjun
 
 
 
-xian de Laoting
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -204798,7 +204798,6 @@ xian de Laoting
 
 
 Luannan
-district de Fengnan
 
 
 
@@ -204811,11 +204810,12 @@ district de Fengnan
 
 
 
-sous-district de Guye
 
-sous-district de Zhao Gezhuang
 
-district de Fengrun
+
+Zhao Gezhuang
+
+
 
 
 
@@ -204992,7 +204992,7 @@ Donggang
 
 
 
-kuyok Sunan
+Kuyok Sunan
 
 
 Pyongsong
@@ -205906,7 +205906,7 @@ Raymer
 
 
 
-Kent, Iowa
+
 
 
 
@@ -206214,7 +206214,7 @@ Grissom Air Reserve Base
 
 
 
-Buffalo, Indiana
+
 
 
 
@@ -206827,7 +206827,7 @@ Bronx
 
 
 
-Huntington (CDP, New York)
+
 
 
 
@@ -206843,7 +206843,7 @@ Nouvelle-Rochelle
 
 
 
-Shirley, New York
+
 
 
 
@@ -207639,7 +207639,7 @@ Ormylia
 Kallikrátia
 Polygyros
 Ierissos
-dème de Panagía
+Dème de Panagía
 
 
 Arnéa
@@ -207677,7 +207677,7 @@ Kavala
 
 Chrysoúpoli
 
-district de Gökçeada
+District de Gökçeada
 
 
 Alexandroúpoli
@@ -208590,7 +208590,7 @@ Bilgəh
 
 
 
-n°129
+N°129
 
 
 
@@ -208990,7 +208990,6 @@ Gulcha
 
 
 
-canton de Karajül
 
 
 
@@ -209046,7 +209045,6 @@ canton de Karajül
 
 
 
-canton de Saparbay
 
 
 
@@ -209055,7 +209053,6 @@ canton de Saparbay
 
 
 
-xian de Kalpin
 
 
 
@@ -209075,14 +209072,12 @@ xian de Kalpin
 
 
 
-bourg de Ghoruchol
 
 
 
 
 
 
-bourg d'Awat
 
 
 
@@ -209092,7 +209087,12 @@ bourg d'Awat
 
 
 
-canton d’Aykol
+
+
+
+
+
+
 
 
 
@@ -209161,7 +209161,7 @@ Yùménguān
 
 
 
-bourg de Xihu
+
 
 
 
@@ -209187,18 +209187,18 @@ Guazhou
 
 
 
-bourg de Sandaogou
-
-
-
-
-canton de Bulongji
 
 
 
 
 
-bourg de Chijin
+
+
+
+
+
+
+
 
 
 
@@ -209228,7 +209228,7 @@ Yumen
 
 
 
-canton de Yangjingziwan
+
 
 
 
@@ -209348,11 +209348,6 @@ Dalad
 
 
 
-bourg de Salqin
-
-
-
-district de Shiguai
 
 
 
@@ -209374,7 +209369,12 @@ district de Shiguai
 
 
 
-xian de Togtoh
+
+
+
+
+
+
 
 
 
@@ -209398,16 +209398,16 @@ xian de Togtoh
 
 
 Zuoyun
-canton de Niuxinbao
-
-canton de Yangqianhe
-canton de Santun
-bourg de Qu'ershan
-bourg de Youwei
 
 
-canton de Guanjiabao
-canton de Lidayao
+
+
+
+
+
+
+
+
 
 
 
@@ -209432,7 +209432,6 @@ Zhuozi
 Yunzhou
 
 
-bourg de Zhoushizhuang
 
 
 
@@ -209447,7 +209446,8 @@ bourg de Zhoushizhuang
 
 
 
-sous-district de Bei Chengqu
+
+Bei Chengqu
 
 
 
@@ -209462,7 +209462,7 @@ sous-district de Bei Chengqu
 
 
 
-xian de Xinghe
+
 
 
 
@@ -209540,8 +209540,6 @@ Huai'an
 
 
 
-bourg de Xibali
-xian de Yanqing
 
 
 
@@ -209574,7 +209572,9 @@ xian de Yanqing
 
 
 
-bourg de Beiqijia
+
+
+
 
 
 
@@ -209589,19 +209589,19 @@ bourg de Beiqijia
 Huairou
 
 
-sous-district de Gulou
-bourg de Jugezhuang
-canton de Dazhuangke
 
 
-bourg de Xiwengzhuang
-
-bourg de Shicheng
-canton de Zhenzhuquan
-canton de Xiangying
 
 
-bourg de Liulimiao
+
+
+
+
+
+
+
+
+
 
 
 
@@ -209630,7 +209630,7 @@ bourg de Liulimiao
 Pinggu
 
 
-bourg de Shandongzhuang
+
 
 
 
@@ -209724,26 +209724,21 @@ Qian'an
 
 
 
-district de Shanhaiguan
 
 
 
 
 
 
-bourg de Qiansuo
-canton de Lijiabao
 
 
 
 
 
-canton de Yong'anbu
 
 
 
 
-canton de Jiabeiyan
 
 
 
@@ -209783,7 +209778,6 @@ canton de Jiabeiyan
 
 
 
-bourg de Gaoling
 
 
 
@@ -209791,7 +209785,6 @@ bourg de Gaoling
 
 
 
-bourg de Gaotai
 
 
 
@@ -209809,17 +209802,13 @@ bourg de Gaotai
 
 
 
-district de Longgang
 
-sous-district de Lianshan
-sous-district de Beigang
 
 
 
 
 
 
-canton de Baimashi
 
 
 
@@ -209832,12 +209821,10 @@ canton de Baimashi
 
 
 
-bourg de Gaoqiao
 
 
 
 
-canton de Buyunshan
 
 
 
@@ -209850,11 +209837,24 @@ canton de Buyunshan
 
 
 
-sous-district de Honghai
-canton de Xiaoshipeng
 
 
-sous-district de Wanghai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -209878,7 +209878,7 @@ Laobian
 
 
 
-sous-district de Rong Xing
+Rong Xing
 
 
 
@@ -209886,7 +209886,7 @@ sous-district de Rong Xing
 
 
 
-sous-district de Dongsi
+
 Xi'an
 
 
@@ -209904,7 +209904,6 @@ Xi'an
 
 
 
-canton de Linggou
 
 
 
@@ -209916,7 +209915,8 @@ canton de Linggou
 
 
 
-canton de Hongqiyingzi
+
+Hongqiyingzi
 
 
 
@@ -211551,7 +211551,7 @@ St. Marys
 
 
 
-Blanchard, Centre County
+
 
 
 
@@ -213766,12 +213766,11 @@ Tumushuke
 
 
 
-bourg de Qizil
+
 
 
 Aksou
 
-xian de Wensu
 
 
 
@@ -213789,7 +213788,6 @@ xian de Wensu
 
 
 
-canton de Daqiao
 
 
 
@@ -213804,22 +213802,22 @@ canton de Daqiao
 
 
 
-xian de Shayar
-
-
-bourg de Yengimehelle
 
 
 
-bourg de Chimen
 
-xian de Toksu
+
+
+
+
+
+
+
+
 
 
 Kucha
 
-bourg de Sairam
-canton de Kizil
 
 
 
@@ -213852,7 +213850,6 @@ canton de Kizil
 
 
 
-xian de Luntai
 
 
 
@@ -213883,7 +213880,6 @@ xian de Luntai
 
 
 
-canton de Dongkotan
 
 
 
@@ -213899,7 +213895,6 @@ canton de Dongkotan
 
 
 
-bourg de Bohu
 
 
 
@@ -213931,7 +213926,6 @@ bourg de Bohu
 
 
 
-bourg de Liuyuan
 
 
 
@@ -213956,7 +213950,6 @@ bourg de Liuyuan
 
 
 
-bourg de Mazongshan
 
 
 
@@ -214036,14 +214029,21 @@ bourg de Mazongshan
 
 
 
-bourg de Xidoupu
 
 
 
 
 
 
-sous-district de Tong Yang Dao
+
+
+
+
+
+
+
+
+Tong Yang Dao
 
 Guyang
 
@@ -214061,7 +214061,7 @@ Guyang
 
 
 
-canton d’Erfenzi
+
 
 
 
@@ -214079,7 +214079,6 @@ Wuchuan
 
 
 
-canton d’Upper Tohoi
 
 
 
@@ -214089,7 +214088,8 @@ canton d’Upper Tohoi
 
 
 
-bourg d'Ulanhua
+
+Ulanhua
 
 
 
@@ -214215,7 +214215,7 @@ Shangdu
 
 
 
-xian de Kangbao
+
 
 
 
@@ -214461,7 +214461,7 @@ Jianping
 
 
 
-bourg de Nuanchitang
+
 
 
 
@@ -214552,7 +214552,6 @@ bourg de Nuanchitang
 Beizhen
 
 
-sous-district de Futun
 
 
 
@@ -214598,7 +214597,6 @@ sous-district de Futun
 
 
 
-canton de Liujia
 
 
 
@@ -214628,7 +214626,9 @@ canton de Liujia
 
 
 
-canton de Xiadahe
+
+
+
 
 
 
@@ -214708,11 +214708,6 @@ Benxi
 
 
 
-bourg de Qinghecheng
-
-
-
-canton de Majuanzi
 
 
 
@@ -214734,9 +214729,14 @@ canton de Majuanzi
 
 
 
-canton d’Aojiabao
 
-canton de Dasuhe
+
+
+
+
+
+
+
 
 
 
@@ -214782,13 +214782,13 @@ Xian autonome mandchou de Huanren
 
 
 
-canton de Fujiang
 
 
 
 
 
-canton de Sipeng
+
+
 
 
 
@@ -214830,12 +214830,12 @@ Chasong
 
 
 
-canton de Donglai
 
 
 
 
-bourg de Weishahe
+
+
 
 Chunggang-up
 
@@ -214871,13 +214871,6 @@ Chunggang-up
 
 
 
-bourg de Shisidaogou
-
-bourg de Baoquanshan
-
-
-
-bourg de Liudaogou
 
 
 
@@ -214886,18 +214879,25 @@ bourg de Liudaogou
 
 
 
-bourg de Sidaogou
 
 
 
 
 
 
-bourg de Naozhi
 
-bourg de Manjiang
 
-bourg de Huashu
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -215923,13 +215923,13 @@ Saint-Joseph
 
 
 
-Holt, Michigan
 
 
 
 
 
-Waverly, Michigan
+
+
 
 
 
@@ -216070,7 +216070,6 @@ Strathroy-Caradoc
 
 
 
-comté de Norfolk
 
 
 
@@ -216107,7 +216106,8 @@ comté de Norfolk
 
 
 
-Randolph (CDP, New York)
+
+
 
 
 
@@ -216170,7 +216170,6 @@ Springwater
 
 
 
-Gorham (hameau, New York)
 
 
 
@@ -216263,7 +216262,6 @@ Gorham (hameau, New York)
 
 
 
-Greenville (CDP, New York)
 
 
 
@@ -216294,7 +216292,9 @@ Greenville (CDP, New York)
 
 
 
-Ghent (CDP, New York)
+
+
+
 
 
 
@@ -217297,7 +217297,7 @@ Yakorouda
 
 
 
-monastère de Rila
+Monastère de Rila
 
 Doupnitsa
 
@@ -218053,7 +218053,7 @@ Tcholponata
 
 
 
-canton de Qeyir
+
 
 
 
@@ -218097,7 +218097,6 @@ Karachahr
 
 
 
-xian de Hoxud
 
 
 
@@ -218138,7 +218137,8 @@ xian de Hoxud
 
 
 
-sous-district de Ai Weier Gou
+
+
 
 
 
@@ -218172,7 +218172,6 @@ sous-district de Ai Weier Gou
 
 
 Tourfan
-xian de Piqan
 
 
 
@@ -218193,7 +218192,6 @@ xian de Piqan
 
 
 
-district de Yizhou
 
 
 
@@ -218466,7 +218464,9 @@ district de Yizhou
 
 
 
-bourg de Pingzhuang
+
+
+
 
 
 
@@ -218513,18 +218513,14 @@ Aohan
 
 
 
-Bannière d'Ongniud
 
 
 
 
 
-canton de Loujiadian
 
 
 
-canton de Beisijia
-canton de Taijiying
 
 
 
@@ -218532,11 +218528,9 @@ canton de Taijiying
 
 
 
-bourg de Xar Holoi
 
 
 
-bourg de Yilongyong
 
 
 
@@ -218746,7 +218740,13 @@ bourg de Yilongyong
 
 
 
-xian de Liuhe
+
+
+
+
+
+
+
 
 
 
@@ -218796,10 +218796,6 @@ Liaoyuan
 
 
 
-bourg de Sandaohu
-
-
-xian de Jingyu
 
 
 
@@ -218810,12 +218806,16 @@ xian de Jingyu
 
 
 
-xian de Huinan
+
+
+
+
+
 
 
 Tonghua
 
-bourg de Na'erhong
+Na'erhong
 
 
 
@@ -218840,25 +218840,18 @@ bourg de Na'erhong
 
 
 
-bourg de Xianrenqiao
-bourg de Songjianghe
 
 
-canton de Xinglong
 
 
 
 
 
-canton de Choushui
 
-bourg de Wanliang
 
-bourg de Xingshen
 
 
 
-bourg de Chisong
 
 
 
@@ -218867,7 +218860,6 @@ bourg de Chisong
 
 
 
-canton de Yanjiang
 
 
 
@@ -218904,7 +218896,6 @@ canton de Yanjiang
 
 
 
-bourg de Liangjiang
 
 
 
@@ -218916,7 +218907,16 @@ bourg de Liangjiang
 
 
 
-bourg de Dapuchaihe
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -218928,7 +218928,7 @@ bourg de Dapuchaihe
 Puryong-up
 
 
-bourg de Chongshan
+
 
 
 
@@ -218945,22 +218945,22 @@ Musan-eup
 
 
 Hoeryong
-canton de Baijin
 
 
 
 
 
 
-bourg de Fudong
-
-bourg de Zhixin
 
 
 
 
-bourg de Xicheng
-canton de Dexinxiang
+
+
+
+
+
+
 
 
 
@@ -218984,7 +218984,7 @@ Rasŏn
 
 
 
-comté de Sonbong
+Comté de Sonbong
 
 
 Khassan
@@ -218997,21 +218997,21 @@ Khassan
 
 
 
-bourg de Jingxin
 
 
 
 
 
 
-bourg de Banshi
 
 
 
-canton de Machuanzi
 
 
-canton de Hadamen
+
+
+
+
 
 
 
@@ -219480,7 +219480,7 @@ Urahoro
 
 
 
-Spring Creek, South Dakota
+
 
 
 
@@ -219522,7 +219522,6 @@ St. Francis
 
 
 
-Vivian, South Dakota
 
 
 
@@ -219554,7 +219553,8 @@ Vivian, South Dakota
 
 
 
-nemours
+
+
 
 
 
@@ -219961,7 +219961,7 @@ St. Peter
 
 
 
-Trufant (Michigan)
+
 
 
 
@@ -220107,7 +220107,7 @@ Saint Marys
 
 
 
-comté de Brant
+
 
 
 
@@ -220445,7 +220445,6 @@ Wells
 
 
 
-île au Phoque
 
 
 
@@ -220466,7 +220465,8 @@ Wells
 
 
 
-port Joli
+
+
 
 
 
@@ -220859,7 +220859,7 @@ Port-la-Nouvelle
 
 
 
-port-Camargue
+Port-Camargue
 
 
 
@@ -222207,8 +222207,8 @@ Chundja
 
 
 
-xian de Zhaosu
-xian de Tekes
+
+
 
 
 
@@ -222239,7 +222239,6 @@ Yining
 
 
 
-bourg de Kongdeneng
 
 
 
@@ -222248,19 +222247,15 @@ bourg de Kongdeneng
 
 
 
-xian de Gongliu
-bourg d'Agharsin
 
 
 
 
-canton de Qaratöpe
 
 
 
 
 
-canton de Suptay
 
 
 
@@ -222269,7 +222264,6 @@ canton de Suptay
 
 
 
-xian de Xinyuan
 
 
 
@@ -222333,8 +222327,14 @@ xian de Xinyuan
 
 
 
-sous-district de Huoche Xizhan
-canton de Lucaogou
+
+
+
+
+
+
+
+
 
 
 
@@ -222624,7 +222624,6 @@ Xilinhot
 
 
 
-bourg de Daban
 
 
 
@@ -222650,7 +222649,6 @@ bourg de Daban
 
 
 
-bourg de Tianshankou
 
 
 
@@ -222793,7 +222791,9 @@ bourg de Tianshankou
 
 
 
-xian autonome mandchou de Yitong
+
+
+
 
 
 
@@ -222924,7 +222924,6 @@ Yongji
 
 
 
-bourg de Mingyue
 
 
 
@@ -222934,7 +222933,6 @@ bourg de Mingyue
 
 
 
-bourg de Dashitou
 
 
 
@@ -222966,20 +222964,16 @@ bourg de Dashitou
 
 
 
-bourg de Chang'an
 
 
+Chang'an
 
-bourg de Shixian
 
-bourg de Sandaowan
 
 
 
-bourg de Baicaogou
 
 
-xian de Wangqing
 
 
 
@@ -222987,12 +222981,10 @@ xian de Wangqing
 
 
 
-canton de Jiguan
 
 
 
 
-bourg de Tianqiaoling
 
 
 
@@ -223011,7 +223003,15 @@ bourg de Tianqiaoling
 
 
 
-canton de Mijiang
+
+
+
+
+
+
+
+
+
 
 
 
@@ -223062,7 +223062,7 @@ Soukhaïa Retchka
 Primorski
 
 
-bourg de Chunhua
+
 Barabach
 
 
@@ -223413,7 +223413,6 @@ Malokourilskoïe
 
 
 
-Four Corners, Oregon
 
 
 
@@ -223709,7 +223708,8 @@ Four Corners, Oregon
 
 
 
-Castle Rock, Dakota du Sud
+
+
 
 
 
@@ -224378,7 +224378,7 @@ St. Helen
 
 
 
-comté de Prince Edward
+
 
 
 
@@ -224717,7 +224717,7 @@ Swan's Island
 
 
 
-île de Grand Manan
+
 
 
 
@@ -224779,7 +224779,7 @@ Cornwallis Park
 
 
 
-Bedford (Nouvelle-Écosse)
+
 
 
 
@@ -226434,7 +226434,7 @@ Saryozek (oblys de Jetyssou)
 
 
 
-xian de Huocheng
+
 
 
 Jarkent
@@ -226494,8 +226494,8 @@ Jinghe
 
 
 
-bourg de Xidagou
-district de Dushanzi
+
+
 
 
 Kuitun
@@ -226503,7 +226503,6 @@ Kuitun
 
 
 
-bourg de Huanggong
 
 
 
@@ -226511,7 +226510,6 @@ bourg de Huanggong
 
 
 
-canton de Bortünggi
 
 
 
@@ -226519,16 +226517,12 @@ canton de Bortünggi
 
 
 
-bourg de Yansikhay
-canton de Daquan
 
 
 
 
-bourg de Laoshawan
 
 
-bourg de Sidaohezi
 
 
 
@@ -226543,16 +226537,12 @@ bourg de Sidaohezi
 
 
 
-bourg de Hutubi
 
-bourg de Baojiadian
-bourg de Shihezi
 
 
 
 
 
-bourg de Beiwucha
 
 
 
@@ -226569,9 +226559,6 @@ bourg de Beiwucha
 
 
 
-bourg de Liugong
-bourg de Dianba
-bourg de Sandaoba
 
 
 
@@ -226600,7 +226587,20 @@ bourg de Sandaoba
 
 
 
-bourg de Xidi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -226832,7 +226832,7 @@ Sainshand
 
 
 
-xian de Changling
+
 
 
 
@@ -226932,7 +226932,7 @@ Tongyu
 
 
 
-xian de Nong'an
+Nong'an
 
 
 
@@ -227022,7 +227022,7 @@ xian de Nong'an
 
 
 
-canton de Xin'an
+Xin'an
 
 
 
@@ -227041,20 +227041,16 @@ canton de Xin'an
 
 
 
-bourg de Chonghe
 
 
-bourg de Longfengshan
 
 
 
 
 
-bourg de Xiaoshanzi
 
 
 
-canton de Laojieji
 
 
 
@@ -227089,9 +227085,13 @@ canton de Laojieji
 
 
 
-bourg de Yabuli
 
-bourg de Weihe
+
+
+
+
+
+
 
 
 
@@ -227141,7 +227141,7 @@ Ning'an
 
 
 
-canton de Gonghe
+
 
 
 
@@ -227461,7 +227461,6 @@ Ioujno-Kourilsk
 
 
 
-Oak Grove (Oregon)
 
 
 
@@ -227492,7 +227491,6 @@ Oak Grove (Oregon)
 
 
 
-Pine Grove, Wasco County, Oregon
 
 
 
@@ -227503,7 +227501,9 @@ Pine Grove, Wasco County, Oregon
 
 
 
-cascade Locks
+
+
+
 
 
 
@@ -228402,7 +228402,7 @@ Saint-Ignace
 
 
 
-lac Doe
+
 
 
 
@@ -228778,7 +228778,7 @@ Saint-Stephen
 
 
 
-paroisse de Manners Sutton
+
 
 
 
@@ -228811,7 +228811,6 @@ Saint-Jean
 
 
 Rusagonis-Waasis
-Arcadia (Nouveau-Brunswick)
 
 
 
@@ -228836,7 +228835,8 @@ Arcadia (Nouveau-Brunswick)
 
 
 
-Three Rivers (Nouveau-Brunswick)
+
+
 
 
 
@@ -230879,18 +230879,7 @@ Sarkand
 
 
 
-bourg de Miaoergou
-
-
-
-
-
-
-
-
-canton de Küp
-
-xian de Toli
+Miaoergou
 
 
 
@@ -230919,9 +230908,20 @@ xian de Toli
 
 
 
-canton de Xiaoguai
 
-District de Baijiantan
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -231117,17 +231117,6 @@ Huolin Gol
 
 
 
-bourg de Baoshi
-
-
-
-
-
-
-
-
-
-bourg d'Anding
 
 
 
@@ -231150,7 +231139,18 @@ bourg d'Anding
 
 
 
-bourg de Wafang
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -231230,7 +231230,6 @@ Qian'an
 
 
 
-canton de Dalai
 
 
 
@@ -231318,9 +231317,7 @@ canton de Dalai
 
 
 
-district d'Acheng
 
-district de Pingfang
 
 
 
@@ -231338,46 +231335,29 @@ district de Pingfang
 
 
 
-bourg de Juyuan
 
-canton de Weiguo
-bourg d'Anjia
 
 
 
 
 
 
-canton de Wujimi
-canton de Bajiazi
-canton de Changshou
-bourg de Mao'ershan
 
-sous-district de Xiao Ling
-sous-district de Jiaojie
 
 
-bourg de Heilonggong
 
 
-sous-district de Yagou
 
 
-bourg de Pingfang
 
 
+Mao'ershan
 
+Xiao Ling
 
 
 
-xian de Bin (Heilongjiang)
-bourg de Binxi
-bourg de Juren
-canton de Sanbao
 
-bourg de Bin'an
-canton de Niaohe
-bourg de Tangfang
 
 
 
@@ -231386,21 +231366,17 @@ bourg de Tangfang
 
 
 
-bourg de Lianghe
 
 
 
 
 
-bourg de Yuanbao
 
 
 
 
-bourg de Yanhe
+Bin'an
 
-xian de Yanshou
-canton de Shoushan
 
 
 
@@ -231408,25 +231384,17 @@ canton de Shoushan
 
 
 
-bourg de Jiaxin
 
 
 
-canton de Baoxing
 
-bourg de Huifa
-bourg de Shengli
 
 
 
-bourg de Demoli
 
 
 
 
-bourg de Tonghe
-bourg de Wuyapao
-bourg de Nonghe
 
 
 
@@ -231463,25 +231431,19 @@ bourg de Nonghe
 
 
 
-bourg de Daluomi
 
 
 
 
-district de Lishu
 
 
 
 
-district de Mashan
-sous-district de Fendou
 
 
 
 
-canton de Lanling
 
-district de Didao
 
 
 
@@ -231503,7 +231465,6 @@ district de Didao
 
 
 
-canton de Qiangken
 
 
 
@@ -231520,7 +231481,46 @@ canton de Qiangken
 
 
 
-xian de Jidong
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -231844,7 +231844,7 @@ Kourilsk
 
 
 
-Dixie, Washington
+
 
 
 
@@ -232479,9 +232479,6 @@ Bluegrass
 
 
 
-Ewen (Michigan)
-
-Rockland (Michigan)
 
 
 
@@ -232524,7 +232521,10 @@ Rockland (Michigan)
 
 
 
-Republic, Michigan
+
+
+
+
 
 
 
@@ -232679,7 +232679,7 @@ Nipissing Ouest
 
 
 
-Redwater, Ontario
+
 
 
 
@@ -232920,7 +232920,7 @@ Sainte-Agathe
 
 
 
-Grand Lake (Nouveau-Brunswick)
+
 
 
 
@@ -232981,7 +232981,7 @@ Cap-Tourmentin
 
 
 
-Saint-Nicholas (Île-du-Prince-Édouard)
+Saint-Nicholas
 
 
 
@@ -233002,7 +233002,7 @@ Saint-Nicholas (Île-du-Prince-Édouard)
 
 
 
-port Hood
+
 
 
 
@@ -233052,8 +233052,8 @@ Saint Bride's
 
 
 
-St. Mary's (Terre-Neuve-et-Labrador)
-Riverhead (Terre-Neuve-et-Labrador)
+
+
 
 
 
@@ -235065,7 +235065,6 @@ Qamisqala
 
 
 
-canton de Dolati
 
 
 
@@ -235080,11 +235079,12 @@ canton de Dolati
 
 
 
-bourg d'Emin
-bourg de Jël'aghash
 
-canton d’Ëmil
-bourg de Chasha
+
+
+
+Ëmil
+
 
 
 
@@ -235128,12 +235128,10 @@ Urho
 
 
 
-canton de Qagankol
 
 
 
 
-canton de Xazgat
 
 
 
@@ -235169,20 +235167,16 @@ canton de Xazgat
 
 
 
-canton de Turgun
 
-canton de Sartoqay
 
 
 
 
 
 
-canton de Qagan Hol
 
 
 
-bourg de Qinghe
 
 
 
@@ -235227,7 +235221,13 @@ bourg de Qinghe
 
 
 
-Altay (Mongolie)
+
+
+
+
+
+
+Altay
 
 
 
@@ -235428,7 +235428,7 @@ Choyr
 
 
 
-bourg de Wuchagou
+
 
 
 
@@ -235439,7 +235439,6 @@ bourg de Wuchagou
 
 Ulan Hot
 
-bourg de Temeji
 
 
 
@@ -235452,7 +235451,6 @@ bourg de Temeji
 
 
 
-bourg de Tantu
 
 
 
@@ -235460,7 +235458,6 @@ bourg de Tantu
 
 
 
-bourg de Tailai
 
 
 
@@ -235470,9 +235467,6 @@ bourg de Tailai
 
 
 
-canton de Jiangwan
-bourg de Pingyang
-bourg de Tazicheng
 
 
 
@@ -235490,24 +235484,20 @@ bourg de Tazicheng
 
 
 
-canton de Bajingzi
 
 
 
 
 
-bourg de Talaha
 
 
 
 
 
 
-canton d’Aolinxibo
 
 
 
-sous-district de Hong Gang
 
 
 
@@ -235517,16 +235507,14 @@ sous-district de Hong Gang
 
 
 
+Hong Gang
 
 
 
 
 
 
-canton de Yixin
-bourg de Dorbod
 
-canton de Herstai
 
 
 
@@ -235538,7 +235526,6 @@ canton de Herstai
 
 
 
-canton d’Anmin
 
 
 
@@ -235552,9 +235539,7 @@ canton d’Anmin
 
 
 
-canton de Xianyuan
 
-sous-district de Longfeng
 
 
 
@@ -235569,8 +235554,6 @@ sous-district de Longfeng
 
 
 
-canton de Xincun
-canton de Lianfeng
 
 
 
@@ -235578,15 +235561,11 @@ canton de Lianfeng
 
 
 
-canton de Mengjia
-bourg de Fangtai
 
 
 
 
-canton de Lanhe
 
-bourg de Dayong
 
 
 
@@ -235600,7 +235579,6 @@ bourg de Dayong
 
 
 
-canton de Xinhua
 
 
 
@@ -235614,55 +235592,75 @@ canton de Xinhua
 
 
 
-canton de Housan
 
 
 
 
 
-canton de Songhuajiang
-canton de Yanglin
 
-bourg de Lidong
 
-bourg d'Erba
 
 
 
-canton de Fengle
 
 
 
 
-canton de Zhendong
 
-bourg de Longmiao
 
-bourg de Dongxing
 
 
 
-canton de Dexiang
 
 
-canton de Shanhou
 
 
 
 
 
 
-canton de Jianmin
 
 
-canton de Huansheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Qing'an
 
 
-canton de Wuying
 
-canton de Zhifu
 
 
 
@@ -235696,17 +235694,11 @@ canton de Zhifu
 
 
 
-bourg de Xiangshun
 
-bourg de Jiangwan
-bourg de Dalianhe
-bourg de Qinghe
 
-bourg de Daotaiqiao
 
 
 
-canton de Tuanshanzi
 
 
 
@@ -235720,7 +235712,6 @@ canton de Tuanshanzi
 
 
 
-bourg de Dalai
 
 
 
@@ -235737,14 +235728,11 @@ bourg de Dalai
 
 
 
-canton de Yongyuan
 
-bourg de Sandaogang
 
 
 
 
-canton de Lishu
 
 
 
@@ -235754,8 +235742,6 @@ canton de Lishu
 
 
 
-canton de Yugong
-canton de Mingyi
 
 
 
@@ -235771,10 +235757,7 @@ canton de Mingyi
 
 
 
-District de Dongfeng
 
-canton de Ping'an
-canton de Chuangye
 
 
 
@@ -235790,6 +235773,7 @@ canton de Chuangye
 
 
 
+Ping'an
 
 
 
@@ -235797,9 +235781,25 @@ canton de Chuangye
 
 
 
-district de Lingdong
 
-district de Sifangtai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -235832,7 +235832,7 @@ Fuli
 
 
 
-xian de Baoqing
+
 
 
 
@@ -235988,7 +235988,7 @@ Ioujno-Sakhalinsk
 
 
 
-Hoh (tribu)
+
 
 
 
@@ -236055,7 +236055,7 @@ Fort Lewis
 
 
 
-île de Bainbridge
+
 
 
 
@@ -236211,7 +236211,7 @@ St. John
 
 
 
-Fairwood, Washington
+
 
 
 
@@ -236926,14 +236926,14 @@ Fair Isle
 
 
 
-Rivière-du-Nord (Nouveau-Brunswick)
 
-Belle-Baie (Nouveau-Brunswick)
+
+
 
 
 Baie-Sainte-Anne
 
-rivière du Portage
+Rivière du Portage
 
 
 
@@ -236964,7 +236964,7 @@ Rose Blanche-Harbour le Cou
 
 
 Miquelon-Langlade
-Seal Cove (Fortune Bay)
+
 François
 
 
@@ -237413,7 +237413,7 @@ Arc
 
 
 Berthoud
-Lyss (Dorf)
+
 
 Bienne
 Granges
@@ -238385,7 +238385,7 @@ Voznessenské
 
 Yélanets
 Pétropavlivka
-camp de concentration de Bogdanovka
+Camp de concentration de Bogdanovka
 Pivdennoukraïnsk
 Marianivka
 Bratské
@@ -239302,32 +239302,6 @@ Zaïssan
 
 
 
-canton de Xalxikay
-xian de Burqin
-
-bourg d'Oymak
-
-
-
-
-
-
-
-
-
-Beitun (Xinjiang)
-
-
-
-canton de Balbaghay
-
-
-
-
-
-
-
-canton de Dolayti
 
 
 
@@ -239341,7 +239315,33 @@ canton de Dolayti
 
 
 
-canton de Shirikshiy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -239357,8 +239357,8 @@ Altay
 
 
 
-canton de Kürti
-canton de Temeki
+
+
 
 
 
@@ -239654,7 +239654,6 @@ Avarga
 
 
 
-district de Nianzishan
 
 
 
@@ -239665,7 +239664,6 @@ district de Nianzishan
 
 
 
-bourg de Genghis Khan
 
 
 
@@ -239674,45 +239672,47 @@ bourg de Genghis Khan
 
 
 
-bourg de Jingxing
-
-
-
-
-district d'Ang'angxi
-
-district de Fularji
-canton de Heigang
-
-
-sous-district de Meili Si
-
-xian de Longjiang
-
-
-
-
-canton de Halahai
-bourg de Gonghe
-bourg de Ya'ersai
-
-
-bourg de Dahudian
-bourg de Woniu
-
-
-
-
-canton de Zhongxing
 
 
 
 
 
 
-bourg de Dahewan
 
-xian de Gannan
+Ang'angxi
+
+
+
+
+
+Meili Si
+
+
+
+
+
+
+
+
+Ya'ersai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -239724,36 +239724,28 @@ xian de Gannan
 
 
 Réserve naturelle de Zhalong
-canton de Hongwei
 
 
 
-canton de Sihe
 
 
 
 
 
-bourg de Long'anqiao
-canton de Shaowen
 
 
+Long'anqiao
 
 
 
-bourg de Fulu
 
 
 
 
 
-bourg de Fuyu
 
-bourg de Fuhai
 
-canton de Zhonghou
 
-bourg d'Erdaowan
 
 
 
@@ -239768,47 +239760,29 @@ bourg d'Erdaowan
 
 
 
-canton de Tongquan
-canton d’Ainong
 
 
 
-bourg de Yilong
-bourg de Fuqiang
-bourg de Shuangyang
 
-bourg de Sanxing
-canton de Fengchan
 
 
 
 
 
-canton de Yangchun
 
 
-canton de Xintun
 
 
-xian de Yi'an
-canton de Taidong
-bourg de Shuanghe
-canton de Shangyou
 
 
 
 
 
-canton de Gongliu
-canton de Fumin
 
-canton de Fengshan
 
 
 
 
-bourg de Xianghu
-canton de Guangrong
 
 
 
@@ -239816,24 +239790,19 @@ canton de Guangrong
 
 
 
+Yi'an
 
-canton d’Aimin
-bourg de Baiquan
-canton de Shangsheng
 
 
 
 
 
 
-bourg de Qianfneg
 
-canton de Yangjia
 
 
 
 
-canton de Runjin
 
 
 
@@ -239841,7 +239810,6 @@ canton de Runjin
 
 
 
-canton de Kaoshan
 
 
 
@@ -239856,11 +239824,43 @@ canton de Kaoshan
 
 
 
-canton de Donglin
 
 
 
-canton de Shuanglu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -239907,45 +239907,6 @@ Yimei
 
 
 
-xian de Daqingshan
-bourg de Nancha
-
-
-
-
-
-
-
-
-
-
-district de Jinshantun
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-xian de Huachuan
 
 
 
@@ -239972,7 +239933,46 @@ xian de Huachuan
 
 
 
-bourg de Yunshan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -240235,7 +240235,7 @@ River Jordan
 
 
 
-îles Pender
+
 
 
 
@@ -240269,7 +240269,7 @@ Orcas Village
 
 
 
-île Lummi
+
 
 
 
@@ -241030,7 +241030,7 @@ St. Hilaire
 
 
 
-pont Rouge
+
 
 
 
@@ -241173,7 +241173,7 @@ Newmans Cove
 
 
 
-île Baccalieu
+
 
 Lampaul
 Kadoran
@@ -242564,7 +242564,7 @@ Charhorod
 
 Chpykiv
 
-Pechera (Ukraine)
+
 
 
 
@@ -242850,7 +242850,7 @@ Yassynouvata
 Avdiïvka
 Sélydové
 Panteleïmonivka
-Chevtchenko (Ukraine)
+Chevtchenko
 Otchérétino
 
 
@@ -243317,7 +243317,7 @@ Saykyn
 
 
 
-Moukour (Kazakhstan)
+Moukour
 
 
 
@@ -243596,7 +243596,7 @@ Aktogaï
 
 
 
-Karaul (Kazakhstan)
+Karaul
 
 
 
@@ -243706,7 +243706,7 @@ Kourchim
 
 
 
-xian de Habahe
+
 
 
 
@@ -244060,7 +244060,6 @@ Choybalsan
 
 
 
-bourg de Yiminhe
 
 
 
@@ -244100,7 +244099,6 @@ bourg de Yiminhe
 
 
 
-bourg de Bogt
 
 
 
@@ -244143,12 +244141,10 @@ bourg de Bogt
 
 
 
-bourg de Horqi
 
 
 
 
-bourg de Yadong
 
 
 
@@ -244180,7 +244176,6 @@ bourg de Yadong
 
 
 
-canton de Chahayang
 
 
 
@@ -244188,8 +244183,6 @@ canton de Chahayang
 
 
 
-bourg de Xabart
-bourg d'Arla
 
 
 
@@ -244246,7 +244239,14 @@ bourg d'Arla
 
 
 
-canton de Chengjiao
+
+
+
+
+
+
+
+
 
 Bei'an
 
@@ -244335,7 +244335,6 @@ Bei'an
 
 
 
-district de Hongxing
 
 
 
@@ -244366,7 +244365,8 @@ district de Hongxing
 
 
 
-canton de Taipinggou
+
+
 
 
 
@@ -244539,7 +244539,7 @@ Sovetskaïa Gavan
 
 
 
-phare d'Estevan Point
+
 
 
 
@@ -244645,7 +244645,7 @@ Cité de Langley
 
 
 
-mine de Copper Mountain
+
 
 
 
@@ -244834,7 +244834,7 @@ Waterton Park
 
 
 
-fort Walsh
+
 
 
 
@@ -245324,11 +245324,6 @@ Portage-aux-Rats
 
 
 
-Burlington (Terre-Neuve-et-Labrador)
-
-
-
-Baie Verte (Terre-Neuve-et-Labrador)
 
 
 
@@ -245339,7 +245334,6 @@ Baie Verte (Terre-Neuve-et-Labrador)
 
 
 
-Triton (Terre-Neuve-et-Labrador)
 
 
 
@@ -245347,7 +245341,13 @@ Triton (Terre-Neuve-et-Labrador)
 
 
 
-Campbellton (Terre-Neuve-et-Labrador)
+
+
+
+
+
+
+
 
 
 
@@ -245368,7 +245368,7 @@ Centreville–Wareham–Trinity
 
 
 
-îles Scilly
+Îles Scilly
 
 Saint-Hélier
 Saint-Martin
@@ -245553,7 +245553,7 @@ Communauté d'agglomération de Cergy-Pontoise
 
 
 
-la ferté Milon
+La ferté Milon
 
 
 
@@ -246390,7 +246390,7 @@ Zbaraj
 Vychhorodok
 
 Hnizdytchna
-markopol
+Markopol
 
 Vychnivets
 
@@ -248042,7 +248042,7 @@ Zabaïkalsk
 
 
 
-bourg de Qagan
+
 
 
 
@@ -248115,7 +248115,6 @@ Hailar
 
 
 
-bourg de Mianduhe
 
 
 
@@ -248123,7 +248122,6 @@ bourg de Mianduhe
 
 
 
-bourg d'Urqihan
 
 
 
@@ -248141,7 +248139,6 @@ bourg d'Urqihan
 
 
 
-bourg de Nomin
 
 
 
@@ -248184,10 +248181,8 @@ bourg de Nomin
 
 
 
-bourg de Dayangshu
 
 
-bourg d'Olobtai
 
 
 
@@ -248230,12 +248225,10 @@ bourg d'Olobtai
 
 
 
-canton de Baiyun
 
 
 
 
-canton de Zhengyangshan
 
 
 
@@ -248248,7 +248241,6 @@ canton de Zhengyangshan
 
 
 
-canton d’Erzhao
 
 
 
@@ -248263,18 +248255,14 @@ canton d’Erzhao
 
 
 
-canton de Qunshan
 
 
 
-canton de Qingxi
 
 
 
-xian de Sunwu
 
 
-canton de Woniuhe
 
 
 
@@ -248290,7 +248278,6 @@ canton de Woniuhe
 
 
 
-bourg d'Aihun
 
 
 
@@ -248303,9 +248290,22 @@ bourg d'Aihun
 
 
 
-canton de Songshugou
 
-canton de Chelu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -248326,7 +248326,6 @@ Poïarkovo
 
 
 
-canton de Hujia
 
 
 
@@ -248339,7 +248338,8 @@ canton de Hujia
 
 
 
-canton de Changsheng
+
+
 
 
 
@@ -248513,31 +248513,6 @@ Poronaïsk
 
 
 
-Rock Bay (British Columbia)
-
-
-
-
-
-
-
-
-
-île Cortes
-
-
-
-
-
-
-
-
-
-
-
-
-
-Bralorne (Colombie-Britannique)
 
 
 
@@ -248564,8 +248539,33 @@ Bralorne (Colombie-Britannique)
 
 
 
-Tranquille, British Columbia
-Savona, British Columbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -248628,7 +248628,7 @@ Panorama Mountain Resort
 
 
 
-canal Flats
+
 
 
 
@@ -249066,7 +249066,7 @@ A la plage Grand Beach
 
 
 
-district de Cochrane
+
 
 
 
@@ -252235,7 +252235,6 @@ Ergun
 
 
 
-bourg de Huder
 
 
 
@@ -252283,9 +252282,7 @@ bourg de Huder
 
 
 
-bourg d'Alihe
 
-bourg de Ganhe
 
 
 
@@ -252294,14 +252291,12 @@ bourg de Ganhe
 
 
 
-canton de Guli
 
 
 
 
 
 
-District de Jiagedaqi
 
 
 
@@ -252334,7 +252329,12 @@ District de Jiagedaqi
 
 
 
-canton de Xifengshan
+
+
+
+
+
+
 
 
 
@@ -252363,7 +252363,7 @@ Blagovechtchensk
 
 
 
-canton de Zhangdiyingzi
+
 
 
 
@@ -252601,7 +252601,7 @@ Barriere
 
 
 
-Avola (Colombie-Britannique)
+
 
 
 
@@ -252921,7 +252921,7 @@ New Bridgen
 
 
 
-fort Pelly
+
 
 
 
@@ -253036,7 +253036,7 @@ Vieux-Nemaska
 
 
 
-Raleigh (Terre-Neuve-et-Labrador)
+
 
 
 
@@ -253068,7 +253068,7 @@ Baile na Sceilge
 
 
 
-Fountainstown (Irlande)
+
 
 
 
@@ -253413,7 +253413,7 @@ Tunbridge Wells
 
 
 
-île Canvey
+Île Canvey
 
 
 
@@ -253605,7 +253605,7 @@ Flardingue
 
 
 
-circuit de Zolder
+Circuit de Zolder
 
 
 
@@ -256515,7 +256515,6 @@ Nertchinski Zavod
 
 
 
-bourg de Moridaga
 
 
 
@@ -256537,7 +256536,6 @@ bourg de Moridaga
 
 
 
-bourg d'Alongshan
 
 
 
@@ -256562,12 +256560,10 @@ bourg d'Alongshan
 
 
 
-bourg de Tayuan
 
 
 
 
-bourg de Dawusu
 
 
 
@@ -256578,12 +256574,10 @@ bourg de Dawusu
 
 
 
-canton de Beijiang
 
 
 
 
-canton de Sanka
 
 
 
@@ -256596,7 +256590,13 @@ canton de Sanka
 
 
 
-xian de Huma
+
+
+
+
+
+
+
 
 
 
@@ -256982,7 +256982,7 @@ Tête Jaune Cache
 
 
 
-Oban, Saskatchewan
+
 
 
 
@@ -257174,7 +257174,7 @@ Première Nation de Keewaywin
 
 Eeyou Istchee Baie-James
 
-mine de Mont-Wright
+
 
 
 
@@ -257257,7 +257257,7 @@ Ennistymon
 
 
 
-Lismore (Irlande)
+
 
 
 
@@ -260479,7 +260479,6 @@ Tchernychevsk
 
 
 
-bourg de Mangui
 
 
 
@@ -260499,10 +260498,8 @@ bourg de Mangui
 
 
 
-bourg de Cuigang
 
 
-bourg de Tahe
 
 
 
@@ -260541,7 +260538,6 @@ bourg de Tahe
 
 
 
-canton de Jinshan
 
 
 
@@ -260549,7 +260545,11 @@ canton de Jinshan
 
 
 
-canton d’Oupu
+
+
+
+
+
 
 
 
@@ -260715,7 +260715,7 @@ Tanu
 
 
 
-Kitkatla, Colombie-Britannique
+
 
 
 
@@ -260946,7 +260946,7 @@ Saint-Édouard
 
 
 
-parc provincial du Fort Pitt
+
 
 
 
@@ -261110,7 +261110,7 @@ Le Pas
 
 
 
-Cartwright (Terre-Neuve-et-Labrador)
+
 
 
 
@@ -261496,7 +261496,7 @@ Newark-on-Trent
 
 
 
-Grimsby (Royaume-Uni)
+
 
 
 
@@ -263308,7 +263308,7 @@ Kostanaï
 
 
 
-Borovskoye (Kazakhstan)
+Borovskoye
 
 
 
@@ -264466,7 +264466,6 @@ Ielizovo
 
 
 
-Houston (Colombie-Britannique)
 
 
 
@@ -264499,7 +264498,6 @@ Houston (Colombie-Britannique)
 
 
 
-Bear Lake (Colombie-Britannique)
 
 
 
@@ -264523,7 +264521,9 @@ Bear Lake (Colombie-Britannique)
 
 
 
-fort Assiniboine
+
+
+
 
 
 
@@ -264635,14 +264635,14 @@ Saint-Lina
 
 
 
-gare de Rawebb
 
 
 
 
 
 
-gare de Paterson
+
+
 
 
 
@@ -264816,7 +264816,7 @@ Braddan
 
 
 
-Michael (île de Man)
+Michael
 
 
 
@@ -267586,7 +267586,7 @@ Witset
 
 
 
-Mackenzie (Colombie-Britannique)
+
 
 
 
@@ -267735,13 +267735,13 @@ Ile-à-la-Crosse
 
 
 
-gare de La Pérouse
 
 
 
 
 
-gare d'Arnot
+
+
 
 Shamattawa 1
 
@@ -267789,7 +267789,7 @@ Islay
 
 
 
-île d'Arran
+Île d'Arran
 
 
 
@@ -267797,7 +267797,7 @@ Gigha
 
 
 
-île de Bute
+Île de Bute
 
 Jura
 
@@ -270426,7 +270426,6 @@ Nikolskoïe
 
 
 
-Premier (Colombie-Britannique)
 
 
 
@@ -270451,7 +270450,8 @@ Premier (Colombie-Britannique)
 
 
 
-Buick (Colombie-Britannique)
+
+
 
 
 
@@ -270585,7 +270585,7 @@ Eigg
 
 
 
-île de Mull
+Île de Mull
 
 
 
@@ -275234,7 +275234,6 @@ Clark's Point
 
 
 
-phare du cap Spencer
 
 
 
@@ -275277,7 +275276,6 @@ phare du cap Spencer
 
 
 
-fort Vermilion
 
 
 
@@ -275294,12 +275292,10 @@ fort Vermilion
 
 
 
-mine de Cluff Lake
 
 
 
 
-lac Tadoule
 
 
 
@@ -275321,7 +275317,11 @@ lac Tadoule
 
 
 
-île de Lewis
+
+
+
+
+Île de Lewis
 
 
 
@@ -275660,7 +275660,7 @@ Hauge
 
 
 
-château de Stegeborg
+Château de Stegeborg
 
 
 
@@ -279602,7 +279602,7 @@ Enbacka och Mora
 
 
 
-Åmot (Suède)
+
 
 
 
@@ -279933,7 +279933,7 @@ Vaskela
 
 
 
-monastère de Konevets
+Monastère de Konevets
 
 
 
@@ -282566,7 +282566,6 @@ Saint Mary's
 
 
 
-Chase (Alaska)
 
 
 
@@ -282608,13 +282607,14 @@ Chase (Alaska)
 
 
 
-fort Providence
+
+
 
 
 
 Łutselk’e
 
-fort Reliance
+
 
 
 
@@ -283378,7 +283378,7 @@ Medvejiegorsk
 
 
 
-pogost de Kiji
+Pogost de Kiji
 
 
 
@@ -284160,7 +284160,7 @@ Wha Ti
 
 Thorlakshöfn
 
-îles Vestmann
+Îles Vestmann
 
 
 
@@ -286031,7 +286031,7 @@ Lopšen'ga
 Pikasicha
 Arkhangelsk
 
-aéroport Talagi
+Aéroport Talagi
 
 
 
@@ -286741,7 +286741,7 @@ Seskarö
 
 
 
-district de Jääli
+District de Jääli
 
 
 Haukipudas (quartier)
@@ -288251,7 +288251,7 @@ Vivungi
 
 
 
-lac Lokka
+Lac Lokka
 
 
 
@@ -290049,7 +290049,7 @@ Naajaat
 
 
 
-aérodrome de Nagourskoïé
+Aérodrome de Nagourskoïé
 
 
 

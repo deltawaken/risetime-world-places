@@ -1,6 +1,6 @@
 # SOURCES (generated from SOURCES.lock by build.py)
 
-Data version 2026.12.12+r01 (schema 1.1), inputs fetched 2026-12-12.
+Data version 2026.12.12+r02 (schema 1.1), inputs fetched 2026-12-12.
 
 - allCountries.zip: GeoNames daily dump | https://download.geonames.org/export/dump/allCountries.zip | sha256 59431e99c35ef8c4a3d8a870bb3737cb2252bca8748ee26381690c212da3ad66 | 422598449 bytes
 - alternateNamesV2.zip: GeoNames daily dump | https://download.geonames.org/export/dump/alternateNamesV2.zip | sha256 ecbdcfc83872a134c73a035143480d8c145f95a6bfdbcc8f6f629d7831e87b12 | 205223739 bytes

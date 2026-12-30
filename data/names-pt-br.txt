@@ -1,4 +1,4 @@
-#RWP1 pt-br 2026121201 290058
+#RWP1 pt-br 2026121202 290058
 
 
 
@@ -91,7 +91,6 @@
 
 
 
-Estação Antártica Comandante Ferraz
 
 
 
@@ -223,6 +222,7 @@ Estação Antártica Comandante Ferraz
 
 
 
+Stanley
 
 
 
@@ -5230,7 +5230,6 @@ Estação Antártica Comandante Ferraz
 
 
 
-Juan Lacaze
 
 
 
@@ -5909,6 +5908,7 @@ Juan Lacaze
 
 
 
+Santiago
 
 
 
@@ -6369,6 +6369,7 @@ Juan Lacaze
 
 
 
+Trinidad
 
 
 
@@ -7810,7 +7811,6 @@ Juan Lacaze
 
 
 
-Estação Ecológica do Taim
 
 
 
@@ -8587,6 +8587,7 @@ Estação Ecológica do Taim
 
 
 
+Córdoba
 
 
 
@@ -11301,7 +11302,6 @@ Estação Ecológica do Taim
 
 
 
-Passa-Sete
 
 
 
@@ -11727,6 +11727,7 @@ Passa-Sete
 
 
 
+Pietermaritzburg
 
 
 
@@ -12071,6 +12072,7 @@ Passa-Sete
 
 
 
+Catamarca
 
 
 
@@ -12511,7 +12513,6 @@ Passa-Sete
 
 
 
-Esporte Clube Água Santa
 
 
 
@@ -13733,6 +13734,7 @@ Esporte Clube Água Santa
 
 
 
+Encarnación
 
 
 
@@ -16294,11 +16296,13 @@ Esporte Clube Água Santa
 
 
 
+Puerto Iguazú
 
 
 
 
 
+Ciudad del Este
 
 
 
@@ -16712,6 +16716,7 @@ Esporte Clube Água Santa
 
 
 
+Rustenburg
 
 
 
@@ -17813,7 +17818,6 @@ Esporte Clube Água Santa
 
 
 
-Praia Grande (cidade)
 
 
 
@@ -18029,7 +18033,6 @@ Praia Grande (cidade)
 
 
 
-Pilgrim's Rest
 
 
 
@@ -18807,6 +18810,7 @@ Pilgrim's Rest
 
 
 
+Concepción
 
 
 
@@ -19221,7 +19225,6 @@ Pilgrim's Rest
 
 
 
-Região Metropolitana da Baixada Santista
 
 
 
@@ -19238,7 +19241,6 @@ Região Metropolitana da Baixada Santista
 
 
 
-Santo André (cidade)
 
 
 
@@ -20871,7 +20873,6 @@ Santo André (cidade)
 
 
 
-Ipuiuna
 
 
 
@@ -20965,14 +20966,12 @@ Ipuiuna
 
 
 
-Barra
 
 
 
 
 
 
-Bairro do Catete
 
 
 
@@ -21131,6 +21130,7 @@ Bairro do Catete
 
 
 
+Windhoek
 
 
 
@@ -24298,7 +24298,6 @@ Bairro do Catete
 
 
 
-Região Geográfica Imediata de Divinópolis
 
 
 
@@ -24653,6 +24652,7 @@ Região Geográfica Imediata de Divinópolis
 
 
 
+Bulawayo
 
 
 
@@ -25010,7 +25010,6 @@ Região Geográfica Imediata de Divinópolis
 
 
 
-São Dinis
 
 
 
@@ -25030,6 +25029,7 @@ São Dinis
 
 
 
+Port Louis
 
 
 
@@ -27409,7 +27409,6 @@ São Dinis
 
 
 
-Galileia
 
 
 
@@ -28972,7 +28971,6 @@ Galileia
 
 
 
-São Miguel do Passa-Quatro
 
 
 
@@ -33847,6 +33845,7 @@ São Miguel do Passa-Quatro
 
 
 
+Lusaka
 
 
 
@@ -35356,7 +35355,6 @@ São Miguel do Passa-Quatro
 
 
 
-Iuiú
 
 
 
@@ -36770,6 +36768,7 @@ Iuiú
 
 
 
+Ayacucho
 
 
 
@@ -39089,7 +39088,6 @@ Iuiú
 
 
 
-Itaetê
 
 
 
@@ -39219,7 +39217,6 @@ Itaetê
 
 
 
-Porto de Sauipe
 
 
 
@@ -39503,7 +39500,6 @@ Porto de Sauipe
 
 
 
-Lumbala
 
 
 
@@ -41096,7 +41092,6 @@ Lumbala
 
 
 
-Uaco Cungo
 
 
 
@@ -42382,7 +42377,6 @@ Uaco Cungo
 
 
 
-São Gonçalo do Gurgueia
 
 
 
@@ -43585,6 +43579,7 @@ São Gonçalo do Gurgueia
 
 
 
+Kupang
 
 
 
@@ -45519,6 +45514,7 @@ São Gonçalo do Gurgueia
 
 
 
+Port Moresby
 
 
 
@@ -47219,6 +47215,7 @@ São Gonçalo do Gurgueia
 
 
 
+Mbeya
 
 
 
@@ -47503,6 +47500,7 @@ São Gonçalo do Gurgueia
 
 
 
+Denpasar
 
 
 
@@ -47555,6 +47553,7 @@ São Gonçalo do Gurgueia
 
 
 
+Mataram
 
 
 
@@ -47744,6 +47743,7 @@ São Gonçalo do Gurgueia
 
 
 
+Larantuka
 
 
 
@@ -47807,6 +47807,7 @@ São Gonçalo do Gurgueia
 
 
 
+Dili
 
 
 
@@ -48429,7 +48430,6 @@ São Gonçalo do Gurgueia
 
 
 
-Humaitá (Bairro)
 
 
 
@@ -48515,7 +48515,6 @@ Humaitá (Bairro)
 
 
 
-Pau-d'Arco
 
 
 
@@ -48542,7 +48541,6 @@ Pau-d'Arco
 
 
 
-Pau-d'Arco
 
 
 
@@ -48876,7 +48874,6 @@ Pau-d'Arco
 
 
 
-Iguaracy
 
 
 
@@ -50081,6 +50078,7 @@ Iguaracy
 
 
 
+Yogyakarta
 
 
 
@@ -50235,6 +50233,7 @@ Iguaracy
 
 
 
+Surabaya
 
 
 
@@ -51851,6 +51850,7 @@ Iguaracy
 
 
 
+Tshikapa
 
 
 
@@ -51983,6 +51983,7 @@ Iguaracy
 
 
 
+Mbuji-Mayi
 
 
 
@@ -52493,7 +52494,6 @@ Iguaracy
 
 
 
-Bôgor
 
 
 
@@ -52537,6 +52537,7 @@ Bôgor
 
 
 
+Bandung
 
 
 
@@ -54171,6 +54172,7 @@ Bôgor
 
 
 
+Mbanza-Ngungu
 
 
 
@@ -54355,6 +54357,7 @@ Bôgor
 
 
 
+Kikwit
 
 
 
@@ -55069,6 +55072,7 @@ Bôgor
 
 
 
+Bandar Lampung
 
 
 
@@ -55131,6 +55135,7 @@ Bôgor
 
 
 
+Makassar
 
 
 
@@ -55596,6 +55601,7 @@ Bôgor
 
 
 
+Buka
 
 
 
@@ -56623,6 +56629,7 @@ Bôgor
 
 
 
+Kinshasa
 
 
 
@@ -57411,6 +57418,7 @@ Bôgor
 
 
 
+Victoria
 
 
 
@@ -58524,7 +58532,6 @@ Bôgor
 
 
 
-São João do Caru
 
 
 
@@ -59422,6 +59429,7 @@ São João do Caru
 
 
 
+Gitega
 
 
 
@@ -59627,6 +59635,7 @@ São João do Caru
 
 
 
+Arusha
 
 
 
@@ -59710,6 +59719,7 @@ São João do Caru
 
 
 
+Malindi
 
 
 
@@ -59725,6 +59735,7 @@ São João do Caru
 
 
 
+Bengkulu
 
 
 
@@ -61630,6 +61641,7 @@ São João do Caru
 
 
 
+Kindu
 
 
 
@@ -61755,6 +61767,7 @@ São João do Caru
 
 
 
+Cyangugu
 
 
 
@@ -62221,6 +62234,7 @@ São João do Caru
 
 
 
+Palembang
 
 
 
@@ -62795,6 +62809,7 @@ São João do Caru
 
 
 
+Jayapura
 
 
 
@@ -64207,6 +64222,7 @@ São João do Caru
 
 
 
+Rwamagana
 
 
 
@@ -65677,6 +65693,7 @@ São João do Caru
 
 
 
+Port-Gentil
 
 
 
@@ -66439,6 +66456,7 @@ São João do Caru
 
 
 
+Kisii
 
 
 
@@ -66527,11 +66545,13 @@ São João do Caru
 
 
 
+Kangema
 
 
 
 
 
+Othaya
 
 
 
@@ -66541,6 +66561,7 @@ São João do Caru
 
 
 
+Mweiga
 
 
 
@@ -66573,15 +66594,18 @@ São João do Caru
 
 
 
+Siakago
 
 
 
 
 
+Karatina
 
 
 
 
+Runyenjes
 
 
 
@@ -67309,6 +67333,7 @@ São João do Caru
 
 
 
+Yaren
 
 
 
@@ -67925,6 +67950,7 @@ São João do Caru
 
 
 
+Mbandaka
 
 
 
@@ -68140,6 +68166,7 @@ São João do Caru
 
 
 
+Yangambi
 
 
 
@@ -68160,6 +68187,7 @@ São João do Caru
 
 
 
+Kisangani
 
 
 
@@ -68396,6 +68424,7 @@ São João do Caru
 
 
 
+Kampala
 
 
 
@@ -68482,6 +68511,7 @@ São João do Caru
 
 
 
+Siaya
 
 
 
@@ -68597,6 +68627,7 @@ São João do Caru
 
 
 
+Nanyuki
 
 
 
@@ -69775,6 +69806,7 @@ São João do Caru
 
 
 
+Ciudad de la Paz
 
 
 
@@ -70813,6 +70845,7 @@ São João do Caru
 
 
 
+Johor Bahru
 
 
 
@@ -71196,7 +71229,6 @@ São João do Caru
 
 
 
-Taraua do Sul
 
 
 
@@ -71602,6 +71634,7 @@ Taraua do Sul
 
 
 
+Mikomeseng
 
 
 
@@ -72766,6 +72799,7 @@ Taraua do Sul
 
 
 
+Putrajaya
 
 
 
@@ -73616,6 +73650,7 @@ Taraua do Sul
 
 
 
+Yaoundé
 
 
 
@@ -74638,6 +74673,7 @@ Taraua do Sul
 
 
 
+Medan
 
 
 
@@ -75453,6 +75489,7 @@ Taraua do Sul
 
 
 
+Paramakatoi
 
 
 
@@ -75558,7 +75595,6 @@ Taraua do Sul
 
 
 
-Remire-Montjoly
 
 
 
@@ -75677,6 +75713,7 @@ Remire-Montjoly
 
 
 
+Abonnema
 
 
 
@@ -75717,7 +75754,9 @@ Remire-Montjoly
 
 
 
+Okrika
 
+Port Harcourt
 
 
 
@@ -75775,6 +75814,7 @@ Remire-Montjoly
 
 
 
+Douala
 
 
 
@@ -76290,6 +76330,7 @@ Remire-Montjoly
 
 
 
+Gbadolite
 
 
 
@@ -76555,7 +76596,6 @@ Remire-Montjoly
 
 
 
-Iambio
 
 
 
@@ -76591,7 +76631,6 @@ Iambio
 
 
 
-Iei
 
 
 
@@ -76678,7 +76717,6 @@ Iei
 
 
 
-Torite
 
 
 
@@ -77802,6 +77840,7 @@ Torite
 
 
 
+Mahdia
 
 
 
@@ -77842,6 +77881,7 @@ Torite
 
 
 
+Nieuw Nickerie
 
 
 
@@ -77874,6 +77914,7 @@ Torite
 
 
 
+Nieuw Amsterdam
 
 
 
@@ -78285,6 +78326,7 @@ Torite
 
 
 
+Abidjan
 
 
 
@@ -78401,6 +78443,7 @@ Torite
 
 
 
+Cape Coast
 
 
 
@@ -78604,6 +78647,7 @@ Torite
 
 
 
+Omoku
 
 
 
@@ -79960,6 +80004,7 @@ Torite
 
 
 
+Victoria
 
 
 
@@ -80225,6 +80270,7 @@ Torite
 
 
 
+Medellín
 
 
 
@@ -81047,6 +81093,7 @@ Torite
 
 
 
+Yamoussoukro
 
 
 
@@ -81498,6 +81545,8 @@ Torite
 
 
 
+Ouidah
+Cotonou
 
 
 
@@ -81505,6 +81554,7 @@ Torite
 
 
 
+Abomey-Calavi
 
 
 
@@ -81663,6 +81713,7 @@ Torite
 
 
 
+Cidade do Benin
 
 
 
@@ -81781,6 +81832,7 @@ Torite
 
 
 
+Awka
 
 
 
@@ -82450,7 +82502,6 @@ Torite
 
 
 
-Rumbeque
 
 
 
@@ -83312,6 +83363,7 @@ Rumbeque
 
 
 
+Palikir
 
 
 
@@ -84132,6 +84184,7 @@ Rumbeque
 
 
 
+Arakaka
 
 
 
@@ -84981,6 +85034,7 @@ Rumbeque
 
 
 
+Abomey
 
 
 
@@ -85088,6 +85142,7 @@ Rumbeque
 
 
 
+Ibadan
 
 
 
@@ -85116,6 +85171,7 @@ Rumbeque
 
 
 
+Oyo
 
 
 
@@ -85151,6 +85207,7 @@ Rumbeque
 
 
 
+Ile-Ife
 
 
 
@@ -85617,6 +85674,7 @@ Rumbeque
 
 
 
+Ngaoundéré
 
 
 
@@ -85967,7 +86025,6 @@ Rumbeque
 
 
 
-Uau
 
 
 
@@ -86168,6 +86225,7 @@ Uau
 
 
 
+Jimma
 
 
 
@@ -86561,6 +86619,7 @@ Uau
 
 
 
+Kandy
 
 
 
@@ -86627,7 +86686,6 @@ Uau
 
 
 
-Curunégala
 
 
 
@@ -86818,6 +86876,7 @@ Curunégala
 
 
 
+Cotabato
 
 
 
@@ -86877,6 +86936,7 @@ Curunégala
 
 
 
+New Corella
 
 
 
@@ -86928,67 +86988,7 @@ Curunégala
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Melekeok Village
 
 
 
@@ -87976,6 +87976,7 @@ Cidade do Panamá
 
 
 
+Ciudad Guayana
 
 
 
@@ -89693,7 +89694,6 @@ Cidade do Panamá
 
 
 
-Cuajoque
 
 
 
@@ -89707,7 +89707,6 @@ Cuajoque
 
 
 
-Uail
 
 
 
@@ -90468,6 +90467,7 @@ Uail
 
 
 
+Thiruvananthapuram
 
 
 
@@ -90493,6 +90493,7 @@ Uail
 
 
 
+Kollam
 
 
 
@@ -90607,6 +90608,7 @@ Uail
 
 
 
+Puttalam
 
 
 
@@ -90872,6 +90874,7 @@ Uail
 
 
 
+Cagayan de Oro
 
 
 
@@ -92335,9 +92338,11 @@ Uail
 
 
 
+Koumbala
 
 
 
+Ferkessédougou
 
 
 
@@ -92369,6 +92374,7 @@ Uail
 
 
 
+Kong
 
 
 
@@ -92730,6 +92736,7 @@ Uail
 
 
 
+Parakou
 
 
 
@@ -92825,6 +92832,7 @@ Uail
 
 
 
+New Bussa
 
 
 
@@ -93246,6 +93254,7 @@ Uail
 
 
 
+Garoua
 
 
 
@@ -93563,7 +93572,6 @@ Uail
 
 
 
-Cafia Quingi
 
 
 
@@ -93749,7 +93757,6 @@ Cafia Quingi
 
 
 
-Codoque
 
 
 
@@ -94092,6 +94099,7 @@ Codoque
 
 
 
+Dire Dawa
 
 
 
@@ -94286,7 +94294,6 @@ Codoque
 
 
 
-Oodweyne
 
 
 
@@ -94415,6 +94422,7 @@ Oodweyne
 
 
 
+Alappuzha
 
 
 
@@ -94424,6 +94432,7 @@ Oodweyne
 
 
 
+Kottayam
 
 
 
@@ -94461,6 +94470,7 @@ Oodweyne
 
 
 
+Vypīn
 
 
 
@@ -94618,6 +94628,7 @@ Oodweyne
 
 
 
+Jaffna
 
 
 
@@ -95124,6 +95135,7 @@ Oodweyne
 
 
 
+Barranquilla
 
 
 
@@ -95657,9 +95669,9 @@ Oodweyne
 
 
 
-Río Claro
 
 
+Port of Spain
 
 
 
@@ -96146,6 +96158,7 @@ Río Claro
 
 
 
+Niellé
 
 
 
@@ -96161,9 +96174,11 @@ Río Claro
 
 
 
+Zégoua
 
 
 
+Kadiolo
 
 
 
@@ -98071,6 +98086,7 @@ Río Claro
 
 
 
+Kodungallūr
 
 
 
@@ -98236,6 +98252,7 @@ Río Claro
 
 
 
+Pudukkottai
 
 
 
@@ -98301,6 +98318,7 @@ Río Claro
 
 
 
+Nagapattinam
 
 
 
@@ -98657,25 +98675,7 @@ Río Claro
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Bacôlod
-
+Iloilo
 
 
 
@@ -99536,6 +99536,7 @@ Cebu
 
 
 
+Bougoula
 
 
 
@@ -99601,6 +99602,7 @@ Cebu
 
 
 
+Zanférébougou
 
 
 
@@ -99646,6 +99648,7 @@ Cebu
 
 
 
+Lobougoula
 
 
 
@@ -99685,10 +99688,7 @@ Cebu
 
 
 
-
-
-
-
+Doumanaba
 
 
 
@@ -101600,6 +101600,7 @@ Djibuti
 
 
 
+Kozhikode
 
 
 
@@ -101667,6 +101668,7 @@ Djibuti
 
 
 
+Kannur
 
 
 
@@ -101946,6 +101948,7 @@ Djibuti
 
 
 
+Port Blair
 
 
 
@@ -102063,6 +102066,7 @@ Djibuti
 
 
 
+Phnom Penh
 
 
 
@@ -103138,6 +103142,7 @@ Djibuti
 
 
 
+Bamako
 
 
 
@@ -103251,6 +103256,7 @@ Djibuti
 
 
 
+Ntossoni
 
 
 
@@ -103259,6 +103265,7 @@ Djibuti
 
 
 
+Mpessoba
 
 
 
@@ -103296,6 +103303,7 @@ Djibuti
 
 
 
+Yorosso
 
 
 
@@ -103477,7 +103485,6 @@ Djibuti
 
 
 
-Uagadugu
 
 
 
@@ -103947,7 +103954,9 @@ Uagadugu
 
 
 
+Katsina
 
+Kano
 
 
 
@@ -104257,6 +104266,7 @@ Uagadugu
 
 
 
+N'Djamena
 
 
 
@@ -104588,17 +104598,7 @@ Uagadugu
 
 
 
-
-
-
-
-
-
-
-
-
-
-
+Nyala
 
 
 
@@ -105207,6 +105207,7 @@ Uagadugu
 
 
 
+Mangaluru
 
 
 
@@ -105368,7 +105369,6 @@ Uagadugu
 
 
 
-Bengalúru
 
 
 
@@ -106069,6 +106069,7 @@ Bengalúru
 
 
 
+San Salvador
 
 
 
@@ -106119,6 +106120,7 @@ Bengalúru
 
 
 
+San Vicente
 
 
 
@@ -107492,6 +107494,7 @@ Bengalúru
 
 
 
+Sokoto
 
 
 
@@ -108490,6 +108493,7 @@ Bengalúru
 
 
 
+Sennar
 
 
 
@@ -108765,6 +108769,7 @@ Bengalúru
 
 
 
+Mocha
 
 
 
@@ -108835,7 +108840,6 @@ Bengalúru
 
 
 
-Ta'izz
 
 
 
@@ -109348,11 +109352,11 @@ Ta'izz
 
 
 
+Bangkok
 
 
 
 
-Bancoque
 
 
 
@@ -109777,6 +109781,7 @@ Bancoque
 
 
 
+Lipa City
 
 
 
@@ -109898,7 +109903,6 @@ Bancoque
 
 
 
-Aganha
 
 
 
@@ -110345,11 +110349,11 @@ Aganha
 
 
 
+Fort-de-France
 
 
 
 
-Forte da França
 
 
 
@@ -110376,6 +110380,8 @@ Forte da França
 
 
 
+Gorée
+Dakar
 
 
 
@@ -112200,7 +112206,6 @@ Forte da França
 
 
 
-Hodeida
 
 
 
@@ -112394,6 +112399,7 @@ Hodeida
 
 
 
+Ataq
 
 
 
@@ -112511,6 +112517,7 @@ Hodeida
 
 
 
+Honnavar
 
 
 
@@ -112913,7 +112920,6 @@ Hodeida
 
 
 
-cidade de Ántom
 
 
 
@@ -113289,7 +113295,6 @@ cidade de Ántom
 
 
 
-das Marinhas
 
 
 
@@ -113417,6 +113422,7 @@ das Marinhas
 
 
 
+Quezon City
 
 
 
@@ -113674,6 +113680,7 @@ das Marinhas
 
 
 
+Gualán
 
 
 
@@ -114316,7 +114323,6 @@ das Marinhas
 
 
 
-Nioro du Sahel
 
 
 
@@ -114702,6 +114708,7 @@ Nioro du Sahel
 
 
 
+Ménaka
 
 
 
@@ -114896,6 +114903,7 @@ Nioro du Sahel
 
 
 
+Omdurman
 
 
 
@@ -115063,6 +115071,7 @@ Nioro du Sahel
 
 
 
+Massawa
 
 
 
@@ -116189,7 +116198,6 @@ Nioro du Sahel
 
 
 
-São Fernão
 
 
 
@@ -116470,7 +116478,6 @@ São Fernão
 
 
 
-Matías Romero
 
 
 
@@ -117496,6 +117503,7 @@ Matías Romero
 
 
 
+Jizan
 
 
 
@@ -117563,6 +117571,7 @@ Matías Romero
 
 
 
+Sa'dah
 
 
 
@@ -118085,6 +118094,7 @@ Matías Romero
 
 
 
+Machilīpatnam
 
 
 
@@ -118254,6 +118264,7 @@ Matías Romero
 
 
 
+Mottama
 
 
 
@@ -119442,6 +119453,7 @@ Matías Romero
 
 
 
+St. John's
 
 
 
@@ -119814,6 +119826,7 @@ Matías Romero
 
 
 
+Najrān
 
 
 
@@ -119927,6 +119940,7 @@ Matías Romero
 
 
 
+Dābhol
 
 
 
@@ -120103,6 +120117,7 @@ Matías Romero
 
 
 
+Vikārābād
 
 
 
@@ -120153,6 +120168,7 @@ Matías Romero
 
 
 
+Hyderabad
 
 
 
@@ -120455,6 +120471,7 @@ Matías Romero
 
 
 
+Bago
 
 
 
@@ -120712,13 +120729,11 @@ Matías Romero
 
 
 
-cidade de Nǭngbūalamphū
 
 
 
 
 
-Udǭnthānī
 
 
 
@@ -120727,6 +120742,7 @@ Udǭnthānī
 
 
 
+Vientiane
 
 
 
@@ -121670,7 +121686,6 @@ Udǭnthānī
 
 
 
-Saint Ann's Bay
 
 
 
@@ -121696,6 +121711,7 @@ Saint Ann's Bay
 
 
 
+Jérémie
 
 
 
@@ -121897,6 +121913,7 @@ Saint Ann's Bay
 
 
 
+Santo Domingo
 
 
 
@@ -121969,6 +121986,7 @@ Saint Ann's Bay
 
 
 
+Rincón
 
 
 
@@ -122002,6 +122020,7 @@ Saint Ann's Bay
 
 
 
+San Sebastián
 
 
 
@@ -122087,6 +122106,7 @@ Saint Ann's Bay
 
 
 
+Nouakchott
 
 
 
@@ -123675,7 +123695,6 @@ Saint Ann's Bay
 
 
 
-Zamora
 
 
 
@@ -124550,6 +124569,7 @@ Zamora
 
 
 
+Suakin
 
 
 
@@ -124670,7 +124690,9 @@ Zamora
 
 
 
+Mumbai
 
+Thāne
 
 
 
@@ -124689,6 +124711,7 @@ Zamora
 
 
 
+Dāhānu
 
 
 
@@ -126130,7 +126153,6 @@ Zamora
 
 
 
-Querétaro (cidade)
 
 
 
@@ -126617,6 +126639,7 @@ Querétaro (cidade)
 
 
 
+Nouadhibou
 
 
 
@@ -127562,6 +127585,7 @@ Querétaro (cidade)
 
 
 
+Magway
 
 
 
@@ -128907,6 +128931,7 @@ Querétaro (cidade)
 
 
 
+Wadi Halfa
 
 
 
@@ -128946,12 +128971,12 @@ Querétaro (cidade)
 
 
 
-Gidá
 
 
 
 
 
+Taif
 
 
 
@@ -129180,6 +129205,7 @@ Gidá
 
 
 
+Surat
 
 
 
@@ -129986,6 +130012,7 @@ Gidá
 
 
 
+Pagan
 
 
 
@@ -130691,7 +130718,6 @@ Gidá
 
 
 
-Condado de Hepu
 
 
 
@@ -131689,6 +131715,7 @@ Condado de Hepu
 
 
 
+Khambhāt
 
 
 
@@ -131843,7 +131870,6 @@ Condado de Hepu
 
 
 
-Dahod
 
 
 
@@ -132550,7 +132576,6 @@ Dahod
 
 
 
-Culna
 
 
 
@@ -132581,6 +132606,7 @@ Culna
 
 
 
+Chittagong
 
 
 
@@ -134411,6 +134437,7 @@ Culna
 
 
 
+Rustaq
 
 
 
@@ -134432,6 +134459,7 @@ Culna
 
 
 
+As Suwayq
 
 
 
@@ -134448,6 +134476,7 @@ Culna
 
 
 
+Qurayyāt
 
 
 
@@ -134462,6 +134491,7 @@ Culna
 
 
 
+Bawshar
 
 
 
@@ -134476,7 +134506,6 @@ Culna
 
 
 
-Qurayyat
 
 
 
@@ -134519,6 +134548,7 @@ Qurayyat
 
 
 
+Gāndhīdhām
 
 
 
@@ -135422,6 +135452,7 @@ Qurayyat
 
 
 
+Dacca
 
 
 
@@ -137133,48 +137164,17 @@ Qurayyat
 
 
 
+Ghat
 
 
 
 
+Al Qaţrūn
+Buzaymah
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Al Hawwārī
 
 
 
@@ -137185,6 +137185,7 @@ Assuã
 
 
 
+Kom Ombo
 
 
 
@@ -137202,6 +137203,7 @@ Assuã
 
 
 
+Yanbu
 
 
 
@@ -137351,6 +137353,7 @@ Assuã
 
 
 
+Ḩaraḑ
 
 
 
@@ -137363,6 +137366,7 @@ Assuã
 
 
 
+Ar Ruways
 
 
 
@@ -137425,6 +137429,7 @@ Assuã
 
 
 
+Sohar
 
 
 
@@ -137438,6 +137443,7 @@ Assuã
 
 
 
+Shināş
 
 
 
@@ -137480,6 +137486,7 @@ Assuã
 
 
 
+Karachi
 
 
 
@@ -138364,6 +138371,7 @@ Assuã
 
 
 
+Rajshahi
 
 
 
@@ -138468,6 +138476,7 @@ Assuã
 
 
 
+Mymensingh
 
 
 
@@ -138522,7 +138531,6 @@ Assuã
 
 
 
-Silete
 
 
 
@@ -140144,6 +140152,7 @@ Silete
 
 
 
+Monterrey
 
 
 
@@ -140385,12 +140394,15 @@ Silete
 
 
 
+Murzuk
 
 
 
 
 
+Tarāghin
 
+Funqul
 
 
 
@@ -140475,6 +140487,7 @@ Silete
 
 
 
+Khaybar
 
 
 
@@ -140686,6 +140699,7 @@ Silete
 
 
 
+Ajman
 
 
 
@@ -140696,18 +140710,21 @@ Silete
 
 
 
-Xarja
+Kalbā
 
 
 
+Fujairah
 
 
 
 
 
+Khor Fakkan
 
 
 
+Dibba Al-Fujairah
 
 
 
@@ -141713,7 +141730,6 @@ Xarja
 
 
 
-Mughalsarai
 
 
 
@@ -143310,7 +143326,9 @@ Mughalsarai
 
 
 
+Taipei
 
+Nova Taipei
 
 
 
@@ -143328,7 +143346,6 @@ Mughalsarai
 
 
 
-Novo Taipé
 
 
 
@@ -144111,6 +144128,7 @@ Novo Taipé
 
 
 
+Buraydah
 
 
 
@@ -144189,6 +144207,9 @@ Novo Taipé
 
 
 
+Khobar
+Dhahran
+Dammam
 
 
 
@@ -144247,6 +144268,7 @@ Novo Taipé
 
 
 
+Khasab
 
 
 
@@ -145328,6 +145350,7 @@ Novo Taipé
 
 
 
+Faizabad
 
 
 
@@ -146891,6 +146914,7 @@ Novo Taipé
 
 
 
+Fuzhou
 
 
 
@@ -147462,6 +147486,7 @@ Novo Taipé
 
 
 
+Nuevo Laredo
 
 
 
@@ -147738,6 +147763,7 @@ Novo Taipé
 
 
 
+Asyut
 
 
 
@@ -148823,6 +148849,7 @@ Novo Taipé
 
 
 
+Mathura
 
 
 
@@ -149119,7 +149146,6 @@ Novo Taipé
 
 
 
-Bhairahawa
 
 
 
@@ -149192,6 +149218,7 @@ Bhairahawa
 
 
 
+Katmandu
 
 
 
@@ -149338,6 +149365,7 @@ Bhairahawa
 
 
 
+Thimphu
 
 
 
@@ -151526,6 +151554,7 @@ Bhairahawa
 
 
 
+Tabuk
 
 
 
@@ -151666,6 +151695,7 @@ Bhairahawa
 
 
 
+Jahrom
 
 
 
@@ -151712,6 +151742,7 @@ Bhairahawa
 
 
 
+Dārāb
 
 
 
@@ -155152,6 +155183,7 @@ Bhairahawa
 
 
 
+Nova Orleans
 
 
 
@@ -155412,6 +155444,7 @@ Bhairahawa
 
 
 
+Sūknah
 
 
 
@@ -155429,6 +155462,7 @@ Bhairahawa
 
 
 
+Faiyum
 
 
 
@@ -155452,6 +155486,8 @@ Bhairahawa
 
 
 
+Helwan
+Saqqara
 
 
 
@@ -155500,6 +155536,7 @@ Bhairahawa
 
 
 
+Sakakah
 
 
 
@@ -155650,6 +155687,7 @@ Bhairahawa
 
 
 
+Shiraz
 
 
 
@@ -155889,6 +155927,7 @@ Bhairahawa
 
 
 
+Zahedan
 
 
 
@@ -156421,7 +156460,6 @@ Bhairahawa
 
 
 
-Panipate
 
 
 
@@ -156962,6 +157000,7 @@ Panipate
 
 
 
+Lhasa
 
 
 
@@ -157583,6 +157622,7 @@ Panipate
 
 
 
+Chongqing
 
 
 
@@ -158270,7 +158310,6 @@ Panipate
 
 
 
-Distrito de Huizhou
 
 
 
@@ -159556,6 +159595,7 @@ Distrito de Huizhou
 
 
 
+Taroudant
 
 
 
@@ -159645,6 +159685,7 @@ Distrito de Huizhou
 
 
 
+Ouarzazate
 
 
 
@@ -159951,6 +159992,7 @@ Distrito de Huizhou
 
 
 
+Basra
 
 
 
@@ -159972,6 +160014,7 @@ Distrito de Huizhou
 
 
 
+Abadan
 
 
 
@@ -160099,6 +160142,7 @@ Distrito de Huizhou
 
 
 
+Yasuj
 
 
 
@@ -160125,7 +160169,6 @@ Distrito de Huizhou
 
 
 
-Ardakan
 
 
 
@@ -160287,6 +160330,7 @@ Ardakan
 
 
 
+Kerman
 
 
 
@@ -160560,6 +160604,7 @@ Ardakan
 
 
 
+Multan
 
 
 
@@ -162512,6 +162557,7 @@ Ardakan
 
 
 
+Hangzhou
 
 
 
@@ -163791,6 +163837,7 @@ Ardakan
 
 
 
+Essaouira
 
 
 
@@ -163867,6 +163914,7 @@ Ardakan
 
 
 
+Marrakech
 
 
 
@@ -164127,12 +164175,14 @@ Ardakan
 
 
 
+Rosetta
 
 
 
 
 
 
+Al Mansurah
 
 
 
@@ -164157,6 +164207,7 @@ Ardakan
 
 
 
+Damietta
 
 
 
@@ -164172,10 +164223,12 @@ Ardakan
 
 
 
+Bi’r al ‘Abd
 
 
 
 
+Arīsh
 
 
 
@@ -164185,6 +164238,7 @@ Ardakan
 
 
 
+Beersheba
 
 
 
@@ -164224,6 +164278,7 @@ Ardakan
 
 
 
+Lod
 
 
 
@@ -164249,6 +164304,7 @@ Ardakan
 
 
 
+Hebron
 
 
 
@@ -164280,6 +164336,7 @@ Ardakan
 
 
 
+Ramallah
 
 
 
@@ -164344,7 +164401,6 @@ Ardakan
 
 
 
-Silwad
 
 
 
@@ -164383,6 +164439,7 @@ Silwad
 
 
 
+Nasiriyah
 
 
 
@@ -165211,6 +165268,7 @@ Silwad
 
 
 
+Lahore
 
 
 
@@ -168425,6 +168483,7 @@ Silwad
 
 
 
+Safi
 
 
 
@@ -168693,6 +168752,7 @@ Silwad
 
 
 
+Ksar Rhilane
 
 
 
@@ -168720,6 +168780,7 @@ Silwad
 
 
 
+Yafran
 
 
 
@@ -168736,6 +168797,7 @@ Silwad
 
 
 
+Gharyan
 
 
 
@@ -168748,6 +168810,7 @@ Silwad
 
 
 
+Qaşr Bin Ghashīr
 
 
 
@@ -168778,6 +168841,7 @@ Silwad
 
 
 
+Al Abyār
 
 
 
@@ -168785,6 +168849,7 @@ Silwad
 
 
 
+Al Marj
 
 
 
@@ -168815,6 +168880,7 @@ Silwad
 
 
 
+Tobruk
 
 
 
@@ -168873,7 +168939,6 @@ Silwad
 
 
 
-Guba
 
 
 
@@ -168910,7 +168975,6 @@ Guba
 
 
 
-Calquília
 
 
 
@@ -168952,7 +169016,6 @@ Calquília
 
 
 
-Jenim
 
 
 
@@ -169045,7 +169108,6 @@ Jenim
 
 
 
-Jasim
 
 
 
@@ -169097,11 +169159,9 @@ Jasim
 
 
 
-Hindiya
 
 
 
-Carbala
 
 
 
@@ -169161,6 +169221,7 @@ Carbala
 
 
 
+Shūshtar
 
 
 
@@ -171555,6 +171616,7 @@ Carbala
 
 
 
+Nagasaki
 
 
 
@@ -173036,6 +173098,7 @@ Carbala
 
 
 
+El Jadida
 
 
 
@@ -173424,12 +173487,10 @@ Carbala
 
 
 
-Nabatia
 
 
 
 
-Jezine
 
 
 
@@ -173666,6 +173727,7 @@ Jezine
 
 
 
+Khorramabad
 
 
 
@@ -173741,6 +173803,7 @@ Jezine
 
 
 
+Golpāyegān
 
 
 
@@ -173822,7 +173885,6 @@ Jezine
 
 
 
-Mahallat
 
 
 
@@ -174066,6 +174128,7 @@ Mahallat
 
 
 
+Tītān
 
 
 
@@ -174241,6 +174304,7 @@ Mahallat
 
 
 
+Ghazni
 
 
 
@@ -174428,6 +174492,7 @@ Mahallat
 
 
 
+Islamabad
 
 
 
@@ -177690,6 +177755,7 @@ Mahallat
 
 
 
+Oujda
 
 
 
@@ -177957,6 +178023,7 @@ Mahallat
 
 
 
+Ar Rastan
 
 
 
@@ -177986,7 +178053,6 @@ Mahallat
 
 
 
-Arruade
 
 
 
@@ -178010,12 +178076,12 @@ Arruade
 
 
 
+Ālbū Kamāl
 
 
 
 
 
-Hómece
 
 
 
@@ -178229,6 +178295,7 @@ Hómece
 
 
 
+Kermanshah
 
 
 
@@ -178267,6 +178334,7 @@ Hómece
 
 
 
+Nahāvand
 
 
 
@@ -178292,6 +178360,7 @@ Hómece
 
 
 
+Hamadān
 
 
 
@@ -178305,7 +178374,6 @@ Hómece
 
 
 
-Sahneh
 
 
 
@@ -178894,6 +178962,7 @@ Sahneh
 
 
 
+Peshawar
 
 
 
@@ -179100,6 +179169,7 @@ Sahneh
 
 
 
+Kargil
 
 
 
@@ -179611,7 +179681,6 @@ Sahneh
 
 
 
-Xiam
 
 
 
@@ -180378,6 +180447,7 @@ Xiam
 
 
 
+Hiroshima
 
 
 
@@ -182193,7 +182263,9 @@ Xiam
 
 
 
+Larache
 
+Asilah
 
 
 
@@ -182202,6 +182274,7 @@ Xiam
 
 
 
+Chefchaouen
 
 
 
@@ -182217,6 +182290,7 @@ Xiam
 
 
 
+Tétouan
 
 
 
@@ -182692,6 +182766,7 @@ Xiam
 
 
 
+Kairouan
 
 
 
@@ -182716,6 +182791,7 @@ Xiam
 
 
 
+Mahdia
 
 
 
@@ -182774,6 +182850,7 @@ Xiam
 
 
 
+Kíssamos
 
 
 
@@ -182784,10 +182861,12 @@ Xiam
 
 
 
+Krousón
 
 
 
 
+Arménoi
 
 
 
@@ -182798,6 +182877,7 @@ Xiam
 
 
 
+Arkalochóri
 
 
 
@@ -182807,6 +182887,7 @@ Xiam
 
 
 
+Palekastro
 
 
 
@@ -182851,6 +182932,7 @@ Xiam
 
 
 
+Latakia
 
 
 
@@ -182881,6 +182963,7 @@ Xiam
 
 
 
+Ma‘arrat an Nu‘mān
 
 
 
@@ -182955,8 +183038,8 @@ Xiam
 
 
 
-Qardaha
 
+Maskanah
 
 
 
@@ -183147,89 +183230,6 @@ Qardaha
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Suleimânia
 
 
 
@@ -185576,6 +185576,7 @@ Teerã
 
 
 
+Nagoya
 
 
 
@@ -187351,6 +187352,7 @@ Teerã
 
 
 
+Cadiz
 
 
 
@@ -187764,6 +187766,7 @@ Teerã
 
 
 
+El Kala
 
 
 
@@ -187811,10 +187814,7 @@ Teerã
 
 
 
-
-
-
-
+Zaghouan
 
 
 
@@ -188052,6 +188052,7 @@ Túnis
 
 
 
+Alanya
 
 
 
@@ -188112,6 +188113,7 @@ Túnis
 
 
 
+Mersin
 
 
 
@@ -188122,7 +188124,6 @@ Túnis
 
 
 
-Rosso
 
 
 
@@ -188287,6 +188288,7 @@ Rosso
 
 
 
+Harran
 
 
 
@@ -188309,6 +188311,7 @@ Rosso
 
 
 
+Al Ḩasakah
 
 
 
@@ -188703,6 +188706,7 @@ Rosso
 
 
 
+Qazvin
 
 
 
@@ -188986,6 +188990,7 @@ Rosso
 
 
 
+Mashhad
 
 
 
@@ -191197,7 +191202,6 @@ Rosso
 
 
 
-São José
 
 
 
@@ -192553,7 +192557,6 @@ São José
 
 
 
-Freguesia de Zambujeira do Mar
 
 
 
@@ -192715,6 +192718,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Córdoba
 
 
 
@@ -193146,6 +193150,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Aydın
 
 
 
@@ -193334,6 +193339,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Konya
 
 
 
@@ -193344,6 +193350,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Karaman
 
 
 
@@ -193405,6 +193412,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Niğde
 
 
 
@@ -193444,6 +193452,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Osmaniye
 
 
 
@@ -193524,6 +193533,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Şanlıurfa
 
 
 
@@ -193536,12 +193546,14 @@ Freguesia de Zambujeira do Mar
 
 
 
+Samsat
 
 
 
 
 
 
+Adıyaman
 
 
 
@@ -193601,6 +193613,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Mardin
 
 
 
@@ -193665,9 +193678,11 @@ Freguesia de Zambujeira do Mar
 
 
 
+Batman
 
 
 
+Siirt
 
 
 
@@ -193692,6 +193707,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Şırnak
 
 
 
@@ -193735,6 +193751,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Hakkâri
 
 
 
@@ -193947,6 +193964,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Fūman
 
 
 
@@ -194138,6 +194156,7 @@ Freguesia de Zambujeira do Mar
 
 
 
+Ashgabat
 
 
 
@@ -194587,7 +194606,6 @@ Freguesia de Zambujeira do Mar
 
 
 
-Cotã
 
 
 
@@ -195244,6 +195262,7 @@ Cotã
 
 
 
+Taiyuan
 
 
 
@@ -197441,7 +197460,6 @@ Cotã
 
 
 
-Washington, D.C.
 
 
 
@@ -197605,7 +197623,6 @@ Washington, D.C.
 
 
 
-Freguesia de Santa Maria de Belém
 
 
 
@@ -197662,13 +197679,11 @@ Freguesia de Santa Maria de Belém
 
 
 
-Freguesia da Comporta
 
 
 
 
 
-Freguesia de Santa Maria da Graça
 
 
 
@@ -197721,7 +197736,6 @@ Freguesia de Santa Maria da Graça
 
 
 
-Freguesia de Juromenha
 
 
 
@@ -198017,6 +198031,7 @@ Freguesia de Juromenha
 
 
 
+Reggio Calabria
 
 
 
@@ -198122,7 +198137,6 @@ Freguesia de Juromenha
 
 
 
-Égio
 
 
 
@@ -198199,7 +198213,6 @@ Freguesia de Juromenha
 
 
 
-Oreu
 
 
 
@@ -198321,6 +198334,7 @@ Oreu
 
 
 
+Sivaslı
 
 
 
@@ -198328,6 +198342,7 @@ Oreu
 
 
 
+Uşak
 
 
 
@@ -198364,6 +198379,7 @@ Oreu
 
 
 
+Afyonkarahisar
 
 
 
@@ -198479,6 +198495,7 @@ Oreu
 
 
 
+Aksaray
 
 
 
@@ -198488,6 +198505,7 @@ Oreu
 
 
 
+Nevşehir
 
 
 
@@ -198623,6 +198641,7 @@ Oreu
 
 
 
+Malatya
 
 
 
@@ -198649,6 +198668,7 @@ Oreu
 
 
 
+Gerger
 
 
 
@@ -198672,6 +198692,7 @@ Oreu
 
 
 
+Elazığ
 
 
 
@@ -198679,6 +198700,7 @@ Oreu
 
 
 
+Pertek
 
 
 
@@ -198743,6 +198765,7 @@ Oreu
 
 
 
+Muş
 
 
 
@@ -198752,6 +198775,7 @@ Oreu
 
 
 
+Solhan
 
 
 
@@ -198779,6 +198803,7 @@ Oreu
 
 
 
+Adilcevaz
 
 
 
@@ -198794,9 +198819,12 @@ Oreu
 
 
 
+Gevaş
 
 
+Gürpınar
 
+Edremit
 
 
 
@@ -198817,8 +198845,10 @@ Oreu
 
 
 
+Muradiye
 
 
+Başkale
 
 
 
@@ -198838,6 +198868,7 @@ Oreu
 
 
 
+Khoy
 
 
 
@@ -198868,6 +198899,7 @@ Oreu
 
 
 
+Marand
 
 
 
@@ -198887,6 +198919,7 @@ Oreu
 
 
 
+Julfa
 
 
 
@@ -198940,6 +198973,7 @@ Oreu
 
 
 
+Meshgīn Shahr
 
 
 
@@ -199154,6 +199188,7 @@ Oreu
 
 
 
+Qarshi
 
 
 
@@ -202182,6 +202217,7 @@ Oreu
 
 
 
+La Codosera
 
 
 
@@ -202198,6 +202234,7 @@ Oreu
 
 
 
+Cedillo
 
 
 
@@ -202228,7 +202265,6 @@ Oreu
 
 
 
-Freguesia de Amieira do Tejo
 
 
 
@@ -202732,7 +202768,6 @@ Freguesia de Amieira do Tejo
 
 
 
-Almyros
 
 
 
@@ -202755,7 +202790,6 @@ Almyros
 
 
 
-Gonnoi
 
 
 
@@ -202866,6 +202900,7 @@ Gonnoi
 
 
 
+Kütahya
 
 
 
@@ -202912,6 +202947,7 @@ Gonnoi
 
 
 
+Eskişehir
 
 
 
@@ -202968,6 +203004,7 @@ Gonnoi
 
 
 
+Haymana
 
 
 
@@ -203026,7 +203063,9 @@ Gonnoi
 
 
 
+Kırıkkale
 
+Elmadağ
 
 
 
@@ -203169,6 +203208,7 @@ Gonnoi
 
 
 
+Arapgir
 
 
 
@@ -203203,6 +203243,8 @@ Gonnoi
 
 
 
+Hozat
+Tunceli
 
 
 
@@ -203219,12 +203261,14 @@ Gonnoi
 
 
 
+Kemah
 
 
 
 
 
 
+Erzincan
 
 
 
@@ -203266,6 +203310,7 @@ Gonnoi
 
 
 
+Tercan
 
 
 
@@ -203286,6 +203331,7 @@ Gonnoi
 
 
 
+Hınıs
 
 
 
@@ -203322,6 +203368,7 @@ Gonnoi
 
 
 
+Malazgirt
 
 
 
@@ -203351,6 +203398,7 @@ Gonnoi
 
 
 
+Erciş
 
 
 
@@ -203368,11 +203416,13 @@ Gonnoi
 
 
 
+Diyadin
 
 
 
 
 
+Ağrı
 
 
 
@@ -203403,6 +203453,7 @@ Gonnoi
 
 
 
+Doğubayazıt
 
 
 
@@ -203414,8 +203465,11 @@ Gonnoi
 
 
 
+Ararat
 
 
+Iğdır
+Artashat
 
 
 
@@ -203426,6 +203480,7 @@ Gonnoi
 
 
 
+Nakhchivan
 
 
 
@@ -203451,6 +203506,7 @@ Gonnoi
 
 
 
+Karaglukh
 
 
 
@@ -203460,6 +203516,7 @@ Gonnoi
 
 
 
+Kapan
 
 
 
@@ -203581,6 +203638,7 @@ Gonnoi
 
 
 
+Aýdyň
 
 
 
@@ -203614,7 +203672,6 @@ Gonnoi
 
 
 
-Xirvam
 
 
 
@@ -204929,6 +204986,7 @@ Xirvam
 
 
 
+Pyongyang
 
 
 
@@ -206408,6 +206466,7 @@ Xirvam
 
 
 
+Pittsburgh
 
 
 
@@ -206644,10 +206703,10 @@ Xirvam
 
 
 
-Willingboro Township
 
 
 
+Nova York
 
 
 
@@ -206841,7 +206900,6 @@ Willingboro Township
 
 
 
-Rye
 
 
 
@@ -206891,6 +206949,7 @@ Rye
 
 
 
+Valverde del Fresno
 
 
 
@@ -206906,66 +206965,7 @@ Rye
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Ciudad Rodrigo
 
 
 
@@ -207180,6 +207180,7 @@ Madri
 
 
 
+Molina de Aragón
 
 
 
@@ -207228,6 +207229,7 @@ Madri
 
 
 
+Peníscola
 
 
 
@@ -207563,7 +207565,6 @@ Madri
 
 
 
-Cozani
 
 
 
@@ -207600,13 +207601,12 @@ Cozani
 
 
 
-Calamária
 
 
 
 
 
-Salônica
+Tessalônica
 
 
 
@@ -207693,6 +207693,7 @@ Salônica
 
 
 
+Çanakkale
 
 
 
@@ -207747,6 +207748,7 @@ Salônica
 
 
 
+Tekirdağ
 
 
 
@@ -207776,6 +207778,7 @@ Salônica
 
 
 
+Bilecik
 
 
 
@@ -207796,6 +207799,7 @@ Salônica
 
 
 
+Yalova
 
 
 
@@ -207991,6 +207995,7 @@ Salônica
 
 
 
+Çorum
 
 
 
@@ -208030,6 +208035,7 @@ Salônica
 
 
 
+Amasya
 
 
 
@@ -208054,6 +208060,7 @@ Salônica
 
 
 
+Tokat
 
 
 
@@ -208130,7 +208137,6 @@ Salônica
 
 
 
-Şebinkarahisar
 
 
 
@@ -208283,9 +208289,11 @@ Salônica
 
 
 
+İnkaya
 
 
 
+Sarıkamış
 
 
 
@@ -208312,7 +208320,9 @@ Salônica
 
 
 
+Tuzluca
 
+Yervandashat
 
 
 
@@ -208331,6 +208341,7 @@ Salônica
 
 
 
+Kars
 
 
 
@@ -208340,7 +208351,9 @@ Salônica
 
 
 
+Gyumri
 
+Arpaçay
 
 
 
@@ -208352,41 +208365,33 @@ Salônica
 
 
 
+Vagharshapat
+Yerevan
 
 
+Ashtarak
 
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Hrazdan
 
 
 
 Aparan
+Meghradzor
+Tsaghkahovit
 
 
+Dilijan
 
 
 
+Vanadzor
 
+Spitak
 
 
 
@@ -208401,7 +208406,9 @@ Aparan
 
 
 
+Gandzak
 
+Pambak
 
 
 
@@ -208574,6 +208581,7 @@ Aparan
 
 
 
+Türkmenbaşy
 
 
 
@@ -208712,6 +208720,7 @@ Aparan
 
 
 
+Jizzakh
 
 
 
@@ -208747,6 +208756,7 @@ Aparan
 
 
 
+Guliston
 
 
 
@@ -208849,6 +208859,7 @@ Aparan
 
 
 
+Margilan
 
 
 
@@ -208901,6 +208912,7 @@ Aparan
 
 
 
+Andijan
 
 
 
@@ -211888,11 +211900,9 @@ Aparan
 
 
 
-Freguesia de Lordelo do Ouro
 
 
 
-Freguesia de Aldoar
 
 
 
@@ -211987,6 +211997,8 @@ Freguesia de Aldoar
 
 
 
+Aldeadávila de la Ribera
+Villarino de los Aires
 
 
 
@@ -212002,6 +212014,7 @@ Freguesia de Aldoar
 
 
 
+Alcañices
 
 
 
@@ -212581,7 +212594,6 @@ Freguesia de Aldoar
 
 
 
-Cruja
 
 
 
@@ -212593,7 +212605,6 @@ Cruja
 
 
 
-Elbasani
 
 
 
@@ -212633,6 +212644,7 @@ Elbasani
 
 
 
+Prilep
 
 
 
@@ -212678,7 +212690,6 @@ Elbasani
 
 
 
-Dorjan
 
 
 
@@ -212926,6 +212937,7 @@ Dorjan
 
 
 
+Zonguldak
 
 
 
@@ -212934,6 +212946,7 @@ Dorjan
 
 
 
+Safranbolu
 
 
 
@@ -212968,6 +212981,7 @@ Dorjan
 
 
 
+Kastamonu
 
 
 
@@ -213085,6 +213099,7 @@ Dorjan
 
 
 
+Trabzon
 
 
 
@@ -213105,6 +213120,7 @@ Dorjan
 
 
 
+Artvin
 
 
 
@@ -213133,6 +213149,7 @@ Dorjan
 
 
 
+Ardahan
 
 
 
@@ -213205,6 +213222,7 @@ Dorjan
 
 
 
+Koghb
 
 
 
@@ -213224,6 +213242,7 @@ Dorjan
 
 
 
+Tbilisi
 
 
 
@@ -213572,6 +213591,7 @@ Dorjan
 
 
 
+Namangan
 
 
 
@@ -216457,6 +216477,7 @@ Dorjan
 
 
 
+Salem
 
 
 
@@ -216478,11 +216499,14 @@ Dorjan
 
 
 
+Nigrán
+Porriño
 
 
 
 
 
+Moaña
 
 
 
@@ -216490,6 +216514,7 @@ Dorjan
 
 
 
+O Carballiño
 
 
 
@@ -216498,6 +216523,7 @@ Dorjan
 
 
 
+Lalín
 
 
 
@@ -216514,6 +216540,7 @@ Dorjan
 
 
 
+Allariz
 
 
 
@@ -216849,6 +216876,7 @@ Dorjan
 
 
 
+Andorra la Vella
 
 
 
@@ -216896,6 +216924,7 @@ Dorjan
 
 
 
+Perpignan
 
 
 
@@ -217030,6 +217059,7 @@ Dorjan
 
 
 
+L'Aquila
 
 
 
@@ -217098,6 +217128,7 @@ Dorjan
 
 
 
+Dubrovnik
 
 
 
@@ -217125,6 +217156,7 @@ Dorjan
 
 
 
+Podgorica
 
 
 
@@ -217143,7 +217175,6 @@ Dorjan
 
 
 
-Escodra
 
 
 
@@ -217185,6 +217216,7 @@ Escodra
 
 
 
+Skopje
 
 
 
@@ -217458,6 +217490,7 @@ Escodra
 
 
 
+Kutaisi
 
 
 
@@ -217659,6 +217692,7 @@ Escodra
 
 
 
+Derbent
 
 
 
@@ -217698,6 +217732,7 @@ Escodra
 
 
 
+Nukus
 
 
 
@@ -217912,6 +217947,7 @@ Escodra
 
 
 
+Bishkek
 
 
 
@@ -220435,7 +220471,10 @@ Escodra
 
 
 
+Vimianzo
+Camariñas
 
+Laxe
 
 
 
@@ -220443,10 +220482,13 @@ Escodra
 
 
 
+Carballo
 
 
+Betanzos
 
 
+Arteixo
 
 
 
@@ -220465,12 +220507,15 @@ Escodra
 
 
 
+Vilalba
 
 
+Abadín
 
 
 
 
+Ribadeo
 
 
 
@@ -220486,7 +220531,9 @@ Escodra
 
 
 
+Tineo
 
+Grado
 
 
 
@@ -220571,6 +220618,7 @@ Escodra
 
 
 
+Bilbao
 
 
 
@@ -220605,6 +220653,7 @@ Escodra
 
 
 
+Bayonne
 
 
 
@@ -220773,6 +220822,7 @@ Escodra
 
 
 
+Narbonne
 
 
 
@@ -220787,6 +220837,7 @@ Escodra
 
 
 
+Bédarieux
 
 
 
@@ -220823,58 +220874,7 @@ Escodra
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Avignon
 
 
 
@@ -221016,6 +221016,7 @@ Mônaco
 
 
 
+Lucca
 
 
 
@@ -221103,6 +221104,7 @@ Mônaco
 
 
 
+San Marino
 
 
 
@@ -221288,6 +221290,7 @@ Mônaco
 
 
 
+Raška
 
 
 
@@ -221936,6 +221939,7 @@ Mônaco
 
 
 
+Turkistan
 
 
 
@@ -223056,6 +223060,7 @@ Mônaco
 
 
 
+Vladivostok
 
 
 
@@ -223973,6 +223978,7 @@ Mônaco
 
 
 
+Minneapolis
 
 
 
@@ -224552,7 +224558,6 @@ Mônaco
 
 
 
-St. Johnsbury
 
 
 
@@ -224840,6 +224845,7 @@ St. Johnsbury
 
 
 
+Bordeaux
 
 
 
@@ -225146,6 +225152,7 @@ St. Johnsbury
 
 
 
+Gênova
 
 
 
@@ -225164,6 +225171,7 @@ St. Johnsbury
 
 
 
+Alessandria
 
 
 
@@ -225506,6 +225514,7 @@ St. Johnsbury
 
 
 
+Smederevo
 
 
 
@@ -225910,7 +225919,6 @@ St. Johnsbury
 
 
 
-Gurzuf
 
 
 
@@ -226008,6 +226016,7 @@ Gurzuf
 
 
 
+Maykop
 
 
 
@@ -226069,6 +226078,7 @@ Gurzuf
 
 
 
+Cherkessk
 
 
 
@@ -228493,6 +228503,7 @@ Gurzuf
 
 
 
+Ottawa
 
 
 
@@ -229191,6 +229202,7 @@ Gurzuf
 
 
 
+Lyon
 
 
 
@@ -229375,6 +229387,7 @@ Gurzuf
 
 
 
+Piacenza
 
 
 
@@ -230125,7 +230138,6 @@ Gurzuf
 
 
 
-Ciorăști
 
 
 
@@ -230235,7 +230247,6 @@ Ciorăști
 
 
 
-Eupatória
 
 
 
@@ -230297,7 +230308,6 @@ Eupatória
 
 
 
-Stary Krym
 
 
 
@@ -230311,6 +230321,7 @@ Stary Krym
 
 
 
+Kerch
 
 
 
@@ -230352,7 +230363,6 @@ Stary Krym
 
 
 
-Crasnodar
 
 
 
@@ -233361,6 +233371,7 @@ Crasnodar
 
 
 
+Lausanne
 
 
 
@@ -233392,6 +233403,7 @@ Crasnodar
 
 
 
+Brig
 
 
 
@@ -233407,6 +233419,7 @@ Crasnodar
 
 
 
+Thun
 
 
 
@@ -233468,6 +233481,7 @@ Crasnodar
 
 
 
+St. Moritz
 
 
 
@@ -234043,6 +234057,7 @@ Crasnodar
 
 
 
+Alba Iulia
 
 
 
@@ -234392,6 +234407,7 @@ Crasnodar
 
 
 
+Mykolaiv
 
 
 
@@ -234835,6 +234851,7 @@ Crasnodar
 
 
 
+Astrakhan
 
 
 
@@ -237010,6 +237027,7 @@ Crasnodar
 
 
 
+St. John's
 
 
 
@@ -237207,6 +237225,7 @@ Crasnodar
 
 
 
+Orléans
 
 
 
@@ -237366,6 +237385,7 @@ Crasnodar
 
 
 
+Besançon
 
 
 
@@ -237395,7 +237415,9 @@ Crasnodar
 
 
 
+Biel/Bienne
 
+Solothurn
 
 
 
@@ -238240,6 +238262,7 @@ Crasnodar
 
 
 
+Chisinau
 
 
 
@@ -238262,7 +238285,6 @@ Crasnodar
 
 
 
-Chişinău
 
 
 
@@ -238617,6 +238639,7 @@ Chişinău
 
 
 
+Azov
 
 
 
@@ -238882,6 +238905,7 @@ Chişinău
 
 
 
+Kharabali
 
 
 
@@ -239351,7 +239375,6 @@ Chişinău
 
 
 
-Altay
 
 
 
@@ -239474,6 +239497,7 @@ Altay
 
 
 
+Ulan Bator
 
 
 
@@ -240199,6 +240223,7 @@ Altay
 
 
 
+Victoria
 
 
 
@@ -241850,6 +241875,7 @@ Altay
 
 
 
+Tübingen
 
 
 
@@ -241866,6 +241892,7 @@ Altay
 
 
 
+Stuttgart
 
 
 
@@ -241879,6 +241906,7 @@ Altay
 
 
 
+Ludwigsburg
 
 
 
@@ -241900,11 +241928,13 @@ Altay
 
 
 
+Augsburg
 
 
 
 
 
+Günzburg
 
 
 
@@ -241915,6 +241945,7 @@ Altay
 
 
 
+Harburg
 
 
 
@@ -241949,6 +241980,7 @@ Altay
 
 
 
+Freising
 
 
 
@@ -241957,6 +241989,7 @@ Altay
 
 
 
+Neuburg an der Donau
 
 
 
@@ -242070,7 +242103,9 @@ Altay
 
 
 
+Wieselburg
 
+Ybbs an der Donau
 
 
 
@@ -244551,6 +244586,7 @@ Altay
 
 
 
+Vancouver
 
 
 
@@ -245334,6 +245370,7 @@ Altay
 
 
 
+Saint Helier
 
 
 
@@ -245441,6 +245478,7 @@ Altay
 
 
 
+Rouen
 
 
 
@@ -245659,6 +245697,7 @@ Altay
 
 
 
+Trier
 
 
 
@@ -245677,8 +245716,8 @@ Altay
 
 
 
+Saarbrücken
 
-Dillingen/Saar
 
 
 
@@ -245721,16 +245760,16 @@ Dillingen/Saar
 
 
 
-Sulzbach/Saar
 
 
+Speyer
 
 
 
 
 
 
-St. Wendel
+Heidelberg
 
 
 
@@ -245763,6 +245802,7 @@ St. Wendel
 
 
 
+Mainz
 
 
 
@@ -245782,7 +245822,6 @@ St. Wendel
 
 
 
-Heppenheim (Bergstraße)
 
 
 
@@ -245794,6 +245833,7 @@ Heppenheim (Bergstraße)
 
 
 
+Würzburg
 
 
 
@@ -245854,6 +245894,7 @@ Heppenheim (Bergstraße)
 
 
 
+Nuremberg
 
 
 
@@ -245872,6 +245913,7 @@ Heppenheim (Bergstraße)
 
 
 
+Regensburg
 
 
 
@@ -246289,6 +246331,7 @@ Heppenheim (Bergstraße)
 
 
 
+Halych
 
 
 
@@ -246314,6 +246357,7 @@ Heppenheim (Bergstraße)
 
 
 
+Lviv
 
 
 
@@ -246531,6 +246575,7 @@ Heppenheim (Bergstraße)
 
 
 
+Korsun-Shevchenkivskyi
 
 
 
@@ -246559,10 +246604,10 @@ Heppenheim (Bergstraße)
 
 
 
+Cherkasy
 
 
 
-Chpola
 
 
 
@@ -246604,7 +246649,6 @@ Chpola
 
 
 
-Chercássi
 
 
 
@@ -246716,6 +246760,7 @@ Chercássi
 
 
 
+Kharkiv
 
 
 
@@ -249224,6 +249269,7 @@ Chercássi
 
 
 
+Boulogne-sur-Mer
 
 
 
@@ -249377,6 +249423,7 @@ Chercássi
 
 
 
+Louvain-la-Neuve
 
 
 
@@ -249450,7 +249497,6 @@ Chercássi
 
 
 
-Cidade de Bruxelas
 
 
 
@@ -249469,6 +249515,7 @@ Cidade de Bruxelas
 
 
 
+Maastricht
 
 
 
@@ -249512,54 +249559,7 @@ Cidade de Bruxelas
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Aachen
 
 
 
@@ -249590,6 +249590,7 @@ Colônia
 
 
 
+Koblenz
 
 
 
@@ -249608,6 +249609,7 @@ Colônia
 
 
 
+Bonn
 
 
 
@@ -249646,7 +249648,6 @@ Colônia
 
 
 
-Kelkheim (Taunus)
 
 
 
@@ -249664,7 +249665,6 @@ Kelkheim (Taunus)
 
 
 
-Friedberg (Hessen)
 
 
 
@@ -249684,11 +249684,11 @@ Friedberg (Hessen)
 
 
 
+Marburg an der Lahn
 
 
 
 
-Wetter (Hessen)
 
 
 
@@ -249708,7 +249708,6 @@ Wetter (Hessen)
 
 
 
-Gersfeld (Rhön)
 
 
 
@@ -249738,6 +249737,7 @@ Gersfeld (Rhön)
 
 
 
+Coburg
 
 
 
@@ -249758,9 +249758,9 @@ Gersfeld (Rhön)
 
 
 
-Heringen (Werra)
 
 
+Gotha
 
 
 
@@ -249841,6 +249841,7 @@ Heringen (Werra)
 
 
 
+Altenburg
 
 
 
@@ -249873,6 +249874,7 @@ Heringen (Werra)
 
 
 
+Freiberg
 
 
 
@@ -249889,7 +249891,6 @@ Heringen (Werra)
 
 
 
-Vinohrady
 
 
 
@@ -250495,6 +250496,7 @@ Vinohrady
 
 
 
+Pereiaslav
 
 
 
@@ -250624,6 +250626,7 @@ Vinohrady
 
 
 
+Sumy
 
 
 
@@ -252492,7 +252495,6 @@ Vinohrady
 
 
 
-Komsomolsk do Amur
 
 
 
@@ -253220,6 +253222,7 @@ Komsomolsk do Amur
 
 
 
+Oxford
 
 
 
@@ -253447,6 +253450,7 @@ Komsomolsk do Amur
 
 
 
+Canterbury
 
 
 
@@ -253501,6 +253505,7 @@ Komsomolsk do Amur
 
 
 
+Middelburg
 
 
 
@@ -253574,12 +253579,7 @@ Komsomolsk do Amur
 
 
 
-
-
-
-
-
-
+Dordrecht
 
 
 
@@ -253637,6 +253637,7 @@ Roterdã
 
 
 
+Tilburg
 
 
 
@@ -253655,6 +253656,7 @@ Roterdã
 
 
 
+Nijmegen
 
 
 
@@ -253706,6 +253708,7 @@ Roterdã
 
 
 
+Duisburg
 
 
 
@@ -253729,6 +253732,7 @@ Roterdã
 
 
 
+Kleve
 
 
 
@@ -253890,6 +253894,7 @@ Roterdã
 
 
 
+Göttingen
 
 
 
@@ -253968,6 +253973,7 @@ Roterdã
 
 
 
+Quedlinburg
 
 
 
@@ -253985,6 +253991,7 @@ Roterdã
 
 
 
+Leipzig
 
 
 
@@ -254149,7 +254156,6 @@ Roterdã
 
 
 
-Shlichtyngowa
 
 
 
@@ -255372,6 +255378,7 @@ Shlichtyngowa
 
 
 
+Orenburg
 
 
 
@@ -256104,14 +256111,7 @@ Shlichtyngowa
 
 
 
-
-
-
-
-
-
-
-
+Kyzyl
 
 
 
@@ -257596,7 +257596,7 @@ Haia
 
 
 
-
+Leiden
 
 
 
@@ -257643,6 +257643,7 @@ Amsterdã
 
 
 
+Utrecht
 
 
 
@@ -257819,6 +257820,7 @@ Amsterdã
 
 
 
+Hameln
 
 
 
@@ -257827,11 +257829,13 @@ Amsterdã
 
 
 
+Bückeburg
 
 
 
 
 
+Hannover
 
 
 
@@ -257866,6 +257870,7 @@ Amsterdã
 
 
 
+Wolfenbüttel
 
 
 
@@ -257901,6 +257906,7 @@ Amsterdã
 
 
 
+Magdeburg
 
 
 
@@ -257942,6 +257948,7 @@ Amsterdã
 
 
 
+Brandenburg an der Havel
 
 
 
@@ -258078,6 +258085,7 @@ Amsterdã
 
 
 
+Poznań
 
 
 
@@ -258399,7 +258407,6 @@ Amsterdã
 
 
 
-Motal
 
 
 
@@ -258561,7 +258568,6 @@ Motal
 
 
 
-Rečyca
 
 
 
@@ -258845,7 +258851,6 @@ Rečyca
 
 
 
-Usman
 
 
 
@@ -260349,6 +260354,7 @@ Usman
 
 
 
+Chita
 
 
 
@@ -261219,7 +261225,6 @@ Usman
 
 
 
-Bray
 
 
 
@@ -261471,6 +261476,7 @@ Bray
 
 
 
+York
 
 
 
@@ -261540,6 +261546,7 @@ Bray
 
 
 
+Groningen
 
 
 
@@ -261585,6 +261592,7 @@ Bray
 
 
 
+Oldenburg
 
 
 
@@ -261660,6 +261668,7 @@ Bray
 
 
 
+Lüneburg
 
 
 
@@ -261800,6 +261809,7 @@ Bray
 
 
 
+Szczecin
 
 
 
@@ -262177,7 +262187,6 @@ Bray
 
 
 
-Dziatlava
 
 
 
@@ -262289,7 +262298,6 @@ Dziatlava
 
 
 
-Smilavichy
 
 
 
@@ -264997,6 +265005,7 @@ Smilavichy
 
 
 
+Flensburg
 
 
 
@@ -265014,7 +265023,9 @@ Smilavichy
 
 
 
+Oldenburg in Holstein
 
+Kiel
 
 
 
@@ -265233,7 +265244,6 @@ Smilavichy
 
 
 
-Caliningrado
 
 
 
@@ -265328,6 +265338,7 @@ Caliningrado
 
 
 
+Kaunas
 
 
 
@@ -265384,7 +265395,6 @@ Caliningrado
 
 
 
-Salcininkai
 
 
 
@@ -267897,17 +267907,7 @@ Salcininkai
 
 
 
-
-
-
-
-
-
-
-
-
-
-
+Jedburgh
 
 
 
@@ -268355,7 +268355,7 @@ Copenhague
 
 
 
-
+Daugavpils
 
 
 
@@ -269068,6 +269068,7 @@ Moscou
 
 
 
+Kazan
 
 
 
@@ -269463,6 +269464,7 @@ Moscou
 
 
 
+Kurgan
 
 
 
@@ -270726,6 +270728,7 @@ Moscou
 
 
 
+Viborg
 
 
 
@@ -271492,7 +271495,6 @@ Moscou
 
 
 
-Pereslávia
 
 
 
@@ -274009,9 +274011,7 @@ Pereslávia
 
 
 
-
-
-
+Kostroma
 
 
 
@@ -279876,6 +279876,7 @@ Helsinque
 
 
 
+Vyborg
 
 
 
@@ -281750,7 +281751,6 @@ Helsinque
 
 
 
-Petrozavódseque
 
 
 
@@ -283854,6 +283854,7 @@ Petrozavódseque
 
 
 
+Yakutsk
 
 
 
@@ -285432,6 +285433,7 @@ Petrozavódseque
 
 
 
+Reykjanesbær
 
 
 
@@ -285439,6 +285441,7 @@ Petrozavódseque
 
 
 
+Reykjavík
 
 
 
@@ -286026,6 +286029,7 @@ Petrozavódseque
 
 
 
+Arkhangel’sk
 
 
 
@@ -286462,6 +286466,7 @@ Petrozavódseque
 
 
 
+Reykjahlíð
 
 
 
@@ -288366,7 +288371,6 @@ Petrozavódseque
 
 
 
-Pustozyorsk
 
 
 
@@ -288611,7 +288615,6 @@ Pustozyorsk
 
 
 
-Hall Beach
 
 
 
@@ -288843,6 +288846,7 @@ Hall Beach
 
 
 
+Murmansk
 
 
 
@@ -290034,11 +290038,7 @@ Hall Beach
 
 
 
-
-
-
-
-
+Barentsburg
 
 
 

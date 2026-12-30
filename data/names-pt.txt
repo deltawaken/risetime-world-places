@@ -1,4 +1,4 @@
-#RWP1 pt 2026121201 290058
+#RWP1 pt 2026121202 290058
 Estação Polo Sul Amundsen-Scott
 
 
@@ -335,13 +335,13 @@ Porto Stanley
 
 
 
-Fitz Roy, Santa Cruz
 
 
 
 
 
-Porto Desejado
+
+
 
 
 
@@ -523,7 +523,7 @@ Alto Rio Senguer
 
 
 
-Herbert (Nova Zelândia)
+
 
 
 
@@ -741,7 +741,6 @@ Dolavon
 
 
 
-Ashburton (Nova Zelândia)
 
 
 
@@ -772,7 +771,8 @@ Ashburton (Nova Zelândia)
 
 
 
-Darfield (Nova Zelândia)
+
+
 
 
 
@@ -1595,7 +1595,7 @@ Piedra del Aguila
 
 
 
-Aluminé (cidade)
+
 
 
 
@@ -1649,7 +1649,7 @@ Picun Leufu
 
 
 
-Lamarque, Argentina
+
 Luis Beltrán
 
 
@@ -1799,7 +1799,7 @@ Luis Beltrán
 
 
 
-Los Laureles (Assunção)
+
 
 
 
@@ -2200,7 +2200,7 @@ Loberia
 
 
 
-Ocean Grove (Vitória)
+
 
 
 
@@ -2902,7 +2902,7 @@ Edimburgo dos Sete Mares
 
 
 
-Gisborne (Austrália)
+
 
 
 
@@ -3681,7 +3681,6 @@ Kingston
 
 
 
-bendigo
 
 
 
@@ -3748,7 +3747,8 @@ bendigo
 
 
 
-Bright (Vitória)
+
+
 
 
 
@@ -4173,7 +4173,7 @@ Pehuajo
 
 
 
-Alfredo Demarchi (Est. Facundo Quiroga)
+
 
 
 
@@ -4275,7 +4275,7 @@ Roque Perez
 
 
 
-Lobos (Buenos Aires)
+
 
 
 
@@ -4375,7 +4375,6 @@ Canuelas
 
 
 
-Madalena
 
 
 
@@ -4432,7 +4431,8 @@ Madalena
 
 
 
-Bridgewater (Austrália Meridional)
+
+
 
 
 
@@ -5064,7 +5064,6 @@ Território da Baía Jervis
 
 
 
-Los Ángeles (Buenos Aires)
 
 
 
@@ -5106,7 +5105,8 @@ Los Ángeles (Buenos Aires)
 
 
 
-Mercedes (Buenos Aires)
+
+
 
 
 
@@ -5121,18 +5121,6 @@ San Andres de Giles
 
 
 
-Carmen de Areco (partido)
-
-
-
-Capela do Senhor
-
-
-
-
-
-
-Capitão Sarmiento
 
 
 
@@ -5155,7 +5143,19 @@ Capitão Sarmiento
 
 
 
-Florencio Varela
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5180,7 +5180,7 @@ Remedios de Escalada
 
 
 
-Villa Sarmiento (Buenos Aires)
+
 
 
 
@@ -5206,7 +5206,7 @@ San Martín
 
 
 
-Belém de Escobar
+
 
 
 
@@ -5268,7 +5268,7 @@ Montevidéu
 
 
 
-Santa Lucia (Uruguai)
+Santa Lucia
 
 
 
@@ -5726,7 +5726,7 @@ Baía de Jeffreys
 
 
 
-Griffith (Nova Gales do Sul)
+
 
 
 
@@ -6241,7 +6241,7 @@ San Nicolas de los Arroyos
 
 
 Acebal
-Villa Constituição
+
 
 
 
@@ -6437,7 +6437,7 @@ Sarandí do Yí
 
 
 
-Barra del Chuy
+
 Chuy
 
 
@@ -7113,7 +7113,6 @@ Uitenhage
 
 
 
-Oberon (Nova Gales do Sul)
 
 
 
@@ -7169,7 +7168,8 @@ Oberon (Nova Gales do Sul)
 
 
 
-Costa Central
+
+
 
 
 
@@ -7438,7 +7438,7 @@ Dalmacio Vélez Sarsfield
 
 
 
-Villa Nueva (ort i Argentina, Córdoba)
+
 
 Villa Maria
 
@@ -7690,7 +7690,6 @@ San Marcial
 
 
 
-Porvenir (Uruguai)
 
 
 
@@ -7699,7 +7698,8 @@ Porvenir (Uruguai)
 
 
 
-Constancia (Uruguai)
+
+Constancia
 
 
 
@@ -7707,7 +7707,7 @@ Constancia (Uruguai)
 
 
 
-Chamberlain (Uruguai)
+
 
 
 
@@ -7823,7 +7823,7 @@ Rio Branco
 
 
 
-Paternoster, Cabo Ocidental
+
 
 
 Rio Berg
@@ -8278,7 +8278,6 @@ Cidade de Cockburn
 
 
 
-Tottenham (Nova Gales do Sul)
 
 
 
@@ -8441,7 +8440,8 @@ Tottenham (Nova Gales do Sul)
 
 
 
-Tamberías (Calingasta)
+
+
 
 
 
@@ -8467,7 +8467,7 @@ Media Agua
 
 
 
-São João
+
 Santa Lucia
 Rivadávia
 
@@ -8773,7 +8773,7 @@ Santa Fé
 
 
 
-Esperança
+
 
 
 
@@ -8893,7 +8893,6 @@ Hernandarias
 
 
 
-Quebracho (município)
 
 
 
@@ -8918,7 +8917,6 @@ Quebracho (município)
 
 
 
-Tambores (Uruguai)
 
 
 
@@ -9006,7 +9004,9 @@ Tambores (Uruguai)
 
 
 
-Desvio Erval
+
+
+
 
 
 
@@ -9136,7 +9136,7 @@ Rincão do Cristóvão Pereira
 
 
 
-Queenstown (África do Sul)
+
 
 
 
@@ -9280,7 +9280,6 @@ Port St Johns
 
 
 
-Bentley (Austrália)
 
 
 
@@ -9461,7 +9460,8 @@ Bentley (Austrália)
 
 
 
-Woomera Test Range
+
+
 
 
 
@@ -9660,7 +9660,7 @@ Ilha de Lord Howe
 
 
 
-Rodeio
+
 
 
 
@@ -10004,7 +10004,7 @@ San Jose de Feliciano
 
 
 
-Federação
+
 
 
 
@@ -10212,7 +10212,7 @@ Corte
 
 
 
-Bom Retiro
+
 
 
 
@@ -10888,7 +10888,6 @@ Sanogasta
 
 
 
-Rioja
 
 
 
@@ -10915,7 +10914,6 @@ Rioja
 
 
 
-Recreio
 
 
 
@@ -10930,7 +10928,9 @@ Recreio
 
 
 
-Lucio V. Mansilla (Córdova)
+
+
+
 
 
 
@@ -11006,7 +11006,7 @@ San Francisco del Chanar
 
 
 
-Palo Negro, Santiago del Estero
+
 
 
 
@@ -11194,7 +11194,7 @@ Maçambará
 
 
 
-Vila Kraemer
+
 
 
 
@@ -11332,7 +11332,7 @@ Cerro Chato
 
 
 
-Santa Rita
+
 
 
 
@@ -12205,7 +12205,7 @@ Arraga
 
 
 
-Icaño, Santiago del Estero
+
 
 
 
@@ -12289,7 +12289,7 @@ Santa Lúcia
 
 
 
-Chavarría, Argentina
+
 
 
 
@@ -12541,7 +12541,7 @@ Nhu-Porã
 
 
 
-Capão Grande
+
 
 
 
@@ -12620,7 +12620,7 @@ Pulpito
 
 
 
-Luisinho
+
 
 
 
@@ -13253,7 +13253,7 @@ Lohatla
 
 
 
-Belem
+
 
 
 
@@ -13352,7 +13352,7 @@ Colonia El Simbolar
 
 
 
-Santiago do Estero
+
 
 
 
@@ -13614,7 +13614,7 @@ Resistência
 
 
 
-Margarita Belém
+
 
 
 
@@ -13884,7 +13884,7 @@ Encarnação
 
 
 
-Água Amarela
+
 
 Guatambu
 
@@ -13940,7 +13940,7 @@ Herval d'Oeste
 
 
 
-Divino Espírito Santo
+
 
 
 
@@ -14020,7 +14020,7 @@ Monte Carlo
 
 
 
-Alto Pedras Grandes
+
 
 
 
@@ -14367,7 +14367,7 @@ Pântano do Sul
 
 
 
-Leinster (Austrália)
+
 
 
 
@@ -14554,7 +14554,7 @@ Santa Maria
 
 Tafi del Valle
 Banda del Rio Sali
-São Miguel de Tucumã
+
 
 
 
@@ -14778,7 +14778,7 @@ Três Isletas
 
 
 
-Presidência da Praça
+
 
 
 
@@ -14973,7 +14973,7 @@ Yegros
 
 
 
-Porto Rico
+
 
 
 
@@ -15150,7 +15150,7 @@ Linha Santa Lucia
 
 
 
-Central Putinga
+
 
 
 
@@ -15250,7 +15250,6 @@ Victor Meireles
 
 
 
-Rio do Salto
 
 
 
@@ -15280,7 +15279,8 @@ Rio do Salto
 
 
 
-Barra do Sul
+
+
 
 
 
@@ -15733,7 +15733,7 @@ Ponta do Ouro
 
 
 
-Morven (Austrália)
+
 
 
 
@@ -16208,7 +16208,7 @@ Assunção
 
 
 
-Vila Rica
+
 Sapucai
 
 
@@ -16244,7 +16244,7 @@ Sapucai
 
 
 
-San Cristóbal (Assunção)
+
 
 
 
@@ -16445,7 +16445,6 @@ Itapejara d'Oeste
 
 
 
-Água Azul de Baixo
 
 
 
@@ -16504,7 +16503,6 @@ Itapejara d'Oeste
 
 
 
-São Luiz do Purunã Balsa Nova
 
 
 
@@ -16526,7 +16524,6 @@ São Luiz do Purunã Balsa Nova
 
 
 
-Passo do Pupo
 
 
 
@@ -16549,7 +16546,10 @@ Passo do Pupo
 
 
 
-Ilha das Peças
+
+
+
+
 
 
 
@@ -17607,7 +17607,6 @@ Bandeirantes d'Oeste
 
 
 
-Guarani
 
 
 
@@ -17637,7 +17636,8 @@ Guarani
 
 
 
-Rio Quinze de Baixo
+
+
 
 
 
@@ -18907,7 +18907,6 @@ Nueva Germania
 
 
 
-Jacarei
 
 
 
@@ -19025,7 +19024,8 @@ Jacarei
 
 
 
-Aquidaban
+
+
 
 
 
@@ -19124,11 +19124,9 @@ Pau D'Alho do Sul
 
 
 
-Taquaras
 
 
 
-Santa Terezinha
 
 
 
@@ -19152,7 +19150,6 @@ Santa Terezinha
 
 
 
-Caputera
 
 
 
@@ -19169,7 +19166,6 @@ Caputera
 
 
 
-Santana Nova
 
 
 
@@ -19253,7 +19249,6 @@ Santana Nova
 
 
 
-Tamboré
 
 
 
@@ -19271,7 +19266,6 @@ Tamboré
 
 
 
-Campo Limpo
 
 
 
@@ -19290,7 +19284,13 @@ Campo Limpo
 
 
 
-Caragua
+
+
+
+
+
+
+
 
 
 
@@ -20248,7 +20248,7 @@ Shakwe
 
 
 
-Santa Vitória
+
 
 
 
@@ -20568,7 +20568,6 @@ La Victoria
 
 
 
-Vila Presidente Castelo
 
 
 
@@ -20660,7 +20659,8 @@ Vila Presidente Castelo
 
 
 
-São Sebastião
+
+
 
 
 
@@ -20749,7 +20749,6 @@ Pompeia
 
 
 
-Ribião Júnior
 
 
 
@@ -20804,13 +20803,11 @@ Ribião Júnior
 
 
 
-Tanquinho
 
 
 
 
 
-Guaiquica
 
 
 
@@ -20874,7 +20871,6 @@ Guaiquica
 
 
 
-Ibitiúra
 
 
 
@@ -20899,7 +20895,6 @@ Ibitiúra
 
 
 
-Bicas do Meio
 
 
 
@@ -20969,7 +20964,6 @@ Bicas do Meio
 
 
 
-Bairro de Ipanema
 
 
 
@@ -20986,7 +20980,6 @@ Bairro de Ipanema
 
 
 
-Freguesia (Ilha do Governador)
 
 
 
@@ -21004,7 +20997,6 @@ Freguesia (Ilha do Governador)
 
 
 
-Morro Azul do Tinguá
 
 
 
@@ -21048,22 +21040,30 @@ Morro Azul do Tinguá
 
 
 
-Boa Esperança
 
 
-Bairro de São Pedro
 
 
 
 
-Bicuda Grande
 
 
 
 
 
 
-São José do Rio Preto
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21071,7 +21071,7 @@ Trajano de Moraes
 
 
 
-Búzios
+
 
 
 
@@ -22199,7 +22199,6 @@ Forte Olimpo
 
 
 
-São Luis
 
 
 
@@ -22330,7 +22329,8 @@ São Luis
 
 
 
-Vila Escócia
+
+
 
 
 
@@ -22361,7 +22361,7 @@ Pauliceia
 
 
 
-Mirandopólis
+
 
 
 
@@ -22463,7 +22463,7 @@ Pôrto Ferrão
 
 
 
-Vila do Quadro
+
 
 
 
@@ -22546,12 +22546,6 @@ Luiz Antônio
 
 
 
-Posses
-
-
-
-
-São Gonçalo
 
 
 
@@ -22583,13 +22577,6 @@ São Gonçalo
 
 
 
-Retiro
-
-
-
-
-
-Cana do Reino
 
 
 
@@ -22598,7 +22585,20 @@ Cana do Reino
 
 
 
-Eremita
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22639,7 +22639,7 @@ Rego D'água
 
 
 
-São Tomé das Letras
+
 
 
 
@@ -22666,7 +22666,7 @@ São João del-Rei
 
 
 
-Santa Rita do Rio Abaixo
+
 
 
 
@@ -22723,7 +22723,6 @@ Beija-flor
 
 
 
-Aventureio
 
 
 
@@ -22754,7 +22753,6 @@ Aventureio
 
 
 
-Catinga
 
 
 
@@ -22785,7 +22783,6 @@ Catinga
 
 
 
-São Luiz de Mutuca
 
 
 
@@ -22801,7 +22798,10 @@ São Luiz de Mutuca
 
 
 
-lagoa do siri
+
+
+
+
 Marataízes
 
 
@@ -24081,7 +24081,6 @@ Bandeirantes d'Oeste
 
 
 
-Sao Jose do Rio Preto
 
 
 
@@ -24106,7 +24105,6 @@ Sao Jose do Rio Preto
 
 
 
-Bela Vista
 
 
 
@@ -24180,7 +24178,6 @@ Bela Vista
 
 
 
-Jaguarinho
 
 
 
@@ -24245,12 +24242,10 @@ Jaguarinho
 
 
 
-Água Rasa (bairro)
 
 
 
 
-Perobas
 
 
 
@@ -24269,7 +24264,6 @@ Perobas
 
 
 
-Ribeirão
 
 
 
@@ -24363,7 +24357,13 @@ Ribeirão
 
 
 
-Varginha
+
+
+
+
+
+
+
 
 
 
@@ -24408,20 +24408,16 @@ Atílio Vivácqua
 
 
 
-Estrelado
 
 
 
 
 
-Caparaó Velho
 
-Presidente Soares
 
 
 
 
-Venda
 
 
 
@@ -24451,7 +24447,6 @@ Venda
 
 
 
-São Sebastião do Paraju
 
 
 
@@ -24559,12 +24554,17 @@ São Sebastião do Paraju
 
 
 
-Toteng (Ngamiland)
+
+
+
+
+
+
 
 Tsao
 
 
-Makalamabedi (Ngamiland East)
+
 
 
 Komana
@@ -24600,7 +24600,7 @@ Komana
 
 
 Dukwi
-Sowa, Botswana
+
 
 
 
@@ -25027,7 +25027,7 @@ Mahebourg
 
 
 
-Saint Pierre (Maurícia)
+
 
 Porto Luís
 
@@ -25701,7 +25701,6 @@ Ráimundo
 
 
 
-União
 
 
 
@@ -25774,7 +25773,6 @@ União
 
 
 
-Altolândia
 
 
 
@@ -25787,7 +25785,9 @@ Altolândia
 
 
 
-Quilombo
+
+
+
 
 
 
@@ -25805,7 +25805,6 @@ Quilombo
 Capivari dos Eleutérios
 
 
-Passagem
 
 
 
@@ -25841,7 +25840,8 @@ Passagem
 
 
 
-Onça de Pitangui
+
+
 
 
 
@@ -25908,26 +25908,26 @@ Pompeu
 
 
 
-Riacho Fundo
 
 
 
 
 
 
-São José
-Santa Bárbara
-
-
-
-Santa Rita
-
-Santa Luzia
 
 
 
 
-Piedade
+
+
+
+
+
+
+
+
+
+
 Pingo-d'Água
 
 
@@ -25947,15 +25947,15 @@ Pingo-d'Água
 
 
 
-Esmeralda
 
 
 
 
 
 
-Santa Bárbara
-Nananuque
+
+
+
 
 
 
@@ -25980,26 +25980,6 @@ Suiço
 
 
 
-Imbé
-
-
-
-
-
-Bom Jesus
-
-
-
-
-Bananal do Rio
-
-
-
-
-
-
-
-Eme
 
 
 
@@ -26014,7 +25994,27 @@ Eme
 
 
 
-São Roque
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Córrego d'Água
 
@@ -26041,7 +26041,7 @@ Córrego d'Água
 
 
 
-São Domingos
+
 
 
 
@@ -26255,7 +26255,7 @@ Ponte Birchenough
 
 
 
-Cashel, Zimbabwe
+
 
 
 
@@ -27152,7 +27152,6 @@ Ponte do Púnguè
 
 
 
-Novislândia
 
 
 
@@ -27169,7 +27168,6 @@ Novislândia
 
 
 
-Avantiguara
 
 
 
@@ -27190,7 +27188,6 @@ Avantiguara
 
 
 
-Bom Jesus
 
 
 
@@ -27220,7 +27217,10 @@ Bom Jesus
 
 
 
-Areião
+
+
+
+
 
 
 
@@ -27250,7 +27250,6 @@ Olhos-d'água
 
 
 
-Chapadão
 
 
 
@@ -27271,7 +27270,6 @@ Chapadão
 
 
 
-Pântano
 
 
 
@@ -27284,7 +27282,6 @@ Pântano
 
 
 
-Patos
 
 
 
@@ -27321,10 +27318,13 @@ Patos
 
 
 
-Salto
-Ponte do Paraúna
 
-Picão
+
+
+
+
+
+
 
 
 
@@ -27341,7 +27341,6 @@ Picão
 Santa Bárbara
 
 
-Ouro Fino
 
 
 
@@ -27353,7 +27352,6 @@ Ouro Fino
 
 
 
-Tijucal
 
 
 
@@ -27361,23 +27359,19 @@ Tijucal
 
 
 
-Casa de Telha
 
 
 
 
 
 
-Biribiri
 
 
 
-Couto de Magalhães
 
 
 
 
-Penha
 
 
 
@@ -27385,7 +27379,6 @@ Penha
 
 
 
-Chonin de Cima
 
 
 
@@ -27395,7 +27388,6 @@ Chonin de Cima
 
 
 
-Baguari
 
 
 
@@ -27405,7 +27397,6 @@ Baguari
 
 
 
-Santa Luzia
 
 
 
@@ -27418,16 +27409,25 @@ Santa Luzia
 
 
 
-Bom Jesus da Floresta
 
 
 
-Cherokee
 
 
 
 
-Limeira
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27453,20 +27453,6 @@ Cachoeira do Aranã
 
 
 
-São Roque
-
-
-Córrego Águas Claras
-
-
-
-
-
-
-
-Santa Leocádia
-
-Café Ralo
 
 
 
@@ -27475,15 +27461,29 @@ Café Ralo
 
 
 
-Sobradinho
-Patrimônio do Pinheiro
 
 
 
 
 
 
-Floreste do Sul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -28442,7 +28442,6 @@ Faa'a
 
 
 
-quechua
 
 
 
@@ -28521,7 +28520,8 @@ quechua
 
 
 
-Independencia (Bolívia)
+
+
 
 
 
@@ -28972,7 +28972,6 @@ Olho-d'Água
 
 
 
-São Miguel
 
 
 
@@ -29003,10 +29002,11 @@ São Miguel
 
 
 
-Lagoa
 
 
-Brasilândia
+
+
+
 
 
 
@@ -29017,20 +29017,6 @@ Brasilândia
 Olhos d'Água do Oeste
 
 
-Paredão
-
-
-Fazenda Gama 1
-
-
-
-
-
-Pedras de Santana
-
-
-
-Buritis
 
 
 
@@ -29049,12 +29035,26 @@ Buritis
 
 
 
-Mercês de Diamantina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Tome
 
 
 
-Abadia
+
 
 
 
@@ -29080,7 +29080,6 @@ Bocaiuva
 
 
 
-Palmeira do Resplendor
 
 
 
@@ -29090,12 +29089,9 @@ Palmeira do Resplendor
 
 
 
-Monte Belo
 
-Lambari
 
 
-Pau de Linho
 
 
 
@@ -29105,7 +29101,6 @@ Pau de Linho
 
 
 
-Chapada
 
 
 
@@ -29115,7 +29110,6 @@ Chapada
 
 
 
-Baixinha de Todos os Santos
 
 
 
@@ -29152,7 +29146,6 @@ Baixinha de Todos os Santos
 
 
 
-Itabalana
 
 
 
@@ -29164,7 +29157,6 @@ Itabalana
 
 
 
-Betinho
 
 
 
@@ -29188,7 +29180,15 @@ Betinho
 
 
 
-Pasto da Mata
+
+
+
+
+
+
+
+
+
 
 
 
@@ -29205,13 +29205,13 @@ Pasto da Mata
 
 
 Duque de Caxias
-Marinho
 
 
-Arraial Pouso Alegre
+
+
 
 Maçaranduba
-São Francisco
+
 
 
 
@@ -30190,8 +30190,8 @@ Fénérive Est
 
 
 
-Praia de Wongaling
-Praia da Missão
+
+
 
 
 
@@ -30870,7 +30870,7 @@ Tiwanaku
 
 
 
-Rio Alegre
+
 
 
 
@@ -31036,7 +31036,7 @@ Cachoeirão
 
 
 
-Santa Bárbara
+
 
 
 
@@ -31058,7 +31058,6 @@ Terezópolis de Goiás
 
 
 
-Taquaral
 
 
 
@@ -31078,7 +31077,8 @@ Taquaral
 
 
 
-Mocambinho
+
+
 
 
 
@@ -31098,14 +31098,14 @@ Olhos D'Água
 
 
 
-Palmital
 
 
 
 
 
 
-PAD-DF
+
+
 
 
 
@@ -31129,7 +31129,7 @@ PAD-DF
 Porto do Barracão
 
 
-Capão Redondo
+
 
 
 
@@ -31176,7 +31176,6 @@ São Luis de Minas
 
 
 
-Icarai
 
 
 
@@ -31200,7 +31199,6 @@ Icarai
 
 
 
-Mucambo Firme
 
 
 
@@ -31242,8 +31240,6 @@ Mucambo Firme
 
 
 
-Cancela
-Lagoa do Baixo
 
 
 
@@ -31255,7 +31251,6 @@ Lagoa do Baixo
 
 
 
-Monte Belo
 
 
 
@@ -31267,7 +31262,6 @@ Monte Belo
 
 
 
-Pasmado
 
 
 
@@ -31288,7 +31282,6 @@ Pasmado
 
 
 
-Agua Boa
 
 
 
@@ -31297,7 +31290,14 @@ Agua Boa
 
 
 
-Balbinópolis
+
+
+
+
+
+
+
+
 
 
 
@@ -31345,7 +31345,6 @@ Corumbau
 
 
 
-Cajuite
 
 
 
@@ -31368,7 +31367,8 @@ Cajuite
 
 
 
-Itagi
+
+
 
 
 
@@ -33140,15 +33140,13 @@ Santo Antônio de Leverger
 
 
 
-Malhador
+
 Ranchão
 
 
 
-Arturlândia
 
 
-Vila São José
 
 
 
@@ -33168,7 +33166,6 @@ Vila São José
 
 
 
-Riacho Fundo I
 
 
 
@@ -33198,16 +33195,12 @@ Riacho Fundo I
 
 
 
-Cruziero
 
-SCIA
 
 
-Núcleo Rural Rio Preto
 
 
 
-Santos Dumont
 
 
 
@@ -33242,7 +33235,6 @@ Santos Dumont
 
 
 
-Goiaminas
 
 
 
@@ -33260,7 +33252,15 @@ Goiaminas
 
 
 
-Bom Jesus de Minas
+
+
+
+
+
+
+
+
+
 
 
 
@@ -33305,7 +33305,6 @@ Olhos d'Água do Bom Jesus
 
 
 
-Poções
 
 
 
@@ -33329,11 +33328,12 @@ Poções
 
 
 
-Serra Branca
 
 
 
-Barra da Alegria
+
+
+
 
 
 
@@ -33354,7 +33354,6 @@ Cana Brava
 
 
 
-Maristela
 
 
 
@@ -33367,9 +33366,7 @@ Maristela
 
 
 
-Ponto de Santa Cruz
 
-Mandacaru
 
 
 
@@ -33395,7 +33392,6 @@ Mandacaru
 
 
 
-Graças
 
 
 
@@ -33403,7 +33399,6 @@ Graças
 
 
 
-Boa Vista da Tapera
 
 
 
@@ -33450,7 +33445,12 @@ Boa Vista da Tapera
 
 
 
-Pedra do Una
+
+
+
+
+
+
 
 
 
@@ -34632,7 +34632,6 @@ Ilhas Ofu-Olosega
 
 
 
-Placa de Nazca
 
 
 
@@ -34776,7 +34775,6 @@ Placa de Nazca
 
 
 
-Azángaro (cidade)
 
 
 
@@ -34813,7 +34811,9 @@ Azángaro (cidade)
 
 
 
-Putina (cidade)
+
+
+
 
 
 
@@ -35265,20 +35265,20 @@ San Pedro de los Canichanas
 
 
 
-Muquém
 
 
 
 
-Macedo
-Indianópolis
 
 
 
-Colinaçu
 
 
-Água Fria
+
+
+
+
+
 
 
 
@@ -35494,7 +35494,7 @@ Vargem d'Areia
 
 
 
-São Jorgé dos Ilhéos
+
 
 
 
@@ -36396,7 +36396,7 @@ Luia-Ponte
 
 
 
-Distrito de Mossuril
+
 
 
 
@@ -36816,7 +36816,7 @@ Aiacucho
 
 
 
-San Miguel (cidade de La Mar)
+
 
 
 
@@ -37110,18 +37110,6 @@ San Joaquin
 
 
 
-Comunidade São Vicente Palotti
-
-
-
-
-
-
-
-
-
-
-Comunidade São Vicente Palotti
 
 
 
@@ -37169,7 +37157,19 @@ Comunidade São Vicente Palotti
 
 
 
-Boa Esperança
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -37220,11 +37220,9 @@ Garapu
 
 
 
-Barreiro
 
 
 
-Cajueiro
 
 
 
@@ -37232,22 +37230,18 @@ Cajueiro
 
 
 
-São Vicente
 
 
 
 
-Montividiu
 
 
 
 
 
 
-Tapa-Ôlho
 
 
-Engenho
 
 
 
@@ -37297,12 +37291,17 @@ Engenho
 
 
 
-Cana Brava
+
+
+
+
+
+
+
 Riacho d'Água
 
 
 
-Taboleirinho
 
 
 
@@ -37314,18 +37313,13 @@ Taboleirinho
 
 
 
-Agrovila 14
 
 
 
 
-Agrovila 10
 
-Agrovila 05
 
-Agrovila 06
 
-Agrovila 01
 
 
 
@@ -37350,7 +37344,6 @@ Agrovila 01
 
 
 
-Barra
 
 
 
@@ -37389,9 +37382,16 @@ Barra
 
 
 
-Baraúnas
 
-Lapinha Nova
+
+
+
+
+
+
+
+
+
 
 
 
@@ -37422,7 +37422,7 @@ Lapinha Nova
 
 
 Cajazeira
-Lagedo do Tabocal
+
 
 
 
@@ -38065,7 +38065,7 @@ Lilongué
 
 
 
-Dowa (cidade)
+
 
 
 
@@ -38869,7 +38869,6 @@ Santo Antônio d'Oeste
 
 
 
-Aldeia 20 de Setembro
 
 
 
@@ -38881,7 +38880,6 @@ Aldeia 20 de Setembro
 
 
 
-Grosândia
 
 
 
@@ -38904,7 +38902,6 @@ Grosândia
 
 
 
-Santo Antônio do Rio das Mortes
 
 
 
@@ -38912,7 +38909,6 @@ Santo Antônio do Rio das Mortes
 
 
 
-Fazenda Varjadão
 
 
 
@@ -38945,7 +38941,11 @@ Fazenda Varjadão
 
 
 
-Mimosa dos Marinhos
+
+
+
+
+
 
 
 
@@ -38966,7 +38966,6 @@ Luís Eduardo Magalhães
 
 
 
-Água Clara
 
 
 
@@ -38991,7 +38990,6 @@ Luís Eduardo Magalhães
 
 
 
-Riacho dos Porcos
 
 
 
@@ -39010,7 +39008,6 @@ Riacho dos Porcos
 
 
 
-Muquém de São Francisco
 
 
 
@@ -39055,7 +39052,10 @@ Muquém de São Francisco
 
 
 
-Redenção
+
+
+
+
 
 
 
@@ -39075,7 +39075,7 @@ Olho-d'Água do Basílio
 
 
 
-Afrânio Peixoto
+
 
 
 
@@ -39149,7 +39149,7 @@ Segredo
 
 
 
-Vila São Vicente
+
 
 
 
@@ -40564,7 +40564,6 @@ Alta Floresta d’Oeste
 
 
 
-Novo Horizonte
 
 
 
@@ -40640,7 +40639,6 @@ Novo Horizonte
 
 
 
-Vila Pontinópolis
 
 
 
@@ -40658,7 +40656,6 @@ Vila Pontinópolis
 
 
 
-São Valério
 
 
 
@@ -40715,7 +40712,10 @@ São Valério
 
 
 
-Duas Pontas
+
+
+
+
 
 
 
@@ -40771,7 +40771,7 @@ Galo-d'água
 
 
 
-Furado
+
 
 
 
@@ -40927,12 +40927,6 @@ Cobe
 
 
 
-Itatiaia do Alto Bonito
-
-
-
-
-Coronel João Borges
 
 
 
@@ -40954,7 +40948,13 @@ Coronel João Borges
 
 
 
-Mombaça
+
+
+
+
+
+
+
 
 
 
@@ -42044,7 +42044,7 @@ Marere
 
 
 
-Poti
+
 
 
 
@@ -42170,7 +42170,6 @@ Guajará-Mirim
 
 
 
-Vila lata
 
 
 
@@ -42194,7 +42193,8 @@ Vila lata
 
 
 
-Jacinópolis
+
+
 
 
 
@@ -42400,7 +42400,7 @@ São José
 
 
 
-Lameirão
+
 
 
 
@@ -42445,7 +42445,7 @@ Lameirão
 Lajes
 
 
-Mocambo do Vento
+
 
 
 
@@ -42500,7 +42500,7 @@ Lagoa Trinta e Três
 
 
 
-Angico
+
 Cana-Brava
 
 
@@ -42510,7 +42510,6 @@ Cana-Brava
 
 
 
-Brejão da Caatinga
 
 
 
@@ -42629,7 +42628,8 @@ Brejão da Caatinga
 
 
 
-Coronel João Sá
+
+
 
 
 
@@ -43932,7 +43932,6 @@ Seringal California
 
 
 
-Triunfo
 
 
 
@@ -43960,7 +43959,6 @@ Triunfo
 
 
 
-São Miguel
 
 
 
@@ -44001,10 +43999,8 @@ São Miguel
 
 
 
-Extrema de Rondônia
 
 
-Vila Nova Califórnia
 
 
 
@@ -44050,7 +44046,6 @@ Vila Nova Califórnia
 
 
 
-Triunfo
 
 
 
@@ -44089,7 +44084,6 @@ Triunfo
 
 
 
-Três Fronteiras
 
 
 
@@ -44098,7 +44092,13 @@ Três Fronteiras
 
 
 
-Panelas
+
+
+
+
+
+
+
 
 
 
@@ -44137,9 +44137,6 @@ São José do Apui
 
 
 
-Barreira Branca
-
-Cidade Vale do Rio Cristalino
 
 
 
@@ -44157,7 +44154,10 @@ Cidade Vale do Rio Cristalino
 
 
 
-Tabocão
+
+
+
+
 
 
 
@@ -44256,11 +44256,11 @@ Pau D’arco
 
 
 
-Comandante
 
-Morro Cabeçano no Tempo
 
-Caraíba de Santa Tereza
+
+
+
 
 
 Xique-xique
@@ -44274,7 +44274,6 @@ Xique-xique
 
 
 
-Anjico
 
 
 
@@ -44293,7 +44292,8 @@ Anjico
 
 
 
-Angico dos Dias
+
+
 
 
 Jatobá
@@ -44305,7 +44305,6 @@ Jatobá
 
 
 
-Bom Jardim
 
 
 
@@ -44332,7 +44331,8 @@ Bom Jardim
 
 
 
-Cacimbas
+
+
 
 
 
@@ -44435,7 +44435,7 @@ Sítio do Tará
 
 
 
-Agrovila Aj 1
+
 
 
 
@@ -44473,22 +44473,6 @@ Riacho Seco
 
 
 
-Povoado Quandu
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Feira Nova
 
 
 
@@ -44505,7 +44489,23 @@ Feira Nova
 
 
 
-Major Izidoro
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -45698,7 +45698,6 @@ Porto Moresby
 
 
 
-Aldeia de Atafu
 
 
 
@@ -45735,7 +45734,8 @@ Aldeia de Atafu
 
 
 
-Santiago de Chuco (cidade)
+
+
 
 
 
@@ -45970,8 +45970,6 @@ Seringal Paraiso
 
 
 
-Anori
-Vitoria
 
 
 
@@ -46075,7 +46073,6 @@ Vitoria
 
 
 
-Goiani dos Campos
 
 
 
@@ -46196,7 +46193,6 @@ Goiani dos Campos
 
 
 
-Caxé
 
 
 
@@ -46227,9 +46223,7 @@ Caxé
 
 
 
-Poço do Arroz
 
-Lagoa do Barro
 
 
 
@@ -46280,7 +46274,13 @@ Lagoa do Barro
 
 
 
-Antonópolis
+
+
+
+
+
+
+
 Videu
 
 
@@ -46338,11 +46338,11 @@ Belém do São Francisco
 
 
 
-Barra do Silva
 
 
 
-Carnaubeira
+
+
 
 
 
@@ -46402,7 +46402,6 @@ Carnaubinha
 
 
 
-Água Branca
 
 
 
@@ -46428,7 +46427,6 @@ Carnaubinha
 
 
 
-São Caetano
 
 
 
@@ -46477,7 +46475,9 @@ São Caetano
 
 
 
-Cajazeira
+
+
+
 
 
 
@@ -46603,7 +46603,7 @@ Samba Caju
 
 
 
-Aldeia Nova (Cuanza Norte)
+Aldeia Nova
 
 
 
@@ -48159,7 +48159,6 @@ Lautém
 
 Savave
 Funafala
-Fongafale
 
 
 
@@ -48197,7 +48196,6 @@ Fongafale
 
 
 
-Cajabamba (cidade)
 
 
 
@@ -48205,7 +48203,6 @@ Cajabamba (cidade)
 
 
 
-Cascas (cidade)
 
 
 
@@ -48321,7 +48318,10 @@ Cascas (cidade)
 
 
 
-Montreal
+
+
+
+
 
 
 
@@ -48405,7 +48405,7 @@ Boca Do Rio Preto
 
 
 
-Igualdade
+
 
 
 
@@ -48677,7 +48677,6 @@ São Lourenço
 
 
 
-Bom Jesus de Itaueira
 
 
 
@@ -48776,7 +48775,8 @@ Bom Jesus de Itaueira
 
 
 
-Desapregados
+
+
 
 
 
@@ -48836,7 +48836,7 @@ Carcará
 
 
 
-Serrote da Guia
+
 
 
 
@@ -49012,7 +49012,7 @@ Matureia
 
 
 
-Rio Doce I
+
 
 
 
@@ -49967,7 +49967,7 @@ Moba
 
 
 
-Banjaran, Banjaran, Bandung
+
 
 
 
@@ -50169,7 +50169,7 @@ Joguejacarta
 
 
 
-Ngawi (cidade)
+
 
 
 
@@ -50736,11 +50736,11 @@ Tucume
 
 
 
-Yauyucan (Santa Cruz)
+Yauyucan
 
 
 Santa Cruz de Succhabamba
-Uticyacu (Santa Cruz)
+
 
 
 
@@ -50954,7 +50954,6 @@ Adelia
 
 
 
-Ponta do Flechal
 
 
 
@@ -51006,7 +51005,8 @@ Ponta do Flechal
 
 
 
-Nereu
+
+
 
 
 
@@ -51280,7 +51280,7 @@ Várzea do Pau d'Arco
 
 
 
-Janessaré
+
 
 
 
@@ -53211,7 +53211,6 @@ Piúra
 
 
 
-Huancabamba (cidade)
 
 
 
@@ -53230,7 +53229,6 @@ Huancabamba (cidade)
 
 
 
-Jaén (distrito)
 
 
 
@@ -53368,7 +53366,9 @@ Jaén (distrito)
 
 
 
-Porto de Itatuba
+
+
+
 
 
 
@@ -53485,7 +53485,6 @@ Cuiú-cuiú
 
 
 
-Vila Sudoeste
 
 
 
@@ -53512,7 +53511,8 @@ Vila Sudoeste
 
 
 
-Santa Fé
+
+
 
 
 
@@ -53724,7 +53724,7 @@ Bela Estrela
 
 
 
-PA Jaqueira
+
 
 
 
@@ -53992,7 +53992,7 @@ Raposo
 
 
 
-Assu
+
 
 
 
@@ -54040,7 +54040,7 @@ Novo Oriente
 
 
 
-Agrovila do Projeto de Assentamento Quilombo dos Palmares
+
 
 
 
@@ -56256,7 +56256,6 @@ Olho d'Água das Cunhãs
 
 
 
-Conceição
 
 
 
@@ -56443,7 +56442,8 @@ Conceição
 
 
 
-Loango (República do Congo)
+
+
 
 
 
@@ -58207,7 +58207,6 @@ El Guabo
 
 
 
-Bananal
 
 
 
@@ -58246,7 +58245,8 @@ Bananal
 
 
 
-Japo
+
+
 
 
 
@@ -58355,7 +58355,7 @@ Cacau Pirera
 
 Novo Ceú
 
-Madeireira
+
 
 
 
@@ -58559,7 +58559,7 @@ São Pedro do Carú
 
 
 
-Agrovila do PA Ouro
+
 
 
 
@@ -58674,7 +58674,6 @@ Baixa d'Água
 
 
 
-São João
 
 
 
@@ -58692,7 +58691,8 @@ São João
 
 
 
-Gorgonha
+
+
 
 
 
@@ -59049,7 +59049,7 @@ Itapajé
 
 
 
-Província de Bandundu
+
 
 
 
@@ -60814,7 +60814,7 @@ Roca
 
 
 
-Mirapenima
+
 
 
 
@@ -60862,25 +60862,6 @@ Itapeaçu
 
 
 
-Borralho
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Vila Corvalho
 
 
 
@@ -60910,7 +60891,6 @@ Vila Corvalho
 
 
 
-Maripa
 
 
 
@@ -60923,7 +60903,27 @@ Maripa
 
 
 
-Curuá-Una
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Guarana
 
@@ -61006,7 +61006,7 @@ Tambai
 
 
 
-Arimandeua
+
 
 
 
@@ -61082,7 +61082,6 @@ Nova Gloria
 
 
 
-Núcleo 11 da Colone
 
 
 
@@ -61101,7 +61100,6 @@ Núcleo 11 da Colone
 
 
 
-Guilherme
 
 
 
@@ -61161,7 +61159,9 @@ Guilherme
 
 
 
-Queimado
+
+
+
 
 
 
@@ -62108,7 +62108,7 @@ Ciangugu
 
 
 
-Antiga Cidade de Lamu
+
 
 
 
@@ -63179,7 +63179,7 @@ Itaquera
 
 Nova Uniao II
 
-Rumo Certo
+
 
 
 
@@ -63216,7 +63216,7 @@ Jacaré
 
 
 
-Poção
+
 
 
 
@@ -63408,7 +63408,7 @@ Igarapé-açu
 
 
 
-Jordão
+
 
 
 
@@ -65511,7 +65511,6 @@ El Coca
 
 
 
-São Gabriel
 
 
 
@@ -65546,7 +65545,8 @@ São Gabriel
 
 
 
-Janari
+
+
 
 
 
@@ -67394,7 +67394,7 @@ Quinindé
 
 
 
-Cayambe (Equador)
+
 
 
 
@@ -67592,7 +67592,7 @@ Maracaja
 
 
 
-Taracuá
+
 
 
 
@@ -68431,7 +68431,7 @@ Campala
 
 
 
-Cidade de Kira
+
 
 
 
@@ -69637,15 +69637,14 @@ Florência
 
 
 
-Cipo Poço
-Uacari
+
+
 
 
 Uariramba
 
 
 
-Loiro Poço
 
 
 
@@ -69693,7 +69692,8 @@ Loiro Poço
 
 
 
-São Luiz do Anauá
+
+
 
 
 
@@ -72708,7 +72708,7 @@ Pasirpanjang
 
 
 
-Tongging, Merek, Karo
+
 
 
 
@@ -73390,7 +73390,7 @@ La Uribe
 
 
 
-Vila Reislândia
+
 
 
 
@@ -75747,7 +75747,7 @@ Emohua
 
 
 
-Bori (Nigéria)
+
 
 
 
@@ -75807,7 +75807,7 @@ Porto Harcourt
 
 
 
-Calabar (Nigéria)
+
 
 
 
@@ -77040,7 +77040,7 @@ Malé
 
 
 
-Calang, Aceh Jaya
+
 
 
 
@@ -77977,7 +77977,7 @@ Nova Amsterdã
 
 
 
-Greenville (Libéria)
+
 
 
 
@@ -79896,7 +79896,7 @@ Brayan Lepas
 
 
 
-Penang
+
 
 
 
@@ -80978,7 +80978,7 @@ Monróvia
 
 
 
-Zou (Costa do Marfim)
+
 
 
 
@@ -82514,7 +82514,7 @@ Kaga Bandoro
 
 
 
-Bor (Sudão do Sul)
+
 
 
 
@@ -83004,7 +83004,7 @@ Kotte
 
 
 
-Hatton (Siri Lanka)
+
 
 
 
@@ -83259,7 +83259,7 @@ Lamitan
 
 
 
-Cidade de Zamboanga
+
 
 
 
@@ -84612,7 +84612,7 @@ Yekepa
 
 
 
-Segu
+
 
 
 
@@ -85243,7 +85243,7 @@ Effon-Alaiye
 
 
 
-Ota
+
 
 
 
@@ -85295,7 +85295,7 @@ Ado Ekiti
 
 
 
-Oye (Nigéria)
+Oye
 
 
 
@@ -86647,7 +86647,7 @@ Cândia
 
 
 
-Cidade Antiga de Sigiriya
+
 
 
 
@@ -86689,7 +86689,6 @@ Eravur
 
 
 
-Cidade Antiga de Polonnaruva
 
 
 
@@ -86831,7 +86830,8 @@ Cidade Antiga de Polonnaruva
 
 
 
-Cidade do Cotabato
+
+
 
 
 
@@ -86910,7 +86910,7 @@ Bayang
 
 
 
-Dábau
+Davao
 
 
 
@@ -86932,7 +86932,7 @@ Presidente Roxas
 
 
 
-Vissaias
+
 
 
 
@@ -87690,7 +87690,7 @@ Ciudad de Nutrias
 
 
 
-Arismendi (cidade)
+
 
 
 
@@ -88045,7 +88045,7 @@ Barrancas del Orinoco
 
 
 
-Waterloo (Serra Leoa)
+
 
 
 
@@ -89130,7 +89130,6 @@ Sokode
 
 
 
-Obi (Nassaraua)
 
 
 
@@ -89497,7 +89496,8 @@ Obi (Nassaraua)
 
 
 
-Doba (Chade)
+
+
 
 
 
@@ -90805,7 +90805,7 @@ Vavuiya
 
 Bataraza
 
-Ponto de Brooke
+
 
 
 Rizal
@@ -91151,7 +91151,7 @@ Gamu
 
 
 
-Ilha Grande
+
 
 
 
@@ -91418,7 +91418,6 @@ San Rafael de Carvajal
 
 
 
-Campo Elías (cidade)
 
 
 
@@ -91532,7 +91531,8 @@ Campo Elías (cidade)
 
 
 
-Las Vegas (Venezuela)
+
+
 
 Cojedito
 
@@ -91739,7 +91739,7 @@ Valle De La Pascua
 
 
 
-Municipio Santa Ana
+
 
 
 
@@ -92437,7 +92437,7 @@ Congue
 
 
 
-Gogo (Costa do Marfim)
+
 
 
 
@@ -93304,7 +93304,7 @@ Garua
 
 
 
-Pala (Chade)
+
 
 
 
@@ -95391,7 +95391,7 @@ San Rafael del Moján
 
 
 
-Municipio Montalbán
+
 
 
 
@@ -95435,7 +95435,7 @@ Palma Sola
 
 
 
-Municipio San Casimiro
+
 
 
 
@@ -95458,7 +95458,7 @@ Valência
 
 
 Tejerias
-San Diego (San Diego)
+
 
 
 
@@ -95488,7 +95488,7 @@ Ocumare
 
 
 
-Municipio Lander
+
 
 
 
@@ -95503,7 +95503,7 @@ Santa Lúcia
 
 San Antonio de los Altos
 
-Municipio El Hatillo
+
 
 Nuestra Señora del Rosario de Baruta
 
@@ -95514,7 +95514,7 @@ Nuestra Señora del Rosario de Baruta
 
 
 
-Municipio Chacao
+
 
 
 
@@ -95657,7 +95657,7 @@ Penal
 
 
 
-Río Claro (Trinidad e Tobago)
+Río Claro
 
 
 
@@ -98705,7 +98705,7 @@ Guihulngan
 Talíssai
 
 Pinamungajan
-Cidade do Lapu-Lapu
+
 
 
 Cidade de Cebu
@@ -99047,7 +99047,7 @@ Santa Cruz de Los Taques
 
 
 
-Cidade de Píritu
+
 
 
 
@@ -99752,7 +99752,7 @@ Bobo Dioulasso
 
 
 
-Koundougou (departamento)
+
 
 
 
@@ -100608,7 +100608,7 @@ Bagré
 
 
 
-Mora (Camarões)
+
 
 
 
@@ -101190,7 +101190,7 @@ Kaduqli
 
 
 
-Renk (Sudão)
+
 
 
 
@@ -103369,7 +103369,7 @@ Iorosso
 Dedougou
 
 
-Hagenia
+
 
 
 
@@ -105479,7 +105479,7 @@ Panapakkam
 
 
 
-Darwha
+
 
 
 
@@ -105996,7 +105996,7 @@ Sergio Osmeña Sr.
 
 
 
-Cidade de Sorsogon
+
 
 
 
@@ -106325,7 +106325,7 @@ Alamikamba
 
 
 
-Choiseul, Santa Luzia
+
 Soufriere
 
 
@@ -106342,7 +106342,7 @@ Soufriere
 
 
 
-Groenlândia
+
 
 
 
@@ -107023,7 +107023,7 @@ Segou
 
 
 
-Barani (departamento)
+
 
 
 
@@ -109302,7 +109302,7 @@ Sullurpeta
 
 
 
-cidade de Chomburi
+
 
 
 
@@ -109513,7 +109513,7 @@ Sisofon
 
 
 
-Phnum Srok (cidade)
+
 
 
 
@@ -110209,7 +110209,7 @@ Santa Rita
 
 
 Jesus de Otoro
-Vallecillo (Francisco Morazán)
+
 
 
 
@@ -110375,7 +110375,7 @@ Forte de França
 
 Vila de São Filippe
 Ribeira Grande de Santiago (Cidade Velha)
-Cidade da Praia
+
 
 
 
@@ -110413,7 +110413,7 @@ Joal-Fadiout
 
 
 
-Região de Fatick
+
 
 
 
@@ -112211,7 +112211,7 @@ Al Hudaydah
 
 
 
-Cidade Histórica de Zabid
+Zabid
 
 
 
@@ -113955,7 +113955,7 @@ Soufriére
 
 
 
-São José
+
 
 
 
@@ -116170,7 +116170,7 @@ Tam Ky
 
 
 
-Cidade Antiga de Hoi An
+
 
 
 
@@ -116752,7 +116752,7 @@ Comitán de Domínguez
 
 
 
-Bella Vista, Belize
+
 
 
 Mango Creek
@@ -116780,7 +116780,6 @@ Mango Creek
 
 
 
-São Petersburgo
 
 
 
@@ -116804,14 +116803,15 @@ São Petersburgo
 
 
 
-
-Tarrafal
 
 
 Tarrafal
 
 
-Fajã de Baixo (Cabo Verde)
+Tarrafal
+
+
+Fajã de Baixo
 
 
 
@@ -118558,7 +118558,7 @@ Martabão
 
 
 
-Cidade Kaisǭn Phomvihān
+
 
 
 
@@ -118708,7 +118708,7 @@ Danang
 
 
 
-Cidade de Alaminos
+
 
 
 
@@ -119354,7 +119354,7 @@ San Ignacio/Santa Elena
 
 
 Santa Martha
-Armenia, Belize
+
 
 
 
@@ -119430,7 +119430,7 @@ Santa Cruz
 
 
 
-Charlestown (São Cristóvão e Neves)
+
 
 
 
@@ -119958,7 +119958,7 @@ Dapoli
 
 
 
-Mandangad marathi
+
 
 
 
@@ -120386,7 +120386,7 @@ Narsipatnam
 Vishakhapatnam
 
 
-Visagapatão
+
 
 
 
@@ -120927,7 +120927,7 @@ Ramon
 
 
 
-Cidade Histórica de Vigan
+
 
 
 
@@ -122085,20 +122085,20 @@ Loiza
 
 
 
-Oeste Final, Anguilla
-Blowing Pont, Anguilla
-Hill Sul, Anguilla
+
+
+
 Sandy Ground
-Monte George, Anguilla
-Monte Nord, Anguilla
-Quarter, Anguilla
 
-Terra Pedregosa
 
-Sandy Hil, Anguilla
-Lado Norte, Anguilla
-Ilha Harbor, Anguilla
-Fim Leste, Anguilla
+
+
+
+
+
+
+
+
 
 
 
@@ -123726,7 +123726,7 @@ Tangamandapio
 
 
 
-Município de Tuzantla
+
 
 
 
@@ -124002,7 +124002,7 @@ Coscomatepec
 
 
 
-Perote (cidade)
+
 
 
 
@@ -124303,7 +124303,7 @@ Cabo Haitiano
 
 
 
-Porto-da-Paz
+
 
 
 
@@ -126552,7 +126552,7 @@ San Miguel de Cozumel
 
 
 
-El Cobre (Cuba)
+
 
 
 
@@ -126980,7 +126980,7 @@ Satana
 
 
 Khuldabad
-Grutas de Ellora
+
 
 
 
@@ -128184,7 +128184,7 @@ Ha Long
 
 
 
-Chengmai
+
 
 
 
@@ -128869,7 +128869,7 @@ Sancti Spiritus
 
 
 
-Zoug
+
 
 
 
@@ -128944,7 +128944,7 @@ Uádi Halfa
 
 
 
-Bara (Arábia Saudita)
+Bara
 Meca
 Jidá
 
@@ -129395,7 +129395,7 @@ Jalgaon
 
 
 
-Shahpur (Madhya Pradesh)
+Shahpur
 Raver
 
 
@@ -130567,7 +130567,7 @@ Uông Bí
 
 
 
-Bac Ninh (cidade)
+Bac Ninh
 
 
 
@@ -131193,7 +131193,7 @@ Pinar del Rio
 
 San Jose de las Lajas
 
-Cabañas (Cuba)
+
 
 
 
@@ -131350,16 +131350,16 @@ Ilhota Guillermo
 
 
 
-Colina do Coronel
 
 
 
 
-Baía de Masons
 
 
 
-Baía de Abraham
+
+
+
 
 
 
@@ -131483,7 +131483,7 @@ Rabigh
 
 
 
-Adão (Omã)
+
 
 
 
@@ -131510,7 +131510,7 @@ Adão (Omã)
 Nizwa
 Izki
 
-Forte de Bahla
+
 
 
 
@@ -131958,7 +131958,7 @@ Bagli
 
 
 
-Shahpur (Betul)
+Shahpur
 
 
 
@@ -132188,7 +132188,7 @@ Janjgir
 Sakti
 Champa
 
-Bilaspur (Chhattisgarh)
+Bilaspur
 
 
 
@@ -133209,7 +133209,7 @@ Bac Kan
 
 
 
-Cidade de Pingxiang
+
 
 
 
@@ -133517,7 +133517,7 @@ Cao Bang
 
 
 
-Povoação de Lai Chi Van
+
 Coloane
 
 Povoação de Cheok Ka
@@ -133525,7 +133525,7 @@ Povoação de Cheok Ka
 
 
 
-Cidade do Santo Nome de Deus de Macau
+
 
 
 
@@ -133604,7 +133604,6 @@ Stanley
 
 
 
-Victoria
 
 
 
@@ -133613,7 +133612,8 @@ Victoria
 
 
 
-Cidade de Victoria
+
+
 
 
 
@@ -134239,8 +134239,8 @@ Llera
 
 
 
-Cidade de Clarence
-Porto Nelson
+
+
 
 
 
@@ -134852,7 +134852,7 @@ Ichhawar
 
 
 
-Sultanpur (Madhya Pradesh)
+Sultanpur
 
 
 
@@ -134977,7 +134977,7 @@ Garhakota
 
 
 
-Shahpur (Sagar)
+Shahpur
 
 
 
@@ -135521,7 +135521,7 @@ Ranirbazar
 
 
 
-Brahmanbaria (distrito)
+Brahmanbaria
 
 
 
@@ -136092,7 +136092,7 @@ Theinni
 
 
 
-Condado de Debao
+
 
 
 
@@ -137138,7 +137138,6 @@ Ciudad Canatlán
 
 
 
-Ponto Negro
 
 
 
@@ -137149,7 +137148,8 @@ Ponto Negro
 
 
 
-Cidade de Cockburn
+
+
 
 
 
@@ -138001,7 +138001,7 @@ Bijawar
 
 Khargapur
 
-Conjunto monumental de Khajuraho
+
 
 
 
@@ -140298,7 +140298,7 @@ Everglades
 
 
 
-Cutler Ridge
+
 
 
 
@@ -140329,7 +140329,6 @@ Cutler Ridge
 
 
 Fountainbleau
-Pequena Havana
 
 
 
@@ -140357,7 +140356,8 @@ Pequena Havana
 
 
 
-Cidade de Alice
+
+
 
 
 
@@ -140425,12 +140425,12 @@ Fungul
 
 
 
-Latópolis
 
 
 
 
-Hermontis
+
+
 
 
 
@@ -142449,7 +142449,6 @@ Phakant
 
 
 
-Cidade de Dali
 
 
 
@@ -143183,7 +143182,8 @@ Cidade de Dali
 
 
 
-Terras Altas do Centro
+
+
 
 
 
@@ -143931,7 +143931,6 @@ Lake Worth
 
 
 
-Júpiter
 
 
 
@@ -143939,7 +143938,8 @@ Júpiter
 
 
 
-Rocha Alta
+
+
 
 
 
@@ -144665,7 +144665,7 @@ Cassapo
 
 
 
-Bela (Paquistão)
+
 
 
 
@@ -145208,7 +145208,7 @@ Madhogarh
 
 
 
-Akbarpur (Kanpur Dehat)
+
 
 
 
@@ -145335,7 +145335,7 @@ Jalalpur
 
 
 
-Akbarpur (Ambedkar Nagar)
+
 
 
 
@@ -146090,7 +146090,7 @@ Sivasagar
 
 
 
-Cidade Antiga de Lijiang
+
 
 
 
@@ -147012,7 +147012,7 @@ Nanjo
 
 
 
-Le
+
 
 
 
@@ -147581,7 +147581,7 @@ Novo Laredo
 
 
 Greater Sun Center
-São Petersburgo
+
 
 
 
@@ -147678,7 +147678,7 @@ Port St. Lucie
 
 
 Playa del Inglés
-Puerto Rico (Gran Canaria)
+
 
 
 
@@ -147745,7 +147745,7 @@ Birak
 
 
 
-Oásis de Farafra
+
 
 
 
@@ -150716,7 +150716,7 @@ Fu'an
 
 
 
-Baía de Los Ángeles
+
 
 
 
@@ -151341,7 +151341,7 @@ Citrus Ridge
 
 
 
-Lake Butter
+
 
 
 
@@ -155156,7 +155156,7 @@ Ojinaga
 
 
 
-Porto Fourchon
+
 
 
 
@@ -155215,7 +155215,7 @@ Port St. Joe
 
 
 
-Forte Gadsden
+
 
 
 
@@ -156099,7 +156099,7 @@ Zaedã
 
 
 
-Mach (Paquistão)
+
 
 
 
@@ -159570,7 +159570,7 @@ Aït Melloul
 
 
 
-Tadrart (Agadir Ida-Outanane)
+
 
 
 
@@ -162226,7 +162226,7 @@ Tianmen
 
 
 
-Cidade de Xiaogan
+
 
 
 
@@ -163293,7 +163293,7 @@ Morgan's Point Resort
 
 
 
-Fort Johnson South
+
 
 
 
@@ -163784,7 +163784,7 @@ Bakerhill
 
 
 
-Ilha Jekyll
+
 
 
 
@@ -164301,7 +164301,7 @@ Lida
 Yatta
 
 
-Dura (Hebrom)
+Dura
 Um er-Rasas
 
 Hebrom
@@ -164313,7 +164313,7 @@ Hebrom
 
 
 
-Beitar Illit
+
 Belém
 
 Bet-Jalla
@@ -164321,7 +164321,7 @@ Madaba
 
 
 Jerusalém
-Betânia (Lázaro)
+
 Ma'ale Adummim
 Mevaseret Zion
 
@@ -165232,7 +165232,7 @@ Jhang
 
 
 
-Shahkot (Paquistão)
+
 
 
 
@@ -166940,7 +166940,7 @@ Feidong
 
 
 
-Wanzhi
+
 
 
 
@@ -167209,7 +167209,7 @@ Sõ
 
 
 
-Sendai
+
 
 
 
@@ -167245,7 +167245,6 @@ Miyakonojo
 
 
 
-São Diego
 
 
 
@@ -167384,7 +167383,8 @@ São Diego
 
 
 
-Midway, Maricopa County, Arizona
+
+
 
 
 
@@ -168942,7 +168942,7 @@ Salfit
 
 Tayibe
 
-Gérasa
+
 
 Tulkarm
 
@@ -168973,7 +168973,7 @@ Ma'ale Iron
 
 Yoqneam
 Migdal HaEmeq
-Cidade de Carmel
+
 
 Nazaré
 
@@ -169613,7 +169613,7 @@ Markaz-e Hukumat-e Sultan-e Bakwah
 
 
 
-Melicado de Dizaque
+
 
 
 
@@ -171774,7 +171774,7 @@ Bungoōno
 
 
 
-East Compton
+
 
 
 
@@ -171859,7 +171859,6 @@ Tustin Foothills
 
 
 
-Mira Loma
 
 
 
@@ -171992,7 +171991,8 @@ Mira Loma
 
 
 
-Horse Mesa, Maricopa County, Arizona
+
+
 
 
 
@@ -172840,7 +172840,7 @@ Slate Springs
 
 
 
-North Atlanta
+
 
 
 
@@ -175902,7 +175902,7 @@ Maebaru
 
 
 
-Distrito de Minamitsugaru
+
 
 
 
@@ -176142,7 +176142,6 @@ Santa Mônica
 
 Topanga Canyon
 
-São Gabriel
 
 
 
@@ -176300,7 +176299,8 @@ São Gabriel
 
 
 
-Midway, La Paz County, Arizona
+
+
 
 
 
@@ -176560,7 +176560,6 @@ St. Johns
 
 
 
-Planícies do Sul
 
 
 
@@ -176635,7 +176634,8 @@ Planícies do Sul
 
 
 
-East Duke
+
+
 
 
 
@@ -177479,7 +177479,7 @@ JAARS
 
 
 
-Bolívia
+
 
 
 
@@ -179009,7 +179009,7 @@ Akora
 
 
 
-Topi (Paquistão)
+
 
 
 
@@ -180568,7 +180568,7 @@ Shobara
 
 
 
-Ako
+
 
 
 
@@ -180924,7 +180924,7 @@ El Paso de Robles
 
 
 
-Centro Nacional de Treinamento de Fort Irwin
+
 
 
 
@@ -182076,7 +182076,7 @@ St. Joseph
 
 
 
-Fort Liberty
+
 
 
 
@@ -182774,7 +182774,7 @@ Cairuão
 
 
 
-Monastir (Tunísia)
+
 
 
 
@@ -182864,7 +182864,7 @@ Vrisses
 Crusónas
 
 Retimno
-Perama (Creta)
+Perama
 
 Arméni
 
@@ -184035,7 +184035,7 @@ Now Dahanak
 
 
 
-Anjuman (Afeganistão)
+
 
 
 
@@ -186193,7 +186193,7 @@ Lechee
 
 
 
-Horse Mesa, Apache County, Arizona
+
 
 
 
@@ -186771,7 +186771,7 @@ Pryor Creek
 
 
 
-Nova Madrid
+
 
 
 
@@ -187425,7 +187425,7 @@ Medina-Sidonia
 
 
 
-Abdera
+
 
 
 
@@ -187773,7 +187773,7 @@ Alcalá
 
 
 
-Sers (Tunísia)
+
 
 
 
@@ -187854,7 +187854,7 @@ Tunes
 
 
 Ariana
-Cartago (município)
+Cartago
 
 
 
@@ -188122,7 +188122,7 @@ Tarso
 
 
 
-Rosso (Cilícia)
+
 
 
 
@@ -189135,7 +189135,7 @@ Sozmah Qal'ah
 Dehdadi
 Chimtal
 
-Bactro
+
 
 Faizabad
 
@@ -189261,8 +189261,8 @@ Farghamiru
 
 
 
-Jorm (Afeganistão)
-Darayem (Afeganistão)
+Jorm
+Darayem
 Tashkan
 
 Shahran
@@ -191082,7 +191082,7 @@ Kiryu
 
 
 
-Sakura (Tochigi)
+
 Nikko
 
 
@@ -191187,7 +191187,7 @@ São Francisco
 
 
 
-São Rafael
+
 
 
 
@@ -191834,7 +191834,7 @@ St. Paul
 
 
 
-Twin Bridges
+
 
 
 
@@ -193056,7 +193056,7 @@ Agistri
 
 
 
-Phalerum
+
 
 
 Pireu
@@ -193234,7 +193234,6 @@ Aidim
 
 
 
-Hierápolis-Pamukkale
 
 
 
@@ -193267,7 +193266,8 @@ Hierápolis-Pamukkale
 
 
 
-Esparta
+
+
 
 
 
@@ -193521,7 +193521,7 @@ Osmanie
 
 
 
-Serê Golan
+
 
 
 
@@ -193967,7 +193967,7 @@ Vakilabad
 Fumã
 
 
-Resht
+
 
 
 
@@ -194386,7 +194386,7 @@ Parkhar
 Kulob
 
 
-Baharak (Afeganistão)
+Baharak
 
 
 Hafiz Moghul
@@ -196091,7 +196091,6 @@ Suisun City
 
 
 
-Santa Helena
 
 
 
@@ -196259,7 +196258,8 @@ Santa Helena
 
 
 
-Berlin Historic District
+
+
 
 
 
@@ -196976,7 +196976,6 @@ Ste. Marie
 
 
 
-Nova Harmonia
 
 
 
@@ -196988,7 +196987,8 @@ Nova Harmonia
 
 
 
-Monte Carmelo
+
+
 
 
 
@@ -197446,7 +197446,7 @@ Bailey's Crossroads
 
 
 
-Shaw (Washington, D.C.)
+
 
 Tysons Corner
 
@@ -197953,7 +197953,7 @@ Olivença
 Crevillent
 Elx
 
-Lucento
+
 
 
 
@@ -198260,7 +198260,7 @@ Foceia
 
 
 
-Buca (Turquia)
+
 
 Esmirna
 
@@ -198621,7 +198621,7 @@ Atmalıkaşanlı
 
 
 
-ilisuluk
+
 
 
 
@@ -198763,7 +198763,7 @@ Bingol
 Karaburçak
 
 
-Dêrxas
+
 
 Muxe
 
@@ -198820,7 +198820,7 @@ Adiljevaz
 
 
 Guevaxe
-Coxabe (Gurpenar)
+
 
 Gurpenar
 
@@ -200460,7 +200460,7 @@ Mangyongdae
 
 
 
-Condado de Cheorwon
+
 
 
 
@@ -201017,7 +201017,7 @@ East Carbon
 
 
 
-Parker (Colorado)
+
 
 
 
@@ -201717,7 +201717,7 @@ Indianápolis
 
 
 
-Bainbridge (condado de Ross, Ohio)
+
 
 
 
@@ -202800,7 +202800,7 @@ Mitilene
 
 
 
-Beyoba Mahallesi
+
 
 
 
@@ -202836,16 +202836,6 @@ Pérgamo
 
 
 
-Kocaeli Mahallesi
-
-
-
-
-
-
-
-
-Koçoğlu Köyü
 
 
 
@@ -202864,7 +202854,17 @@ Koçoğlu Köyü
 
 
 
-Emirler Köyü
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -203359,7 +203359,7 @@ Akcakoca
 
 
 
-Erentepe (Bulaneque)
+
 
 
 
@@ -203462,7 +203462,7 @@ Doubaiazete
 
 
 
-Ienidoane (Araleque)
+
 
 
 Ararate
@@ -203503,7 +203503,7 @@ Sahbuz
 
 
 
-Alavenazor (Vaiose Zor)
+
 
 
 Caragluque
@@ -204841,7 +204841,7 @@ Pequim
 
 
 
-Distrito de Beidaihe
+
 
 
 
@@ -205232,7 +205232,7 @@ Tono
 
 
 
-Capetown (Califórnia)
+
 
 
 
@@ -206390,7 +206390,7 @@ St. Paris
 
 
 
-Berlim
+
 
 
 
@@ -206793,7 +206793,7 @@ Nova Iorque
 
 
 
-Garden City (Nova Iorque)
+
 
 
 
@@ -206841,7 +206841,7 @@ Bronx
 
 
 
-Rye (Nova Iorque)
+
 
 
 
@@ -207318,7 +207318,7 @@ Cápri
 
 
 
-Estabia
+
 Cava de' Tirreni
 
 
@@ -207723,7 +207723,7 @@ Feres
 
 
 
-Akçaova Köyü
+
 
 
 
@@ -207804,7 +207804,7 @@ Ialova
 
 
 
-Nicomédia
+
 
 
 
@@ -207976,7 +207976,7 @@ Koca Kaymas
 
 
 
-Hattusa
+
 
 
 
@@ -208176,7 +208176,6 @@ Tocate
 
 
 
-Aquexar (Baiburte)
 
 
 
@@ -208188,10 +208187,11 @@ Aquexar (Baiburte)
 
 
 
-Başar Köyü
 
 
-Demirciler Köyü
+
+
+
 
 
 
@@ -208248,7 +208248,6 @@ Ispir
 Küçükkonak
 
 
-Üçköse
 
 
 
@@ -208265,13 +208264,14 @@ Küçükkonak
 
 
 
-Alambaxe (Iussufeli)
 
 
-Documajelar (Iussufeli)
-Chevreli (Iussufeli)
 
-Iussufeli
+
+
+
+
+
 
 
 
@@ -210653,7 +210653,7 @@ Grand Encampment
 
 
 
-Cisco
+
 
 
 
@@ -211301,7 +211301,7 @@ De Motte
 St. Joe
 
 
-Napoleão
+
 
 
 
@@ -211610,7 +211610,6 @@ St. Marys
 
 
 
-Monroe
 
 
 
@@ -211757,7 +211756,8 @@ Monroe
 
 
 
-Branford (Connecticut)
+
+
 Madison Center
 Guilford Center
 
@@ -212274,7 +212274,7 @@ Lérida
 
 
 
-Tarraco
+
 
 
 
@@ -212371,7 +212371,7 @@ Montornès Centre
 
 
 
-Gerunda
+
 
 
 
@@ -212432,7 +212432,7 @@ Roma
 
 
 Tívoli
-Caere
+
 
 
 
@@ -212628,7 +212628,7 @@ Vrapciste
 
 
 
-Município de Brvenica
+
 
 
 Novatsi
@@ -212665,7 +212665,7 @@ Caska
 
 
 
-Município de Studeničani
+
 
 
 Sopiste
@@ -212805,7 +212805,7 @@ Kurdzhali
 
 
 
-Şahin Mahallesi
+
 
 
 
@@ -212910,7 +212910,7 @@ Ulus
 
 
 
-Çubuklu Mahallesi
+
 
 
 
@@ -216121,7 +216121,6 @@ Condado de Norfolk
 
 
 
-Vila de Arcade
 
 
 
@@ -216403,7 +216402,8 @@ Vila de Arcade
 
 
 
-Back Bay (Boston)
+
+
 
 
 
@@ -216527,7 +216527,7 @@ Lalim
 
 
 
-A Ramallosa
+
 
 
 
@@ -216691,7 +216691,7 @@ Aguilar de Campóo
 
 
 
-cidade de Burgos
+
 
 Quintanilla Vivar
 
@@ -217008,7 +217008,7 @@ L'Escala
 
 
 
-Rusellae
+
 
 
 
@@ -217218,8 +217218,8 @@ Kosovska Mitrovica
 
 Escópia
 
-Município de Čair
-Município de Butel
+
+
 Arachinovo
 Município de Šuto Orizari
 
@@ -217290,7 +217290,7 @@ Trăn
 
 
 Dolna Nevlja
-Brezovica (Vlasotince)
+
 
 
 
@@ -220145,7 +220145,7 @@ Village of Lake Isabella
 
 
 
-Grimsby (Ontário)
+
 
 
 
@@ -220210,7 +220210,6 @@ Estação Ellesmere
 
 
 
-Ontário
 
 
 
@@ -220250,7 +220249,8 @@ Ontário
 
 
 
-Roma
+
+
 
 
 
@@ -220870,7 +220870,7 @@ Bedarius
 
 
 
-Nemauso
+
 
 
 
@@ -221070,7 +221070,7 @@ Florença
 
 
 
-Santa Maria degli Angeli (Assis)
+
 Assis
 
 Perúgia
@@ -221494,7 +221494,7 @@ Stănești
 
 Mârzănești
 Frătești
-Alexandria (Romênia)
+
 Vărbica
 
 
@@ -221551,7 +221551,7 @@ Kaspičan
 
 
 
-Município de Tervel
+
 
 
 
@@ -221605,7 +221605,7 @@ Nova Athos
 
 
 
-Clareira Vermelha
+
 
 
 
@@ -223501,7 +223501,7 @@ Malokurilskoye
 
 
 
-Ontário
+
 
 
 
@@ -224378,7 +224378,7 @@ Whitchurch–Stouffville
 
 
 
-Condado de Prince Edward
+
 
 
 
@@ -224671,7 +224671,6 @@ Middlebury
 
 
 
-North Haven, Maine
 
 
 
@@ -224716,7 +224715,6 @@ North Haven, Maine
 
 
 
-Little River (Nova Escócia)
 
 
 
@@ -224829,7 +224827,9 @@ Little River (Nova Escócia)
 
 
 
-Réole
+
+
+
 
 
 
@@ -224847,7 +224847,7 @@ Réole
 
 Bordéus
 
-Bouscat
+
 
 
 
@@ -225114,7 +225114,7 @@ Saint-Jean-Saint-Nicolas
 
 
 
-ilha
+
 
 
 
@@ -228495,7 +228495,7 @@ St. Francis
 
 
 
-Embrun (Canadá)
+
 
 
 
@@ -228815,7 +228815,6 @@ St. Andrews
 
 
 
-Hanwell (New Brunswick)
 
 
 
@@ -228919,12 +228918,10 @@ Hanwell (New Brunswick)
 
 
 
-Nova Glasgow
 
 
 
 
-Caribou (Nova Escócia)
 
 
 
@@ -229023,7 +229020,10 @@ Caribou (Nova Escócia)
 
 
 
-Douze
+
+
+
+
 
 
 
@@ -229061,7 +229061,6 @@ Javerlhac-et-la-Chapelle-Saint-Robert
 
 
 
-Lardin-Saint-Lazare
 
 
 
@@ -229117,7 +229116,6 @@ Lardin-Saint-Lazare
 
 
 
-Bourboule
 
 
 
@@ -229132,7 +229130,9 @@ Bourboule
 
 
 
-Puy-en-Velay
+
+
+
 
 
 
@@ -229272,12 +229272,6 @@ Pragelato
 
 
 
-Vale Thorens
-
-
-
-
-Vale de Isère
 
 
 
@@ -229297,7 +229291,13 @@ Vale de Isère
 
 
 
-Montenvers
+
+
+
+
+
+
+
 
 
 
@@ -229475,7 +229475,7 @@ Bérgamo
 
 
 
-província de Mântua
+Mântua
 
 
 
@@ -231320,7 +231320,7 @@ Holin Gol
 
 
 
-Distrito de Pingfang
+
 
 
 
@@ -232965,7 +232965,6 @@ Abrams Village
 
 
 
-Alberton (Ilha do Príncipe Eduardo)
 
 
 
@@ -232976,7 +232975,6 @@ Alberton (Ilha do Príncipe Eduardo)
 
 
 
-North Wiltshire (Ilha do Príncipe Eduardo)
 
 
 
@@ -232998,7 +232996,6 @@ North Wiltshire (Ilha do Príncipe Eduardo)
 
 
 
-Morell (Ilha do Príncipe Eduardo)
 
 
 
@@ -233041,8 +233038,6 @@ Morell (Ilha do Príncipe Eduardo)
 
 
 
-St. Lawrence (Terra Nova e Labrador)
-Lawn (Terra Nova e Labrador)
 
 
 
@@ -233052,8 +233047,13 @@ Lawn (Terra Nova e Labrador)
 
 
 
-St. Mary's (Terra Nova e Labrador)
-Riverhead (Terra Nova e Labrador)
+
+
+
+
+
+
+
 
 
 
@@ -233183,11 +233183,9 @@ Chastel
 
 
 
-Châtre
 
 
 
-Blanc
 
 
 
@@ -233237,7 +233235,6 @@ Blanc
 
 
 
-Mayet-de-Montagne
 
 
 
@@ -233249,7 +233246,6 @@ Mayet-de-Montagne
 
 
 
-Donjon
 
 
 
@@ -233288,7 +233284,6 @@ Donjon
 
 
 
-Abadia de Cluny
 
 
 
@@ -233304,7 +233299,12 @@ Abadia de Cluny
 
 
 
-Creusot
+
+
+
+
+
+
 
 
 
@@ -233363,7 +233363,7 @@ Genebra
 
 
 
-Colonia Iulia Equestris
+
 
 
 
@@ -233496,7 +233496,7 @@ Sankt-Moritz
 Coira
 
 
-Landquart (Suíça)
+
 
 
 
@@ -233590,7 +233590,7 @@ Auronzo di Cadore
 
 
 
-Strassen (Áustria)
+
 
 
 
@@ -233652,7 +233652,7 @@ Moravce
 Skofja Loka
 Menges
 Lukovica pri Domzalah
-Vodice (Eslovênia)
+
 
 Zelezniki
 
@@ -233723,7 +233723,7 @@ Zalec
 Zetale
 
 Braslovce
-Vojnik (Eslovênia)
+
 Poljcane
 
 Smartno ob Paki
@@ -233938,7 +233938,7 @@ Hodos
 
 
 
-Helvécia (Hungria)
+
 
 
 
@@ -235227,7 +235227,7 @@ Kulsary
 
 
 
-Altai (cidade)
+
 
 
 
@@ -236167,7 +236167,7 @@ Cascade-Fairwood
 
 
 
-Krupp
+
 
 
 
@@ -236883,7 +236883,7 @@ Saint-André
 
 
 
-Saint-André (New Brunswick)
+Saint-André
 
 
 
@@ -236922,7 +236922,7 @@ Saint-André (New Brunswick)
 
 
 
-Bathurst (Nova Brunswick)
+
 
 
 
@@ -236958,7 +236958,7 @@ Bathurst (Nova Brunswick)
 
 Rose Blanche-Harbour le Cou
 
-Ramea (Terra Nova e Labrador)
+
 
 
 
@@ -236973,8 +236973,6 @@ François
 
 
 
-Marystown (Terra Nova e Labrador)
-Garnish (Terra Nova e Labrador)
 
 
 
@@ -236983,7 +236981,9 @@ Garnish (Terra Nova e Labrador)
 
 
 
-St. Alban's (Terra Nova e Labrador)
+
+
+
 
 
 Parker's Cove
@@ -237012,14 +237012,14 @@ Parker's Cove
 
 
 
-Carbonear (Terra Nova e Labrador)
 
 
 
 
 
 
-Winterton (Terra Nova e Labrador)
+
+
 
 
 
@@ -237036,7 +237036,7 @@ São João da Terra Nova
 
 
 
-Palais
+
 
 
 
@@ -237117,7 +237117,7 @@ Joué-sur-Erdre
 
 
 
-Guerche-de-Bretagne
+
 
 
 
@@ -237302,7 +237302,7 @@ Changy
 
 
 
-trovão
+
 
 
 
@@ -237470,7 +237470,7 @@ Küssnacht am Rigi
 
 
 
-Zugo
+
 
 
 
@@ -237506,7 +237506,6 @@ Zurique
 
 
 
-Sciaffusa
 
 
 
@@ -237521,7 +237520,8 @@ Sciaffusa
 
 
 
-Glarona
+
+
 
 
 
@@ -240234,7 +240234,7 @@ Vitória
 
 
 
-Duncan (Colúmbia Britânica)
+
 
 
 
@@ -241098,7 +241098,7 @@ Trois-Pistoles
 
 
 Upper Charlo
-Campbellton (Nova Brunswick)
+
 
 Ristigouche-Partie-Sud-Est
 
@@ -241128,25 +241128,6 @@ Rivière-au-Renard
 
 
 
-Kippens (Terra Nova e Labrador)
-
-Lourdes (Terra Nova e Labrador)
-
-
-
-
-
-
-
-
-Badger (Terra Nova e Labrador)
-
-
-
-
-Terra Nova (Terra Nova e Labrador)
-
-Gambo (Terra Nova e Labrador)
 
 
 
@@ -241156,7 +241137,6 @@ Gambo (Terra Nova e Labrador)
 
 
 
-Clarenville (Terra Nova e Labrador)
 
 
 
@@ -241165,12 +241145,32 @@ Clarenville (Terra Nova e Labrador)
 
 
 
-Eastport (Terra Nova e Labrador)
 
 
 
 
-Dover (Terra Nova e Labrador)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Ilha Baccalieu
@@ -241373,7 +241373,7 @@ Ozoir
 
 
 
-Loupe
+
 
 
 
@@ -241792,7 +241792,7 @@ Breisach
 
 
 
-Broque
+
 
 
 
@@ -242160,7 +242160,6 @@ Viena
 
 
 
-Hodonice (Morávia do Sul)
 
 
 
@@ -242177,7 +242176,8 @@ Hodonice (Morávia do Sul)
 
 
 
-Dúbravka (Bratislava)
+
+
 
 
 
@@ -243470,7 +243470,7 @@ Karazhal
 
 
 
-Атасу
+
 
 
 
@@ -244545,7 +244545,7 @@ Birobidjan
 
 
 
-Rio do Ouro
+
 
 
 
@@ -244636,7 +244636,6 @@ Vancôver
 
 
 
-Yale (Colúmbia Britânica)
 
 
 
@@ -244730,7 +244729,6 @@ Yale (Colúmbia Britânica)
 
 
 
-Cranbrook (Colúmbia Britânica)
 
 
 
@@ -245004,7 +245002,6 @@ Cranbrook (Colúmbia Britânica)
 
 
 
-Pierson (Manitoba)
 
 
 
@@ -245075,14 +245072,13 @@ Pierson (Manitoba)
 
 
 
-La Riviere (Manitoba)
 
 
 
+La Riviere
 
 
 
-Holland (Manitoba)
 
 
 
@@ -245116,7 +245112,6 @@ Holland (Manitoba)
 
 
 
-Elie (Manitoba)
 
 
 
@@ -245303,11 +245298,8 @@ Elie (Manitoba)
 
 
 
-Pasadena (Terra Nova e Labrador)
 
 
-Reidville (Terra Nova e Labrador)
-Cormack (Terra Nova e Labrador)
 
 
 
@@ -245318,42 +245310,50 @@ Cormack (Terra Nova e Labrador)
 
 
 
-Springdale (Terra Nova e Labrador)
-Hampden (Terra Nova e Labrador)
 
-King's Point (Terra Nova e Labrador)
 
 
-Burlington (Terra Nova e Labrador)
-Westport (Terra Nova e Labrador)
 
 
 
 
 
 
-Botwood (Terra Nova e Labrador)
-Lewisporte (Terra Nova e Labrador)
 
-Embree (Terra Nova e Labrador)
 
 
 
-Triton (Terra Nova e Labrador)
 
 
 
 
-LaScie (Terra Nova e Labrador)
-Woodstock (Terra Nova e Labrador)
 
-Campbellton (Terra Nova e Labrador)
 
 
 
 
 
-Cottlesville (Terra Nova e Labrador)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -245629,7 +245629,7 @@ Charleville
 
 
 
-estanho
+
 
 
 
@@ -246138,7 +246138,7 @@ Austerlitz
 
 
 
-Makov (Eslováquia)
+
 
 
 
@@ -246401,7 +246401,7 @@ Levive
 
 
 
-Horodok (Khmelnytskyi)
+
 
 
 
@@ -246673,7 +246673,7 @@ Tcherkássi
 
 
 
-Maschiwka
+
 
 
 
@@ -246716,7 +246716,7 @@ Krasnohrad
 
 
 
-Tschutowe
+
 
 
 
@@ -246755,7 +246755,7 @@ Eschar
 
 
 
-Bezlyudivka
+
 
 
 
@@ -246968,7 +246968,7 @@ Novopskov
 
 
 
-Tary, Oblast de Volgogrado
+
 
 
 
@@ -248542,7 +248542,6 @@ Kuldur
 
 
 
-Lytton (Colúmbia Britânica)
 
 
 
@@ -248581,7 +248580,6 @@ Lytton (Colúmbia Britânica)
 
 
 
-Enderby (Colúmbia Britânica)
 
 
 
@@ -249066,7 +249064,9 @@ Enderby (Colúmbia Britânica)
 
 
 
-Cochrane (distrito)
+
+
+
 
 
 
@@ -249517,7 +249517,7 @@ Lovaina
 
 Mastrique
 
-Coriovalo
+
 
 
 
@@ -249642,7 +249642,7 @@ Hattersheim am Main
 
 
 
-Frankfurt am Main
+
 Mühlheim
 Hanau
 
@@ -250001,7 +250001,7 @@ Cieplice Śląskie-Zdrój
 
 
 
-Comuna de Bolków
+
 
 
 
@@ -250031,7 +250031,6 @@ Biała Prudnicka
 
 
 
-Comuna de Strzelin
 
 
 
@@ -250070,13 +250069,14 @@ Comuna de Strzelin
 
 
 
-Comuna de Koszęcin
 
 
 
 
 
-Comuna de Łubniany
+
+
+
 
 
 
@@ -250089,7 +250089,7 @@ Cracóvia
 
 
 
-Comuna de Zabierzów
+
 
 
 
@@ -250145,14 +250145,6 @@ Woźniki
 
 
 
-Comuna de Wodzisław
-
-
-
-Comuna de Jędrzejów
-
-
-Comuna de Morawica
 
 
 
@@ -250173,14 +250165,22 @@ Comuna de Morawica
 
 
 
-Comuna de Połaniec
-
-
-Oleśnica (Santa Cruz)
 
 
 
-Comuna de Szydłów
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -250218,7 +250218,6 @@ Sandomir
 
 
 
-Comuna de Modliborzyce
 
 
 
@@ -250237,7 +250236,8 @@ Comuna de Modliborzyce
 
 
 
-Comuna de Narol
+
+
 
 
 
@@ -250480,7 +250480,7 @@ Kiev
 Butcha
 
 
-Petalidi
+
 
 
 
@@ -253036,7 +253036,7 @@ Alexandrovsk-Sakhalinsk
 
 
 
-Raleigh (Terra Nova e Labrador)
+
 
 
 
@@ -253263,7 +253263,7 @@ Bourton-on-the-Water
 
 
 
-Wallington, Londres
+
 
 
 
@@ -253605,7 +253605,7 @@ Krimpen aan den Ijssel
 
 
 
-Circuit Zolder
+
 
 
 
@@ -253667,8 +253667,8 @@ Nimegue
 
 
 
-Vada
-Arnhemia
+
+
 
 
 
@@ -253780,7 +253780,6 @@ Cleves
 
 
 
-Wetter (Ruhr)
 
 
 
@@ -253833,7 +253832,8 @@ Wetter (Ruhr)
 
 
 
-Frankenberg (Eder)
+
+
 
 
 
@@ -254118,7 +254118,7 @@ Lübbenau
 
 
 
-Comuna de Nowogród Bobrzański
+
 
 
 
@@ -254143,7 +254143,7 @@ Zielona Gora
 
 
 
-Wansosh
+
 
 
 
@@ -254199,11 +254199,6 @@ Breslávia
 
 
 
-Comuna de Gołuchów
-
-Comuna de Piaski
-
-Jarachewo
 
 
 
@@ -254215,25 +254210,30 @@ Jarachewo
 
 
 
-Comuna de Sokolniki
-Comuna de Lututów
-
-
-Comuna de Widawa
-
-Comuna de Grabów nad Prosną
 
 
 
 
 
-Comuna de Błaszki
 
 
 
 
 
-Comuna de Poddębice
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254253,10 +254253,10 @@ Comuna de Przedbór
 
 
 
-Comuna de Sędziejowice
 
 
-Ujazd (Tomaszów)
+
+
 
 
 
@@ -254269,7 +254269,6 @@ Lódz
 
 
 
-Comuna de Parzęczew
 
 
 
@@ -254278,8 +254277,6 @@ Comuna de Parzęczew
 
 
 
-Comuna de Stąporków
-Comuna de Końskie
 
 
 
@@ -254289,10 +254286,8 @@ Comuna de Końskie
 
 
 
-Comuna de Potworów
 
 
-Comuna de Rzeczyca
 
 
 
@@ -254307,10 +254302,7 @@ Comuna de Rzeczyca
 
 
 
-Comuna de Józefów nad Wisłą
-Comuna de Sienno
 
-Comuna de Opole Lubelskie
 
 
 
@@ -254323,7 +254315,6 @@ Comuna de Opole Lubelskie
 
 
 
-Comuna de Jedlińsk
 
 
 
@@ -254354,7 +254345,6 @@ Comuna de Jedlińsk
 
 
 
-Comuna de Ludwin
 
 
 
@@ -254382,7 +254372,17 @@ Comuna de Ludwin
 
 
 
-Comuna de Sawin
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254925,7 +254925,7 @@ Voronej
 
 
 
-Ramon, Rússia
+Ramon
 
 
 
@@ -257257,7 +257257,7 @@ Williams
 
 
 
-Lismore (Irlanda)
+
 
 
 
@@ -257945,7 +257945,7 @@ Burg
 
 
 
-Werder (Havel)
+
 
 
 Brandemburgo no Havel
@@ -258047,7 +258047,7 @@ Trzcińsko-Zdrój
 
 
 
-Comuna de Świebodzin
+
 
 
 
@@ -258094,11 +258094,9 @@ Posnânia
 
 
 
-Obzhycko
 
 
 
-Comuna de Ryczywół
 
 
 
@@ -258106,12 +258104,9 @@ Comuna de Ryczywół
 
 
 
-Comuna de Książ Wielkopolski
-Comuna de Śrem
 
 
 
-Miloslaw
 
 
 
@@ -258124,7 +258119,6 @@ Miloslaw
 
 
 
-Comuna de Kiszkowo
 
 
 
@@ -258142,15 +258136,12 @@ Comuna de Kiszkowo
 
 
 
-Comuna de Tuliszków
-Comuna de Władysławów
 
 
 
 
 
 
-Comuna de Sompolno
 
 
 
@@ -258159,7 +258150,6 @@ Comuna de Sompolno
 
 
 
-Comuna de Osięciny
 
 
 
@@ -258173,7 +258163,6 @@ Comuna de Osięciny
 
 
 
-Comuna de Piątek
 
 
 
@@ -258214,7 +258203,18 @@ Comuna de Piątek
 
 
 
-Comuna de Teresin
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -258231,10 +258231,10 @@ Comuna de Teresin
 Czerwińsk nad Wisłą
 
 
-Comuna de Mała Wieś
 
 
-Comuna de Nasielsk
+
+
 
 
 
@@ -258283,7 +258283,6 @@ Praga-Północ
 
 
 
-Comuna de Sadowne
 
 
 
@@ -258310,9 +258309,10 @@ Comuna de Sadowne
 
 
 
-Comuna de Grodzisk
 
-Comuna de Ciechanowiec
+
+
+
 
 
 
@@ -258329,7 +258329,6 @@ Comuna de Czyżew-Osada
 
 
 
-Comuna de Leśna Podlaska
 
 
 
@@ -258346,15 +258345,16 @@ Comuna de Leśna Podlaska
 
 
 
-Comuna de Boćki
-
-
-Comuna de Orla
 
 
 
 
-Comuna de Narew
+
+
+
+
+
+
 
 
 
@@ -259890,7 +259890,7 @@ Roudny
 
 
 
-Mamontovo (Distrito de Mamontovo)
+
 
 
 
@@ -261204,7 +261204,6 @@ Port Laoise
 
 
 
-Oldcastle, County Meath
 
 
 
@@ -261219,7 +261218,8 @@ Oldcastle, County Meath
 
 
 
-Bray, County Wicklow
+
+
 
 
 
@@ -261390,7 +261390,7 @@ Ashton-in-Makerfield
 
 
 
-O Fylde
+
 
 
 
@@ -261797,10 +261797,10 @@ Boizenburg/Elbe
 
 
 Schwedt
-Comuna de Banie
 
 
-Comuna de Bielice
+
+
 
 
 
@@ -261825,7 +261825,6 @@ Estetino
 
 
 
-Miendzyzdroje
 
 
 
@@ -261838,7 +261837,6 @@ Miendzyzdroje
 
 
 
-Kalish Pomorski
 
 
 
@@ -261879,7 +261877,6 @@ Kalish Pomorski
 
 
 
-Comuna de Okonek
 
 
 
@@ -261894,7 +261891,6 @@ Comuna de Okonek
 
 
 
-Comuna de Szubin
 
 
 
@@ -261920,7 +261916,11 @@ Comuna de Szubin
 
 
 
-Comuna de Konarzyny
+
+
+
+
+
 
 
 
@@ -261942,17 +261942,6 @@ Comuna de Konarzyny
 
 Comuna de Pruszc
 
-Comuna de Świecie
-
-
-
-Comuna de Jeżewo
-
-
-
-
-
-Comuna de Sliwice
 
 
 
@@ -261963,19 +261952,7 @@ Comuna de Sliwice
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-Comuna de Rybno
+Sliwice
 
 
 
@@ -262002,7 +261979,30 @@ Comuna de Rybno
 
 
 
-Comuna de Dzierzgowo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Iłowo-Osada
 
 
@@ -262021,8 +262021,6 @@ Iłowo-Osada
 
 
 
-Comuna de Purda
-Gietshwald
 
 
 
@@ -262058,8 +262056,6 @@ Gietshwald
 
 
 
-Comuna de Piecki
-Comuna de Mikołajki
 
 
 
@@ -262069,7 +262065,6 @@ Comuna de Mikołajki
 
 
 
-Comuna de Zawady
 
 
 
@@ -262090,7 +262085,6 @@ Comuna de Zawady
 
 
 
-Comuna de Bargłów Kościelny
 
 
 
@@ -262106,7 +262100,13 @@ Comuna de Bargłów Kościelny
 
 
 
-Comuna de Supraśl
+
+
+
+
+
+
+
 
 
 
@@ -264400,7 +264400,7 @@ Albazin
 
 
 
-Oxa
+
 
 
 
@@ -264676,7 +264676,7 @@ Petropavlovsk-Kamchatski
 
 
 
-Postville, Newfoundland e Labrador
+
 
 
 
@@ -264896,7 +264896,7 @@ Barrow-in-Furness
 
 
 
-Ripon (North Yorkshire)
+
 
 
 
@@ -265121,7 +265121,6 @@ Quiel
 
 
 
-Comuna de Malechowo
 
 
 
@@ -265148,10 +265147,11 @@ Comuna de Malechowo
 
 
 
-Comuna de Potęgowo
 
-Comuna de Łęczyce
-Comuna de Główczyce
+
+
+
+
 
 
 
@@ -265312,7 +265312,7 @@ Trakehnen
 
 
 
-Comuna de Krasnopol
+
 
 
 
@@ -266073,7 +266073,7 @@ Alatyr
 
 
 
-İske Çüpräle
+
 
 
 
@@ -266098,7 +266098,6 @@ Ulianovsk
 
 
 
-Olı Tarxan
 
 
 
@@ -266131,7 +266130,6 @@ Olı Tarxan
 
 
 
-Bazarlı Mataq
 
 
 
@@ -266156,10 +266154,8 @@ Bazarlı Mataq
 
 
 
-Aqsubay
 
 
-Bilär
 
 
 
@@ -266200,7 +266196,11 @@ Bilär
 
 
 
-Şöger
+
+
+
+
+
 
 
 
@@ -267751,7 +267751,7 @@ Leninsk-Kuznetski
 
 
 
-Hopedale (Terra Nova e Labrador)
+
 
 
 
@@ -267882,7 +267882,7 @@ Jura
 
 
 
-Airdrie (Escócia)
+
 
 
 
@@ -269023,7 +269023,6 @@ Arzamás
 
 
 
-Norlat
 
 
 
@@ -269033,7 +269032,8 @@ Norlat
 
 
 
-Olı Qaybıç
+
+
 
 
 
@@ -269053,37 +269053,24 @@ Voljsk
 
 
 
-Zatun
 
 
 
 
 
-Layış
 
 
 
 
-Stalbişçı
 
 
-Piträç
+
+
+
+
 Cazã
 
 
-Biektaw
-
-
-
-Çuaş Yaltanı
-Tatar Yaltanı
-
-
-
-
-
-
-Çistay
 
 
 
@@ -269101,7 +269088,20 @@ Tatar Yaltanı
 
 
 
-Yaña Çişmä
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -269126,12 +269126,12 @@ Nijnekamsk
 
 
 Dzhalil
-Urıs Aqtaşı
 
 
 
 
-Sarman
+
+
 
 
 
@@ -269170,7 +269170,6 @@ Ielabuga
 
 
 
-Minzälä
 
 
 
@@ -269195,7 +269194,8 @@ Minzälä
 
 
 
-Aqtanış
+
+
 
 
 
@@ -269339,7 +269339,7 @@ Blagoveschensk
 
 
 
-Karabash, Oblast de Chelyabinsk
+
 
 
 
@@ -270404,7 +270404,7 @@ Severobaikalsk
 
 
 
-São Jorge
+
 
 
 
@@ -270948,7 +270948,7 @@ Helsingor
 
 
 
-Município de Aizpute
+
 
 
 
@@ -271768,7 +271768,6 @@ Iochkar-Ola
 
 
 
-Olı Ätnä
 
 
 
@@ -271788,16 +271787,6 @@ Olı Ätnä
 
 
 
-Baylar Sabası
-
-
-
-Möräle
-
-
-
-
-Baltaç
 
 
 
@@ -271814,7 +271803,18 @@ Baltaç
 
 
 
-Lubiän
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -277246,7 +277246,7 @@ Parabel
 
 
 
-Distrito de Skagway
+
 
 
 
@@ -277762,7 +277762,7 @@ Estocolmo
 
 
 
-comuna da Täby
+
 
 
 
@@ -277972,9 +277972,9 @@ Peterhof
 
 
 
-Palácio de Pavlovsk
 
-Pushkino
+
+
 
 
 
@@ -278600,7 +278600,7 @@ Nikolsk
 
 
 
-Perm
+
 
 
 
@@ -279170,11 +279170,9 @@ Krasnoturyinsk
 
 
 
-Enterprise (Territórios do Noroeste)
 
 
 
-Pine Point, Territórios do Noroeste
 
 
 
@@ -279262,7 +279260,9 @@ Pine Point, Territórios do Noroeste
 
 
 
-Dale (Vaksdal)
+
+
+
 
 
 
@@ -279753,7 +279753,7 @@ Braendoe
 
 
 
-Kosti Tl, Finlândia
+Kosti Tl
 
 
 
@@ -282532,7 +282532,7 @@ Khanty-Mansiisk
 
 
 
-Sheldon Point
+
 
 
 
@@ -285217,7 +285217,7 @@ Niurba
 
 
 
-Comunidade Urbana de Russie
+
 
 
 
@@ -286410,7 +286410,7 @@ Arcangel
 
 
 
-Deline (Territórios do Noroeste)
+
 
 
 
@@ -289207,7 +289207,7 @@ Skibotn
 
 
 
-Kautokeino (vila)
+
 
 
 
@@ -289506,7 +289506,7 @@ Gadjiyevo
 
 
 
-Skjervøy (vila)
+
 
 
 
@@ -289745,7 +289745,7 @@ Vardo
 
 
 
-Barrow
+
 
 
 
@@ -290010,7 +290010,7 @@ Naajaat
 
 
 
-Estação Danmarkshavn
+
 
 
 

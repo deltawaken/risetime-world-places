@@ -1,4 +1,4 @@
-#RWP1 en 2026121201 290058
+#RWP1 en 2026121202 290058
 Amundsen–Scott South Pole Station
 
 
@@ -10209,7 +10209,7 @@ Campo Seco
 
 
 
-Belém Novo, Porto Alegre
+
 
 
 
@@ -11240,7 +11240,7 @@ Yatay Tí Calle
 
 
 
-Santa Flora, Santa Maria
+
 
 
 
@@ -12385,7 +12385,6 @@ Gobernador Virasoro
 
 
 
-Roque Gonzales, Rio Grande do Sul
 
 
 
@@ -12469,7 +12468,6 @@ Roque Gonzales, Rio Grande do Sul
 
 
 
-chapada
 
 
 
@@ -12483,7 +12481,9 @@ chapada
 
 
 
-Alto Alegre, Rio Grande do Sul
+
+
+
 
 
 
@@ -21138,7 +21138,7 @@ Portuguesa
 
 
 
-Döbra, Namibia
+
 
 
 
@@ -24300,7 +24300,7 @@ Patrocínio do Sapucaí
 
 Immediate Geographic Region of Divinópolis
 
-Freitas (Itaúna)
+
 
 
 
@@ -25083,7 +25083,7 @@ Balgo
 
 
 
-Nonda, Queensland
+
 
 
 
@@ -25751,7 +25751,7 @@ Mayor Pablo Lagerenza
 
 
 
-settlement in Sacramento
+
 
 
 
@@ -36653,7 +36653,7 @@ Mata Utu
 
 Lepuia'i
 
-Taga, Samoa
+
 
 Satupa'itea
 
@@ -51523,7 +51523,7 @@ Eldorado do Carajás
 
 
 
-Vera Cruz, Rio Grande do Norte
+
 
 
 
@@ -53984,7 +53984,7 @@ Governador Dix Sept Rosado
 
 
 
-São Rafael, Rio Grande do Norte
+
 
 
 
@@ -54037,7 +54037,7 @@ Ceará Mirim
 
 
 
-Pureza, Rio Grande do Norte
+
 
 
 
@@ -62199,7 +62199,7 @@ Hidiyo
 
 
 
-Sekayu, Indonesia
+
 
 
 
@@ -75548,7 +75548,7 @@ Makajapingo
 
 
 
-Kaw, French Guiana
+
 
 
 
@@ -87035,7 +87035,7 @@ Arṇo
 
 
 
-Laura, Marshall Islands
+
 
 
 
@@ -90437,7 +90437,7 @@ Aynabo
 
 
 
-Синуджиф
+
 
 
 
@@ -91132,7 +91132,7 @@ San Miguelito District
 
 
 
-Chepo, Panama
+
 
 
 
@@ -91388,7 +91388,7 @@ Pinto
 
 
 
-Santa Apolonia (Venezuela)
+
 
 
 
@@ -115176,7 +115176,7 @@ Al Hubatirah
 Dayq as Suhman
 Sayyan
 
-الحيمة الخارجيه
+
 
 Bani Hubayrah
 Al Khalif
@@ -122087,7 +122087,7 @@ Anna's Retreat
 Grand Case
 
 Blowing Point
-South Hill, Anguilla
+South Hill
 Sandy Ground
 
 
@@ -122095,7 +122095,7 @@ Sandy Ground
 
 
 The Farrington
-Sandy Hill, Anguilla
+
 
 
 East End
@@ -123403,14 +123403,14 @@ Dien Chau Commune
 
 
 
-Jiusuo Town
 
 
 
-Jianfeng Town
 
-Banqiao Town
-Gancheng Town
+
+
+
+
 
 
 
@@ -123422,45 +123422,45 @@ Gancheng Town
 
 
 Yazhou
-Nanlin Township
-Yingzhou Town
 
 
-Sandao Town
 
 
-Xinzheng Town
-Qianjia Town
-Zhizhong Town
-Benhao Town
+
+
+
+
+
+
+
 
 Zaling
 
-Nansheng Town
-Changhao Township
+
+
 
 
 Wuzhishan City
-Maodao Township
 
 
-Fanyang Town
+
+
 Shang'an
 
-Shiyun Township
+
 Lingshui
 
 
-Nanqiao Town
-Dong'ao Town
 
 
-Changfeng Town
 
-Sangengluo Town
-Heping Town
 
-Shangen Town
+
+
+
+
+
+
 Batac
 
 
@@ -125778,95 +125778,95 @@ Lam Sơn
 
 
 
-Donghe Town
 
 
 
 
 
-Changhua Town
 
-Haitou Town
+
+
+
 
 
 Qiongzhong
 
-Nankai Township
+
 
 
 
 
 Baisha
-Jinbo Township
 
 
 
-Da'an Town
-Qifang Town
-Fulong Township
-Nankun Town
-Nanfeng Town
-
-Rongbang Township
-Yaxing Town
-Lanyang Town
-Dacheng Town
 
 
 
-Heshe Town
-
-
-Wangwu Town
-
-Xinzhou Town
-Dongcheng Town
 
 
 
-Sandu Subdistrict
-Mutang Town
 
 
-Eman Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Congying Town
-Qiaotou Town, Chengmai
 
-Zhongping Town
-Huishan Town
+
+
+
 
 Bo’ao
 
-Wupo Town
+
 Jiaji
-Lingkou Town
-Changpo Town
 
 
-Dalu Town
-Chongxing Town
+
+
+
+
 Wenru
-Xinxing Town
 
 
-Jiale Town
-Longhu Town
+
+
+
 Xinhe
 
-Xinzhu Town
-Dongge Town
+
+
 
 Ding'an
-Tanniu Town
-Sanmenpo Town
-Jinjiang Town
-Yongfa Town
 
-Zuntan Town
-Hongqi Town
-Baoluo Town
+
+
+
+
+
+
+
 
 
 
@@ -126089,7 +126089,7 @@ Santa Fe Del Rio
 
 
 
-Cerro Gordo, Salamanca
+
 
 
 
@@ -126148,7 +126148,7 @@ Querétaro
 
 
 
-Xoconoxtle el Grande, Dolores Hidalgo
+
 
 
 
@@ -126648,7 +126648,7 @@ Al-Battariyya
 
 
 
-Chami, Mauritania
+
 
 
 
@@ -128170,20 +128170,20 @@ Ha Long
 Co To
 
 
-Maichen Town
-Xilian Town
 
 
-Beihe Town
 
 
-Tangjia Town
 
 
-Jijia Town
 
-Jinshan Town
-Haixiu Town
+
+
+
+
+
+
+
 Qiongshan District
 
 
@@ -128194,17 +128194,17 @@ Qiongshan District
 
 Xuwen
 
-Qianshan Town
-Xiaqiao Town
-Qujie Town
-Xiayang Town, Xuwen
-Yingli Town
-Jinhe Town
 
-Tiaofeng Town
-Longmen Town, Leizhou
 
-Leigao Town
+
+
+
+
+
+
+
+
+
 
 
 
@@ -128622,7 +128622,7 @@ Tekantó
 Sinanché
 Dzidzantún
 Progreso de Castro
-San Benito, Yucatán
+
 
 
 
@@ -130676,16 +130676,16 @@ Shihe
 
 
 
-Lemin Town, Suixi
-Caotan Town
-
-Jiepao Town
 
 
 
 
 
-Cheban Town
+
+
+
+
+
 
 
 
@@ -130712,52 +130712,21 @@ Hepu County
 
 
 
-Dongjian Town
-Huguang Town
-Nansan Town
-Chengyue Town
-
-Qiantang Town
-Lingbei Town
 
 
 
-Suicheng Town
+
+
+
+
+
+
+
+
 
 Qinba Town
 
 
-Liangdong Town
-Xinmin Town, Lianjiang
-
-Qianshui Town
-
-
-
-
-
-
-Gongguan Town
-Shijing Town
-
-
-
-Tangpeng Town
-Linchen Town
-
-
-
-Hejiang Town, Huazhou
-Caojiang Town
-
-Nanhai Subdistrict
-Bohe Town
-
-Lingmen Town
-
-
-
-Xitou Town
 
 
 
@@ -130767,10 +130736,41 @@ Xitou Town
 
 
 
-Yuntan Town
-Xindong Town
-Bajia Town
-Shuangjie Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -130782,14 +130782,14 @@ Shuangjie Town
 Dacun
 
 
-Dongping Town
-Yashao Town
-Haiyan Town
 
-Xinzhou Town
-Beidou Town
 
-Beiguan Town
+
+
+
+
+
+
 
 
 
@@ -132981,7 +132981,7 @@ Lancang
 
 
 
-Liushun Town
+
 
 
 
@@ -133342,14 +133342,14 @@ Nalang
 
 
 
-Xiaojiang Subdistrict
 
 
 
 
 
 
-Lingcheng Subdistrict
+
+
 
 
 
@@ -133373,21 +133373,21 @@ Honghua
 
 
 
-Qiaoxu Town
-
-Pingding Town
 
 
 
 
-Wenlou Town
-
-
-Dong'an Town
 
 
 
-Hehua Town
+
+
+
+
+
+
+
+
 
 
 Dingbu Town
@@ -133422,38 +133422,38 @@ Rongzhou
 
 
 
-Tangping Town
-Gangmei Town
 
-Dapo Town
-Pingshan Town, Gaozhou
+
+
+
+
 
 
 Chuncheng
-Shenzhen Town
-Magui Town
 
 
 
-Dacheng Town, Xinyi
 
-Guigang Town
 
-Xinbao Town
-Chunwan Town
+
+
+
+
+
+
 
 Yunkai
 
-Songbai Town, Yangchun
 
 
-Helang Town
+
+
 
 Liangtang
 
-Fulin Town, Yumfu
 
-Jiayi Town
+
+
 
 
 
@@ -133463,11 +133463,11 @@ Luoding
 
 
 
-Liantan Town
 
-Dafang Town
 
-Nalong Town
+
+
+
 Hengbei
 
 
@@ -133478,39 +133478,39 @@ Hengbei
 
 Enping
 
-Datian Town, Enping
-Xiangang Town
-
-Liangxi Town
 
 
-Changsha (Kaiping)
-Shahu Town, Enping
 
-Lidong Town
 
-Longsheng Town, Kaiping
+
+
+
+
+
+
+
+
 Yun Xiang Zhen
 
-Liuzu Town
-Shuitai Town
 
 
 
 
-Xincheng Town, Xinxing
-
-
-Genghe Town
-
-Nansheng Town
-Gulao Town
-Mingcheng Town
-Yaogu Town
 
 
 
-Liantang Town
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -133530,7 +133530,7 @@ Sao Lazaro
 Doumen
 
 
-Tanzhou Town
+
 
 Tung Chung
 
@@ -133542,47 +133542,47 @@ Tung Chung
 Tuenmen
 
 San Hui
-Banfu Town
+
 
 
 
 Da'ao
-Nanlang Subdistrict
-
-
-
-
-
-Nantou Subdistrict
-
-
-
-
-Xixiang Subdistrict
-
-Xili Subdistrict
-Duruan Town
-
-Fuyong Subdistrict
-
-Wanqingsha Town
-Nantou Town
 
 
 
 
 
 
-Xingtan Town
-Songgang Subdistrict
-Humen Town
-Huangge Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Shunde
 
 Panyu
-Shilou Town
-changping
-Nanzhuang Town
+
+
+
 
 
 
@@ -133722,31 +133722,22 @@ Yuen Long Town
 
 
 
-Nan'ao Subdistrict
 
 
 
-Meisha Subdistrict
-Dapeng Subdistrict
 
-Pinghai Town, Huidong
 
-Guanlan Subdistrict
+
+
+
+
+
 Longgang District
 
-Tieyong Town
+
 
 
 Huiyang
-Jilong Town, Huidong
-
-Qingxi Town
-Huangjiang Town
-
-Yonghu Town
-Baihua Town
-Lilin Town
-Pingshan Subdistrict
 
 
 
@@ -133754,19 +133745,28 @@ Pingshan Subdistrict
 
 
 
-Hudong Town, Lufeng, Guangdong
 
-Meilong Town
-Ketang Town
-Donghai Subdistrict
-Bomei Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Haifeng
-Donggang Town
 
 
 
 
-Xixi Town
+
+
 Hengchun Township
 
 
@@ -133873,7 +133873,7 @@ Ejido Los Pozos
 
 
 
-El Verano, San Ignacio
+
 
 
 
@@ -135784,7 +135784,6 @@ Theinni
 
 
 
-Nansan Town
 
 
 
@@ -135797,7 +135796,8 @@ Nansan Town
 
 
 
-Mengdong Town
+
+
 
 
 
@@ -135994,7 +135994,7 @@ Lao'aozhai
 
 
 
-Mabai Town
+
 
 
 
@@ -136011,7 +136011,6 @@ Mabai Town
 
 Wenshan
 
-Kaihua Subdistrict
 
 
 
@@ -136020,7 +136019,8 @@ Kaihua Subdistrict
 
 
 
-Jiangna Town
+
+
 
 
 
@@ -136182,7 +136182,7 @@ Shuhe
 
 
 
-Dafeng Town, Shanglin
+Dafeng
 
 Fushan
 
@@ -136193,7 +136193,7 @@ Luochun
 
 
 
-Baishan, Guangxi
+Baishan
 
 
 
@@ -136211,7 +136211,7 @@ Longxing
 
 
 
-Qintang Subdistrict
+
 
 
 
@@ -136275,7 +136275,7 @@ Anfu
 Yiliang
 
 
-Pingnan Subdistrict, Pingnan
+
 
 
 
@@ -136295,28 +136295,28 @@ Xiapiao
 
 
 
-Tongmen Town
 
-Baozhu Town
+
+
 Deqing
 
 
 
 
-Ducheng Town
-
-Guanxu Town
-
-Gaoliang Town
-Pingfeng Town
-
-
-Xinghua, Fengkai County
 
 
 
 
-Baigou Town
+
+
+
+
+
+
+
+
+
+
 Shenliu Village
 
 
@@ -136329,7 +136329,7 @@ Shenliu Village
 
 
 Minjin Village
-Jinzhuang Town
+
 
 
 
@@ -136337,93 +136337,87 @@ Longchong
 Chang'an
 
 
-Duyang Town
+
 Gaoyao District
 
 
-Yuecheng town
-Xiaoxiang Town
+
+
 Sanshui District
-Lubu Town
+
 
 
 JiLuo Village
-Bozhi Town
-
-
-Hetai Town
-Shigou Town
-
-
-
-Jianggu Town
-Jingkou Town
-
-
-
-Zhouzai Town
-
-
-Weizheng Town
-
-Gushui Town
-
-
-Luogang Town
 
 
 
 
-Longjing Town
 
 
-Huaicheng Subdistrict
-Heyun Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Liang Village
 
 
 Shiwanzhen Subdistrict
-Liaobu Town
+
 
 
 Machong Town
-Shijie Town
-Dasha Subdistrict
-Shilong Town
-Shishan Town
 
-Changxing Subdistrict
-Luogang Subdistrict
-Lishui Town
 
-Futian Town
-Leping Town
-Jianggao Town
+
+
+
+
+
+
+
+
+
+
 
 Zengcheng
 
 
-Xiaolou Town
-Chini Town
-Huashan Town
 
-Shiling Town
-Paitan Town
-Timian Town
-Jiekou Subdistrict
 
-Yonghan Town
 
-Wenquan Town
+
+
+
+
+
+
+
+
+
 
 
 Qingcheng
-Liangkou Town
-
-Tangtang Town
-Longshan Town, Fogang
-
-Lutian Town
 
 
 
@@ -136432,44 +136426,45 @@ Lutian Town
 
 
 
-Duozhu Town
-Ma'an Town
-
-
-Lianghua Town
-Longxi Town, Boluo
-Luoyang Town
-
-
-Huzhen Town
 
 
 
-Haoyi Town
-
-Guanyinge Town
-Lantang Town
-
-Yangqiao Town
-Mazha Town
-Guzhu Town
-Yirong Town
-Gongzhuang Town
-Shiba Town
 
 
 
-Linjiang Town, Zijin
-Huangtang Town, Zijin
 
-Baipu Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Longmen
 Yuancheng
-Xinhuilong Town
-Xingang Town, Dongyuan
-
-
-Lantian Township
 
 
 
@@ -136477,60 +136472,61 @@ Lantian Township
 
 
 
-Bawan Town
-Beiyang Town, Lufeng, Guangdong
-
-Gongping Town
-
-
-Baipenzhu Town
-
-Huangqiang Town
-Gaotan Town
-
-Chuanpu Town
-
-
-
-Hetian Town, Luhe
-
-
-Qiankeng Town
-
-
-Hepo Subdistrict
-
-
-
-Longwo Town
-
-
-Waxi Town
-Mianyang, Wuhua County
-
-
-
-Anliu Town
-Zhongba Town
-
-Shuanghua, Wuhua County
-Baxiangshan Town
-Kanghe Town
 
 
 
 
 
 
-Lankou Town
-Huangbu Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Jianghai Town
-Huicheng Town
-Hongchang Town
-
-Longtian Town
 
 
 
@@ -136541,44 +136537,48 @@ Longtian Town
 
 
 
-Guanbu Town
-Mianhu Town
+
+
+
+
+
+
 
 Chenghai
-Huizhai Town
-Haishan Town
-
-Baita Town
-
-Yunlu Town
-Putian Town
-
-
-
-Yuhu Town
 
 
 
 
-Beidou, Fengshun County
 
 
-Fushan Town
-
-Liuhuang, Fengshun County
 
 
-Fengliang, Fengshun County
 
-Yun'ao Town
-Houzhai Town
-Shen'ao Town
 
-Suocheng Town, Raoping
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Meiling
 
-Xipu Town
-Nanzhao Town
+
+
 
 
 
@@ -136706,7 +136706,7 @@ Brisas del Desierto
 
 
 
-Santa María de Toris, Baja California Sur
+
 
 
 
@@ -136817,7 +136817,7 @@ El Carrizo
 
 
 
-San Miguel de Cruces, Durango
+
 
 
 
@@ -137332,7 +137332,7 @@ Al `Ammaj
 
 
 Abraqiyah
-Shokhaibٍ
+
 
 
 Duruma
@@ -138938,7 +138938,7 @@ Changning
 
 
 
-Longwu Town
+
 Xinping
 
 Huanian Town
@@ -138950,14 +138950,14 @@ Eshan Yi Autonomous County
 
 
 Tadian Town
-Dajie, Jiangchuan County
 
 
-Qianwei Town
 
-Dianzhong Town
-Jiangcheng Town
-Dalongtan Township
+
+
+
+
+
 
 
 
@@ -138966,29 +138966,29 @@ Haikou
 
 Shuanghe Yi Ethnic Township
 
-Longquan Subdistrict, Yimen
-Bajie Subdistrict
+
+
 Jinning
 
-Jincheng Subdistrict
-
-
-Haikou Subdistrict
 
 
 
-Xianjie Subdistrict
+
+
+
+
+
 Konglongshan
-Longcheng Subdistrict
+
 
 
 Lupiao Subdistrict
-Panjiang Township
 
 
 
 
-Hongxi Town
+
+
 
 
 Panxi Town
@@ -138998,31 +138998,31 @@ Xinshao Town
 
 
 
-Miyang Subdistrict
+
 
 Xi'er Town
 
 Xisan Town
-Zhongshu Town
 
 
 
-Dake Township
+
+
 
 Changhu
 
 
-Goujie Town
 
-Shilin Subdistrict
+
+
 
 Beida
 
 
-Kuangyuan Subdistrict
+
 
 Tangchi Subdistrict
-Beigucheng Town
+
 
 
 
@@ -139318,7 +139318,7 @@ Pingle County
 
 
 
-Yangshuo Town
+
 
 
 
@@ -139332,7 +139332,7 @@ Side
 
 
 
-Lanzhong Town
+
 
 
 
@@ -139376,88 +139376,87 @@ Fuyang
 
 
 
-Qiashui Town
 
 
 
 
 
 
-Shangshuai Town
-Xiaosanjiang Town
+
+
+
 
 Yanbeicun
-Qigong Town
 
 
 
-Futang Town
-
-Dalang Town
-
-Damaishan Town
-Jiangying Town
-Libu Town
 
 
-Lingbei town
+
+
+
+
+
+
+
+
+
 Yuejie
 
 
-Huangben Town
-
-
-Hedong, Lianshan County
-
-Chengjia Township
-
-
-Longping Town
-
-
-
-Xi'an Town
-Bao'an Town, Lianzhou
-
-Gaogang Town
-
-
-
-Shuibian Town, Yingde
 
 
 
 
-Qingtang Town
+
+
+
+
+
+
+
+
+
+Bao'an
+
+
+
+
+
+
+
+
+
+
+
 
 Hanguang
 
 
 
-Yinghong Town
-Hengshitang Town
-
-Shakou, Yingde
-
-Boluo Town, Yingde
-Xinjiang, Wengyuan County
 
 
-Dabu, Ruyuan County
+
+
+
+
+
+
+
+
 
 Taiping
 
-Aizi Town
-Jiangwan Town
 
-Maba Town
-Xiaokeng Town
 
-Dongping Town
+
+
+
+
+
 
 Ruyuan
 
-Fengwan Town
 
 
 
@@ -139466,23 +139465,24 @@ Fengwan Town
 
 
 
-Meikeng Town
 
-Banjiang Town
-Jiantou Town
-Luohu Town
-Shangguan Town
-Matou Town
 
-Chuantang Town
 
-Longjie Town
-Tianyuan Town
-Zhongxin Town
+
+
+
+
+
+
+
+
+
+
+
 Chadong
-Xishan Town
-Gaoguan Town
-Gongbai Town
+
+
+
 
 
 
@@ -139494,125 +139494,125 @@ Pitou town
 
 
 
-Bazi Town
 
-Liyuan Town
-Shangling Town
-Dajishan Town
 
-Nanjing Town
-Nanheng Township
-Jiahu Township
+
+
+
+
+
+
+
 
 
 Quannan
 
-Chenglong Town
-Guanxi Town
-Luoba Town
-
-Taojiang Township, Longnan
-Longyuanba Town
-
-
-Zhuanshui Town
-
-Tuocheng Town
-Dengyun Town
 
 
 
-Tiechang Town
 
-Lishi Town
-Sidu Town
 
-Longmu Town
 
-Shima Town
-Huangshi Town, Longchuan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Pengjiazhai Town
-Chiguang Town
-Huangbei Town
-Luogang Town
-Beidun Town
-Meixi Town
-Yanzhen Town
-
-Shizheng Town
-Luofu Town
-
-Beiling Town
-
-Longting Township
-
-
-Liuche Town
-
-
-
-Nanqiao Town, Xunwu
-Chenguang Town
-
-
-Kongtian Town
-Guizhumao Town
-Xiangshan Township
-
-Longgang Town, Fengshun
-Jianrao Town
-
-
-
-Tanjiang, Fengshun County
-
-Xiuzhuan Town
-Guangde Town
-
-Zhourui Town
-
-Changsha Town
 
 
 
 
 
-Xiufeng Township
-Huliao Town
 
 
 
-Shishan Town
-Hushan Township (Longyan City)
-Baidu Town
-Songkou Town
-Qingxi Town
-Chayang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Snazhen Town
-Lanfang Town
-Taoyao Town
+
+
 Jiaoling
-Fengshi Town
-Qiling Town
-Guzhu Township
+
+
+
 
 Yongding
 
-Hongshan Town
 
-Hulei Town
-Fushi Town
 
-Xiaba Township (Wuping County)
-Zhongdu Town (Shanghang County)
-Hexi Township
-Peifeng Town
-Kanshi Town
-Zhongchi Town
+
+
+
+
+
+
+
+
+
 Lufeng She Nationality Township
 
-Xiahe Township (Yunxiao County)
+
 
 Wuhang
 
@@ -139623,15 +139623,15 @@ Shandou
 
 
 
-Nanpu Township
 
 
 
-Xiaoxi Town
 
 
 
-Shima Subdistrict
+
+
+
 
 
 
@@ -139641,7 +139641,7 @@ Shima Subdistrict
 
 Changtai
 
-Guankou Town
+
 
 
 
@@ -139657,36 +139657,36 @@ Sanyang
 
 
 
-Gangwei Town
+
 Wuyu
 Jincheng
 Jinhu Township
 
 
-Dadeng Subdistrict
+
 Liuwudian
-Jinjing Town (Jinjiang City)
-Xindian Subdistrict
-Shijing Town
-
-Houxi Town
-Yongning Town
 
 
 
 
-Neikeng Town
+
+
+
+
+
+
+
 
 Baiqi Hui Ethnic Township
 
 Dazuo
 
-Dongyuan Town
-Longmen Town
-Fengzhou Town
-Luòyáng Town
-Yingdu Town
-Dongling Town
+
+
+
+
+
+
 Ximei
 Wufeng District
 Changhua City
@@ -142511,7 +142511,7 @@ Chuxiong City
 
 
 
-Majie Subdistrict
+
 
 
 
@@ -142791,20 +142791,20 @@ Huama
 
 
 
-Xishan Town
 
 
 
 
 
 
-Tingdong Town
+
+
 
 
 
 Dujiang
 
-Pingjiang Town
+
 
 
 
@@ -142892,10 +142892,10 @@ Dazhai
 
 
 
-Yuankou Township
 
 
-Lanxi Township
+
+
 Songbai Township
 
 Centianhe
@@ -142907,21 +142907,21 @@ Centianhe
 
 
 
-Hengling Township
+
 Shanzhangtang Yaozu Township
 Jiuyishan
-Qianjiadong Township
 
 
 
 
 
 
-Baimangpu Town
 
-Shunling Subdistrict
+
+
+
 Deli
-Lefutang Town
+
 
 
 
@@ -142938,10 +142938,10 @@ Baijiaping Town
 
 
 
-Xingzi Town
 
 
-Fengyang Town, Lianzhou
+
+
 
 
 Daqiao Yao Ethnic Township
@@ -142951,10 +142951,6 @@ Daqiao Yao Ethnic Township
 Xiangjiangyuan
 
 
-Sanxi Town, Lechang
-
-
-Huiyuan Township
 
 
 
@@ -142963,20 +142959,24 @@ Huiyuan Township
 
 
 
-Lengshui Town, Ningyuan
 
 
 
 
 
 
-Bao'an Township, Ningyuan
-
-Shiyang Town
-Xinlong Town
 
 
-Maoli Township
+
+
+
+Bao'an
+
+
+
+
+
+
 Xintian
 
 
@@ -142984,20 +142984,11 @@ Xintian
 
 
 
-Shitang Town
-Shaping Town
+
+
 
 
 Lechang
-Wenshao Town
-
-
-
-Hongshan Town
-Pingshi Town
-Chengkou Town
-Changjiang Town
-Jiufeng Town, Lechang
 
 
 
@@ -143029,26 +143020,35 @@ Jiufeng Town, Lechang
 
 
 
-Beitou Town
 
-Jiangtou Town
+
+
+
+
+
+
+
+
+
+
+
 Shuitang
 
 Nanxiong
 
 Yikou
-Baishun Town
 
 
-Lanhe Town
+
+
 
 
 
 Xiaoling
-Youshan Town, Xinfeng
+
 Xinglong
 Xinfeng
-Nan'an Town, Dayu
+Nan'an
 Chubei
 Guying
 
@@ -143059,13 +143059,6 @@ Guying
 
 
 
-Rongjiang Subdistrict
-
-Hengshui Town, Chongyi
-
-
-
-Dongshan Town
 
 
 
@@ -143077,134 +143070,139 @@ Dongshan Town
 
 
 
-Minzhu Township (Wuping County)
 
-Sanbiao Township
-Fenshan Township, Anyuan
 
-Hushan Township
+
+
+
+
+
+
+
+
+Fenshan
+
+
 Anyuan
-Luoshan Township
-Dongliu Town
-Xinlong Township, Anyuan
-
-Qingxi Township
-Yunmenling Town
-
-Caifang Township
-Banshi Town
-Gubei Town
 
 
 
 
 
-Youshui Township
-Longbu Town
-Changsha Township
-Hanfang Township
-Shuangyuan Township
-Fucha Township
-Xiaolong Township
 
 
-Wangmudu Town
-Baying Township
 
-Jingshi Township
-Qilushan Town
 
-Zhuangkou Town
 
-Changluo Township
-Hefeng Town
-Licun Township
-Yunshishan Township
-Xiaomi Township
-Shazhouba Town
-Luo'ao Town
-Jiubao Town, Ruijin
-Jiangkou Town, Ganxian
 
-Zishan Town
-Shaxin Township
-Chadi Town
-Shifang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Hongfang Town
 Linjiang
-Xikou Town, Shanghang
-Wuping County
-Wudong Township
 
-Baisha Town (Shanghang County)
-Jiangshan Town
-Zhongbao Town
+Wuping County
+
+
+
+
+
 
 Caixi Town
-Buyun Township (Shanghang County)
-Yongping Town
+
+
 Nanyang
-Miaoqian Town (Liancheng County)
-Xinquan Town (Liancheng County)
-
-Yanggu Township
 
 
 
-Juxi Town (Liancheng County)
-Hongshan Township (Changting County)
-Zhuotian Town
 
 
-Xuanhe Town
-
-Quxi Township
-
-Hetian Town
-Wenheng Town
-
-Gutian Town (Liancheng County)
-
-Jiele Township
 
 
-Tongfang Town
-Beituan Town
-Tingzhou Town
-Datong Town
-Gucheng Town
-Lingdi Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Changxiao Town
-Anjie Township
 
-Rentian Town
 
-Xiandu Town
-Lutian Town
+
+
+
+
 Central Highlands
 
-Yongfu Town
-
-Hulin Township
-
-Lantian Town
-Yanshan Township
-Xianghua Township
-Gongqiao Town
-Yanshi Town
-Futian Township (Anxi County)
-
-Gande Town
-
-Suban Town
 
 
-Taozhou Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Wan'an
-Xianghu Town
-Hengkou Township
 
 
 
@@ -143213,116 +143211,118 @@ Hengkou Township
 
 
 
-Shuangyang Town
 
 
-Chunmei Township
+
+
+
+
 Datian County
-Xiaotao Town
 
-Taoyuan Town
 
-Xiyang Town
-Taihua Town
-Hongtian Town
+
+
+
+
+
 
 
 
 
 Yong'an
-Shangping Township (Yong'an City)
-Meishan Township, Datian County
-Jianshe Town
-Huainan Town
-
-Shengxin Town
-
-Honglai Town
 
 
 
-Jingu Town
 
 
 
-Fengting Town
-Bailai Township
-Hongshan Township
+
+
+
+
+
+
+
+
+
+
+
+
 Dapu Town
 
-Waishan Township
-Longhua Town
-Gaiwei Town
-Huating Town
-Duwei Town
-Jindou Town
-Xunzhong Town
-Shexing Township
-Longmentan Town
 
-Leifeng Town
 
-Shicang Township
-Guobao Township
 
-Nancheng Town
 
-Shangyong Town
-Wutong Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Wukou Township
-Tangtou Township
-Linglu Township
-
-Fuquan Township
-Gekeng Town
-
-Changqing Town
-Xiaba Township
-
-Zhongxian Town
-
-Shenghuang Town
 
 
-Pinghai Town
 
-Nanri Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Dongzhuang
 Dongqiao Town
 
 
 
-Huangshi Town (Putian City)
 
 
 
-Shapu Town
-Aodong Town
-Jiangkou Town
-Xincuo Town
+
+
+
+
+
 Pingtan
-Jiangjing Town
+
 Daban Dao
-Luyang Township
+
 Dongxue Township
-Dalian Township
-Baiqing Township
-Xinxian Town
-
-Chengtou Town
-Dayang Township (Putian City)
 
 
 
-Jiangtian Town
 
 
-Nantong Town
-Shouzhan Town
 
 
-Danyun Township
+
+
+
+
+
+
+
+
+
+
 
 Banqiao District
 
@@ -143354,7 +143354,7 @@ Shimen District
 
 
 
-San Juanico, Baja California Sur
+
 
 
 
@@ -146121,7 +146121,7 @@ Heqing
 
 
 
-Dadukou Subdistrict
+
 
 
 
@@ -146352,7 +146352,6 @@ Shitou Zhai
 
 
 
-Supu Town
 
 
 
@@ -146443,14 +146442,15 @@ Supu Town
 
 
 
-Yongcong Town
 
 
 
 
-Zhongchao Town
-Shuangjiang Town, Tongdao
-Boyang Town
+
+
+
+
+
 
 
 
@@ -146461,20 +146461,16 @@ Boyang Town
 Longli Township
 
 
-Qimeng Town
 
 
 
-Tonggu Town
+
+
 
 Dongshan Dongzu Township
 
 Jinping
 Dabuzi
-Gantang, Jingzhou County
-Maoping, Qiandongnan Prefecture
-
-Benchu Town
 
 
 
@@ -146483,7 +146479,11 @@ Benchu Town
 
 
 
-Bangdong Subdistrict
+
+
+
+
+
 
 
 
@@ -146498,7 +146498,7 @@ Bangdong Subdistrict
 
 
 Chang'anying
-Baimaoping Town
+
 
 
 
@@ -146508,8 +146508,8 @@ Huangjin Yao Township
 
 
 Zhaishi Miaozu Dongzu Township
-Maoping Town, Chengbu County
-Baisha Town
+
+
 
 
 
@@ -146523,9 +146523,6 @@ Zhuzhoujiang Miaozu Township
 
 
 
-Lixiqiao Town
-Tangjiafang Town
-Wantouqiao Town
 
 
 
@@ -146578,7 +146575,6 @@ Wantouqiao Town
 
 
 
-Menlouxia Township
 
 
 
@@ -146624,10 +146620,14 @@ Menlouxia Township
 
 
 
-Xidu Town
 
 
-Tangdong Subdistrict
+
+
+
+
+
+
 
 
 
@@ -146656,13 +146656,13 @@ Shizhou
 
 
 
-Jieshou, Chaling
+
 
 Huangtu'ao
 
-Taokeng Township
+
 Yonglejiang
-Majiang, Chaling
+
 
 
 Yunyang
@@ -146670,9 +146670,9 @@ Yunyang
 
 
 
-Huju, Chaling
 
-Gaolong, Chaling
+
+
 
 You Xian
 
@@ -146709,229 +146709,229 @@ Wan'an
 
 
 
-Xiaping Town
 
 
 
-Chengjiang Town
+
+
 
 
 
 
 Yongxin
 
-Jibu Town
-Lingbei Town
+
+
 Sanxi
 
 
-Shefu Township
-Ruilin Town
-Shunfeng Township
+
+
+
 Ma'an
-Bailu Township
+
 Ge'ao
-Dingbei Township
 
-Baoshan Township, Wan'an
-Longping Township
-Dongcun Township
-Changgang Township
 
-Gaoxing Town
-Qingtang Town
-Chayuan Township
-Xingjiang Township
 
-Shuicha Township
 
-Chongxian Township
 
-Liangcun Town
-Nankeng Township
 
-Anfu Township, Ningdu
-Xiaolong Town, Taihe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Huangpi
 
-Dagu Township
+
 Longgang Township
-Guanxi Town
 
-Yuanqian Town
 
-Sanfang Township
 
-Shangxi Township
 
-Zhixia Town
-Futan Town
+
+
+
+
+
+
 
 Zhiping She Nationality Township
 
 
 Anle
-Dayou Township
 
-Longjin town
 
-Pingshan Town, Shicheng
+
+
+
 
 Ninghua County
-Songxi Town
-Changsheng Town
 
 
-Hucun Town
-Tianbu Township
 
-Xiaosong Town, Shicheng
 
-Gaotian Town
+
+
+
+
+
+
 Ningdu
 
 
-Huitong Township
-Yiqian Town
-Xiafang Township
+
+
+
 
 
 
 
 Yijia
-Chishui Town
 
-Jianfeng Township
+
+
 Toubei Town
-Lixin Town
-
-Xujiang Town
-Shuinanxu Township
-Luokou Town
-
-Qianshan Township
 
 
 
-Huangfang Township
-Ansha Town
-
-Qitao Town
-Gongchuan Town
 
 
-Huyuan Township (Sha County)
 
 
-Guanqian Town
-Hufang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Wenjiao
 
 
-Nanxia Township
 
-Shaxi Township (Mingxi County)
+
+
 Mingxi County
-Nanyang Township
 
-Xiayang Township
-Gaosha Town
-Fukou Town
 
-Bailian Town
-Qingzhou Town
 
-Gaoqiao Town
-Xiamao Town
+
+
+
+
+
+
+
+
 Long'an
-Wanquan Township
-Huangtan Town
-Moyuan Township
-
-Zhengfang Town (Shunchang County)
 
 
-Kaishan Township
-Yuankeng Town
-
-Xiayang Town
-Gaotang Town
 
 
-Yufang Township
+
+
+
+
+
+
+
+
+
+
+
 Wan'an
-Dalong Township (Taining County)
-Pushang Town
-Lanxia Township
-Zhukou Town
-Hongdun Town
-Shanglian Township
-Baiyun Township
+Dalong
 
 
-Taixi Township
-Chiyuan Town
-Tangchuan Township
-Sanxi Township
-Xicheng Town
+
+
+
+
+
+
+
+
+
+
+
 Chengguan
-Jinsha Town
-Xiwei Township
+
+
 
 
 Zhangji
 Lianhe
 
 
-Shuikou Town
-Youxikou Town
-Huangtian Town
 
 
-Luxia Town
-Chimen Township
-Panyang Township
-Xiqin Town
+
+
+
+
+
+
+
 Hengyang
 
-Daqiao Town
 
-Yanghou Town
-Fengpu Township
-Mangdang Town
-Pinghu Town
-Dikou Town
 
-Daheng Town
-Changqiao Town
-Nanya Town (Jian'ou City)
+
+
+
+
+
+
+
+
+
 Dali
 Gaoyang Township
-Yushan Town (Jian'ou City)
+
 Pingnan
-Luxia Township
-Xiaoqiao Town (Jian'ou City)
 
 
-Tantou Town
 
-Tingjiang Town
+
+
+
+
 
 Gulou
 
-Xindian Town
-Guantou Town
+
+
 Nangan Township
-Hongwei Township
-Xiao'ao Town
-
-Dongdai Town
 
 
-Huangqi Town
 
-Rixi Township
-Danyang Town
+
+
+
+
+
+
+
 
 
 Beishan Community
@@ -146939,44 +146939,44 @@ Huokou She Ethnic Township
 
 Luoqiao
 Luoyuan
-Tingping Township
-Hongyang Township
 
 
-Jianjiang Town
-Feiluan Town
-Xiahu Town
-Zhuoyang Township
-Dajia Town
 
-Shanyang Town
-Zhangwan Town
 
-Xinan Town
-Qidu Town (Ningde City)
-Xiling Township
 
-Xiabaishi Town
-Huotong Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Yantian She Nationality Township
-Chixi Town (Ningde City)
-Gantang Town
+
+
 
 Chongru She Nationality Township
 
-Xibing Town
 
 
-Haidao Township
 
 
-Changchun Town
-Songcheng Subdistrict
 
-Sansha Town
+
+
+
+
+
 Shuimen She Nationality Township
 Dongxing
-Yacheng Town
+
 Mengzai'ao
 
 
@@ -147071,7 +147071,7 @@ Haebaru
 
 
 
-San Bruno, Baja California Sur
+
 
 
 
@@ -147363,7 +147363,7 @@ La Alcanforada
 
 
 
-El Juncal, Cuatro Ciénegas
+
 
 
 
@@ -149694,11 +149694,6 @@ Jinjiang
 
 
 
-Kangpu Township
-
-
-Yezhi Town
-Wujing Township
 
 
 
@@ -149707,7 +149702,12 @@ Wujing Township
 
 
 
-Badi Township
+
+
+
+
+
+
 
 
 
@@ -150059,17 +150059,17 @@ Luobu Town
 
 
 Qingxi
-Yangping Town
 
 
 
-Siyang Town
-
-Duping Town
 
 
 
-Zhujiachang Town
+
+
+
+
+
 
 Eli'ao
 
@@ -150082,16 +150082,16 @@ Eli'ao
 
 
 
-Yangxi Town, Yinjiang
-
-Bapan Town
 
 
-Dabachang Town
+
+
+
+
 Dewang Tujia and Miao Ethnic Township
 
-Taoying Town
-Xujiaba Town
+
+
 
 
 
@@ -150103,36 +150103,36 @@ Xujiaba Town
 Mobin
 
 
-Tuokou Town
 
 
 
 
 
 
-Nanmuping Township
-
-
-Xiaoping Township
-Bozhou, Xinhuang
-
-
-Zhongfang Town
 
 
 
-Luojiu Town
+
+
+
+
+
+
+
+
+
+
 
 
 Xiaxi Dong Ethnic Township
 
-Huangjin'ao Town
-Jiangkouxu Town
-Bahuang Town
 
 
-Guogongping Town
-Chatian Town
+
+
+
+
+
 
 
 
@@ -150145,55 +150145,37 @@ Mayang
 
 
 
-Zhushi Town
+
 Taohuaping Subdistrict
 
-Hengbanqiao Town
 
 
 
-Shanmen Town, Dongkou
+
+
 
 
 Xuefeng
-Liuduzhai Town
-Matangshan Township
 
 
-Qijiang Town
 
 
-Simenqian Town
-Xinjian Township
 
-Xiaoshajiang Town
 
-Xiaohenglong Township
-Luyang Town
+
+
+
+
+
+
+
+
 
 Longtou'an
 
 
 
 
-Tongxihe Township
-
-Anping Town
-
-
-
-
-
-Tanwan Town
-Xiuxi Township
-
-
-
-
-
-
-
-Zhouwang Town
 
 
 
@@ -150205,9 +150187,27 @@ Zhouwang Town
 
 
 
-Gantang, Shuangfeng
 
-Gaoping Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -150252,9 +150252,9 @@ Hengshan
 
 
 
-Qingshuping, Shuangfeng
 
-Yongfeng Subdistrict
+
+
 
 
 
@@ -150269,7 +150269,6 @@ Yongfeng Subdistrict
 
 Xiangxiang City
 
-Yisuhe Town
 
 
 
@@ -150278,13 +150277,14 @@ Yisuhe Town
 
 
 
-Huitang, Ningxiang
 
 
 
 
 
-Qinting Town
+
+
+
 
 
 
@@ -150325,155 +150325,155 @@ Liling
 
 
 
-Antang Township
-Longtian Township, Yongxin
 
 
-Lianzhou Township
+
+
+
 Ji'an
-Guantian Township
-Meitang Town
+
+
 Ji'an
-Xiangxing Township
-Yangmen Township
-Zhouhu Town
-Gujiang Town
 
 
-Hushang Township
-Liaotang Township
-Zhujiang Township
 
-Dachong Township
-Qianshan Township
+
+
+
+
+
+
+
+
+
 Anfu
 
-Futian Town
+
 Yangshimu Town
 
-Zhangjiafang Township
-Zhangzhuang Township
-Chigu Township
 
 
-Jinjiang Township
 
-Jiulongshan Township
 
-Liangshan Town
 
-Nanmiao Town
+
+
+
+
+
+
+
 Qianshan
 
-Zhushan Town
-
-Fenyi Town
-
-
-Huze Town
-
-Hongtang Town
-Jinrui Town
-
-Yangqiao Town, Fenyi
-Luotian Town
 
 
 
-Guanshan Township
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jizhou District
-Tianyu Town
-Guxian Town, Yongfeng
-Luobei Township, Le'an
-Dingjiang Town
-Zhaoxie Town, Le'an
-
-Qujiang Town, Jishui
-Qidu Township
-Niutian Town, Le'an
-Nancun Township, Le'an
-Huangqiao Town, Jishui
 
 
 
 
-Lugang Township
 
-Badu Town, Jishui
-Tonglin Township
 
-Luotian Town
-Daifang Town, Le'an
+Qujiang
 
 
 
-Geping Township
-Gongxi Town, Le'an
-Chengshang Township
-Shenzhengqiao Township
 
-Jiaokeng Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gongtang
-Taoxi Township
-Shijiang Township
-Sanshan Township
-Luofang Town
-Huangtugang Town
-Sanhu Town, Xingan
-
-Dianxia Town, Zhangshu
-
-
-
-
-Xiaotian Township
 
 
 
 
 
 
-Dongbei Town, Yihuang
 
-Long'an Town, Lichuan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Long'an
 Huangpi
 
-Dongping Township
 
 
-Lita Town
-Gugang Township, Le'an
-Shangtang Town
 
-Erdu Town
-Tangyin Town
-Nanyuan Township
-Hongmen Town
 
-Fenggang Town
-Xiangshan Town
+
+
+
+
+
+
+
+
+
+
 Nancheng County
-Maopai Township
-Lixi Town
-Xujia Township
-Shixia Township
-Longxi Town
-Tengqiao Town
-
-
-Shimen, Jinxi
-Hebu Township
-Liujiaqiao Township
-Dongguan Town
-Qiuxi Town
-
-
-Huwan Town, Jinxi
 
 
 
 
-Yangdun Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -150517,114 +150517,114 @@ Upper Bankeng
 
 
 
-Lengshui Town, Guixi
+
 
 
 
 Jian'ou
 
-Dongfeng Town
-
-Jiyang Town (Jian'ou City)
-
-Dongyou Town
-Shuiyuan Township (Jian'ou City)
-Xushi Town
-
-Longcun Township
-Chuanshi Township
-
-
-Xiaohu Town
-Waitun Township
-
-Xiongshan Subdistrict
-
-Shuiji Town
-
-Lingyao Township
-
-
-Longgong Township
-Xingtian Town
-
-Songyuan Subdistrict
-Haocun Township
-Wufu Town
-
-
-Zudun Township
-Shuibeijie Town
-Shibei Town
-
-Weitian Town
-
-Xidong Township
-
-
-Shanxia Township
-
-Xiaomei Town
 
 
 
-Shangyang Town
 
 
 
-Shuangxi Town
-Limen Township
-Muyang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fu'an
 
 Shicheng Town
-Zhaizhong Township
-Yangyuan Township
-Siqiao Township
-Fuxi Town
 
-Fengyang Town
-Chunchi Town
 
-Fankeng Township
-Chengyuan Township
-Pingxi Town
 
-Shiyang Town
-Qinyang Township
-Liufeng Township
-Xiadang Township
 
-Da'an Township
-Aoyang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Taishun
-Kengdi Township
+
 
 Qingyuan County
 Ruoyang
-Zuoxi Town
+
 
 
 
 Zhuli She Ethnic Township
-Maoyang Township
-Jiadi Township
-Daji Township
-Pingnan Town
-Yingchuan Town
-Shawan Town, Jingning
+
+
+
+
+
+
 Xikeng She Ethnic Town
 
 
-Nantian Town
-
-Dajun Township
 
 
-Zhengkeng Township
+
+
+
+
 Taishan
 
 
@@ -150637,7 +150637,7 @@ Taishan
 
 
 
-Jinxiang Town
+
 
 
 
@@ -151024,7 +151024,7 @@ El Potrero del Llano
 
 
 
-Laguna de Montoya, Manuel Benavides
+
 
 
 
@@ -153114,7 +153114,7 @@ Samarda
 Xoin
 Sêrralung
 Nyêrudoi Township
-Kangmar Town
+
 Jaggyê Township
 
 
@@ -153162,7 +153162,7 @@ Congo
 
 
 Dongra
-Ralung township
+
 Xarri
 
 
@@ -153363,7 +153363,7 @@ Xongjug
 
 
 
-Zhowagoin town
+
 
 
 
@@ -153382,7 +153382,7 @@ Nagxoi
 
 
 Pangga
-Yunling Township
+
 
 
 Chongmai
@@ -153396,7 +153396,7 @@ Qênzhongpa
 
 Hongdung
 
-Foshan Township
+
 Laka
 Kashö
 
@@ -153408,14 +153408,6 @@ Tüba
 
 
 Nixi Township
-Yanmen Township
-
-
-
-
-
-
-Benzilan Town
 
 
 
@@ -153429,7 +153421,15 @@ Benzilan Town
 
 
 
-Dongwang Township
+
+
+
+
+
+
+
+
+
 
 
 Taiyanggu
@@ -153444,7 +153444,7 @@ Taiyanggu
 
 
 Xiangcheng
-Yangla Township
+
 
 
 
@@ -153574,7 +153574,7 @@ Ganluo
 
 
 
-Mugan Town
+
 
 
 Tuanjie
@@ -153622,7 +153622,7 @@ Yanjing Town
 
 
 
-Pu'er Town
+
 Xinglong
 
 
@@ -153632,14 +153632,14 @@ Tantou
 
 
 
-Xunchang Town
 
 
 
 
 
 
-Huiyi Town
+
+
 Xiangjiaba Town
 
 
@@ -153670,18 +153670,6 @@ Xiangjiaba Town
 
 
 
-Gusong Town
-
-
-Yuanhou Town
-
-
-
-
-
-Datong Town, Chishui
-
-Tiantai Town, Chishui
 
 
 
@@ -153699,82 +153687,94 @@ Tiantai Town, Chishui
 
 
 
-Shima Town
 
 
 
 
 
 
-Huaqiu Town
-Taiping Town
-Loushanguan Subdistrict
-Tongmin Town
-Sangmu Town
 
 
 
-Guandian Town, Xishui
-Shuanglong Township, Xishui
 
-Xinzhan Town, Tongzi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shuanglong
+
+
 Liangcun
-Wenshui Town
-
-
-
-Songkan Town
-Guandu Town, Chishui
-Datong Town
-Changqi Town
 
 
 
 
-Yangdeng Town
-Bailin Town
-Ganshui Town
-Dongxi Town
-Fubao Town
-Guanba Town
-Xiantan Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Guofuchang
 
 
 
-Caijia Town
-Shijiao Town
-
-
-Nantong Town
-
-Wansheng Subdistrict
-Yongxin Town
-Yongxing Town
 
 
 
-Dalucao Township
-Mashan Town
-Jianba Town
-
-Wangcao Town
-Suiyang Town
-
-Pingle Town
-
-Tuping Town
-
-
-Huangyang Town
-Liudu Town
 
 
 
-Taibai Town, Suiyang
-Lejian Town
-Hexi Town, Zheng'an
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Xiya Town
@@ -153785,124 +153785,112 @@ Zheng'an
 
 
 
-Nigao Town
-Bifeng Town
-Jiucheng, Daozhen County
+
+
+
 Xianshan Town
 Pingmo
-Shixi Town
-Fenshui Town, Wuchuan
-Guhua Town
 
 
 
 
-Toudu Town
-
-Dayou Town
 
 
-Banxi Town, Yinjiang
-Muhuang Town
-Wuluo Town
 
-Chaodi Town
-Shanshu Town
-Tiantang Town, Yinjiang
-Shiliang Township
-Lanqiao Town
-Qinglong Subdistrict, Dejiang, Tongren, Guizhou
 
-Qiaojia Town
-Zhongling Township
 
-Aikou Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Qixichang Town
-Banchang Town
-
-Qitan Town
-
-Quanba Town
-Rongxi Town
-Lixi Town
-Guanzhou Town
-
-Guanqing Township
-Wanmu Township
-
-Huangtu Town, Yanhe
 
 
 
-Tonggu Town
 
-Jiaoba Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Youyang
-Yiju Township
-Mawang Town
-Gongtan Town
 
-Panxin Town
-Pingtou Town, Songtao
 
-Shanjiang Town
+
+
+
+
+
+
 Xianglong Town
 
-Lianglin Township
-Songtao Miao Autonomous County
-Heku Town
-Shuangtang Subdistrict
-Hexi Town
-Meijiang Town
 
-Buchou Township
+Songtao Miao Autonomous County
+
+
+
+
+
+
 Changxingbu Town
 
-Aizhai Town
-Shiye Town
-Minle Town, Huayuan
-Pingba Town
-Pingkai Town
-
-Malichang Town
-
-Morong Town
-Hong'an Town
 
 
-Erong Town
-Tuzha Township
-
-Longchi Town
 
 
-Liren Township
-Datuo Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Furong
-Shidi Town
 
 
-Zejia Town
-Purong Town
-Longtou Town
+
+
+
+
 
 Fuzhi Township
-Miao'ertan Town
-Youchou Town
-
-Shanxi Township
-
-Shuitianzhuang Township
-
-Muxi Township
-Chuanxi Township
-
-
-Baisha Town
 
 
 
@@ -153922,8 +153910,20 @@ Baisha Town
 
 
 
-Chenjiatan Township
-Mingxikou Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -153932,14 +153932,14 @@ Mingxikou Town
 
 
 Huilong
-Langxi Township, Yongshun
-Siduping Township
 
 
-Baixi, Xinhua
 
 
-Qingtangpu, Anhua
+
+
+
+
 Le'an
 
 
@@ -153960,16 +153960,16 @@ Anhua
 
 
 Xi'an
-Yangjiaotang, Anhua
 
-Guniushan Township
+
+
 
 Cha'snpu Town
 
-Luhuatan Township
 
-Siping Township
-Huangtudian Town
+
+
+
 
 
 
@@ -153982,19 +153982,19 @@ Xujiaqiao Hui and Uyghur Ethnics Township
 
 Guangyinsi Town
 
-Shejiaping Township
-
-
-Huaminglou Town
-Laoliangcang, Ningxiang
-
-Lianhua Town
-
-Yujia'ao township
 
 
 
-Wangyue Subdistrict
+
+
+
+
+
+
+
+
+
+
 
 Ningxiang
 
@@ -154002,30 +154002,30 @@ Ningxiang
 
 Wangcheng
 
-Cangshuipu Town
-Oujiangcha Town
 
 
 
 
-Zhangshu, Xiangyin County
+
+
+
 
 
 
 Ziyang
-Bazishao Town
 
 
 
 
-Junshanpu Town
 
 
-Dongtang Town
 
-Jiangjiazui Town
+
+
+
+
 Yuanjiang
-Qingtan Township
+
 
 
 Beizha
@@ -154073,208 +154073,208 @@ Changbei
 
 
 
-Cihua Town
-Dongcun Township
-Renhe Township
-Lingdong Township
 
-Nangang Town, Shanggao
 
-Mengshan Township
 
-Shuangqiao Town, Wanzai
-Baishui Township
-Bailiang Town
-Zhendu Township
+
+
+
+
+
+
+
+
+
+
 Shanggao
 
 
-Xianyuan Township
 
 
-Fangxi Town
 
-Chengtang Town
-Paibu Town
+
+
+
+
 
 
 Lindengshuxia
 
-Tianbao Township, Yifeng
-Huaqiao Township
-Tanshan Town
-
-Sandu Town, Tonggu
-Gaoqiao Township
-
-Huangjindong Township, Pingjiang
-
-Qiping Town
 
 
 
-Shangfeng Town
-Zaoxi Township
 
-Longmen Town, Pingjiang
-Manjiang Township
 
-Zhongyuan Township
 
-Huangsha Town, Xiushui
-Donggang Township
 
-Shimenlou Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Huang'ao
 Yanghu Township
 
 
 
-Qiaodong Town, Fengcheng
-Liugongmiao Town
-Jianshan Town
-Tuochuan Town
-Bajing Town
-Jianguang Subdistrict
-Baitu Town
-Xinjiebu Town
-Dongjia Town
-Huibu Town
-Shangtang Town, Fengcheng
-Huangshagang Town
+
+
+
+
+
+
+
+
+
+
+
+
 Tongtian Township
-Yangxu Town
-Shinao Town
+
+
 Gao'an
 
 
 
 
-Wangjiaxu Township
-Dacheng Town
-
-Wuqiao Town
-
-Qiaole Township
 
 
 
-Changleng Subdistrict
 
 
 
-Meiling Town
 
-Ganzhou Town
+
+
+
+
+
+
+
+
+
 
 
 
 Xinmin
 
-Makou Town
-Tanxi Town
-Lufang Township, Jinxi
-Heshi, Jinxi
 
 
-Luozhen Town
+
+
+
+
+
 Gangshanji Town
-Maxu Town
+
 Maquan Town
-Wangqiao Town
-Dengbu Subdistrict
-Lidu Town, Jinxian
-Zhanxu Town
-
-Baiwei Township, Jinxian
-Zhongtong Town
-Xiabuji Township, Jinxian
-Huangma Township
-Yangqiaodian Town
-
-Luoxi Town, Jinxian
-Shegeng Town
-Nantai Township, Jinxian
 
 
-Qianfang Town, Jinxian
-Jiulong Town
+Lidu
+
+
+Baiwei
 
 
 
-Meizhuang Town, Jinxian
-Daxi Township, Yugan
-Jiangbu Township
-Baimaqiao Township
-Qingyun Town
 
-Lusigang Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jiangxiang Town
 
-Datang Township
+
 
 Huyun Township
 Nanxin
 
 Lefeng Town
 
-Kangshan Township
+
 
 Lutian Township
 
 
 
-Zhangping Township
-
-
-
-Wenfang Town
-Shangqing Town
-
-Pengwan Township
 
 
 
 
 
-Luohe Town
-Dieshan Town
+
+
+
+
+
+
+
+
+
+
 
 Huangshanling Township
 
 
 Wang'er
 Yanshan
-Guifeng Town
-Hongtang Town
-
-Chating Town
 
 
 
-Sipu Township, Hengfeng
-Wanli Township
 
-Huaqiao Town
-Zhoufang Town
-Zhongfan Township
+
+
+
+
+
+
+
+
+
 Lıeqiao
-Geyuan, Hengfeng
 
 
 
 
 
-Zhengfang Town
+
+
 
 
 Rao'er
 Zongbu Town
 
 
-Lilin Town
-Shiligang Township
-Zhenqiao Town
+
+
+
 Luci Township
 Yincheng
 Lonhtoushan Township
@@ -154282,7 +154282,7 @@ Lonhtoushan Township
 
 
 
-Xianyang Town
+
 
 
 
@@ -154290,32 +154290,32 @@ Xianyang Town
 
 
 Tongboshan
-Tieshan Township
 
 
 
 
 
-Quanbo Town
-Dashi Subdistrict
+
+
+
 Xiyang
 
 
 
 
-Lingxi Subdistrict
-Wucun Town
 
 
 
-Xiatang Township
+
+
+
 Xintangbianzhen
-Liudu Township
 
-Hecun, Jiangshan
 
-Hengjie Town, Yushan
-Tanshi Town
+
+
+
+
 
 
 
@@ -154323,30 +154323,6 @@ Tanshi Town
 
 Baishi
 
-Zihu Town
-
-Sanqing Township, Yushan
-
-
-
-Anren Town, Longquan
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Bihu Town
-Lakou Town
 
 
 
@@ -154373,7 +154349,6 @@ Lakou Town
 
 
 
-Huajie Town
 
 
 
@@ -154381,9 +154356,34 @@ Huajie Town
 
 
 
-Renzhuang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Temgqiao Town
-Beishan Town, Qingtian
+
 
 
 
@@ -154391,16 +154391,16 @@ Beishan Town, Qingtian
 Yongjia County
 
 
-Qiaoxia Town
-Gaoshi Township
-Chuanliao Town
 
 
-Lingdi Township
-Huangyang Township
-Wanshan Township
 
-Haixi Township
+
+
+
+
+
+
+
 
 
 
@@ -154411,40 +154411,40 @@ Haixi Township
 
 Huangcheng Township
 
-Huyuan Township
+
 
 
 Jinyun
 
-Shangzhang Township
 
 
 
 
-Qianlu Township
 
-Shuangmiao Township
-Zhoushan Town
 
-Kuocang Town
+
+
+
+
+
 Yongkang
-Lengshui Town, Pan'an
 
 
 
-Guangdu Township
 
 
 
-Jishan Township
+
+
+
 Yuhuan
 
 Hongqiaozhen
-Qinggang Town, Yuhuan
 
 
 
-Shiqiaotou Town
+
+
 
 
 
@@ -154453,27 +154453,27 @@ Shiqiaotou Town
 
 Xinhezhen
 
-Pingtian Township
-Pengjie Town
 
-Yutou Township
+
+
+
 Huangyan
 
 
 
-Youxi Town
-Yanjiang Town, Linhai
-Duqiao Town, Linhai
 
 
-Xiaozhi Town
 
 
-Yongfeng Town, Linhai
 
-Huaqiao Town
-Dongcheng Town
-Huixi Town
+
+
+
+
+
+
+
+
 
 
 Setouchi
@@ -156820,7 +156820,7 @@ Kyaido
 Zhanzom
 
 
-Quxar Town
+
 
 
 
@@ -156906,9 +156906,9 @@ Qamqênxoi
 Benxung township
 Nyamo township
 Qêwa
-Jangdam township
+
 Gyaixong
-Car Township
+
 
 
 
@@ -156922,15 +156922,15 @@ Dagzê
 
 Sogqên Township
 
-Namling town
-
-Ratang Township
-
-Margyang Township
 
 
 
-Lhabupu Township
+
+
+
+
+
+
 Putang
 
 
@@ -156938,7 +156938,7 @@ Putang
 
 
 Lungsang
-Ramba township
+
 Durba
 
 
@@ -156949,11 +156949,11 @@ Sinburi
 
 
 
-Karru Township
+
 Gonggar Xoi
 
 
-Nam township
+
 
 
 
@@ -156971,7 +156971,6 @@ Bara
 
 
 
-Dêqên town
 
 
 
@@ -156985,7 +156984,8 @@ Dêqên town
 
 
 
-Chaqi township
+
+
 
 Chamda
 
@@ -157030,7 +157030,7 @@ Gamboqêtang
 
 Xam
 
-Norbusa town
+
 
 
 
@@ -157063,7 +157063,7 @@ Nang
 
 
 Nelung township
-Orong town
+
 Duimi
 
 
@@ -157096,7 +157096,7 @@ Gyaidêng
 
 Kyungling
 
-Mainling town
+
 Tashi Rabten
 
 
@@ -157327,7 +157327,7 @@ Lucun
 
 
 
-Gaocheng Town
+
 Xianggezong
 
 
@@ -157499,304 +157499,304 @@ Jingyan
 
 
 
-Zhutuo Town
 
 
-Zhuyang Town
 
 
-Hegeng Town
 
-Xianlong Town
 
-Ji'an Town
+
+
+
+
+
 Fushun
-Wujian Town
 
 
 
-Laisu Town
 
-Baofeng Town
+
+
+
 
 
 Longchang
 
-Nandajie Subdistrict
-Honglu Town
-Shenglilu Subdistrict
-
-
-Guangshun Subdistrict
-
-
-Shuangshi Town
 
 
 
 
-Ronglong Town
-Guchang Town
-Shuanglu Subdistrict
-Sanjiao Town
-
-Renyi Town
-Banqiao Town
-
-Yulong Town
-Hebao Town
-Longshui Town
 
 
-Baoxing Town
-Wujia Town
-Shima Town
-Sanqu Town
-Zhifeng Subdistrict
 
-Wangu Town
 
-Longgang Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Tai'an
 
-Yongxi Town
-
-Zhong'ao Town
 
 
 
 
 
-Lüfeng Town
-Wofo Town
-
-Xinsheng Town
-Xiaodu Town
-
-Shaoyun Town
-Gunan Subdistrict
-
-Conglin Town
-Sanjiao Town
-
-Ciyun Town
-
-Longsheng Town
-
-Shimen Town
 
 
-Jiasi Town
-Xiaba Town
 
 
-Longhua Town
-Xianfeng Town
 
-Jielong Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Dawei Subdistrict
 
-Shilong Town
+
 Jiangjin
 
-Guangpu Town
-Luohuang Town
+
+
 
 Da'an
-Yudong Subdistrict
+
 Longzhouwan Subdistrict
 
 
-Dingjia Subdistrict
-
-Zhengxing Town
-
-
-Qinggang Subdistrict
-
-Xinshancun Subdistrict
-Jinlong Town
-Zengfu Town
-
-
-Yongjia Town
-
-
-Huxi Subdistrict
-Damiao Town
-
-Yuanyang Subdistrict
-Tongjiaxi Town
-Lijia Subdistrict
-Huixing Subdistrict
-
-Maliuzui Town
-
-Hufeng Town
-
-
-Yufengshan Town
-Luoqi Town
-Dalu Subdistrict
-
-Caijiagang Subdistrict
-
-
-Shichuan Town
-
-Shuitu Subdistrict
-Mu'er Town
-Pulü Subdistrict
 
 
 
-Dongyang Subdistrict
-Batang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Tongliang
-Jiuxian Subdistrict
-Tongjing Town
-Chengjiang Town
-Tianfu Town
 
 
-Dasheng Town
 
-Jingguan Town
-Tuchang Town
 
-Liuyin Town
 
-Qingping Town
-Anju Town
+
+
+
+
+
+
+
+
+
+
 Hechuan District
-Cizhu Town
 
 
-Sanqiao, Daozhen County
-Runxi Township
-Yangxi, Daozhen County
+
+
+
+
 Dongcheng Subdistrict
 
 
 
-Huangying Township
-
-Shuijiang Town
-
-Mingyu Town
-
-Changba Town
-Pingqiao Town
-
-
-
-
-Yajiang Town
-Tongle Town
-Qingyang Town
 
 
 
 
 
 
-Damu Town
-Xinmiao Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Xiannühu Town
 
-Nantianhu Town
 
 
-Shituo Town
-Jiaoshi Town
 
 
-Baoluan Town
 
-Qingxi Town
-Baisheng Town
-Sanjian Township
-Yanjia Subdistrict
+
+
+
+
+
+
+
+
 Changshou
 
-Nantuo Town
+
 Fengdu
 
 
 
-Bake Subdistrict
-Zhenxi Town
-
-Huwei Town
 
 
 
 
-Xingyi Town
-Shetan Town
-Shuren Town
-Cangling Town
-Shuangquan Township
-Heishui Town
-Shuanglong Township
-Maoba Township
-Huangjia Town
-Anzi Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Aoengjiang Town
-Meiziya Town
 
-Xintian Town
 
-Dianshui Subdistrict
-Sangzhe Town
+
+
+
+
 Pengshui
-Zhuoshui Town
-
-
-Fengjia Subdistrict
-Gaogu Town
-
-Baojia Town
-Longxi Town
-Longshe Town
-Yushan Town
-
-Zhoubai Subdistrict
-Shihui Town
-
-Zhongtang Town
-Puzi Town
-Lianhu Town
-Taipingba Township
-
-Huangxi Town
 
 
 
-Huanghe Town
 
 
-Liutang Township
-Xinle Town
-Xialu Subdistrict
-Lingxi, Yongshun
-Pianbai Township
 
 
-Wufu Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Jiaba
 
 
 
 
-Xinchang Township
+
 
 
 
@@ -157812,14 +157812,14 @@ Bixi
 Geleiche
 Hekou
 
-Lijiahe Town
+
 Qujiang Town
 Badagongshan
 
 Zhongbao
 Tangya Town
 Wudaoshui
-Gaoluo Town
+
 
 Shayuan
 Qingping
@@ -157834,41 +157834,41 @@ Qingping
 
 
 Shidi
-Wangjiaping Town
-
-Houping Town
 
 
-Cheping Township
+
+
+
+
 Maoyanhe
 
-Jinyan, Cili
-Shadi Township
-Hezuoqiao Township
-Yanghe, Cili
+Jinyan
 
-Nanshanping Township
+
+
+
+
 
 
 Zhonghu Township
 
 
 
-Liyuan, Sangzhi
-Kongkeshu, Sangzhi
 
-Zhaojiagang, Cili
-Xiangshi, Cili
-Tongjinpu, Cili
-Shataping Township
-Guluoshan, Sangzhi
 
-Linxihe, Sangzhi
 
-Kuzhuping, Sangzhi
-Xilian, Sangzhi
-Changtanping, Sangzhi
-Baishi, Sangzhi
+
+
+
+
+
+
+
+
+
+
+Changtanping
+
 
 Luoping Township
 
@@ -157879,33 +157879,33 @@ Hefeng
 
 
 
-Yanzi Town
 
 
-Niubitan Town
-Wuxihe Township
-
-Taipingqiao Township
-
-Hangongdu Town
-
-Qihe Town
-Huangshi Town, Taoyuan
-Pantang Town
-Changlinggang Township
 
 
-Erfangping Town
-Taifu Town
 
-Tanghua Township
-Baizhi Township
-Mengquan Town
-Lingyang, Cili
 
-Fenghuo Township
 
-Lijiapu Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lingyang
+
+
+
+
 
 Shimen
 
@@ -157913,46 +157913,46 @@ Shimen
 
 Xin'an
 
-Xinpu Township, Shimen
+
 
 Kemushan
-Chexi Township
-Mengxi Town
-
-Fangshiping Town
-Sansheng Township
-
-
-Zhangzhuangpu Town
 
 
 
 
 
 
-Zhoukou Town
-Yangluozhou, Yuanjiang
-
-Huangzhuzhou Township
 
 
 
 
 
-Haozigang Town
 
 
 
 
-Tuanzhou Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Nan Xian
 Anyu Xiang
 
-Xinhe Township, Huarong
 
 
-Anning Township
-Meitianhu Town
+
+
+
 
 
 
@@ -157970,10 +157970,10 @@ Dayuan
 
 
 
-Zhakou Town
 
 
-Shizikou Town
+
+
 Xintangxiang
 
 
@@ -157984,20 +157984,20 @@ Xintangxiang
 Yueyang
 
 
-Magang Town
-
-
-
-
-
-Shinan Town
 
 
 
 
 
 
-Shaping Town
+
+
+
+
+
+
+
+
 
 
 
@@ -158016,41 +158016,19 @@ Cha'anling
 
 
 
-Xindi Subdistrict
+
 
 
 
 
 
 Lu Tsi Kau
-Guanqiao Town, Jiayu
 
 
-Zhuping Township
+
+
 Xiushui
 
-Ma'ao Town
-Bailing Town
-Luoxi Township
-Shanghang Township
-Sidu Town, Xiushui
-Qingjiang Township
-
-Donglin Township, Wulin
-Chuantan Town
-Lixi Town
-
-Futian Township
-
-Bujia Township
-Shangtang Township
-
-
-
-
-
-
-Dadong Township
 
 
 
@@ -158063,174 +158041,196 @@ Dadong Township
 
 
 
-Guihua Town
-
-
-
-
-Sanxi, Yangxin County
 
 
 
 
 
 
-Henggouqiao Town
-
-
-Baofeng Town, Jing'an
 
 
 
 
-Aicheng Town
 
-Baicha Town
-Luoping Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
 Puting
-Cheqiao Town
-Hualin Town
 
-Nieqiao Town
-Henglu Township, Wuning
 
-Luxi Town
-Aimin Township
-Nanyi Town
-Linquan Township
-Leyuan Township
-Henggang Town
+
+
+
+
+
+
+
+
+
+
 
 Fan Town
 Shahe Subdistrict
-Hongyi Township
 
 
 
-Nanyang Township, Ruichang
-Baiyang Town
+
+
+
 Gangkou Town
 
 
-Chengzi Town
 
 
 
 
 
-Shifosi Town
 
 
 
 
 
-Gaojialing Town
 
 
 
-Nanfeng Town
 
-Sanchagang Town
-Wangdun Township
-Zhegang Township
-Shishan Township
 
-Duobao Township
 
-Jiantianjie Township
+
+
+
+
+
+
+
+
+
+
 Lushan
-Xiejiatan Town
-Sushan Township
 
-Houjiagang Township
 
-Dagang Town
-Chengshan Town, Hukou
 
-Gutang Town
-Lianhuashan Township
-Yangzi Town
-Longquan Town
-Fulong Township
+
+
+
+
+
+
+
+
+
+
 
 Shuangzhong
-Xingang Township
-Taipingguan Township
 
 
-Huangling Township
-Liuzuo Township
-Huikou Town
-Zhoutou Town
-Haoshan Township
+
+
+
+
+
+
+
 Pengze County
-Guangang Town
-
-Xiaxin Town
-
-Madang Town
-
-Lizhai Township
-Lingang Town
-Hongyan Town
-Taqian Town
-
-Taibai Town, Wuyuan
-Haikou Town, Dexing
-Yongshan Town
-Huanggang Town
 
 
 
 
 
 
-Fuchun Town
-Xianghu Town
-Jinpanling Town
-
-Sikou Town
 
 
 
 
 
 
-Duanshen Township
-Huangtan Township
-
-
-Banqiao Township
-Zhitan Town
 
 
 
-Qihong Township
 
 
-Liukou Town, Xiuning
-Jinggongqiao Town
-Jiangcun Township
-Muta Township, Dongzhi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Qimen
 
-Xiaolukou Town, Qimen
+
 Xin'an
 
 
 
-Guxi Township
-Datan Township
 
 
 
 
 
-Yanglin Town, Kaihua
+
+
+Yanglin
 
 
 
@@ -158246,9 +158246,9 @@ Changhong
 
 
 Majin Town
-Jiangwan, Wuyuan
 
-Fengshuling Town
+
+
 
 
 
@@ -158257,48 +158257,48 @@ Fengshuling Town
 
 Jieshou
 
-Wucheng Town
 
 
-Changgai Township
+
+
 
 Jinfeng
 Huangshan City
-Songcun Township
+
 Jiekou Town
-Sencun Township
+
 
 Xiuning
 Qiyunshan Town
 Huizhou District
 
 
-Changxi Township
+
 Tielu'ao
 
 
-Linxi Town, Jixi
+
 
 Longyou
 
 
 
-Lipu Town
 
 
 
-Shifo Township
+
+
 Shuiting She Ethnic Township
-Caozhai Town
-
-
-Yiting Town
 
 
 
 
-Datong Town
-Baishe Township
+
+
+
+
+
+
 
 
 
@@ -158307,41 +158307,41 @@ Baishe Township
 Pujiang
 Jiande
 
-Meicheng Town
-Sandu Town, Jiande
-
-Yuzhai Township
 
 
 
 
 
 
-Xinhe Township, Tonglu
-Fuchunjiang Town
-Zuokou Township
+
+
+
+
+
+
+
 
 Eshan She Ethnic Township
-Jiuxian Subdistrict
-Huyuan Township
-Linqi Town
-Baijiang Town
+
+
+
+
 Shen'ao
 
-Changkou Town
 
 
-Xindeng Town
+
+
 Dapan Town
 
 
-Fangqian Town
-Anwen Subdistrict
 
-Shanghu Town, Pan'an
+
+
+
 Pingqiaozhen
 
-Huxi Town
+
 
 Baihe Town
 Dongyangjiang Town
@@ -158352,90 +158352,90 @@ Dongyangjiang Town
 
 
 
-Ru'ao Town
-
-Huangzhai Town
 
 
 
-Meizhu Town
-Chenzhai Town
-Shihuang Town
+
+
+
+
+
+
 Tongshan Town
 
 Shengzhou
-Paitou Town
+
 
 
 
 Wuxie Town
-Gulai Town
+
 
 
 Jidong Town
 
-Zhangzhen Town
-Yingdianjie Town
-Jiangzao Town
 
-Pingshui Town
 
-Diankou Town
-Lizhu Town
 
-Lianghu Subdistrict
-Tingpang Town
+
+
+
+
+
+
+
+
 
 
 
 Jiantiao Town
 
-Tantou Town
+
 Tiantai
-Shaliu Subdistrict
-Hepu Town
-Sangzhou Town
 
 
 
 
-Changjie Town
 
 
-Liyang Town
 
-Sizhoutou Town
-Xiaojiang Town
-Shenzhen Town
-Dajiahe Town
-Danxi Subdistrict
-Juexi Subdistrict
-Xizhou Town
 
-Dayan Town
-Shaxi Town
-Tuci Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jinting
-Beizhang Town
-Xianxiang Town
-
-Song'ao Town
-Shangtian Subdistrict
 
 
-Xianxiang Town
+
+
+
+
+
+
 
 Hengxi
-Simingshan Town
-Jiangshan Town
+
+
 
 Meishan
 
 
-Xiaguan Town
 
 
-Baifeng Subdistrict
+
+
 
 
 Yonghe Town
@@ -158445,8 +158445,8 @@ Yonghe Town
 
 
 
-Liuheng Town
-Xiazhi Town
+
+
 
 
 
@@ -161167,7 +161167,7 @@ Polha
 
 Nyacang
 
-Tarma township
+
 
 
 
@@ -161299,13 +161299,13 @@ Zhom
 
 
 
-Arza town
 
 
-Jaggong township
 
 
-Lhari Town
+
+
+
 
 Kochung
 
@@ -161332,7 +161332,7 @@ Nyiwu
 
 
 
-Jiling township
+
 
 
 
@@ -161342,7 +161342,7 @@ Jiling township
 
 Banbar
 
-Marxog township
+
 
 
 
@@ -161385,7 +161385,7 @@ Mau
 
 
 
-Baima Town
+
 
 Yoiba
 
@@ -161576,7 +161576,7 @@ Zagong
 
 
 
-Rulong Town
+
 
 
 
@@ -161620,7 +161620,7 @@ Zhaggo
 
 
 
-Xianshui Town
+
 
 
 
@@ -161692,7 +161692,6 @@ Wenjiang
 
 
 Guansheng Town
-Xipu Subdistrict
 
 
 
@@ -161700,7 +161699,8 @@ Xipu Subdistrict
 
 
 
-Tianpeng Subdistrict
+
+
 Renshou
 
 
@@ -161740,13 +161740,13 @@ Longquanyi
 
 
 
-Zhaozhen Subdistrict
+
 
 
 
 Guanghan
 
-Tangba Town
+
 
 
 
@@ -161754,23 +161754,23 @@ Tai'an
 
 
 
-Chongkan Town
-Shanghe Town
 
 
-Shuangjiang Town,Tongnan
 
 
-Longxing Town
-Huayan Town
+
+
+
+
+
 Lezhi
-Yuxi Town
-Guxi Town
 
 
 
 
-Mixin Town
+
+
+
 
 
 
@@ -161796,36 +161796,36 @@ Shehong
 
 
 
-Tongxi Town
+
 
 Diaoyu Fortress
 
 
-Shuangfeng Town
-
-Weituo Town
-
-Shitan Town
 
 
 
 
 
-Xiaomian Town
-
-Gulou Town
-Qiantang Town
-Laitan Town
-Shuanghuai Town
-Longxing Town
 
 
-Sanmiao Town
 
-Xianglong Town
-Longfeng Town
-Xiaojia Town
-Yanwo Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Dingping
 
 Shuanghe
@@ -161860,28 +161860,28 @@ Gaoping District
 Xinglong
 
 
-Gaojia Town
-
-
-
-Shizhi Town
-
-Shiyan Town
-
-
-Yantai Town
-
-
-Chengxi Town
-Wudong Town
 
 
 
 
 
-Gao'an Town
-Changlong Town
-Bashan Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Baishi Town
 Dianjiang
 Yong'an
@@ -161889,35 +161889,35 @@ Yong'an
 
 
 
-Zhoujia Town
-Shaping Town
-Pushun Town
 
 
 
-Yunlong Town
-
-Zizhao Township
-Yinping Town
-Helin Town
-
-Pingjin Town
-
-Jukui Town
-Panlong Town
 
 
-Renxian Subdistrict
 
-Lirang Town
 
-Mingda Town
 
-Hexing Subdistrict
-Bishan Town
-Longmen Town
-Hucheng Town
-Yujia Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -161929,7 +161929,6 @@ Yujia Town
 Shizhu
 
 
-Shazi Town
 
 
 
@@ -161937,64 +161936,65 @@ Shazi Town
 
 
 
-Yuelai Town
-Huangshui Town
-Fengmu Town
+
+
+
+
 
 
 Zhong Xian
 
-Xituo Town
-Linxi Town
+
+
 
 
 Baiyangba
-Ruxi Town
-Wuling Town
-Luotian Town
-Guocun Town
 
 
-Baitu Town
-Longju Town
 
-Xiangshui Town
 
-Lishu Township
-Dibao Township
+
+
+
+
+
+
+
+
+
 GanningTown
 Xintianzhen
 
 
-Fenshui Town
-Zhushan Township
-Changtan Town
-Shuanghekou Subdistrict
-
-Bai'anba Subdistrict
 
 
-Wuqiao Subdistrict
-Jiuchi Township
-Pailou Subdistrict
+
+
+
+
+
+
+
+
+
 Tai'an
 
-Lihe Town
 
-Taibai Subdistrict
+
+
 Wan County
-Zhonggulou Subdistrict
 
-Houshan Town
 
-Zhoujiaba Subdistrict
-Danzi Town
-Tiancheng Subdistrict
+
+
+
+
+
 Pu'an xiang
-Xiongjia Town
-Yuexi Town
+
+
 Huangbo Township
-Nanmen Town
+
 
 
 
@@ -162016,89 +162016,17 @@ Yuanbu Township
 
 
 
-Huaping Town
 
 
 
 
 
-Yunwu Township
+
+
 
 Taihe Tujia Ethnic Township
 
 
-Changliang Town
-Tuxiang Town
-
-Qinglong Town
-
-
-Fengping Township
-Wuma Town
-Hongchun Township
-Miaoyu Town
-Jiagao Town
-
-
-Anping Town
-
-Longdong Township
-Hongshi Town
-
-
-
-
-
-
-
-Changleping Town
-
-
-Niuzhuang township
-
-
-
-Jinguoping Township
-
-
-Duzhenwan Town
-Yuxiakou Town
-
-
-Qingtaiping Town
-
-
-Huoshaoping Township
-
-
-
-Hejiaping Town
-Yesanguan Town
-
-
-Dazhiping Town
-
-
-
-
-Moping Township
-
-
-
-
-
-Guojiaba Town
-Duping Township
-Baolong Town
-
-
-
-Xiejiaping Township
-Renheping Town
-Songmuping town
-
-
-Wangjiafan Town
 
 
 
@@ -162110,10 +162038,82 @@ Wangjiafan Town
 
 
 
-Baiyang Town
 
 
-Gulaobei Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Wen'an
 
 
@@ -162121,14 +162121,6 @@ Wen'an
 
 
 
-Lianghe Town
-
-
-
-LongQuan Town
-Yuquan Subdistrict, Dangyang
-
-Huanghua Town
 
 
 
@@ -162139,7 +162131,6 @@ Huanghua Town
 
 
 
-Yangjiachang Town
 
 
 
@@ -162148,12 +162139,21 @@ Yangjiachang Town
 
 
 
-Cenhe Town
-Buhe Town
 
-Libu Town
 
-Luochang Town
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Guanghuasi
@@ -162162,7 +162162,7 @@ Guanghuasi
 
 
 
-Chuandian Town
+
 
 
 
@@ -162173,12 +162173,12 @@ Cengji
 
 
 
-Yanmenkou Town
 
 
-Shilong Town
-Macheng Town
-Zhanghe Town
+
+
+
+
 Duodao District
 
 
@@ -162206,28 +162206,28 @@ Chenhushide Provincial Natural Reserve
 Yong'an
 
 
-Yanglingou Town
-Tian'erhe Town
-Makou Town
-
-Xiannüshan Subdistrict
-Jingling Subdistrict
 
 
 
 
-Xinyan Town
+
+
+
+
+
+
+
 
 Shijiahe Town
 
 Tian'e
 
 
-Qianchang Town
-Chenhe Town
 
 
-Chengzhong Subdistrict, Yingcheng
+
+
+
 
 
 
@@ -162239,7 +162239,7 @@ Chenguizhen
 
 
 
-Fasi Subdistrict
+
 Bao'an
 
 
@@ -162255,14 +162255,14 @@ Echeng District
 Ezhou
 
 
-Zhangjiawan Subdistrict
-Guanshan Subdistrict
+
+
 
 
 
 Caidian District
 
-Shuangliu Subdistrict
+
 
 Dongxihu
 Zhangdu Lake
@@ -162273,34 +162273,34 @@ Zhangdu Lake
 
 
 
-Cangbu Subdistrict
 
-Jiujie Subdistrict
+
+
 
 Huangpi District
 
 
-Taipingqiao Town, Hong'an
 
 
 
-Siwang Town
-Qizhou Town
 
 
-Meichuan, Wuxue
 
-Wuzu Town
+
+
+
+
+
 Chengyue Subdistrict
 
 
 Cao River
 
 
-Pengsi Town
-Liuhe Town
-Hengche Town
-Xiangqiao Township
+
+
+
+
 
 
 
@@ -162308,37 +162308,37 @@ Qingquanzhen
 
 
 
-Datong Town, Qichun
-Tanlin Town
-Lüyang Township
 
 
 
 
 
-Luotuo'ao Town
-Kuanghe Town
+
+
+
+
+
 
 
 Tuanpi Town
 
 
-Yangliuwan Town
-Sanlifan Town
-Dahe'an Town
 
 
-Taojiahe Township
 
-Fuzihe Town
-Yantianhe Town
-Shitouzui Town
+
+
+
+
+
+
+
 
 
 
 
 Wangjiang
-Fuyu Town
+
 
 
 
@@ -162364,14 +162364,14 @@ Huangmei County
 
 
 
-Meicheng Town, Qianshan
 
 
 
 
 
 
-Gaohe Town
+
+
 
 
 Yuexi
@@ -162410,7 +162410,7 @@ Anking
 
 
 
-Rongcheng Town
+
 
 
 
@@ -162423,43 +162423,43 @@ Zongyang County
 
 
 
-Yijin Town
+
 
 
 Wusong Community
 
-Fuxi Township
 
 
 
 
-Tangkou Town
-Shangzhuang Town
 
 
 
-Tanjiaqiao Town
 
-Baidi Town
+
+
+
+
+
 Gecheng Town
-Jiapeng Township
 
 
 
-Gantang Town
 
 
-Hule Town
-Sanxi, Jingde County
 
-Jialu Town
-Xinhua Township
-Yunle Township
 
-Fangtang Township
-Taohuatan Town
-Xiaxi Town
-Maolin Town
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -162467,11 +162467,11 @@ Maolin Town
 Ningguo
 
 
-Youhua Township
 
 
 
-Gangkou Town
+
+
 
 
 
@@ -162484,8 +162484,8 @@ Gangkou Town
 Nanling
 
 
-Zhongming Town
-Honglin Town
+
+
 
 
 
@@ -162493,7 +162493,7 @@ Honglin Town
 
 Fuyang District
 
-Chunjian Township
+
 
 
 
@@ -162516,12 +162516,12 @@ Nanji Township
 
 
 
-Zhongxi Town
+
 
 
 
 FaTou
-Meilin Town, Ningguo
+
 
 
 Xiaoyuan Subdistrict
@@ -162529,14 +162529,14 @@ Xiaoyuan Subdistrict
 
 
 
-Kuntong Township
 
 
 
 
 
-Si'an Town
-Taozhou Town
+
+
+
 
 
 
@@ -162545,72 +162545,72 @@ Taozhou Town
 
 
 Shangyu District
-Daoxu Subdistrict
-
-Yiqiao Town
-Hutang Subdistrict
-Moushan Town
-Qixian Subdistrict
-Lihai Subdistrict
-Gaibei Town
-
-Yinong Town
-
-Xihu Subdistrict
-
-
-Xiasha Subdistrict
 
 
 
-Yuanhua Town
-Linping Subdistrict
 
-Qinshan Subdistrict
-Xucun Town
-Renhe Subdistrict
 
-Leidian Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Haiyan
-Chongfu Town
-
-Yucheng Town
-
-Wangdian Town
 
 
-Daixi Town
+
+
+
+
+
+
 Honghe Town
-Shanlian Town
-Linghu Town
 
 
-Dayun Town
-Taoyuan Town
 
-Jiuguan Subdistrict
+
+
+
+
+
 Jiashan
 
 
 
-Zhenze Town
-
-Taozhuang Town
 
 
 
-Xiepu Town
 
 
 
-Zhangqi Town
-Langxia Subdistrict
+
+
+
+
+
+
 
 Cixi City
 Xiaocao'ezhen
 Fuhai Town
 
-Andong Town
+
 Chongshou Town
 
 
@@ -162619,18 +162619,18 @@ Lindai
 
 
 
-Xindai Town
+
 
 
 Fengxian
 
-Zhujing Town
 
 
 
 
 
-Yancang Subdistrict
+
+
 
 
 
@@ -162638,7 +162638,7 @@ Yancang Subdistrict
 
 
 Gaoting Town
-Changtu Town
+
 
 
 
@@ -162738,7 +162738,7 @@ Burócratas
 
 
 
-José María Dávila, Puerto Peñasco
+
 
 
 
@@ -164212,7 +164212,7 @@ New Damietta
 
 
 Ezbet El Borg
-البرلس
+
 
 
 
@@ -165672,7 +165672,7 @@ Deru
 Duona
 
 
-Qinglung township
+
 
 
 
@@ -165809,7 +165809,7 @@ Legen
 
 
 
-Biru Town
+
 
 
 Tsachu Township
@@ -165828,7 +165828,7 @@ Qagzê
 Nuomeini
 
 Tuonamobu
-Shela, Tibet
+
 Guoxiongpa
 
 
@@ -165923,7 +165923,7 @@ Ngaidoi
 
 
 Goqo
-Samdo town
+
 
 Kangmar
 
@@ -166023,7 +166023,7 @@ Kadoi
 Dêbai
 
 
-Jomda town
+
 Jambai
 
 
@@ -166036,7 +166036,7 @@ Palpung
 
 
 
-Gengqing Town
+
 
 
 
@@ -166061,7 +166061,7 @@ Gegong
 
 
 
-Ganzi Town
+
 
 
 
@@ -166154,7 +166154,6 @@ Mu'erzong
 
 
 
-Meixing Town
 
 
 
@@ -166219,8 +166218,9 @@ Meixing Town
 
 
 
-Zagunao Town
-Weizhou Town
+
+
+
 
 
 
@@ -166238,7 +166238,7 @@ Maoxian
 
 
 
-Se'ergu Town
+
 
 
 
@@ -166418,100 +166418,98 @@ Pingchang
 
 
 
-Changsha Town
-Shuikou Township
-Tieqiao Town
-Ping'an Town
-Nanya Town
-
-
-Gaoyang Town
-
-Zhuxi Town
-Zhen'an Subdistrict
-
-
-
-Jiulongshan Town
-Zhendong Subdistrict
-Fengle Subdistrict
-
-
-
-Luyang Town
-Sanhuikou Township
-Baihe Subdistrict
-
-Guojia Town
-Dunhao Town
-
-Heyan Town
-
-
-Nongba Town
-Zishui Township
-Heqian Town
-Maliu Township
-Jianshan Town
 
 
 
 
-Dajin Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Xuebaoshan Town
-Manyue Town
 
 
 
-Xianyi Town
-Mingzhong Township
-Houping Township
-
-Mingtong Town
 
 
-Heyu Township
-Xiuqi Town
 
 
-Lantian Township
 
-Gaoyan Town
-Gecheng Subdistrict
-Yongle Town
+
+
+
+
+
+
+
+
+
+
+
+
 Fengjie
 
 
 
-Caotang Town
-Longjing Township
-Kangle Town
-
-Liangping Township
-Gongping Town
-
-Fenhe Town
 
 
 
-Futian Town
+
+
+
+
+
+
+
+
+
 Qinglian Town
-Dachang Town
-Zhuyuan Town
-Longxi Town
 
 
 
-Guanyang Town
 
-Wenfeng Town
+
+
+
+
+
 
 Wuxi
 
 
-Dangyang Township
-Changgui Township
 
 
 
@@ -166519,10 +166517,12 @@ Changgui Township
 
 
 
-Xujia Town
-Wulong Township
-Yulin Township
-Xiangba Township
+
+
+
+
+
+
 Dong'an
 
 
@@ -166530,7 +166530,7 @@ Dong'an
 
 
 
-Fengxi Town
+
 
 
 
@@ -166540,11 +166540,6 @@ Fengxi Town
 Badong
 
 
-Sanxi Township
-
-Xiqiuwan Township
-
-Luoping Town
 
 
 
@@ -166570,7 +166565,6 @@ Luoping Town
 
 
 
-Yangri Town
 
 
 
@@ -166582,25 +166576,23 @@ Yangri Town
 
 
 
-Hualinsi Town
-
-Xiabaoping Township
 
 
 
 
 
-Mahe Town
+
+
+
+
+
+
+
+
+
+
 Leizu
 
-Yangping Town
-
-
-Lixi Town
-Zhangcunping Town
-
-
-Xunjian, Nanzhang County
 
 
 
@@ -166611,15 +166603,23 @@ Xunjian, Nanzhang County
 
 
 
-Xueping Town
 
 
 
 
-Houping Town
+
+
+
+
+
+
+
+
+
+
 
 Chengguan town
-Changping Town
+
 
 
 
@@ -166628,22 +166628,19 @@ Baokang
 
 
 
-Guoduwan Town
 
 
 
 
 
 
-lengshui
+
+
 
 
 Zhongxiang City
 
 
-Yangji Town, Jingshan
-
-Yangzi Town
 
 
 
@@ -166655,8 +166652,11 @@ Yangzi Town
 
 
 
-Changgang Town
-Kongwan Town
+
+
+
+
+
 
 
 
@@ -166678,77 +166678,77 @@ Banqiao
 
 
 
-Tiandian Town
-
-Xinshi, Jingshan County
 
 
 
 
 
-Songhe Town
-Huaxi Township
 
 
 
-Lulin Town
 
-Pingba Town
+
+
+
+
+
+
+
 Wangyizhen
 
 Bofan
 
 
 
-Sanligang Town
-Changling Town
-Liulin Town, Suixian
-Luodian Town
-Shili Subdistrict, Guangshui
-
-Junchuan Town
-
-Xihe Town
 
 
 
 
-Anju Town
-
-
-
-Lishan Town
-
-Tanjiahe Township
 
 
 
 
-Tangxian Town
-Pantang Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Zhougang Town
 
 
-Fengshan Town, Xiaochang
-Zhongguanyi Town
-
-Doushan Township
 
 
 
 
 
 
-Shunhe Town
 
 
-Chengmagang Town
+
+
+
+
+
+
 Hong'an County
 
-Qiliping Town
-Yangzhai Town
+
+
 
 
 Lüwang
@@ -166756,7 +166756,7 @@ Lüwang
 
 
 
-Guangshui Subdistrict
+
 
 
 
@@ -166778,27 +166778,10 @@ Sanli
 
 
 
-Baimiaohe Town
+
 Caopandi
 
 Biandan'ao
-Zhangjiafan Town
-
-
-Shengli Town
-Jiuzihe Town
-
-Muzidian Town
-
-Yanjiahe Town
-
-
-
-
-Sanhekou Town
-
-Guoziyuan Township
-Huangtugang town
 
 
 
@@ -166815,7 +166798,24 @@ Huangtugang town
 
 
 
-Meishan Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Chicheng Subdistrict
@@ -166844,7 +166844,7 @@ Chicheng Subdistrict
 
 
 
-Quedian Township
+
 
 
 
@@ -166857,7 +166857,7 @@ Chengguan Town
 
 
 
-Hengtanggang Township
+
 
 
 
@@ -166895,9 +166895,9 @@ Anping
 
 
 
-Lucheng Town
 
-Wucheng Town
+
+
 
 
 
@@ -166920,7 +166920,7 @@ Beizha
 
 
 Shikou
-Shangpai Town
+
 
 
 
@@ -166934,177 +166934,143 @@ Kanji
 
 
 
-Guquan Town
 
-Fanyang Town
 
-Digang Town
+
+
+
 
 Wanzhi
 
-Zhaoqiao Township
+
 
 Sanshan District
-Liqiao Town
-Shuiyang Town
-Wuxi Town
+
+
+
 
 Gaochun District
 
 
-Dougou Town
-Qiqiao Subdistrict
-Yuncao Town
-Yuxikou Subdistrict
 
 
 
 
-Gushu Town
 
 
-Taochang Town
-Laoqiao Town
-Shiqiu Subdistrict
+
+
+
+
+
+
+
+
 Ma'anshan
 
 
 
 
 
-Zhetang Subdistrict
 
-Xibu Town
+
+
 
 Xieji
 
 
 
-Shiyang Town
 
 
-Erlangkou Town
+
+
 Yuhuatai District
 
-Zhicheng Subdistrict
-
-Xinhang Town
-Huaikan Township
-Jiapu Town
 
 
 
 
-Taihua Town, Yixing
-Lingda Town
-Meizhu Town, Langxi
-
-Dingshu Town
-Zhangzhu Town
-Xizhu Town
-Dongba Subdistrict
-
-Shezhu Town
-Yicheng Subdistrict, Yixing
-Yaxi Subdistrict
-Xushe Town
-Fangqiao Subdistrict
-Licheng town
 
 
-Yangxiang Town
-Wanshi Town
-
-Jingqiao Town
-Hutang Town
 
 
-Zhiqian Town
-Huangli Town
-
-Jiaze Town
-
-Zhulin Town
 
 
-Huangtang Town
 
-Houbai Town
+
+
+
+
+
+
+
+
+Yicheng
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Xinbei District
 
 
 
-Yanling Town
-Erling Town
+
+
 
 Jurong
-Baitu Town
 
-Hengshan Subdistrict
 
-Dongshan Town
 
-Zhouzhuang Town
+
+
+
+
 Jinting
 Henjing Subdistrict
 
-Songling Subdistrict
-Xiangshan Subdistrict
-
-
-
-Shengpu Subdistrict
-Xushuguan Town
-
-
-Binhu Subdistrict
-
-Bacheng Town
-
-Huazhuang Subdistrict
-Xueyan Town
-Ehu Town
-Xinzhuang Town, Changshu
 
 
 
 
-Luoshe Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Changshu City
-Dongbang Town
-Xibei Town
-Shanghu Town, Changshu
-
-Haiyu Town
-
-Xu Xiake Town
-Changjing Town
-
-Fenghuang Town, Zhanjiagang
-
-
-
-
-
-Leyu Town
-
-Dongxing Town, Jingjiang Town
-
-
-
-
-
-Pujiang Town
-
-
-
-
-
-
-
-Dianshanhu Town
-
-Huacao Town
 
 
 
@@ -167116,7 +167082,6 @@ Huacao Town
 
 
 
-Jinqiao Town
 
 
 
@@ -167128,20 +167093,55 @@ Jinqiao Town
 
 
 
-Jiading Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Baoshan District
-Luodian Town
+
 
 
 Chengxiang
 
 
 
-Liuhe, Taicang
 
 
 
-Fuqiao Town
+
+
 
 
 
@@ -167149,19 +167149,19 @@ Fuqiao Town
 Yanyang Town
 
 Hehezhen
-Lühua Town
+
 Qilong
 
-Huilong Town
+
 
 
 
 Linjiang
 
-Sanchang Subdistrict
 
 
-Zhangzhishan Town
+
+
 
 Desheng
 
@@ -167263,7 +167263,7 @@ Kunitomi
 
 
 
-Villa del Prado, Baja California
+Villa del Prado
 
 
 
@@ -170303,7 +170303,7 @@ Kyêrmug
 
 
 
-Rongma township
+
 
 Yu’gyai
 
@@ -170399,7 +170399,7 @@ Sêrkang
 
 
 
-Par, Tibet
+
 
 
 
@@ -170441,7 +170441,7 @@ Poqin
 
 
 
-Mamta, Tibet
+
 
 
 
@@ -170504,7 +170504,7 @@ Mdrong Township
 
 
 
-Gyobrag Township
+
 
 
 
@@ -170648,13 +170648,13 @@ Zamthang County
 
 Nyainlung
 Drupchen Township
-Dimda Township
+
 
 
 
 
 Jiaxi
-Gyimkar Township
+
 
 
 Sêraitang
@@ -170680,21 +170680,21 @@ Sêraitang
 
 Sama'ergen
 
-Rong'an Township
-
-
-
-
-Kehe Township
-
-Kuasha Township
 
 
 
 
 
 
-Aba Town
+
+
+
+
+
+
+
+
+
 
 
 
@@ -170817,11 +170817,11 @@ Pu'an
 
 
 
-Xiasi Town
-Qifo Township
-Magong Township
 
-Suhe Township
+
+
+
+
 
 
 
@@ -170836,7 +170836,6 @@ Qingchuan
 
 
 
-Shazhou Town
 
 
 
@@ -170845,55 +170844,56 @@ Shazhou Town
 
 
 
-Yanzibian Town
 
 
 
-Shima Town
 
 
-Dongxi Town
-Xialiang Town
-Zhanghua Town
+
+
+
+
+
+
 Zhangchi Town
-Dahe Town
-Jiachuan Town
-
-Huangyang Town
-Puji Town
-Xingma Town
-Dongyu Town
-Daliang Town
-Wuquan Town
-
-Ganchang Town
 
 
-Yangba Town
-Guohua Town
-Yingcui Town
-Wangjia Township
-Shangliang Township
-Yanhe Town
-Linxi Township
-
-Guanba Town
-Zengjia Town
-
-Zhongzi Town
-Maobahe Town
-Zhuandou Township
 
 
-Xishenba Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Ningqiang
 
 
-Hongmiao Town
 
 
-Hujiaba Town
+
+
 
 
 
@@ -170935,16 +170935,16 @@ Zhenba
 
 
 
-Xiangshui Town
+
 
 
 
 
 Houhe
 
-Yanhe Township
 
-Bashan Town
+
+
 
 
 
@@ -170986,32 +170986,28 @@ Hanbin District
 
 
 
-Tianbao Township, Zhuxi
-
-Quanxi Town, Zhuxi
-
-Bingying Town
-
-Huiwan Town
-
-
-Xinzhou Town
-Eping Township
 
 
 
 
-Shuiping Town
+
+
+
+
+
+
+
+
+
+
+
+
 Zhuxi
 
 
 
 
 
-Zhuping Township
-
-
-Damiao Township
 
 
 
@@ -171034,8 +171030,12 @@ Damiao Township
 
 
 
-Qingfeng Town
-Hualongyan Town
+
+
+
+
+
+
 
 
 
@@ -171044,21 +171044,6 @@ Hualongyan Town
 
 
 Zhushan
-Tucheng Town, Fangxian
-
-
-
-
-
-
-
-
-
-
-
-
-
-Dachuan Town
 
 
 
@@ -171073,7 +171058,22 @@ Dachuan Town
 
 
 
-Jiahe town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -171086,7 +171086,7 @@ Yunxi
 
 
 
-Miaotan town
+
 
 
 
@@ -171116,7 +171116,7 @@ Longshan Town
 
 
 
-Haoping Town
+
 
 Yanzhai
 
@@ -171130,7 +171130,7 @@ Yanzhai
 
 
 
-Juwan Town
+
 
 
 Zaoyang City
@@ -171154,7 +171154,7 @@ Zaoyang City
 
 
 
-Hancheng Subdistrict, Xinye
+Hancheng
 
 
 
@@ -171178,20 +171178,20 @@ Binhe Subdistrict
 
 
 
-Yindian Town
 
 
 
 
-Caodian Town
-Wanhe Town
 
 
 
 
-Xiaolin Town, Suixian
 
-Huaihe Town, Suixian
+
+
+
+
+
 Tongbai County
 
 
@@ -171336,14 +171336,14 @@ Funan
 
 
 
-Chengguan Town, Huoqiu
+Chengguan
 
 
 
 
 
 
-Yaokou Town
+
 
 
 
@@ -171365,7 +171365,6 @@ Fengtai
 
 
 
-Gudian Township
 
 
 
@@ -171414,7 +171413,8 @@ Gudian Township
 
 
 
-Liufu Town
+
+
 
 
 
@@ -171426,14 +171426,13 @@ Fengyang
 Liucheng Town
 
 
-Xiaolingwei Subdistrict
+
 
 
 Jiangpu County
 
 
 
-Qixia Subdistrict
 
 
 
@@ -171441,13 +171440,14 @@ Qixia Subdistrict
 
 
 
-Daying Town
+
+
 
 
 
 Luhe District
-Dushan Town
-Ma'an Subdistrict
+
+
 
 Jinniuhu
 
@@ -171456,7 +171456,6 @@ Xin'an
 
 
 
-Zhuzhen Town
 
 
 
@@ -171464,144 +171463,145 @@ Zhuzhen Town
 
 
 
-Shiliang Town
-
-Zhangpu Town
 
 
 
-Jiupu Town
 
 
 
-Huanghuatang Town
 
-Mudian Town
-Maba Town
 
-Fangxian Town
-Menghe Town
+
+
+
+
+
+
+
+
+
+
 
 
 Danbei Town
 
 
 Dantu
-Longtan Subdistrict
+
 Runzhou
 
-Gaoqiao Town
+
 
 
 Yizheng
-Xincheng Town, Yizheng
+
 Gaogang
 
-Hangji Town
+
 
 Hanjiang
 
 
 
 
-Wuqiao Town
 
 
 
-Jinji Town
-Dinggou Town
 
-Qinlan Town
-Fanchuan Town
+
+
+
+
+
 
 
 Lingtang Hui Ethnic Township
-Guoji Town
-
-
-Tangzhuang Town
-
-
-
-
-Mapeng Subdistrict
-Minqiao Town
-Hengjing Town
 
 
 
 
 
 
-Rengang Subdistrict
 
 
-Guangling Town, Jiangsu, China
 
 
-Jiuhua Town, Rugao
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Xingren Town
-Shizhuang Town
+
 Taishing
 
 
-Baipu Town
-Gaoming Town
-
-Motou Town, Rugao
-Huzhuang Town
-Guxi Town, Taixing
-
-Gugao Town
-Dingyan Town
-
-
-Chaiwan Town
-Xue'an Town
-
-Qutang Town
-Suchen Town
-
-
-
-Yuxi Town
-
-Nanmo Town
-
-
-Tangyang Town
-Fu'an Town
-
-Shiyan Town
-Xuhe Town
-
-Jianggang Town
-
-Nanshenzao Town
-
-Dongtai Town
-Diduo Town
 
 
 
 
 
-Caoyan Town
-
-
-Yudong Town
-
-Liuhao Town
-Jinsha Subdistrict
-Dongshe Town
 
 
 
 
-Dayu, Jiangsu
-Matang Town
-Juegang Subdistrict
-Juzhen Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Linghe
 
 
@@ -173587,7 +173587,7 @@ Al Khalis
 Qariya Dauriya
 
 Al Khalis
-شهريان
+
 Abbas Khad
 
 Abu Tabah
@@ -173834,7 +173834,7 @@ Bagh Miran
 
 
 
-Dehlor، Shahinshahr
+
 
 
 Taar
@@ -174638,7 +174638,7 @@ Nyoma
 
 
 
-Rutog Town
+
 
 
 
@@ -174700,7 +174700,7 @@ Tsodrel Jangma
 
 
 
-Garco township
+
 
 
 
@@ -174792,7 +174792,7 @@ Dêxungma
 
 Drönda Township
 
-Lab Township
+
 
 
 
@@ -174829,7 +174829,7 @@ Juking
 Boiba Township
 
 Özer
-Sangruma Township
+
 
 
 
@@ -174849,10 +174849,10 @@ Dogongma Township
 
 Pelyül Township
 
-Marzhing Township
+
 Barzhi Township
 
-Dêrnang Township
+
 
 Sokruma
 
@@ -174863,8 +174863,8 @@ Sokruma
 
 
 
-Andou Township
-Gemo Town
+
+
 
 
 
@@ -174874,7 +174874,7 @@ Qukama
 Chugqênsumdo
 
 
-Qiujima Township
+
 
 
 
@@ -174882,7 +174882,7 @@ Qiujima Township
 Murqêg Township
 Bainaincang
 
-Mintang Township
+
 
 
 
@@ -174997,7 +174997,7 @@ Chengguan
 
 
 
-Yangba Town
+
 
 
 
@@ -175045,20 +175045,20 @@ Jianglou
 
 
 Nanzheng District
-Daijiaba Town
+
 
 
 Da'an
-Xinpu Town
-
-Jinquan Town
-
-Zhoujiashan Town
-Lesuhe Town
-Xiakouyi Town
 
 
-Jieguanting Town
+
+
+
+
+
+
+
+
 Lüeyang
 
 
@@ -175070,7 +175070,7 @@ Lüeyang
 
 
 
-Wuguanyi Town
+
 
 
 
@@ -175090,8 +175090,8 @@ Zhan'erxiang
 Chengguan
 Feng Xian
 
-Hekou Town, Fengxian
-Fengzhou Town
+
+
 
 
 
@@ -175133,10 +175133,10 @@ Foping
 
 
 
-Pingkan Town
 
 
-Pingmu Town
+
+
 
 
 
@@ -175231,7 +175231,7 @@ Shangzhou
 Gepai
 
 
-Daliu Township
+
 
 
 
@@ -175331,21 +175331,20 @@ Weiwangping
 
 
 
-Chaobei Town
+
 Sheqi
-Qiaotou Town, Sheqi
-Luyi Town
-Pushan Town
-Laozhuang Town
-
-Gaoqiu Town
-
-Mashankou Town
 
 
-Guangyang Town
+
+
+
+
+
+
+
+
+
 Wuduo
-Shimen Township
 
 
 
@@ -175364,72 +175363,73 @@ Shimen Township
 
 
 
-Xiatang Town
-
-Yaoshan Town, Lushan
-
-
-
-
-Liangwa Town
 
 
 
 
 
 
-Muzhijie Township
-
-Haozhai Town
-
-
-Zhushi Town
 
 
 
 
-Xiaoshidian Town
 
 
 
-Shenzhai Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Yakou
 
 
-Shiling Town
+
 
 Wuquan
 
 Xin'an
 
 
-Daliu Town
+
 
 
 
 Ye County
 
 
-Zhangliang Town
 
 
 
 
-Taichen Town
-Huangdimiao Township
 
 
-Chengguan Town, Xiangcheng
 
 
-Guxiang Township
+
+Chengguan
+
+
+
 
 Longshan
 
-Zhongtou Town
-Zhangpan Town
+
+
 Runing
 
 
@@ -175503,7 +175503,7 @@ Taihe
 
 
 
-Huaidian Town
+
 
 
 
@@ -175583,9 +175583,9 @@ Guoyang
 
 
 
-Suixi Town
 
-Yanji Town
+
+
 
 
 
@@ -175634,7 +175634,7 @@ Lingbi
 
 
 
-Suicheng Subdistrict
+
 
 
 
@@ -175679,8 +175679,8 @@ Qing'an
 
 
 
-Guiren Town
-Zhongxing Subdistrict
+
+
 
 
 
@@ -175713,7 +175713,6 @@ Wangjiaying Town
 
 
 
-Qinnan Town
 
 
 
@@ -175755,16 +175754,17 @@ Qinnan Town
 
 
 
-Caomiao Town
+
+
 
 
 Xinduo Town
-Liuzhuang Town, Dafeng
 
 
 
-Dazhong Subdistrict
-Xinfeng Town
+
+
+
 
 
 
@@ -175773,7 +175773,6 @@ Yandu
 
 
 
-Sanlong Town, Dafeng
 
 
 
@@ -175784,7 +175783,8 @@ Sanlong Town, Dafeng
 
 
 
-Hede Town
+
+
 
 
 
@@ -176371,7 +176371,7 @@ Big Bear
 
 
 
-Heber–Overgaard, Arizona
+Heber–Overgaard
 
 
 
@@ -179258,7 +179258,7 @@ Sharlung
 
 
 
-Huanghe Township
+
 
 Kyangchu
 Madoi
@@ -179421,16 +179421,16 @@ Puma
 
 
 
-Shandan Town
 
 
 
 
 
-Hualin Town
 
 
-Yupan Town
+
+
+
 
 
 
@@ -179469,7 +179469,7 @@ Li
 
 
 
-Taijing Town
+
 Maiji
 
 
@@ -179507,7 +179507,7 @@ Zuitou
 
 
 
-Tangzang Town
+
 
 
 
@@ -179550,7 +179550,6 @@ Chengguan Town
 
 
 
-Zhangjiachuan Town
 
 
 
@@ -179558,15 +179557,16 @@ Zhangjiachuan Town
 
 
 
-Yingtou Town
-
-Hengqu Town
-
-Shoushan Subdistrict
 
 
 
-Bayu Town
+
+
+
+
+
+
+
 
 
 Chencang
@@ -179576,9 +179576,9 @@ Qishan
 
 Tang
 
-Xiangong Town
 
-Yaojiagou Town
+
+
 
 
 
@@ -179587,11 +179587,6 @@ Qianyang County
 Linyou
 
 
-Zhaoxian Town, Linyou
-
-Liangting Town
-
-Cuimu Town
 
 
 
@@ -179599,9 +179594,14 @@ Cuimu Town
 
 
 
-Yuxia Subdistrict
+
+
+
+
+
+
 Mazhao Town
-Jixian Town
+
 
 
 
@@ -179618,33 +179618,21 @@ Yangling District
 
 
 
-Shuangzhao Subdistrict
-Xuelu Town
-Beidu Subdistrict
 
 
 
 
-Jinggan Subdistrict
-Fenghuo Town
 
-Liangshan Town
+
+
+
+
+
+
 Zhugan Town
 Zhaoling
 
 
-Jianjun Subdistrict
-
-
-
-Fangli Town
-
-
-
-
-
-
-Longgao Town
 
 
 
@@ -179653,7 +179641,19 @@ Longgao Town
 
 
 
-Languan Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Bao'an
 
@@ -179695,7 +179695,7 @@ Fuping
 
 
 
-Xuezhen Town
+
 
 
 
@@ -180016,7 +180016,7 @@ Xiayi
 
 
 
-Chezhan Town
+
 
 
 
@@ -180171,7 +180171,7 @@ Shuyang County
 
 
 
-Niushan Subdistrict
+
 
 
 
@@ -180199,49 +180199,49 @@ Linshu
 
 
 
-Dongkan Subdistrict
-Gaogou Town, Lianshui
 
 
-Yitao Town
-Huayuan Township
 
-Liji Township, Guannan
 
-Baju Town
-Sankou Town, Guannan
+
+
+
+
+
+
+
 
 Zhangdianzhen
-Changmao Town
-Dayou Town, Xiangshui
-Nangang Township
-Nanhe Town, Xiangshui
-Guanyun
-Wudui Township
 
-Gaoxu Town
-Baixian Township
-Tuhe Town
-Chenjiagang Town
-Tongxing Town
+
+
+
+Guanyun
+
+
+
+
+
+
+
 
 Weifeng Town
-Yanweigang Town
 
-Banpu Town
+
+
 
 
 Nancheng Subdistrict，Lianyungang
 
 Haizhou District
 
-Yunshan Subdistrict
-Gaogongdao Subdistrict
-Dunshang Town
-Lianyun Subdistrict
 
 
-Songzhuang Town, Ganyu
+
+
+
+
+
 
 
 
@@ -180917,7 +180917,7 @@ Sunosaki
 
 
 
-Searles Valley, California
+
 
 
 
@@ -182908,7 +182908,7 @@ Kato Pyrgos
 Agia Eirini Keryneias
 Klirou
 Dali
-Pergamos, Cyprus
+Pergamos
 Avgorou
 
 
@@ -184256,7 +184256,7 @@ Tso Gyaling
 
 
 
-Barun Township
+
 Xang Township
 
 
@@ -184310,7 +184310,7 @@ Tangnag
 
 
 Guinan
-Taxiu Township
+
 
 
 
@@ -184352,7 +184352,7 @@ Gomangxung Town
 Nangkog
 
 
-Donggou Township
+
 Gya'gya
 
 
@@ -184384,17 +184384,17 @@ Daowei Tibetan Ethnic Township
 
 
 Gangcha Tibetan Ethnic Township
-Chuimatan Town
+
 
 Wendu Tibetan Ethnic Township
-Dahejia Town
+
 Chahandusi Township
 Xunhua
 Jiezi
 Zhongchuan Township
 Nangra
 Jianzha
-Dehenglong Township
+
 Thagya Tibetan Ethnic Township
 Gangou Township
 
@@ -184413,10 +184413,10 @@ Zogetodma Township
 
 
 
-Fucheng Town
+
 
 Lintao
-Chengguan Town, Hezheng
+Chengguan
 
 
 Chengguan Town
@@ -184435,7 +184435,7 @@ Dunxian
 
 
 
-Xiaoling Township
+
 
 
 
@@ -184446,7 +184446,7 @@ Gongchang
 
 
 
-Qingyuan Town
+
 
 
 
@@ -184489,22 +184489,22 @@ Chengguan
 
 
 
-Wuying Town
-
-
-
-Weidian Town
 
 
 
 
-Pingxiang Town
 
 
 
 
-Nanhu Town
-Xindian Township
+
+
+
+
+
+
+
+
 
 
 
@@ -184551,7 +184551,7 @@ Malian
 
 
 
-Ankou, Huating
+
 
 
 
@@ -184565,7 +184565,7 @@ Ankou, Huating
 
 
 Jingyuan
-Shanhe Township
+
 
 
 
@@ -184576,7 +184576,7 @@ Chengguan
 
 
 
-Honghe Town, Pengyang
+
 
 
 
@@ -184594,12 +184594,12 @@ Pengyang
 
 
 
-Zhaoren Subdistrict
 
 
 
 
-Jinping Town
+
+
 
 Chengguan Town
 
@@ -184608,7 +184608,7 @@ Chengguan Town
 
 
 
-Xinning Town
+
 
 
 
@@ -184635,7 +184635,7 @@ Zhenyuan County
 
 
 
-Chengguan Subdistrict, Xunyi
+Chengguan
 
 
 
@@ -184780,7 +184780,6 @@ Xiangning
 
 
 
-Anyi Subdistrict
 
 
 
@@ -184790,27 +184789,23 @@ Anyi Subdistrict
 
 
 
-Peishe Town
+
+
 Yuanqu
 
 
-Hougong Township
-Shenbai Township
 
 
 
-Xuedian Town
 
-Liyuan Town
+
+
+
+
 
 
 Xinjiang
 Houma
-Beidong Township
-
-
-
-Zhaokang Town
 
 
 
@@ -184818,13 +184813,18 @@ Zhaokang Town
 
 
 
-Jingmao Township
 
 
 
 
-Dengzhuang Town
-Nanxindian Township, Xiangfen
+
+
+
+
+
+
+
+
 Fushan
 
 
@@ -184833,13 +184833,13 @@ Fushan
 
 
 
-Xixiang Town
 
 
 
 
 
-Changping Township
+
+
 
 
 
@@ -184853,7 +184853,7 @@ Fengcheng
 
 
 
-Beishidian Town
+
 
 
 
@@ -184876,7 +184876,7 @@ Qinshui
 
 
 
-Yuanwu Town
+
 
 
 
@@ -185023,13 +185023,13 @@ Chengguan Town
 
 
 
-Zhongyuanlu Subdistrict
 
 
 
 
 
-Chengguan Town, Qingfeng County
+
+Chengguan
 
 
 
@@ -185085,7 +185085,7 @@ Wenshang County
 
 
 
-Zhoucheng Subdistrict
+
 
 
 
@@ -185233,7 +185233,7 @@ Yishui County
 
 
 
-Yinzhu Subdistrict
+
 
 
 
@@ -189489,7 +189489,7 @@ Eshkulung
 
 
 
-Nur Township
+
 
 
 
@@ -189504,7 +189504,7 @@ Lengger
 Arish
 
 
-Kokyar Township
+
 Aoyituogelake
 
 Jay
@@ -189512,7 +189512,7 @@ Keriya
 
 
 
-Damiku Township
+
 Qarqi
 
 
@@ -189604,7 +189604,7 @@ Chukhöl
 
 
 
-Xireg Town
+
 
 
 
@@ -189647,12 +189647,12 @@ Gonghe
 
 
 
-Jiangxigou Town
-Qinghaihu Township
+
+
 
 Xihai
 Guide
-Hedong Township
+
 
 Kamra
 
@@ -189672,17 +189672,9 @@ Huangzhong
 
 
 
-Dongxia Township
+
 Huangyuan
 
-Bayan Township
-Xishan Township
-
-Shangwuzhuang Town
-
-
-Qiaotou Town
-Nanmenxia Town
 
 
 
@@ -189691,7 +189683,15 @@ Nanmenxia Town
 
 
 
-Haishiwan Town
+
+
+
+
+
+
+
+
+
 
 
 
@@ -189715,7 +189715,7 @@ Ping'an District
 
 
 
-Fulilu Subdistrict
+
 
 
 
@@ -189851,36 +189851,12 @@ Tongxin
 
 
 
-Zhonghe Township
-Caomiao Township
+
+
 
 
 
 Wangwa Town
-Xiaocha Township
-
-
-
-
-Luowa Township
-
-
-
-
-Lujiawan Township
-Tanshan Township
-
-
-
-Qiying Town
-
-
-
-Hudong Town
-
-
-
-Xiaonangou Township
 
 
 
@@ -189888,53 +189864,47 @@ Xiaonangou Township
 
 
 
-Luoshanchuan Township
-
-
-Magaozhuang Township
-Nanqiu Township
 
 
 
 
-Tongchuan Town
 
 
 
-Nanzhuang Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Sapu Town
-Caikouji Township
-Dijiahe Township
-
-
-Maling Town
-Wangzuizi Township
-
-
-Hedao Town
-
-
-
-
-
-
-
-Wujiao Town
-
-
-Bazhu Township
-
-Huancheng Town
-Fanjiachuan Town
-
-
-
-Hongde Town
-
-
-Qiaochuan Township
 
 
 
@@ -189946,7 +189916,37 @@ Qiaochuan Township
 
 
 
-Tiebiancheng Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190118,7 +190118,7 @@ Pu Xian
 
 
 
-Xinzhi Town
+
 
 
 
@@ -190142,7 +190142,7 @@ Fenxi
 
 
 
-Shuitou, Jiaokou County
+
 
 
 
@@ -190197,7 +190197,7 @@ Wuxiang
 
 
 
-Handian Subdistrict
+
 
 
 
@@ -190222,7 +190222,7 @@ Lucheng
 
 
 Licheng
-Guhan Town
+
 
 
 She County
@@ -190341,7 +190341,7 @@ Chencun
 
 
 
-Xinmatou Town
+
 Linqing
 Xizhangjiazhuangcun
 Tongcun
@@ -190444,7 +190444,7 @@ Tai'an
 
 
 
-Mingshui Subdistrict
+
 
 
 
@@ -190470,7 +190470,7 @@ Jiyang District
 
 
 
-Nanma Town
+
 
 
 
@@ -190588,12 +190588,12 @@ Huantai
 
 
 
-Liutuan town
 
 
 
 
-Shazikou Subdistrict
+
+
 
 
 
@@ -190658,15 +190658,15 @@ Haiyang
 
 
 
-Dagushan Town
 
-Xiaoguan Town
+
+
 
 Renhezhen
 
 
-Zeku Town
-Ningjin Subdistrict
+
+
 
 
 
@@ -193692,7 +193692,7 @@ Tell al-Awar
 
 
 
-ديرك المدينة الكوردية
+
 
 
 
@@ -194561,7 +194561,6 @@ Kachung
 
 Yecheng
 
-Yilkiqi Township
 
 
 
@@ -194586,7 +194585,8 @@ Yilkiqi Township
 
 
 
-Layka Township
+
+
 
 
 Baghchi
@@ -194639,7 +194639,6 @@ Lop County
 
 
 
-Niya Town
 
 
 
@@ -194681,7 +194680,8 @@ Niya Town
 
 
 
-Koramlik Township
+
+
 
 
 
@@ -194738,7 +194738,7 @@ Suj Township
 
 
 
-Karmar Township
+
 
 Yagkeng
 Yangkêng Township
@@ -194748,12 +194748,12 @@ Ji'ermeng Township
 Tempong
 
 
-Xinyuan Town
 
 
 
 
-Zhugkyung Township
+
+
 
 
 
@@ -194764,7 +194764,7 @@ Zhugkyung Township
 
 Ha'ergai Dadui
 
-Shaliuhe Town
+
 
 
 
@@ -194778,13 +194778,13 @@ Muri Town
 Ebao Town
 
 
-Xinzhuang Town
-Duolin Town
 
 
 
 
-Haomen Town
+
+
+
 
 
 
@@ -195021,7 +195021,7 @@ Shilisha
 
 
 
-Huamachi Town
+
 
 
 
@@ -195418,7 +195418,7 @@ Dalvyicun
 
 
 
-Xinji, Xinji
+
 
 
 
@@ -195456,7 +195456,7 @@ Sanliudongzhuangcun
 
 
 
-Sangyuan, Wuqiao County
+
 
 
 Houzhangjiawacun
@@ -195473,7 +195473,7 @@ Houzhangjiawacun
 
 
 
-Dengmingsi Town
+
 
 
 
@@ -195587,7 +195587,7 @@ Guangrao County
 
 
 
-Shahe Town, Caizhou
+
 
 
 
@@ -195600,67 +195600,46 @@ Shahe Town, Caizhou
 
 
 Nashu Town
-Hetoudian Town
-Malianzhuang Town
 
 
 
 
-Tangezhuang Town
+
+
+
 
 Shewobo
-Guanli Town
-Biguo Town
+
+
 Tangjiabo
-Yidao Town
 
 
 
-Pinglidian Town
+
+
 Qixia
-Sikou Town
+
 
 Zhuqiaozhen
 
 
-Fushan Town
 
-Jincheng Town
-Sujiadian Town
+
+
+
 Zhangxingzhen
-Zangjiazhuang Town
 
-Huangshanguan Town
-Qijia Town
-Cunliji Town
 
-Beima Town
-Xiaomenjia Town
-Langao Town
+
+
+
+
+
+
+
 Longkou
 Longkou
 
-Chaoshui Town
-
-Beigou Town, Penglai
-
-Dengzhou Subdistrict
-
-
-Heishan Township
-Beichangshan Township
-
-
-
-
-
-
-Wuji Town
-
-
-
-Gejia Town
-Wanggezhuang Town
 
 
 
@@ -195670,19 +195649,40 @@ Wanggezhuang Town
 
 
 
-Huili Town
-
-Zhanggezhuang Town
-Ninghai Subdistrict
 
 
 
 
-Qingyang Subdistrict
-Fuxin Subdistrict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Zhifu
 
-Zhifudao Subdistrict
+
 Daliuxing
 
 
@@ -195690,7 +195690,7 @@ Daliuxing
 
 
 
-Datuan Town
+
 
 
 Dashuibo Town
@@ -195698,11 +195698,11 @@ Dashuibo Town
 
 
 Wendeng
-Qiaotou Town
 
 
 
-Boyu Town
+
+
 
 Huancui
 
@@ -199174,7 +199174,7 @@ Garabekewul
 
 Tolekguyy
 
-Nuriston, Uzbekistan
+
 
 
 
@@ -199497,7 +199497,6 @@ Döngbagh
 
 
 
-Yantak Township
 
 
 
@@ -199508,7 +199507,8 @@ Yantak Township
 
 
 
-Qiemo Town
+
+
 
 
 
@@ -199593,7 +199593,7 @@ Yuka
 
 
 
-Yeniugou Township
+
 
 
 
@@ -199605,7 +199605,7 @@ Yeniugou Township
 Sunan
 
 
-Baiyin Township
+
 
 
 
@@ -199616,29 +199616,6 @@ Zamar Township
 
 
 
-Hongshui Town
-
-Shunhua Town
-
-Xintian Town
-
-
-Sanbu Town, Minle
-
-Huazhai Township
-
-
-Liuba Town
-
-
-
-Daman Town
-Longqu Township
-Dongle Town
-
-
-
-Ganjun Town
 
 
 
@@ -199646,15 +199623,7 @@ Ganjun Town
 
 
 
-Xinchengzi Town
-
-
-
-
-
-
-
-Huocheng Town
+Sanbu
 
 
 
@@ -199665,12 +199634,43 @@ Huocheng Town
 
 
 
-Weiqi Town
 
 
 
 
-Qingquan Town
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -199798,7 +199798,7 @@ Lingwu
 
 
 
-Xigang Town
+
 
 Zhenbeibao
 
@@ -199961,7 +199961,7 @@ Qujiaxinzhuang
 
 
 
-Xinbao Township, Ningwu
+Xinbao
 
 
 
@@ -200016,14 +200016,14 @@ Xinfu
 
 
 
-Huaidao Township
-Dongmafang Township
+
+
 Ninghua Town
 
 
 
 
-Dongzhai Town, Ningwu
+
 
 
 
@@ -200053,7 +200053,7 @@ Weigou
 
 
 
-Mengjiazhuang Town
+
 
 
 
@@ -200078,68 +200078,68 @@ Anjia
 
 
 
-Tanshang Town
-Tianchang Town
+
+
 
 
 Gaocheng District
-Xing'an, Gaocheng
+Xing'an
 
 
 
-Bailuquan Township
+
 
 Jiumen Hui Ethnic Township
-Zhengding Town
-
-Nanxing Township
 
 
-Nanniu Town
+
+
+
+
 Nangang Town
 
-Xidawu Township
 
 
 
 
-Goutai Township
+
+
 Xinle City
-Anxiang Township
-
-Sujiazhuang Township
-Mucun Township
 
 
-Beitanzhuang Township
 
-Shangfang Town
-Yanzhao Town
-Zhaitou Township
-Chenzhuang Town, Lingshou County
+
+
+
+
+
+
+
+
+
 
 Quyang
-Jiukouzi Township
-Chande Town
 
 
-Beiluo Town
 
 
-Dayang Township, Tangxian
-
-Lingshan Town
-Pingyang Town, Fuping
 
 
-Fanjiazhuang Township
-Shijiazhai Township
-Taiyu Township
-Juncheng Town
 
-Datai Township
 
-Shennan Town
+
+
+
+
+
+
+
+
+
+
+
+
+
 Shenzhou City
 
 
@@ -200177,7 +200177,7 @@ Raoyang County
 
 
 
-Jinhua Subdistrict, Gaoyang County
+Jinhua
 
 
 
@@ -200241,14 +200241,14 @@ Jinhua Subdistrict, Gaoyang County
 
 
 
-Chenguantun Town
+
 Wen'an
 
 
 
 
 
-Jinghai Town
+
 
 
 
@@ -200287,14 +200287,14 @@ Qianfanjiabucun
 
 
 
-Xiaowangzhuang Town
-Xizhaizhuang Town
+
+
 
 
 
 
 Tuanbo Town
-Xiaozhan Town
+
 
 
 
@@ -203975,7 +203975,7 @@ Bulaq
 
 Oqsalur Village
 
-Ulugqat Township
+
 Saz
 
 
@@ -204011,7 +204011,7 @@ Tashpushqa
 
 
 
-Aqqik Township
+
 
 
 Yopurga County
@@ -204144,7 +204144,6 @@ Tumshuq
 
 
 
-Dangchengwan Town
 
 
 
@@ -204154,7 +204153,8 @@ Dangchengwan Town
 
 
 
-Shibaocheng Township
+
+
 
 
 
@@ -204179,7 +204179,6 @@ Yu'erhong
 
 Yumen Dongzhen
 
-Laojunmiao Town
 
 
 
@@ -204192,17 +204191,18 @@ Laojunmiao Town
 
 
 
-Jinfosi Town
 
 
 
-Dongdong Town
 
-Xiaheqing Town
-Xidong Town
-Zongzhai Town
 
-Wenshu Town
+
+
+
+
+
+
+
 Huangnipu
 
 
@@ -204221,7 +204221,7 @@ Huangnipu
 
 
 
-Xinba Town
+
 
 
 
@@ -204230,15 +204230,6 @@ Xinba Town
 Chengguan Town
 
 
-Qingshui Town
-
-
-Heiquan Town
-
-
-
-
-Luocheng Town
 
 
 
@@ -204250,15 +204241,24 @@ Luocheng Town
 
 
 
-Shajing Town
-Shahe Town, Linze County
+
+
+
+
+
+
+
+
+
+
+
 Pingshanhu Mongol Ethnic Township
 
-Xinhua, Linze County
 
 
 
-Banqiao Town
+
+
 
 
 
@@ -204417,13 +204417,13 @@ Dongsheng District
 
 
 
-Hezhi Township
 
 
 
 
-Baojiao Town, Shenchi
-Changzhen Township
+
+Baojiao
+
 
 
 
@@ -204455,14 +204455,14 @@ Liebao Township
 
 
 
-Hubei Township
+
 Ningwu
 
 
 
 
 Shenchi
-Yangfangkou Town
+
 
 
 Yanmen Pass
@@ -204470,95 +204470,95 @@ Shalenghe Township
 
 
 
-Fushanzhuang Township
-Zhangjiazhuang Township
-Zirun Township
-
-Housuo Township, Shanyin
-
-Mayingzhuang Township
-Xiaopingyi Township
-
-Taocun Township
-Xiamujiao Township
 
 
-Daiyue Town
-Heshengbao Township
-Xialaba Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Xiangyangbao Township
-Shuangnian Township
-Wumaying Township
-Xishuijie Township
 
 
 
-Zuhu Township
-Xinjiayuan Township
-Fenghuangcheng Town
-Wujiayao Town
+
+
+
+
+
+
+
 Gaojiabao Township
 Yuanpuzi Town
 Gaoshizhuang Township
 
-Madaotou Township
-Shuiyao Township
 
-Weiyuan Town, Youyu
-Yaerya Township
-Dingjiayao Township
+
+
+
+
+
 Youyu
-Dianwan Town
 
 
 
 
 
 
-Shentangbao Township
-Ekou Town
 
 
 
-Xingyuan Township
 
-Huyu Township
-Jiyizhuang Township
-Shahe Town
+
+
+
+
+
+
+
 Pingxingguan Town
 
-Baijiazhuang Township
 
 
 
 
 
-Xiashe Town
 
-Guan'er Township
-Dahuangwei Township
+
+
+
+
 
 Ying Xian
-Tuofeng Township
+
 Peicun Township
 
-Daciyao Town
-Huanghuatan Township
+
+
 Hunyuan
 Qinhe Township
 
-Hetou Township
 
-Wanghu Township
+
+
 Huairen
 
-Jijiazhuang Township
 
 
-Maojiazao Town
 
-Youzai Town
-Aoshi Township
+
+
+
+
 
 
 
@@ -204576,7 +204576,7 @@ Aoshi Township
 Que'erlincun
 
 
-Donghenan Town
+
 
 
 Gaoqugou
@@ -204647,8 +204647,8 @@ Lvjiapucun
 Xiazhongyuan
 
 
-Puwa Township
-Xiangyang Subdistrict
+
+
 
 
 
@@ -204662,7 +204662,7 @@ Caishu'ancun
 
 
 
-Duliu Town
+
 
 
 
@@ -204710,16 +204710,15 @@ Dachang Hui Autonomous County
 Shijingshan
 
 
-Chaowai Subdistrict
 
 
-Songzhuang Town
-Haidian Subdistrict
+
+
+
 
 Tanggu District
 
 
-Zhangjiawo Town
 
 
 
@@ -204728,50 +204727,51 @@ Zhangjiawo Town
 
 
 
-Beicang Town
-Xiaodian Town
+
+
+
 Hangu District
-Beihuaidian Town
+
 
 Yangjiabo Town
 
 
 Wuqing
-Meichang Town
-
-Datangzhuang Town
-Miaozhuang Town
 
 
 
 
 
 
-Fengtai Town
-
-
-
-
-Lintingkou Town
 
 
 
 
 
 
-Xiacang Town
+
+
+
+
+
+
+
+
+
+
+
 
 Yangneiguanzhuangcun
 
 
 Yutian County
 
-Sangzi Town
 
 
 
 
-Bangjun Town
+
+
 Nanbuer
 
 
@@ -204811,7 +204811,7 @@ Fengnan District
 
 
 
-Guye Subdistrict
+
 
 
 
@@ -209082,7 +209082,7 @@ Ghoruchol Town
 
 
 
-Awat Town
+
 
 
 
@@ -209161,7 +209161,7 @@ Yumen Pass
 
 
 
-Xihu Town
+
 
 
 
@@ -209187,7 +209187,6 @@ Guazhou
 
 
 
-Sandaogou Town
 
 
 
@@ -209198,7 +209197,8 @@ Sandaogou Town
 
 
 
-Chijin Town
+
+
 
 
 
@@ -209228,7 +209228,7 @@ Sanjiu Company Nongchang
 
 
 Mazongshan Sum
-Yangjingziwan Township
+
 
 
 
@@ -209398,16 +209398,16 @@ Bikeqi
 
 
 Zuoyun
-Niuxinbao Township
 
-Yangqianhe Township
-Santun Township
+
+
+
 Qu'ershan Town
-Youwei Town
 
 
-Guanjiabao Township
-Lidayao Township
+
+
+
 
 
 Changhanying
@@ -209432,7 +209432,7 @@ Zhuozi
 Yunzhou
 
 
-Zhoushizhuang Town
+
 
 
 
@@ -209521,7 +209521,6 @@ Badun
 
 
 
-Taohua Town, Yuxian
 
 
 
@@ -209539,8 +209538,9 @@ Taohua Town, Yuxian
 
 
 
-Shacheng Town, Huailai
-Xibali Town
+
+Shacheng
+
 Yanqing District
 
 
@@ -209574,7 +209574,7 @@ Nanhuang Tupo
 
 
 
-Beiqijia Town
+
 
 
 
@@ -209589,19 +209589,19 @@ Yang Zhen
 Huairou
 
 
-Gulou Subdistrict
-Jugezhuang Town
-Dazhuangke Township
 
-Xizhazi
-Xiwengzhuang Town
-
-Shicheng Town
-Zhenzhuquan Township
 
 
 
-Liulimiao Town
+Xizhazi
+
+
+
+
+
+
+
+
 
 
 
@@ -209630,7 +209630,7 @@ Dayuegezhuangcun
 Pinggu
 
 
-Shandongzhuang Town
+
 
 
 
@@ -209731,8 +209731,8 @@ Xingcheng
 
 
 
-Qiansuo Town
-Lijiabao Township, Suizhong
+
+
 
 
 
@@ -209743,7 +209743,7 @@ Yong'anbu Township
 
 
 
-Jiabeiyan Township
+
 
 
 
@@ -209783,7 +209783,7 @@ Dao'erdeng
 
 
 
-Gaoling Town
+
 Wanghu
 
 
@@ -209791,7 +209791,7 @@ Wanghu
 
 
 
-Gaotai Town
+
 
 
 
@@ -209832,7 +209832,7 @@ Si'erbu
 
 
 
-Gaoqiao Town
+
 
 
 
@@ -209878,7 +209878,7 @@ Laobian
 
 
 
-Rongxing Subdistrict
+
 
 
 
@@ -213789,7 +213789,7 @@ Bozdong Kyrgyz Ethnic Township
 
 
 
-Daqiao Township
+
 
 
 
@@ -213818,8 +213818,8 @@ Toksu County
 
 Kuqa
 
-Sairam Town
-Kizil Township
+
+
 
 
 
@@ -213899,7 +213899,6 @@ Lopnur Town
 
 
 
-Bohu Town
 
 
 
@@ -213931,7 +213930,6 @@ Bohu Town
 
 
 
-Liuyuan Town
 
 
 
@@ -213956,7 +213954,9 @@ Liuyuan Town
 
 
 
-Mazongshan Town
+
+
+
 
 
 
@@ -214036,7 +214036,7 @@ Dashetai
 
 
 
-Xidoupu Town
+
 
 
 
@@ -214045,7 +214045,7 @@ Xidoupu Town
 
 Tongyang Road Subdistrict
 
-Jinshan Town, Guyang
+
 
 
 
@@ -214061,12 +214061,12 @@ Huaishuo
 
 
 
-Erfenzi Township
 
 
 
 
-Bailingmiao Town
+
+
 
 
 Deshenggou
@@ -214089,7 +214089,7 @@ Upper Tohoi Township
 
 
 
-Ulanhua Town
+
 
 
 
@@ -214105,7 +214105,7 @@ Qagaan Gûû
 
 
 
-Hobor Town
+
 Yuanjiafang
 
 
@@ -214461,7 +214461,7 @@ Zhangjiayingzicun
 
 
 
-Nuanchitang Town
+
 
 
 
@@ -214708,7 +214708,7 @@ Benxi
 
 
 
-Qinghecheng Town
+
 
 
 
@@ -214835,7 +214835,7 @@ Shihu
 
 
 
-Weishahe Town
+
 
 Chunggang-up
 
@@ -214871,13 +214871,8 @@ Taiping
 
 
 
-Shisidaogou Town
+
 Shi'erdaogou
-Baoquanshan Town
-
-
-
-Liudaogou Town
 
 
 
@@ -214886,18 +214881,23 @@ Liudaogou Town
 
 
 
-Sidaogou Town
 
 
 
 
 
 
-Naozhi Town
 
-Manjiang Town
 
-Huashu Town
+
+
+
+
+
+
+
+
+
 
 
 
@@ -217245,7 +217245,7 @@ Sumulice
 
 
 
-Kamenica, Kosovo
+
 
 
 
@@ -218466,7 +218466,7 @@ Xilaofu
 
 
 
-Pingzhuang Town
+
 
 
 
@@ -218532,11 +218532,11 @@ Ongniud Banner
 
 
 
-Xar Holoi Town
 
-Xiawa Town, Aohan
 
-Yilongyong Town
+
+
+
 
 
 
@@ -218815,7 +218815,7 @@ Huinan County
 
 Huinan
 
-Na'erhong Town
+
 
 
 
@@ -218840,25 +218840,24 @@ Zhaoyangcun
 
 
 
-Xianrenqiao Town
-Songjianghe Town
-
-
-Xinglong Township
 
 
 
 
 
-Choushui Township
 
-Wanliang Town
+
+
+
+
+
+
+
 
 Xingshen Town
 
 
 
-Chisong Town
 
 
 
@@ -218867,7 +218866,8 @@ Chisong Town
 
 
 
-Yanjiang Township, Fusong
+
+Yanjiang
 
 
 
@@ -218916,7 +218916,7 @@ Liangjiang Town
 He'an
 Wanbao
 
-Dapuchaihe Town
+
 
 
 Dahuanggou
@@ -218928,7 +218928,7 @@ Xinhe
 Puryong-up
 
 
-Chongshan Town
+
 
 
 
@@ -218952,7 +218952,7 @@ Baijin Township
 
 
 
-Fudong Town
+
 
 Zhixin Town
 Shiguo
@@ -218961,7 +218961,7 @@ Shiguo
 
 Xicheng Town
 Dexinxiang
-Dongcheng Town, Helong
+Dongcheng
 Toudao
 
 
@@ -219004,11 +219004,11 @@ Majachnoe
 
 
 
-Banshi Town
+
 
 Seongnae-ri
 
-Machuanzi Township
+
 
 Yangpao
 Hadamen Township
@@ -222235,7 +222235,7 @@ Yining
 
 
 Yining
-Dadamtu Township
+
 
 
 
@@ -222260,7 +222260,7 @@ Saragax Cun
 
 
 Hujirtay Cun
-Suptay Township
+
 Tawsubtay Cun
 
 
@@ -222334,7 +222334,7 @@ Tianshan
 
 
 West Railway Station Subdistrict
-Lucaogou Township
+
 
 
 
@@ -222624,7 +222624,7 @@ Xilinhot
 
 
 
-Daban Town
+
 
 
 
@@ -222650,7 +222650,7 @@ Bairin Left Banner
 
 
 
-Tianshankou Town
+
 
 
 
@@ -222934,7 +222934,6 @@ Mingyue Town
 Shuidong
 
 Chengshanzi
-Dashitou Town
 
 
 
@@ -222966,33 +222965,24 @@ Dashitou Town
 
 
 
-Chang'an Town
+
+
 
 Chunxing
 
-Shixian Town
-
-Sandaowan Town
 
 
 
-Baicaogou Town
+
+
+
+
 
 Lishu
 Wangqing County
 
 
 Xiyang
-Daxinggou Town
-
-
-
-Jiguan Township
-
-
-
-
-Tianqiaoling Town
 
 
 
@@ -223011,7 +223001,17 @@ Tianqiaoling Town
 
 
 
-Mijiang Township
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -226494,7 +226494,7 @@ Jinghe
 
 
 Tablihat
-Xidagou Town
+
 Dushanzi District
 Jirgilti Golin
 
@@ -226503,7 +226503,7 @@ Jirgilti Golin
 
 
 
-Huanggong Town
+
 
 
 
@@ -226525,34 +226525,6 @@ Yansikhay Town
 
 
 
-Laoshawan Town
-
-
-Sidaohezi Town
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Hutubi Town
-
-Baojiadian Town
-
-
-
-
-
-
-Beiwucha Town
 
 
 
@@ -226569,9 +226541,6 @@ Beiwucha Town
 
 
 
-Liugong Town
-Dianba Town
-Sandaoba Town
 
 
 
@@ -226585,7 +226554,38 @@ Sandaoba Town
 
 
 
-Santai Town, Jimusa'er
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ganhezi
 
 
@@ -226600,7 +226600,7 @@ Jimisar
 
 
 
-Xidi Town
+
 
 
 
@@ -227041,20 +227041,20 @@ Siping Village
 
 
 
-Chonghe Town
-
-
-Longfengshan Town
 
 
 
 
 
-Xiaoshanzi Town
-Wuchang Town, Wuchang
 
-Zhiguang Township
-Laojieji Township
+
+
+
+
+
+
+
+
 
 
 
@@ -227089,9 +227089,9 @@ Erlanghe Forest Farm
 
 
 
-Yabuli Town
 
-Weihe Town
+
+
 
 
 
@@ -228793,7 +228793,7 @@ Manners Sutton Parish
 
 
 
-Bonny River-Second Falls, New Brunswick
+
 
 
 
@@ -228835,7 +228835,7 @@ Grand Bay–Westfield
 
 
 
-Butternut Valley, New Brunswick
+
 
 
 
@@ -230879,7 +230879,7 @@ Tokzhaylau
 
 
 
-Miaoergou Town
+
 
 
 
@@ -230919,7 +230919,7 @@ Toli County
 
 
 
-Xiaoguai Township
+
 
 
 
@@ -231109,7 +231109,7 @@ Harinuo'er
 
 
 
-Shuiquan Town, Tuquan
+
 
 
 
@@ -231117,17 +231117,17 @@ Shuiquan Town, Tuquan
 
 Wanbao
 
-Baoshi Town
+
 
 
 Huret Mongol Ethnic Township
 
-Xianghai Township
 
 
 
 
-Anding Town
+
+
 Xingfa
 
 
@@ -231138,7 +231138,6 @@ Xingfa
 
 
 
-Deshun Township
 
 
 
@@ -231150,7 +231149,8 @@ Deshun Township
 
 
 
-Wafang Town
+
+
 
 
 
@@ -231230,7 +231230,7 @@ Qian'an
 
 
 
-Dalai Township
+
 
 
 
@@ -231338,69 +231338,68 @@ Pingfang District
 
 
 
-Juyuan Town
-
-Weiguo Township
-Anjia Town
 
 
 
 
 
 
-Wujimi Township
-Bajiazi Township
-Changshou Township
-Mao'ershan Town
-
-Xiaoling Subdistrict
-Jiaojie Subdistrict
 
 
-Heilonggong Town
+
+
+
+
+
+
+
+
+
+
+
+
 
 Jiefang
-Yagou Subdistrict
+
 Jinlongshan
 
-Pingfang Town
 
 
 
 
 
-Ningyuan Town, Binxian
-Bin County, Heilongjiang
-Binxi Town
-Juren Town
-Sanbao Township, Heilongjiang
+
+
+Bin County
+
+
+
 Chang'an
-Bin'an Town
-Niaohe Township
-Tangfang Town
-
-Xindian Town, Binxian
 
 
 
 
 
 
-Lianghe Town
 
 
 
 
 
-Yuanbao Town
 
 
 
-Qingyang Town, Shangzhi
-Yanhe Town
+
+
+
+
+
+
+
+
+
 
 Yanshou County
-Shoushan Township
 
 
 
@@ -231408,25 +231407,26 @@ Shoushan Township
 
 
 
-Jiaxin Town
+
+
 
 Shanhetun
 
-Baoxing Township
 
-Huifa Town
-Shengli Town
+
+
+
 
 
 
 Demoli Town
 
-Mulan Town, Mulan
 
 
-Tonghe Town
-Wuyapao Town
-Nonghe Town
+
+
+
+
 
 Baolin
 
@@ -231463,7 +231463,7 @@ Sandao
 
 
 
-Daluomi Town
+
 
 
 
@@ -231474,12 +231474,12 @@ Lishu District
 
 
 Mashan District
-Fendou Subdistrict, jixi
+Fendou
 
 Longzhao
 
 
-Lanling Township
+
 
 Didao District
 
@@ -232953,7 +232953,7 @@ Eel Ground First Nation
 
 
 
-Beausoleil, New Brunswick
+
 
 
 
@@ -235065,7 +235065,7 @@ Aqtoğay
 
 
 
-Dolati Township
+
 Qazanqum
 Orsholit
 
@@ -235080,10 +235080,10 @@ Hujeriti
 Maralsu
 
 
-Emin Town
+
 Jël'aghash Town
 
-Ëmil Township
+
 Chasha Town
 
 
@@ -235133,7 +235133,7 @@ Qagankol Township
 
 
 
-Xazgat Township
+
 
 
 
@@ -235169,7 +235169,7 @@ Kizilshilik
 
 Karatunggu
 
-Turgun Township
+
 
 Sartoqay Township
 
@@ -235428,7 +235428,7 @@ Matad
 
 
 
-Wuchagou Town
+
 
 Barigasitai
 
@@ -235448,31 +235448,6 @@ Temeji Town
 
 
 
-Dongping Town, Zhenlai
-
-
-
-Tantu Town
-
-
-Ningjiang Township
-
-
-
-
-Tailai Town
-
-
-
-
-Shengli Township
-
-
-
-
-
-Pingyang Town
-Tazicheng Town
 
 
 
@@ -235486,11 +235461,36 @@ Tazicheng Town
 
 
 
-Tangchi, Heilongjiang
 
 
 
-Bajingzi Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -235523,8 +235523,8 @@ Kaoshan Stud
 
 
 
-Yixin Township
-Dorbod Town
+
+
 
 Herstai
 
@@ -235578,15 +235578,15 @@ Baligang
 
 
 
-Mengjia Township
-Fangtai Town
+
+
 
 Xubu
 
 
 
 
-Dayong Town
+
 
 
 
@@ -235619,33 +235619,33 @@ Yong'an
 Xiangbai Manchu Ethnic Township
 
 
-Liuhe Town, Mulan
-Songhuajiang Township
-Yanglin Township
-Bayan Town, Bayan
-Lidong Town
-
-Erba Town
 
 
 
-Fengle Township
-Dagui Town, Mulan
 
 
 
-Zhendong Township
-
-Longmiao Town
-
-Dongxing Town
-Heishan Town, Bayan
 
 
-Dexiang Township
 
 
-Shanhou Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -235670,7 +235670,6 @@ Ping'an
 
 
 
-Fengshan Town, Tonghe
 
 
 
@@ -235696,17 +235695,6 @@ Fengshan Town, Tonghe
 
 
 
-Xiangshun Town
-
-Jiangwan Town
-Dalianhe Town
-Qinghe Town
-
-Daotaiqiao Town
-
-
-Yilan, Heilongjiang
-Tuanshanzi Township
 
 
 
@@ -235720,7 +235708,19 @@ Tuanshanzi Township
 
 
 
-Dalai Town
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -235739,7 +235739,7 @@ Dalai Town
 
 Yongyuan
 
-Sandaogang Town
+
 Shitouhezi
 
 
@@ -235754,7 +235754,7 @@ Shitouhezi
 
 
 
-Yugong Township
+
 
 
 
@@ -237413,7 +237413,7 @@ Brazey
 
 
 
-Lyss (Dorf)
+
 
 
 
@@ -237546,7 +237546,7 @@ Radolfzell am Bodensee
 
 
 
-Gossau (Saint Gall, Switzerland)
+
 St. Gallen
 
 
@@ -239305,7 +239305,7 @@ Qabyrğatal
 
 
 
-Oymak Town
+
 
 
 
@@ -239357,7 +239357,7 @@ Lasti
 
 
 
-Kürti Township
+
 Temeki Township
 
 
@@ -239674,43 +239674,43 @@ Genghis Khan Town
 
 
 
-Jingxing Town
 
 
-Duermenqin Township
+
+
 
 Ang'angxi District
 
 Fularji District
-Heigang Township
 
 
-Meilisi Subdistrict
+
+
 
 Longjiang County
 
 Geshan
 
 
-Halahai Township
-Gonghe Town
-Ya'ersai Town
 
 
-Dahudian Town
+
+
+
+
 Woniu Town
 
 
 
 
-Zhongxing Township
 
 
 
 
 
 
-Dahewan Town
+
+
 
 Gannan County
 
@@ -239734,26 +239734,19 @@ Heminghu
 
 
 
-Long'anqiao Town
-Shaowen Township
+
+
 
 Taha
 
 
 
-Fulu Town
+
 
 Xiaohazhou
 Dengke
 
 Manggetu Township
-Fuyu Town
-
-Fuhai Town
-Jubao Town, Gannan
-Zhonghou Township
-
-Erdaowan Town
 
 
 
@@ -239773,27 +239766,34 @@ Erdaowan Town
 
 
 
-Yilong Town
-Fuqiang Town
-Shuangyang Town
-
-Sanxing Town
-Fengchan Township, Baiquan
 
 
 
 
 
-Yangchun Township
 
-Xingnong Town, Baiquan
-Xintun Township
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Yi'an County
-Taidong Township
-Shuanghe Town
-Shangyou Township
+
+
+
 
 
 
@@ -239818,8 +239818,8 @@ Xianghu Town
 
 
 
-Baiquan Town
-Shangsheng Township
+
+
 
 
 
@@ -239833,7 +239833,7 @@ Qianfneg Town
 
 
 
-Runjin Township
+
 
 
 
@@ -241157,7 +241157,7 @@ North West Brook-Ivany's Cove
 
 
 
-Lethbridge, Morley's Siding, Brooklyn, Charleston, Jamestown, Portland, Winter Brook and Sweet Bay
+
 
 
 
@@ -244025,7 +244025,7 @@ Jibhlangt Sum
 
 
 
-Amgalang Town
+
 
 
 
@@ -244060,7 +244060,7 @@ Honghua'erji
 
 
 
-Yiminhe Town
+
 
 
 
@@ -244148,7 +244148,7 @@ Nekta
 
 
 
-Yadong Town
+
 
 
 
@@ -244164,7 +244164,7 @@ Bo'erke
 Dular Evenk Ethnic Township
 
 
-Dongyang Town, Gannan
+
 
 
 
@@ -244180,12 +244180,12 @@ Hangurhe
 
 
 
-Chahayang Township
 
 
 
 
-Baoshan Town, Molidawa
+
+
 
 
 Xabart Town
@@ -244243,7 +244243,7 @@ Puyulu
 
 
 
-Baoquan, Heilongjiang
+
 
 
 
@@ -244366,7 +244366,7 @@ TangWang
 
 
 
-Taipinggou Township
+
 
 
 
@@ -244560,7 +244560,7 @@ Estevan Point lighthouse
 
 
 
-Fairwinds, British Columbia
+
 
 
 
@@ -248184,7 +248184,7 @@ Bayan Evenk Ethnic Township
 Kolqi
 
 
-Dayangshu Town
+
 
 
 Olobtai Town
@@ -251483,7 +251483,7 @@ Esenkeldi
 
 
 
-Өркендеу
+
 
 
 
@@ -252285,7 +252285,6 @@ Tuozhamin
 
 Alihe
 
-Ganhe Town
 
 
 
@@ -252294,7 +252293,8 @@ Ganhe Town
 
 
 
-Guli Township
+
+
 
 
 
@@ -252610,7 +252610,7 @@ Barriere
 
 
 
-Donald, British Columbia
+
 
 
 
@@ -256537,7 +256537,6 @@ Moridaga
 
 
 Niu'erhe
-Alongshan Town
 
 
 
@@ -256562,7 +256561,8 @@ Alongshan Town
 
 
 
-Tayuan Town
+
+
 
 
 
@@ -256578,12 +256578,12 @@ Tayuan Town
 
 Shiwuzhan
 
-Beijiang Township
 
 
 
 
-Sanka Township
+
+
 
 
 
@@ -256835,7 +256835,7 @@ Tête Jaune Cache
 
 
 
-Cline River, Alberta
+
 
 
 
@@ -260138,7 +260138,7 @@ Ust'-Zolotaya
 
 
 
-Тоора-Хем
+
 
 
 
@@ -260502,7 +260502,6 @@ Aoluguya
 
 
 
-Tahe Town
 
 
 
@@ -260541,7 +260540,8 @@ Tahe Town
 
 
 
-Jinshan Township
+
+
 
 
 
@@ -263376,7 +263376,7 @@ Sūkhorabovka
 
 Gorodetskoe
 Krīvoshchekovo
-Еңбек
+
 
 
 Sergeyev
@@ -265180,7 +265180,7 @@ Gdansk
 
 
 
-Reda, Poland
+
 
 
 
@@ -267578,7 +267578,6 @@ Witset
 
 
 
-Fort Babine, British Columbia
 
 
 
@@ -267649,7 +267648,8 @@ Fort Babine, British Columbia
 
 
 
-Sturgeon Heights, Alberta
+
+
 
 
 

@@ -1,4 +1,4 @@
-#RWP1 de 2026121201 290058
+#RWP1 de 2026121202 290058
 Amundsen-Scott-Südpolstation
 
 
@@ -600,7 +600,7 @@ Alto Rio Senguer
 
 
 
-Tarras (Neuseeland)
+
 
 
 
@@ -764,7 +764,7 @@ Franz Josef/Waiau
 
 
 
-Burnham, Neuseeland
+
 
 
 
@@ -1115,7 +1115,7 @@ Norquinco
 
 
 
-George Town (State of Tasmania)
+
 
 
 
@@ -1212,7 +1212,7 @@ St. Helens
 
 
 
-Seddon (Neuseeland)
+
 
 
 
@@ -1451,7 +1451,7 @@ Piedra del Aguila
 
 
 
-Woodville (Neuseeland)
+
 
 
 
@@ -1717,7 +1717,7 @@ Hāwera
 
 
 
-Inglewood (Neuseeland)
+
 
 
 
@@ -2244,7 +2244,6 @@ Loberia
 
 
 
-Woodside (Victoria)
 
 
 
@@ -2283,7 +2282,8 @@ Woodside (Victoria)
 
 
 
-Kawhia (Neuseeland)
+
+
 
 
 
@@ -4576,12 +4576,12 @@ Youngs Siding
 
 
 
-Tocumwal (New South Wales)
 
 
 
 
-Finley (New South Wales)
+
+
 
 
 
@@ -5416,7 +5416,7 @@ Simon’s Town
 
 
 
-Albertinia (Südafrika)
+Albertinia
 
 
 
@@ -5523,7 +5523,7 @@ Oesterbaai
 
 
 
-Cummins, South Australia
+
 
 
 
@@ -5705,7 +5705,7 @@ Kingston on Murray
 
 
 
-Morundah (New South Wales)
+
 
 
 
@@ -6400,7 +6400,7 @@ Sarandí del Yí
 
 
 
-Cerro Chato (Uruguay)
+
 
 
 
@@ -6921,7 +6921,6 @@ KuGompo City
 
 
 
-Wallaroo, South Australia
 
 
 
@@ -7106,7 +7105,6 @@ Wallaroo, South Australia
 
 
 
-Abercrombie River (New South Wales)
 
 
 
@@ -7167,7 +7165,9 @@ Abercrombie River (New South Wales)
 
 
 
-Brooklyn (New South Wales)
+
+
+
 
 
 
@@ -8349,7 +8349,7 @@ Stadt Cockburn
 
 
 
-Putty (New South Wales)
+
 
 
 
@@ -9291,7 +9291,7 @@ Port St. Johns
 
 
 
-Seabird (Western Australia)
+
 
 
 
@@ -10636,7 +10636,7 @@ Kalgoorlie-Boulder
 
 
 
-Kanowna (Western Australia)
+
 
 
 
@@ -10673,7 +10673,6 @@ Bahnhof Loongana
 
 
 
-Lyndhurst (South Australia)
 
 
 
@@ -10803,7 +10802,8 @@ Lyndhurst (South Australia)
 
 
 
-Aberfoyle (New South Wales)
+
+
 
 
 
@@ -10861,7 +10861,7 @@ Villa Union
 
 
 
-Villa Castelli (Argentinien)
+
 
 
 
@@ -14476,7 +14476,7 @@ Mintabie-Opalfeld
 
 
 
-Ipswich (Queensland)
+
 
 
 
@@ -15704,7 +15704,6 @@ Ponta do Ouro
 
 
 
-Chandler, Südaustralien
 
 
 
@@ -15854,7 +15853,8 @@ Chandler, Südaustralien
 
 
 
-Caloundra, Sunshine Coast
+
+
 
 
 
@@ -16231,7 +16231,7 @@ Sapucai
 
 
 
-Caraguatay (Paraguay)
+
 
 
 
@@ -16655,7 +16655,7 @@ Berseba (Wahlkreis)
 
 
 
-Goodhope, Botswana
+Goodhope
 
 
 
@@ -18908,7 +18908,7 @@ Nueva Germania
 
 
 
-Morumbi (Distrikt von São Paulo)
+
 
 
 
@@ -20179,7 +20179,7 @@ Korallenbucht
 
 
 
-Iturbe (Argentinien)
+
 
 
 
@@ -20517,7 +20517,7 @@ Grünfeld
 
 
 
-Aral Moreira (Ort)
+
 
 
 
@@ -27710,7 +27710,7 @@ Galileia
 
 
 
-Lupane (Simbabwe)
+
 
 
 
@@ -29665,7 +29665,7 @@ Domboshava
 
 
 
-Glendale (Simbabwe)
+
 
 
 
@@ -36692,7 +36692,7 @@ Satupa'itea
 
 
 
-Imperial (Peru)
+
 
 
 
@@ -49783,7 +49783,7 @@ Moba
 
 
 
-Kalenga (Tansania)
+
 
 
 
@@ -56443,7 +56443,7 @@ Tambogrande
 
 
 
-Loango, Republik Kongo
+
 
 
 
@@ -60536,7 +60536,7 @@ General Villamil
 
 
 
-Balao (Ecuador)
+
 
 
 
@@ -60570,7 +60570,7 @@ Kanton Suscal
 
 
 
-Santa Lucía (Ecuador)
+
 
 Durán
 
@@ -62961,7 +62961,7 @@ San Miguel
 
 
 
-Balzar (Ecuador)
+
 
 
 
@@ -65369,7 +65369,7 @@ Buena Fe
 
 
 
-Nono (Ecuador)
+
 
 
 
@@ -69769,7 +69769,7 @@ San Lorenzo
 
 
 
-Machinda, Äquatorialguinea
+
 
 
 
@@ -71620,7 +71620,7 @@ San Jose del Guaviare
 
 
 Idolo, Äquatorialguinea
-Río Campo, Äquatorialguinea
+
 
 
 
@@ -73529,7 +73529,7 @@ Benzdorp
 
 
 
-Rebola, Äquatorialguinea
+
 
 
 
@@ -73655,7 +73655,7 @@ Jaunde
 
 
 
-Soa, Kamerun
+Soa
 
 
 
@@ -79470,7 +79470,7 @@ Zémio
 
 
 
-Lafon, Südsudan
+
 
 
 
@@ -85100,7 +85100,7 @@ Adja-Ouèrè
 
 Odometa
 
-Dan (Benin)
+
 
 
 
@@ -89357,7 +89357,7 @@ Ouèssè
 
 
 
-Poli (Kamerun)
+
 
 
 
@@ -89725,7 +89725,7 @@ Kwajok
 
 
 
-Warrap (Südsudan)
+Warrap
 
 
 
@@ -91008,7 +91008,7 @@ Gamu
 
 
 
-San Marcos (Costa Rica)
+
 
 
 
@@ -92766,10 +92766,10 @@ N’Dali
 
 
 
-Biro (Benin)
 
 
-Ina (Benin)
+
+
 
 
 
@@ -94097,7 +94097,7 @@ Debre Berhan
 
 
 
-Erer (Äthiopien)
+Erer
 
 
 
@@ -96548,7 +96548,7 @@ Sansanné-Mango
 
 
 
-Perma (Benin)
+
 
 
 
@@ -96657,7 +96657,7 @@ Kalalè
 
 
 
-Basso (Benin)
+
 
 
 
@@ -97502,7 +97502,7 @@ Bensékou
 
 
 
-Biem (Südsudan)
+
 
 
 
@@ -99633,7 +99633,7 @@ Tchetché
 
 
 
-χωριό του Μάλι
+
 
 
 
@@ -99861,7 +99861,7 @@ Fara
 
 
 
-Gao (Burkina Faso)
+
 
 
 
@@ -100054,7 +100054,6 @@ Bagré
 
 
 
-Sam (Benin)
 
 
 
@@ -100088,7 +100087,8 @@ Sam (Benin)
 
 
 
-Lougou (Benin)
+
+
 
 
 
@@ -100119,7 +100119,7 @@ Angaradébou
 
 
 
-Garou (Benin)
+
 
 
 
@@ -103516,7 +103516,7 @@ Bousse
 
 
 
-Mané (Burkina Faso)
+
 
 
 
@@ -107023,7 +107023,7 @@ Macina
 
 
 
-Barani (Burkina Faso)
+
 
 
 
@@ -109897,7 +109897,7 @@ Sinajana
 
 
 
-Barrigada (Guam)
+Barrigada
 
 Tamuning
 
@@ -113971,7 +113971,7 @@ Pont Casse
 
 Mosteiros
 
-São Domingos, Kap Verde
+
 
 Joao Teves
 
@@ -115439,7 +115439,7 @@ Belgaum
 
 
 
-Хувина-Хадагали
+
 
 
 
@@ -116751,8 +116751,8 @@ San Pedro Columbia
 Golden Stream
 
 
-Bladen, Belize
-Bella Vista, Belize
+
+
 
 
 Independence
@@ -116804,7 +116804,7 @@ Sankt Petersburg
 
 
 
-São Pedro (Kap Verde)
+
 
 
 
@@ -119268,7 +119268,7 @@ Municipio Pueblo Nuevo Solistahuacán
 
 
 Tenosique de Pino Suárez
-Palenque (Stadt)
+
 
 
 
@@ -119354,14 +119354,14 @@ Balancán de Domínguez
 
 
 Santa Martha, Cayo District
-Armenia, Belize
 
 
 
 
 
 
-More Tomorrow, Belize
+
+
 
 
 
@@ -122085,20 +122085,20 @@ Cruz Bay, United States Virgin Island
 
 
 
-West End, Anguilla
+West End
 Blowing Point
 South Hill
 Sandy Ground
-George Hill, Anguilla
-North Hill, Anguilla
-Quarter, Anguilla
+
+North Hill
+Quarter
 
 Steiniger Boden
 
-Sandy Hill, Anguilla
-North Side, Anguilla
+
+
 Inselhafen
-East End, Anguilla
+East End
 
 
 
@@ -126394,7 +126394,7 @@ Homún
 
 
 
-Valladolid (Yucatán)
+
 
 
 
@@ -139583,7 +139583,7 @@ Quannan
 
 
 
-Hushan (Yongding)
+
 
 
 
@@ -142469,7 +142469,7 @@ Dimapur
 
 
 
-Chuxiong (Stadt)
+
 
 
 
@@ -143843,7 +143843,7 @@ Nueva Guerrero
 
 
 
-Naples (Florida)
+
 
 
 
@@ -147075,7 +147075,7 @@ Luoyuan
 
 
 
-San Ignacio (Baja California Sur)
+
 
 
 
@@ -147449,7 +147449,7 @@ Melchor Múzquiz
 
 
 
-Progreso, Coahuila
+
 
 
 
@@ -150433,7 +150433,7 @@ Anfu
 
 
 
-Dongpo (Yihuang)
+Dongpo
 
 
 
@@ -151184,7 +151184,7 @@ Meoqui
 
 
 
-Fulton (Texas)
+
 
 
 
@@ -151364,7 +151364,7 @@ St. Cloud
 
 
 
-Leesburg (Florida)
+
 
 
 
@@ -158272,7 +158272,7 @@ Qimen
 
 Huizhou
 
-Huicheng (She)
+
 
 
 
@@ -158563,7 +158563,7 @@ Caborca
 
 Atil
 
-La Reforma (Tubutama)
+
 
 
 
@@ -159051,7 +159051,7 @@ Paquimé
 
 
 
-Orange (Texas)
+
 
 
 
@@ -162128,7 +162128,7 @@ Diaoyu-Festung
 
 
 
-Huanghua (Yiling)
+
 
 
 
@@ -162539,7 +162539,7 @@ Lin'an
 Guangde
 
 
-Shijie (Guangde)
+
 
 
 
@@ -163166,7 +163166,7 @@ Bismarck
 
 
 
-Clifton (Texas)
+
 
 
 
@@ -163547,7 +163547,7 @@ St. Stephens
 
 
 
-Monroeville (Alabama)
+
 
 
 
@@ -164475,7 +164475,7 @@ Qala Sikar
 
 
 
-سلف الكوليه
+
 
 Al-Qurna
 
@@ -166643,7 +166643,7 @@ Badong
 
 
 
-Yangzi (Zhongxiang)
+
 
 
 
@@ -167624,9 +167624,7 @@ Gefecht an der Stanwix Station
 
 
 
-Mesquite (Borden County, Texas)
 
-Plains (Borden County, Texas)
 
 
 
@@ -167836,7 +167834,6 @@ Plains (Borden County, Texas)
 
 
 
-Van (Texas)
 
 
 
@@ -167948,7 +167945,6 @@ Van (Texas)
 
 
 
-Monroe (Louisiana)
 
 
 
@@ -167982,7 +167978,6 @@ Monroe (Louisiana)
 
 
 
-Delhi (Louisiana)
 
 
 
@@ -167991,7 +167986,12 @@ Delhi (Louisiana)
 
 
 
-Bastrop (Louisiana)
+
+
+
+
+
+
 
 
 
@@ -169112,10 +169112,10 @@ Qaryat ad Dawaghinah
 Al-Musayyib
 
 Kazim Muhsin
-Alexandria (Irak)
+Alexandria
 As Suwayrah
 
-عركوب الغنامية
+
 
 
 Afak
@@ -172188,7 +172188,7 @@ Mira Loma
 
 
 
-Dougherty (Floyd County, Texas)
+
 
 
 
@@ -172660,7 +172660,6 @@ Slate Springs
 
 
 
-Houston, MS
 
 
 
@@ -173010,7 +173009,8 @@ Houston, MS
 
 
 
-Orangeburg (South Carolina)
+
+
 
 
 
@@ -173587,9 +173587,9 @@ Al Khalis
 Qariya Dauriya
 Dudschail
 Al Khalis
-شهريان
+
 Abbas Khad
-قرية سلمان داود
+
 Abu Tabah
 Mahmud an Nayal
 Muqdadiyah
@@ -175851,7 +175851,7 @@ Ureshino
 
 
 
-Setaka (Fukuoka)
+Setaka
 
 
 
@@ -176695,7 +176695,7 @@ East Duke
 
 
 
-Davis (Oklahoma)
+
 
 
 
@@ -176921,7 +176921,7 @@ St. Charles
 
 
 
-Stuttgart (Arkansas, USA)
+
 
 
 
@@ -177033,7 +177033,6 @@ New Houlka
 
 
 
-Fulton (Mississippi)
 
 
 
@@ -177263,7 +177262,6 @@ Fulton (Mississippi)
 
 
 
-Helen, Georgia
 
 
 
@@ -177271,7 +177269,9 @@ Helen, Georgia
 
 
 
-Clayton (Georgia)
+
+
+
 
 
 
@@ -177424,7 +177424,7 @@ JAARS
 
 
 
-Monroe (North Carolina)
+
 
 
 
@@ -177541,7 +177541,6 @@ St. Pauls
 
 
 
-Jacksonville, NC
 
 
 
@@ -177549,7 +177548,8 @@ Jacksonville, NC
 
 
 
-Cape Lookout (North Carolina)
+
+
 
 
 
@@ -178123,7 +178123,7 @@ Tabilat Kinash
 At Tahiyat
 As Sufi
 Al Mutijah
-ام الوحوش
+
 Ad Daigani
 Qabr Sabghah
 Buyut Khalifah Juwah
@@ -181416,7 +181416,7 @@ New Cordell
 
 
 
-Stroud (Oklahoma)
+
 
 
 
@@ -181592,7 +181592,6 @@ Farfield Bay
 
 
 
-Newport (Arkansas)
 
 
 
@@ -181698,7 +181697,8 @@ Newport (Arkansas)
 
 
 
-Savannah (Tennessee)
+
+
 
 
 
@@ -181939,7 +181939,6 @@ Fairgarden
 
 
 
-Newport (Tennessee)
 
 
 
@@ -182125,7 +182124,8 @@ Newport (Tennessee)
 
 
 
-Spring Lake (North Carolina)
+
+
 Spivey's Corner
 
 
@@ -182146,7 +182146,7 @@ Spivey's Corner
 
 
 
-Clayton (North Carolina)
+
 
 
 
@@ -182900,7 +182900,7 @@ Olymbos
 
 
 Latsi
-Kambos (Zypern)
+Kambos
 Argaka
 Lefke
 Kato Pyrgos
@@ -184211,7 +184211,7 @@ Barg-e Matal
 
 
 
-Hushe (Pakistan)
+
 
 
 
@@ -186312,7 +186312,7 @@ Abiquiú
 
 
 
-Clayton (New Mexico)
+
 
 
 
@@ -186536,7 +186536,7 @@ Pryor Creek
 
 
 
-Ramona, Oklahoma
+
 
 
 
@@ -186798,7 +186798,7 @@ St. Joe
 
 
 
-Dresden, TN
+
 
 
 
@@ -187128,7 +187128,7 @@ La Follette
 
 
 
-King (North Carolina)
+
 
 
 
@@ -188338,7 +188338,7 @@ Qaryat Sharji ar Rawi
 
 
 
-خربة اعريضة
+
 
 Biski
 
@@ -191451,7 +191451,7 @@ Boulder
 
 
 
-Waverly (Colorado)
+
 
 
 
@@ -191998,7 +191998,6 @@ Cave-In-Rock
 
 
 
-Harrisburg (Illinois)
 
 
 
@@ -192020,7 +192019,6 @@ Harrisburg (Illinois)
 
 
 
-Central City (Kentucky)
 
 
 
@@ -192138,7 +192136,6 @@ Central City (Kentucky)
 
 
 
-Somerset (Kentucky)
 
 
 
@@ -192312,7 +192309,10 @@ Somerset (Kentucky)
 
 
 
-Salem (Virginia)
+
+
+
+
 
 
 
@@ -192494,7 +192494,7 @@ Matthews
 
 
 
-Kilmarnock (Virginia)
+
 
 
 
@@ -196061,7 +196061,7 @@ Minamisōma
 
 
 
-Cloverdale (Kalifornien)
+
 
 
 
@@ -196865,7 +196865,7 @@ St. Martins
 
 East St. Louis
 
-Clayton (Missouri)
+
 
 
 
@@ -196882,7 +196882,6 @@ Clayton (Missouri)
 O’Fallon
 
 St. Paul
-Alton (Illinois)
 
 
 
@@ -196955,7 +196954,8 @@ Alton (Illinois)
 
 
 
-Salem (Illinois)
+
+
 
 
 
@@ -197035,7 +197035,7 @@ Ste. Marie
 
 
 
-Salem (Indiana)
+
 
 
 
@@ -197124,7 +197124,7 @@ Lexington
 
 
 
-Williamstown (Kentucky)
+
 
 
 
@@ -197341,7 +197341,6 @@ St. Albans
 
 
 
-Orange (Virginia)
 
 
 
@@ -197407,7 +197406,8 @@ Orange (Virginia)
 
 
 
-Fort Washington (Maryland)
+
+
 
 
 
@@ -197446,13 +197446,13 @@ Bailey's Crossroads
 
 
 
-Shaw (Washington, D.C.)
+
 
 Tysons Corner
 
 
 
-Mount Pleasant (Washington, D.C.)
+
 
 
 
@@ -198213,7 +198213,7 @@ Aliveri
 
 Kymi
 
-Skyros (Greece)
+Skyros
 
 
 
@@ -200802,7 +200802,6 @@ Sunnyside–Tahoe City
 
 
 
-Stillwater (Nevada)
 
 
 
@@ -200813,7 +200812,6 @@ Stillwater (Nevada)
 
 
 
-Eastgate (Nevada)
 
 
 
@@ -200831,7 +200829,6 @@ Eastgate (Nevada)
 
 
 
-Ely (Nevada)
 
 
 
@@ -200908,7 +200905,10 @@ Ely (Nevada)
 
 
 
-Clifton (Colorado)
+
+
+
+
 
 
 
@@ -201017,7 +201017,7 @@ St. Mary's
 
 
 
-Parker (Colorado)
+
 
 
 
@@ -201266,7 +201266,7 @@ St. Marys
 
 
 
-Oregon (Missouri)
+
 
 
 
@@ -201449,7 +201449,7 @@ St. Joseph
 
 
 
-Jacksonville, IL
+
 
 
 
@@ -201595,14 +201595,14 @@ St. Elmo
 
 
 
-Cloverdale (Indiana)
 
 
 
 
 
 
-Plainfield (Indiana)
+
+
 
 
 
@@ -201663,7 +201663,6 @@ St. Paul
 
 
 
-Newport (Kentucky)
 
 
 
@@ -201725,7 +201724,8 @@ Newport (Kentucky)
 
 
 
-Wilmington (Ohio)
+
+
 
 
 
@@ -201892,7 +201892,6 @@ St. Marys
 
 
 
-Morgantown (West Virginia)
 
 
 
@@ -201951,7 +201950,8 @@ Morgantown (West Virginia)
 
 
 
-Leesburg (Virginia)
+
+
 
 
 
@@ -202133,7 +202133,7 @@ Pennsauken Township
 
 
 
-Williamstown (New Jersey)
+
 
 
 
@@ -202898,7 +202898,7 @@ Eskigediz
 
 
 
-Emet (Türkei)
+
 
 
 
@@ -203916,7 +203916,7 @@ Kajyngdy
 
 
 Bulakbashi
-Rawat (Kirgisistan)
+Rawat
 
 
 
@@ -205473,7 +205473,7 @@ Rikuzentakata
 
 
 
-Heber (Utah)
+Heber
 
 
 
@@ -206333,7 +206333,7 @@ LaRue
 
 
 
-Dresden, USA
+
 
 
 
@@ -206463,7 +206463,7 @@ Mt. Lebanon
 
 
 
-Monroeville (Pennsylvania)
+
 
 
 
@@ -206632,7 +206632,7 @@ St. Clairsville
 
 
 
-Whitehall (Pennsylvania)
+Whitehall
 
 
 
@@ -206674,7 +206674,7 @@ East Brunswick Township
 
 
 
-Somerset (New Jersey)
+
 Piscataway Township
 
 
@@ -210749,7 +210749,7 @@ Greeley Center
 
 
 
-Central City (Nebraska)
+
 
 
 
@@ -211272,7 +211272,7 @@ Neuer Zufluchtsort
 
 
 
-Goshen (Indiana)
+
 
 LaGrange
 
@@ -211352,7 +211352,6 @@ LaGrange
 
 
 
-Monroe (Michigan)
 
 
 
@@ -211411,7 +211410,8 @@ Monroe (Michigan)
 
 
 
-Parma, OH
+
+
 
 
 
@@ -211680,7 +211680,7 @@ Wyckoff Township
 
 
 
-Goshen (Village, New York)
+
 
 
 
@@ -211820,15 +211820,15 @@ Mansfield
 
 
 Westport
-Plainfield (Connecticut)
-Bristol (Rhode Island)
 
 
 
 
 
 
-Somerset (Massachusetts)
+
+
+
 
 
 
@@ -215337,20 +215337,20 @@ St. Charles
 
 
 
-Agate (Nebraska)
-
-
-
-Glen (Nebraska)
 
 
 
 
 
 
-Joder (Nebraska)
-Montrose (Nebraska)
-Story (Nebraska)
+
+
+
+
+
+
+
+
 
 
 
@@ -215752,7 +215752,7 @@ Jewell Junction
 
 
 
-Monroe (Wisconsin)
+
 
 
 
@@ -216160,7 +216160,7 @@ Strathroy-Caradoc
 
 
 
-Dansville (Livingston County, New York)
+
 
 
 
@@ -216175,7 +216175,7 @@ Springwater
 
 
 
-Manchester, New York
+
 LeRoy
 
 
@@ -216281,7 +216281,6 @@ Newfield
 
 
 
-Amsterdam (New York, USA)
 
 
 
@@ -216358,7 +216357,8 @@ Amsterdam (New York, USA)
 
 
 
-Wilmington (Vermont)
+
+
 
 
 
@@ -216451,7 +216451,7 @@ Boston-Brighton
 
 
 
-Salem (New Hampshire)
+
 
 
 
@@ -219442,18 +219442,18 @@ St. Anthony
 
 
 
-Ardmore (South Dakota)
-Rumford (South Dakota)
-
-Provo (South Dakota)
-Heppner (South Dakota)
-
-Smithwick (South Dakota)
 
 
 
 
-Burdock (South Dakota)
+
+
+
+
+
+
+
+
 
 
 
@@ -219603,7 +219603,7 @@ St. Francis
 
 
 
-Orange City (Iowa)
+
 
 
 
@@ -220145,7 +220145,7 @@ Süd Huron
 
 
 
-Grimsby, ON
+
 
 
 
@@ -220230,7 +220230,7 @@ Caldon
 
 
 
-Fulton (New York)
+
 
 
 
@@ -223349,7 +223349,6 @@ Malokurilskoye
 
 
 
-Newport (Oregon)
 
 
 
@@ -223610,7 +223609,6 @@ Newport (Oregon)
 
 
 
-Otto (Wyoming)
 
 
 
@@ -223756,7 +223754,6 @@ Otto (Wyoming)
 
 
 
-Canning (South Dakota)
 
 
 
@@ -223770,7 +223767,10 @@ Canning (South Dakota)
 
 
 
-De Grey (South Dakota)
+
+
+
+
 
 
 
@@ -224282,7 +224282,7 @@ St. Helen
 
 
 
-Mount Hope (Ontario)
+
 
 
 
@@ -224492,7 +224492,7 @@ Napanee
 
 
 
-Potsdam (New York)
+
 
 
 
@@ -224526,7 +224526,7 @@ Middlebury
 
 
 
-Dannemora (New York)
+
 St. Albans
 
 
@@ -224572,7 +224572,7 @@ St. Johnsbury
 
 
 
-Lincoln (CDP, New Hampshire)
+
 
 
 
@@ -227746,7 +227746,7 @@ Mount Hood Villages
 
 
 
-Sourdough (Montana)
+
 
 
 
@@ -228231,7 +228231,7 @@ St. Croix Falls
 
 
 
-Crivitz, WI
+
 
 
 
@@ -228742,7 +228742,7 @@ Carratunk
 Seboeis Plantation
 
 
-Carroll Plantation, Maine
+Carroll Plantation
 
 
 
@@ -228811,7 +228811,7 @@ St. Andrews
 
 
 
-Arcadia (New Brunswick)
+
 
 
 
@@ -231740,7 +231740,7 @@ Kurilsk
 
 
 
-Brooklyn (Washington)
+
 
 
 
@@ -232818,7 +232818,7 @@ Quebec
 
 
 
-L’Ange-Gardien (La Côte-de-Beaupré)
+L’Ange-Gardien
 
 
 
@@ -232920,7 +232920,7 @@ L’Ange-Gardien (La Côte-de-Beaupré)
 
 
 
-Grand Lake (New Brunswick)
+
 
 
 
@@ -233016,7 +233016,7 @@ O’Leary
 
 
 
-Sydney, NS
+
 
 
 
@@ -233413,7 +233413,7 @@ Crans
 
 
 
-Charmey (Gruyère)
+
 
 
 
@@ -235988,7 +235988,7 @@ Juschno-Sachalinsk
 
 
 
-Hoh (Volk)
+
 
 
 
@@ -236034,7 +236034,7 @@ Fort Lewis
 
 
 
-Des Moines (Washington)
+
 
 
 
@@ -236104,7 +236104,7 @@ Picnic Point-Lynnwood
 
 
 
-Monroe (Washington)
+
 
 
 
@@ -236321,7 +236321,7 @@ St. Ignatius
 
 
 
-Ulm, Montana
+
 
 
 
@@ -236926,14 +236926,14 @@ Saint Leonard
 
 
 
-Rivière-du-Nord (New Brunswick)
 
 
 
 
 
 
-rivière du Portage
+
+
 
 Tracadie–Sheila
 
@@ -237014,7 +237014,7 @@ François
 
 
 
-Arnold’s Cove (Neufundland)
+Arnold’s Cove
 
 
 
@@ -237437,7 +237437,7 @@ Dattenried
 
 
 
-Rheinfelden, Aargau
+
 
 
 Rheinfelden (Baden)
@@ -239747,7 +239747,7 @@ Zhalong-Naturschutzgebiet
 Dengke der Daur
 
 
-Fuyu (Großgemeinde)
+
 
 
 
@@ -239968,7 +239968,7 @@ Baoquanling
 
 
 
-Fengxiang (Luobei)
+Fengxiang
 
 
 
@@ -240821,7 +240821,7 @@ St. Hilaire
 
 
 
-Salol (Minnesota)
+
 
 
 
@@ -241139,7 +241139,7 @@ Percé
 
 
 
-Badger (Neufundland und Labrador)
+
 
 
 
@@ -244553,7 +244553,6 @@ Leuchtturm Estevan Point
 
 
 
-Cumberland (British Columbia)
 
 
 
@@ -244676,7 +244675,6 @@ Cumberland (British Columbia)
 
 
 
-Midway (British Columbia)
 
 
 
@@ -244979,7 +244977,6 @@ Midway (British Columbia)
 
 
 
-Alameda, Saskatchewan
 
 
 
@@ -245116,7 +245113,10 @@ Alameda, Saskatchewan
 
 
 
-Elie (Manitoba)
+
+
+
+
 
 
 
@@ -245197,7 +245197,7 @@ Grünthal
 
 
 
-Upsala (Ontario)
+
 
 
 
@@ -248513,7 +248513,6 @@ Poronaisk
 
 
 
-Rock Bay (British Columbia)
 
 
 
@@ -248573,7 +248572,6 @@ Rock Bay (British Columbia)
 
 
 
-Coldstream (British Columbia)
 
 
 
@@ -248588,7 +248586,9 @@ Coldstream (British Columbia)
 
 
 
-Chase (British Columbia)
+
+
+
 Sun Peaks Resort
 
 
@@ -248624,7 +248624,6 @@ Panorama Mountain Village
 
 
 
-Brisco (British Columbia)
 
 
 
@@ -248842,7 +248841,8 @@ Brisco (British Columbia)
 
 
 
-Fairy Hill (Saskatchewan)
+
+
 
 
 
@@ -252594,14 +252594,12 @@ One Hundred Mile House
 
 
 
-Clearwater (British Columbia)
 
 
 
 
 
 
-Avola (British Columbia)
 
 
 
@@ -252891,7 +252889,6 @@ Avola (British Columbia)
 
 
 
-Gorlitz (Saskatchewan)
 
 
 
@@ -252959,7 +252956,10 @@ Gorlitz (Saskatchewan)
 
 
 
-Ashern (Manitoba)
+
+
+
+
 
 
 
@@ -256814,7 +256814,7 @@ SGang Gwaay
 
 
 
-Horsefly (British Columbia)
+
 
 
 
@@ -257186,7 +257186,7 @@ Tête Jaune Cache
 
 
 
-Charlottetown (Labrador)
+
 
 Mary’s Harbour
 
@@ -260758,12 +260758,12 @@ Wiljutschinsk
 
 
 
-Wells (British Columbia)
 
 
 
 
-McBride (British Columbia)
+
+
 
 
 
@@ -261073,7 +261073,6 @@ Pebble Bay
 
 
 
-Grand Rapids, MB
 
 
 
@@ -261110,7 +261109,8 @@ Grand Rapids, MB
 
 
 
-Cartwright (Neufundland und Labrador)
+
+
 
 
 
@@ -261177,7 +261177,7 @@ Mallaranny
 
 
 
-Charlestown (Irland)
+
 
 
 
@@ -264676,8 +264676,8 @@ Jelisowo
 
 
 
-Postville (Neufundland und Labrador)
-Rigolet (Neufundland und Labrador)
+
+
 
 
 
@@ -275283,7 +275283,7 @@ Cape Spencer Lighthouse
 
 
 
-Fox Lake (Alberta)
+
 
 
 
@@ -280978,7 +280978,7 @@ Tilitschiki
 
 
 
-Tungsten (Nordwest-Territorien)
+
 
 
 
@@ -285385,7 +285385,7 @@ Janrakynnot
 
 
 
-Eielson AFB (CDP)
+Eielson AFB
 
 
 

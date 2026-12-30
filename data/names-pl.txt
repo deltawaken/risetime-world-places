@@ -1,4 +1,4 @@
-#RWP1 pl 2026121201 290058
+#RWP1 pl 2026121202 290058
 Amundsen-Scott
 
 
@@ -368,14 +368,6 @@ Las Heras (Santa Cruz)
 
 
 
-Woodlands (Nowa Zelandia)
-
-
-
-
-
-
-Mataura (Nowa Zelandia)
 
 
 
@@ -394,7 +386,15 @@ Mataura (Nowa Zelandia)
 
 
 
-Clinton (Nowa Zelandia)
+
+
+
+
+
+
+
+
+
 
 
 
@@ -500,7 +500,6 @@ Puerto Aisén
 
 
 
-Clyde (Nowa Zelandia)
 
 
 
@@ -516,14 +515,12 @@ Clyde (Nowa Zelandia)
 
 
 
-Palmerston (Nowa Zelandia)
 
 
 
 
 
 
-Herbert (Nowa Zelandia)
 
 
 
@@ -532,7 +529,6 @@ Herbert (Nowa Zelandia)
 
 
 
-Naseby (Nowa Zelandia)
 
 
 
@@ -621,7 +617,11 @@ Naseby (Nowa Zelandia)
 
 
 
-Cave (Nowa Zelandia)
+
+
+
+
+
 
 
 
@@ -709,9 +709,7 @@ Dolavon
 
 
 
-Dover (Australia)
 
-Cygnet (Australia)
 
 
 
@@ -750,9 +748,7 @@ Cygnet (Australia)
 
 
 
-Coalgate (Nowa Zelandia)
 
-Springfield (Nowa Zelandia)
 
 
 
@@ -895,7 +891,6 @@ Springfield (Nowa Zelandia)
 
 
 
-Bagdad (Australia)
 
 
 
@@ -903,7 +898,6 @@ Bagdad (Australia)
 
 
 
-Bothwell (Australia)
 
 
 
@@ -941,7 +935,13 @@ Bothwell (Australia)
 
 
 
-Hawarden (Nowa Zelandia)
+
+
+
+
+
+
+
 
 
 
@@ -1075,7 +1075,7 @@ Bariloche
 
 
 
-Rosebery (Tasmanii)
+
 
 
 
@@ -1194,7 +1194,6 @@ St. Arnaud
 
 
 
-Renwick (Nowa Zelandia)
 
 
 
@@ -1210,9 +1209,7 @@ Renwick (Nowa Zelandia)
 
 
 
-Ward (Nowa Zelandia)
 
-Seddon (Nowa Zelandia)
 
 
 
@@ -1234,7 +1231,6 @@ Seddon (Nowa Zelandia)
 
 
 
-Carterton (Nowa Zelandia)
 
 
 
@@ -1423,7 +1419,6 @@ Carterton (Nowa Zelandia)
 
 
 
-Collingwood (Nowa Zelandia)
 
 
 
@@ -1444,14 +1439,12 @@ Collingwood (Nowa Zelandia)
 
 
 
-Shannon (Nowa Zelandia)
 
 
 
 
 
 
-Woodville (Nowa Zelandia)
 
 
 
@@ -1700,7 +1693,14 @@ Woodville (Nowa Zelandia)
 
 
 
-Waverley (Nowa Zelandia)
+
+
+
+
+
+
+
+
 
 
 
@@ -2149,11 +2149,9 @@ Adolfo Gonzales Chaves
 
 
 
-Heywood (Australia)
 
 
 
-Peterborough (Wiktoria)
 
 
 
@@ -2166,7 +2164,6 @@ Peterborough (Wiktoria)
 
 
 
-Mortlake (Wiktoria)
 
 
 
@@ -2186,9 +2183,7 @@ Mortlake (Wiktoria)
 
 
 
-Cobden (Australia)
 
-Winchelsea (Australia)
 
 
 
@@ -2207,17 +2202,13 @@ Winchelsea (Australia)
 
 
 
-Bannockburn (Australia)
 
-Teesdale (Australia)
 
 
 
 
-San Remo (Australia)
 
 
-Flinders (Australia)
 
 
 
@@ -2235,12 +2226,10 @@ Flinders (Australia)
 
 
 
-Sandy Point (Australia)
 
 
 
 
-Foster (Australia)
 
 
 
@@ -2250,13 +2239,24 @@ Foster (Australia)
 
 
 
-Churchill (Australia)
 
 
 
-Trafalgar (Australia)
 
-Rosedale (Australia)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2808,8 +2808,6 @@ Rincón de los Sauces
 
 
 
-Coleraine (Australia)
-Casterton (Australia)
 
 
 
@@ -2831,10 +2829,8 @@ Casterton (Australia)
 
 
 
-Penshurst (Wiktoria)
 
 
-Hamilton (Wiktoria)
 
 
 
@@ -2858,7 +2854,6 @@ Hamilton (Wiktoria)
 
 
 
-Lismore (Wiktoria)
 
 
 
@@ -2866,14 +2861,12 @@ Lismore (Wiktoria)
 
 
 
-Linton (Australia)
 
 
 
 
 
 
-Beaufort (Australia)
 
 
 
@@ -2883,14 +2876,10 @@ Beaufort (Australia)
 
 
 
-Talbot (Australia)
 
-Avoca (Australia)
 
-Maryborough (Australia)
 
 
-Meredith (Australia)
 
 
 
@@ -2900,14 +2889,10 @@ Meredith (Australia)
 
 
 
-Gordon (Australia)
 
-Gisborne (Australia)
 
 
 
-Woodend (Australia)
-Romsey (Australia)
 
 
 
@@ -2915,7 +2900,6 @@ Romsey (Australia)
 
 
 
-Newstead (Australia)
 
 
 
@@ -2934,16 +2918,12 @@ Newstead (Australia)
 
 
 
-Marysville (Australia)
 
 
-Buxton (Wiktoria)
 
 
 
 
-Broadford (Australia)
-Alexandra (Australia)
 
 
 
@@ -2952,7 +2932,6 @@ Alexandra (Australia)
 
 
 
-Rawson (Australia)
 
 
 
@@ -2963,9 +2942,7 @@ Rawson (Australia)
 
 
 
-Mount Buller (Australia)
 
-Mansfield (Australia)
 
 
 
@@ -3044,7 +3021,30 @@ Mansfield (Australia)
 
 
 
-Cambridge (Nowa Zelandia)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3574,7 +3574,6 @@ Kingston SE
 
 
 
-Keith (Australia)
 
 
 
@@ -3613,7 +3612,6 @@ Keith (Australia)
 
 
 
-Horsham (Wiktoria)
 
 
 
@@ -3625,7 +3623,6 @@ Horsham (Wiktoria)
 
 
 
-Donald (Australia)
 
 
 
@@ -3651,7 +3648,6 @@ Donald (Australia)
 
 
 
-Inglewood (Wiktoria)
 
 
 
@@ -3662,7 +3658,6 @@ Inglewood (Wiktoria)
 
 
 
-Charlton (Australia)
 
 
 
@@ -3674,10 +3669,8 @@ Charlton (Australia)
 
 
 
-Maldon (Wiktoria)
 
 
-Heathcote (Australia)
 
 
 
@@ -3688,16 +3681,13 @@ Heathcote (Australia)
 
 
 
-Elmore (Australia)
 
 
 
-Stanhope, Victoria
 
 
 
 
-Lockington (Australia)
 
 
 
@@ -3720,7 +3710,6 @@ Lockington (Australia)
 
 
 
-Murchison (Australia)
 
 
 
@@ -3730,7 +3719,6 @@ Murchison (Australia)
 
 
 
-Dookie (Australia)
 
 
 
@@ -3748,7 +3736,6 @@ Dookie (Australia)
 
 
 
-Bright (Australia)
 
 
 
@@ -3757,11 +3744,9 @@ Bright (Australia)
 
 
 
-Oxley (Australia)
 
 
 
-Eldorado (Australia)
 
 
 
@@ -3769,7 +3754,6 @@ Eldorado (Australia)
 
 
 
-Rutherglen (Australia)
 
 
 
@@ -3833,7 +3817,23 @@ Rutherglen (Australia)
 
 
 
-Bega (Australia)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4399,7 +4399,6 @@ Manukau
 
 
 
-American River (Australia)
 
 
 
@@ -4429,7 +4428,6 @@ American River (Australia)
 
 
 
-Macclesfield (Australia)
 
 
 
@@ -4488,7 +4486,6 @@ Macclesfield (Australia)
 
 
 
-Murrayville (Australia)
 
 
 
@@ -4497,8 +4494,6 @@ Murrayville (Australia)
 
 
 
-Beulah (Australia)
-Rainbow (Australia)
 
 
 
@@ -4581,7 +4576,6 @@ Rainbow (Australia)
 
 
 
-Finley (Australia)
 
 
 
@@ -4600,12 +4594,10 @@ Finley (Australia)
 
 
 
-Walla Walla (Australia)
 
 
 
 
-Oaklands (Australia)
 
 
 
@@ -4613,7 +4605,6 @@ Oaklands (Australia)
 
 
 
-Lockhart (Australia)
 
 
 
@@ -4637,7 +4628,6 @@ Lockhart (Australia)
 
 
 
-The Rock (Australia)
 
 
 
@@ -4693,7 +4683,6 @@ The Rock (Australia)
 
 
 
-Braidwood (Australia)
 
 
 
@@ -4702,7 +4691,18 @@ Braidwood (Australia)
 
 
 
-Sutton (Australia)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5075,7 +5075,7 @@ Rezerwat biosfery Ñacuñan
 
 
 
-Rojas (Argentyna)
+
 
 
 
@@ -5254,7 +5254,7 @@ Juan Lacaze
 
 
 
-Toledo (Urugwaj)
+
 
 
 
@@ -5267,19 +5267,6 @@ Puntas de Valdez
 
 
 
-Santa Rosa (Urugwaj)
-
-
-
-
-
-Juan Soler (Urugwaj)
-
-
-
-González (Urugwaj)
-
-25 de Mayo (Urugwaj)
 
 
 
@@ -5303,15 +5290,6 @@ González (Urugwaj)
 
 
 
-San Jacinto (Urugwaj)
-
-
-
-
-
-
-
-Tala (Urugwaj)
 
 
 
@@ -5335,7 +5313,29 @@ Tala (Urugwaj)
 
 
 
-Garzón (Urugwaj)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Rocha (miasto)
@@ -5349,7 +5349,7 @@ Rocha (miasto)
 
 
 
-Velázquez (Urugwaj)
+
 
 
 
@@ -5439,7 +5439,6 @@ Riversdale (Południowa Afryka)
 
 
 
-Augusta (Australia)
 
 
 
@@ -5456,7 +5455,6 @@ Augusta (Australia)
 
 
 
-Pemberton (Australia)
 
 
 
@@ -5475,19 +5473,16 @@ Pemberton (Australia)
 
 
 
-Denmark (Australia)
 
 
 
 
-Mount Barker (Australia)
 
 
 
 
 
 
-Cranbrook (Australia Zachodnia)
 
 
 
@@ -5539,7 +5534,6 @@ Cranbrook (Australia Zachodnia)
 
 
 
-Port Vincent (Australia)
 
 
 
@@ -5548,7 +5542,13 @@ Port Vincent (Australia)
 
 
 
-Ardrossan (Australia)
+
+
+
+
+
+
+
 
 
 
@@ -5565,28 +5565,22 @@ Adelajda
 
 
 
-Williamstown (Australia)
 
-Lewiston (Australia)
 
 
 
-Dublin (Australia)
 
 
 
 
 
-Owen (Australia)
 
 
-Riverton (Australia Południowa)
 
 
 
 
 
-Auburn (Australia Południowa)
 
 
 
@@ -5596,7 +5590,6 @@ Auburn (Australia Południowa)
 
 
 
-Mount Pleasant (Australia Południowa)
 
 
 
@@ -5619,7 +5612,6 @@ Mount Pleasant (Australia Południowa)
 
 
 
-Morgan (Australia)
 
 
 
@@ -5640,7 +5632,6 @@ Morgan (Australia)
 
 
 
-Loxton (Australia)
 
 
 
@@ -5718,7 +5709,6 @@ Loxton (Australia)
 
 
 
-Whitton (Australia)
 
 
 
@@ -5782,7 +5772,6 @@ Whitton (Australia)
 
 
 
-Young (Australia)
 
 
 
@@ -5830,12 +5819,10 @@ Young (Australia)
 
 
 
-Berry (Australia)
 
 
 
 
-Robertson (Nowa Południowa Walia)
 
 
 
@@ -5846,13 +5833,26 @@ Robertson (Nowa Południowa Walia)
 
 
 
-Wilton (Australia)
 
 
 
 
 
-Oakdale (Australia)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6108,7 +6108,7 @@ Santiago de Chile
 
 
 
-La Carlota (Argentyna)
+
 
 
 
@@ -6333,12 +6333,6 @@ San Nicolás
 
 
 
-Santa Catalina (Urugwaj)
-
-
-
-
-José Enrique Rodó (Urugwaj)
 
 
 
@@ -6356,10 +6350,16 @@ José Enrique Rodó (Urugwaj)
 
 
 
-Palmar (Urugwaj)
 
 
-La Cruz (Urugwaj)
+
+
+
+
+
+
+
+
 
 
 
@@ -6394,7 +6394,7 @@ Carmen
 
 
 
-José Batlle y Ordóñez (Urugwaj)
+
 
 Sarandí del Yí
 
@@ -6448,7 +6448,7 @@ Chuy
 
 
 
-Cebollatí (Urugwaj)
+
 
 
 
@@ -6719,8 +6719,6 @@ KuGompo City
 
 
 
-Donnybrook (Australia Zachodnia)
-Capel (Australia)
 
 
 
@@ -6731,8 +6729,6 @@ Capel (Australia)
 
 
 
-Harvey (Australia)
-Bridgetown (Australia)
 
 
 
@@ -6752,14 +6748,12 @@ Bridgetown (Australia)
 
 
 
-Collie (Australia)
 
 
 
 
 
 
-Williams (Australia)
 
 
 
@@ -6824,7 +6818,6 @@ Williams (Australia)
 
 
 
-Hopetoun (Australia)
 
 
 
@@ -6860,7 +6853,6 @@ Hopetoun (Australia)
 
 
 
-Elliston (Australia)
 
 
 
@@ -6900,7 +6892,6 @@ Elliston (Australia)
 
 
 
-Cleve (Australia)
 
 
 
@@ -6939,27 +6930,22 @@ Cleve (Australia)
 
 
 
-Blyth (Australia)
-Clare (Australia)
 
 
 
 
 
-Burra (Australia)
 
 
 
 
 
-Spalding (Australia)
 
 
 
 
 
 
-Gladstone (Australia Południowa)
 
 
 
@@ -7076,7 +7062,6 @@ Gladstone (Australia Południowa)
 
 
 
-Woodstock (Nowa Południowa Walia)
 
 
 
@@ -7087,9 +7072,7 @@ Woodstock (Nowa Południowa Walia)
 
 
 
-Cargo (Australia)
 
-Forbes (Australia)
 
 
 
@@ -7113,8 +7096,6 @@ Forbes (Australia)
 
 
 
-Oberon (Australia)
-Lyndhurst (Nowa Południowa Walia)
 
 
 
@@ -7147,7 +7128,6 @@ Lyndhurst (Nowa Południowa Walia)
 
 
 
-Wilberforce (Australia)
 
 
 
@@ -7166,8 +7146,28 @@ Wilberforce (Australia)
 
 
 
-Galston (Australia)
-Brooklyn (Australia)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7511,7 +7511,6 @@ Villa de Merlo
 
 
 
-Armstrong (Argentyna)
 
 
 
@@ -7638,7 +7637,6 @@ Armstrong (Argentyna)
 
 
 
-San Javier (Urugwaj)
 
 
 
@@ -7663,7 +7661,6 @@ San Javier (Urugwaj)
 
 
 
-Villa Elisa (Argentyna)
 
 
 
@@ -7690,7 +7687,6 @@ Villa Elisa (Argentyna)
 
 
 
-Porvenir (Urugwaj)
 
 
 
@@ -7779,7 +7775,11 @@ Porvenir (Urugwaj)
 
 
 
-Vergara (Urugwaj)
+
+
+
+
+
 
 Estación Rincón
 
@@ -8055,7 +8055,6 @@ Gcuwa
 
 
 
-Kulin (Australia)
 
 
 
@@ -8169,7 +8168,6 @@ Kulin (Australia)
 
 
 
-Wilmington (Australia)
 
 
 
@@ -8219,7 +8217,6 @@ Wilmington (Australia)
 
 
 
-Ivanhoe (Nowa Południowa Walia)
 
 
 
@@ -8278,7 +8275,6 @@ Ivanhoe (Nowa Południowa Walia)
 
 
 
-Tottenham (Australia)
 
 
 
@@ -8288,14 +8284,12 @@ Tottenham (Australia)
 
 
 
-Peak Hill (Australia)
 
 
 
 
 
 
-Wellington (Nowa Południowa Walia)
 
 
 
@@ -8362,14 +8356,12 @@ Wellington (Nowa Południowa Walia)
 
 
 
-Denman (Australia)
 
 
 
 
 
 
-Aberdeen (Australia)
 
 
 
@@ -8383,7 +8375,6 @@ Aberdeen (Australia)
 
 
 
-Broke (Australia)
 
 
 
@@ -8397,7 +8388,6 @@ Broke (Australia)
 
 
 
-Stroud (Australia)
 
 
 
@@ -8410,7 +8400,6 @@ Stroud (Australia)
 
 
 
-Gloucester (Australia)
 
 
 
@@ -8425,7 +8414,18 @@ Gloucester (Australia)
 
 
 
-Diamond Beach (Australia)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8558,7 +8558,7 @@ Villa General San Martín
 
 
 
-Milagro (Argentyna)
+
 
 
 
@@ -8915,7 +8915,7 @@ Parana
 
 
 
-Constitución (Urugwaj)
+Constitución
 
 
 
@@ -9304,7 +9304,6 @@ Rottnest
 
 
 
-York (Australia)
 
 
 
@@ -9461,7 +9460,6 @@ York (Australia)
 
 
 
-Woomera (Australia Południowa)
 
 
 
@@ -9606,8 +9604,6 @@ Woomera (Australia Południowa)
 
 
 
-Harrington (Australia)
-Wingham (Australia)
 
 
 
@@ -9631,7 +9627,11 @@ Wingham (Australia)
 
 
 
-Kempsey (Australia)
+
+
+
+
+
 
 Lord Howe
 
@@ -9923,7 +9923,6 @@ Lord Howe
 
 
 
-Santa Elena (Argentyna)
 
 
 
@@ -10010,10 +10009,11 @@ Santa Elena (Argentyna)
 
 
 
-Belén (Urugwaj)
 
 
-Baltasar Brum (Urugwaj)
+
+
+
 
 
 
@@ -10059,7 +10059,7 @@ Sequeira
 
 
 
-Bernabé Rivera (Urugwaj)
+
 
 
 
@@ -10545,7 +10545,6 @@ Scottsburgh
 
 
 
-Cervantes (Australia)
 
 
 
@@ -10566,7 +10565,6 @@ Cervantes (Australia)
 
 
 
-Moora (Australia)
 
 
 
@@ -10730,7 +10728,6 @@ Moora (Australia)
 
 
 
-Manilla (Australia)
 
 
 
@@ -10795,7 +10792,6 @@ Manilla (Australia)
 
 
 
-Bellingen (Australia)
 
 
 
@@ -11027,7 +11023,11 @@ Bellingen (Australia)
 
 
 
-Ceres (Argentyna)
+
+
+
+
+
 
 
 
@@ -11174,7 +11174,7 @@ Reconquista
 
 
 
-La Cruz (Argentyna)
+
 
 
 
@@ -11801,7 +11801,6 @@ Ballito
 
 
 
-Morawa (Australia)
 
 
 
@@ -11861,7 +11860,6 @@ Morawa (Australia)
 
 
 
-Ashley (Australia)
 
 
 
@@ -11912,8 +11910,6 @@ Ashley (Australia)
 
 
 
-Deepwater (Australia)
-Ashford (Nowa Południowa Walia)
 
 
 
@@ -11957,13 +11953,17 @@ Ashford (Nowa Południowa Walia)
 
 
 
-Red Rock (Australia)
 
 
 
 
 
-Lawrence (Australia)
+
+
+
+
+
+
 
 
 
@@ -12095,7 +12095,6 @@ Mutquín
 
 
 
-Los Altos (Argentyna)
 
 
 
@@ -12308,7 +12307,8 @@ Los Altos (Argentyna)
 
 
 
-San Roque (Argentyna)
+
+
 
 
 
@@ -12389,7 +12389,6 @@ Gobernador Virasoro
 
 
 
-Azara (Argentyna)
 
 
 
@@ -13044,7 +13043,6 @@ Azara (Argentyna)
 
 
 
-Northampton (Australia)
 
 
 
@@ -13115,7 +13113,9 @@ Northampton (Australia)
 
 
 
-St. George (Australia)
+
+
+St. George
 
 
 
@@ -13172,7 +13172,6 @@ Texas
 
 
 
-Drake (Australia)
 
 
 
@@ -13192,12 +13191,10 @@ Drake (Australia)
 
 
 
-Killarney (Australia)
 
 
 
 
-Rathdowney (Australia)
 
 
 
@@ -13206,9 +13203,6 @@ Rathdowney (Australia)
 
 
 
-Wardell (Nowa Południowa Walia)
-Casino (Australia)
-Ballina (Australia)
 
 
 
@@ -13218,17 +13212,13 @@ Ballina (Australia)
 
 
 
-Ocean Shores (Australia)
 
 
 
-Pottsville (Australia)
 
-Broadwater (Australia)
 
 
 
-Beechmont (Australia)
 
 
 
@@ -13253,7 +13243,6 @@ Beechmont (Australia)
 
 
 
-Belén (Argentyna)
 
 
 
@@ -13534,7 +13523,6 @@ Belén (Argentyna)
 
 
 
-San Bernardo (Argentyna)
 
 
 
@@ -13745,7 +13733,19 @@ San Bernardo (Argentyna)
 
 
 
-Hohenau (Paragwaj)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14367,12 +14367,10 @@ Christiana (RPA)
 
 
 
-Leinster (Australia)
 
 
 
 
-Marla (przystanek kolejowy)
 
 
 
@@ -14412,7 +14410,6 @@ Marla (przystanek kolejowy)
 
 
 
-Surat (Australia)
 
 
 
@@ -14427,12 +14424,10 @@ Surat (Australia)
 
 
 
-Tara (Australia)
 
 
 
 
-Clifton (Australia)
 
 
 
@@ -14441,7 +14436,6 @@ Clifton (Australia)
 
 
 
-Westbrook (Australia)
 
 
 
@@ -14491,7 +14485,6 @@ Westbrook (Australia)
 
 
 
-Esk (Australia)
 
 
 
@@ -14500,7 +14493,14 @@ Esk (Australia)
 
 
 
-Beaudesert (Australia)
+
+
+
+
+
+
+
+
 
 
 
@@ -14737,7 +14737,7 @@ Tucumán
 
 
 
-Campo Largo (Argentyna)
+
 
 
 
@@ -14873,7 +14873,6 @@ General San Martín
 
 
 
-San Ignacio (Paragwaj)
 
 
 
@@ -15004,7 +15003,8 @@ San Ignacio (Paragwaj)
 
 
 
-San Juan Nepomuceno (Paragwaj)
+
+
 
 
 
@@ -15694,7 +15694,6 @@ Ponta do Ouro
 
 
 
-Warburton (Australia Zachodnia)
 
 
 
@@ -15704,7 +15703,6 @@ Warburton (Australia Zachodnia)
 
 
 
-Chandler (przystanek kolejowy)
 
 
 
@@ -15773,10 +15771,8 @@ Chandler (przystanek kolejowy)
 
 
 
-Chinchilla (miasto)
 
 
-Miles (Australia)
 
 
 
@@ -15793,7 +15789,6 @@ Miles (Australia)
 
 
 
-Bell (Australia)
 
 
 
@@ -15888,7 +15883,12 @@ Bell (Australia)
 
 
 
-Cachi, Argentyna
+
+
+
+
+
+
 
 
 
@@ -16283,7 +16283,7 @@ Juan Emilio O'Leary
 
 
 
-Wanda (Argentyna)
+Wanda
 
 
 
@@ -16972,7 +16972,6 @@ Nelspruit
 
 
 
-Denham (Australia)
 
 
 
@@ -17040,7 +17039,6 @@ Denham (Australia)
 
 
 
-Eidsvold (Australia)
 
 
 
@@ -17067,10 +17065,8 @@ Eidsvold (Australia)
 
 
 
-Aldershot (Australia)
 
 
-Howard (Australia)
 
 
 
@@ -17078,7 +17074,11 @@ Howard (Australia)
 
 
 
-Woodgate (Australia)
+
+
+
+
+
 
 
 
@@ -17117,7 +17117,7 @@ San Antonio de Los Cobres
 
 
 
-Cerrillos (Argentyna)
+Cerrillos
 
 
 
@@ -17269,7 +17269,7 @@ Cerrillos (Argentyna)
 
 
 
-Las Lomitas (Argentyna)
+
 
 
 
@@ -18449,7 +18449,7 @@ Dikgonnye
 
 
 
-Calliope (Australia)
+
 
 
 
@@ -20028,7 +20028,6 @@ Modjadjiskloof
 
 
 
-Alpha (Australia)
 
 
 
@@ -20088,7 +20087,8 @@ Alpha (Australia)
 
 
 
-Bluff (Australia)
+
+
 
 
 
@@ -20355,7 +20355,7 @@ Yacuíba
 
 
 
-Neuland (Paragwaj)
+Neuland
 
 
 
@@ -21756,7 +21756,6 @@ Lecheng
 
 
 
-Clermont (Australia)
 
 
 
@@ -21810,7 +21809,8 @@ Clermont (Australia)
 
 
 
-Byfield (Australia)
+
+
 
 
 
@@ -23354,7 +23354,6 @@ Kobojango
 
 
 
-Onslow (Australia)
 
 
 
@@ -23489,7 +23488,6 @@ Onslow (Australia)
 
 
 
-Nebo (Australia)
 
 
 
@@ -23497,12 +23495,10 @@ Nebo (Australia)
 
 
 
-Eton (Australia)
 
 
 
 
-Marian (Australia)
 
 
 
@@ -23633,7 +23629,11 @@ Marian (Australia)
 
 
 
-Atocha (Boliwia)
+
+
+
+
+
 
 
 
@@ -24142,7 +24142,7 @@ Bahía Negra
 
 
 
-Brodowski (Brazylia)
+
 
 
 
@@ -24600,7 +24600,7 @@ Komana
 
 
 Dukwi
-Sowa, Botswana
+
 
 
 
@@ -25044,7 +25044,7 @@ Rivière du Rempart (miasto)
 
 
 
-Wickham (Australia Zachodnia)
+
 
 
 
@@ -25109,7 +25109,7 @@ Balgo
 
 
 
-Collinsville (Australia)
+
 
 
 
@@ -26312,7 +26312,7 @@ Most Birchenough
 
 
 
-Dondo (Mozambik)
+
 
 
 
@@ -26603,7 +26603,6 @@ Belon'i Tsiribihina
 
 
 
-Bluewater (Australia)
 
 
 
@@ -26614,8 +26613,9 @@ Bluewater (Australia)
 
 
 
-Ayr (Australia)
-Brandon (Australia)
+
+
+
 
 
 
@@ -26860,7 +26860,7 @@ Tuapa
 
 
 
-Presto (Boliwia)
+
 
 
 
@@ -27791,7 +27791,6 @@ Puerto Suarez
 
 
 
-Manica, Mozambik
 
 
 
@@ -27914,7 +27913,8 @@ Manica, Mozambik
 
 
 
-Chinde (Mozambik)
+
+
 
 
 
@@ -28633,7 +28633,7 @@ Santa Cruz
 
 
 
-Buena Vista (Boliwia)
+
 
 
 Yapacaní
@@ -30157,7 +30157,6 @@ Yapacaní
 
 
 
-Tully (Australia)
 
 
 
@@ -30183,7 +30182,6 @@ Tully (Australia)
 
 
 
-Tolga (Australia)
 
 
 
@@ -30191,8 +30189,10 @@ Tolga (Australia)
 
 
 
-Mission Beach (Australia)
-Silkwood (Australia)
+
+
+
+
 
 
 
@@ -30822,7 +30822,7 @@ San Pedro de Tiquina
 
 
 
-San Matías (Boliwia)
+
 
 
 
@@ -32303,7 +32303,6 @@ Mananara Avaratra
 
 
 
-Kuranda (Australia)
 
 
 
@@ -32312,7 +32311,8 @@ Kuranda (Australia)
 
 
 
-Newell (Australia)
+
+
 
 
 
@@ -33197,7 +33197,6 @@ Ascención de Guarayos
 
 
 
-Guará, Dystrykt Federalny
 
 
 
@@ -33210,7 +33209,8 @@ Guará, Dystrykt Federalny
 
 
 
-Planaltina, Dystrykt Federalny
+
+
 
 
 
@@ -34499,7 +34499,7 @@ Mozambik
 
 
 
-Laura (Australia)
+
 
 
 
@@ -34946,7 +34946,7 @@ Espinar
 
 
 
-San Joaquín (Boliwia)
+
 
 
 
@@ -35628,7 +35628,7 @@ Iuiú
 
 
 
-Dongo (Angola)
+
 
 
 
@@ -37028,14 +37028,14 @@ Písac
 
 
 
-San Ramón (Boliwia)
 
 
 
 
 
 
-San Joaquín (Boliwia)
+
+
 
 
 
@@ -38446,7 +38446,7 @@ Angurugu
 
 
 
-Coen (Australia)
+
 
 
 
@@ -41850,7 +41850,7 @@ Lago-Dilolo
 
 
 
-Puma (Wyspy Salomona)
+
 
 
 
@@ -49136,7 +49136,7 @@ Pau-d'Arco
 
 
 
-Bungo (Angola)
+
 
 
 
@@ -53142,7 +53142,7 @@ Taro Island
 
 
 Tonga
-Tokelau (Tuvalu)
+Tokelau
 
 
 
@@ -58009,10 +58009,6 @@ Angoram
 
 
 
-Portovelo (Ekwador)
-
-
-Piñas (Ekwador)
 
 
 
@@ -58021,7 +58017,11 @@ Piñas (Ekwador)
 
 
 
-Santa Rosa (Ekwador)
+
+
+
+
+
 Chilla (kanton)
 
 
@@ -58034,7 +58034,7 @@ Chilla (kanton)
 El Guabo
 
 
-Girón (Ekwador)
+
 
 
 
@@ -60525,7 +60525,6 @@ General Villamil
 
 
 
-Salinas (Ekwador)
 
 
 
@@ -60547,7 +60546,8 @@ Salinas (Ekwador)
 
 
 
-Naranjal (Ekwador)
+
+
 
 
 
@@ -60573,7 +60573,6 @@ Suscal (kanton)
 
 
 Durán
-Naranjito (Ekwador)
 
 
 
@@ -60593,7 +60592,8 @@ Naranjito (Ekwador)
 
 
 
-Cañar (Ekwador)
+
+
 
 
 
@@ -62916,20 +62916,6 @@ Roreti
 
 
 
-Sucre (Ekwador)
-
-
-
-
-
-
-
-
-
-Montecristi (Ekwador)
-
-
-Simón Bolívar (Ekwador)
 
 
 
@@ -62941,7 +62927,21 @@ Simón Bolívar (Ekwador)
 
 
 
-Montalvo (Ekwador)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -62992,7 +62992,7 @@ San Miguel
 
 
 
-Mera (Ekwador)
+
 Mocha (miasto)
 
 
@@ -63011,7 +63011,7 @@ Mocha (miasto)
 
 
 
-Salcedo (Ekwador)
+Salcedo
 
 
 
@@ -63769,7 +63769,7 @@ Léconi
 
 
 
-Oyo (Kongo)
+
 
 
 
@@ -65293,10 +65293,10 @@ San Vicente (kanton)
 
 
 
-Jama (Ekwador)
 
 
-Valencia (Ekwador)
+
+
 
 
 
@@ -65377,7 +65377,7 @@ Mindo (parafia)
 
 
 
-Archidona (Ekwador)
+
 
 
 
@@ -65471,7 +65471,7 @@ Joya de los Sachas (kanton)
 
 
 
-La Chorrera (Kolumbia)
+
 
 
 
@@ -67344,10 +67344,10 @@ Muarateweh
 
 Temotu (Nonouti)
 
-Rotuma (Kiribati)
+Rotuma
 Abamakoro
 Itascatown
-Pedernales (Ekwador)
+
 
 
 
@@ -67394,7 +67394,6 @@ Quinindé (kanton)
 
 
 
-Cayambe (Ekwador)
 
 
 
@@ -67407,7 +67406,8 @@ Cayambe (Ekwador)
 
 
 
-Cotacachi (Ekwador)
+
+
 
 
 
@@ -67452,7 +67452,6 @@ Ibarra (kanton)
 
 
 
-San Gabriel (Ekwador)
 
 
 
@@ -67729,7 +67728,8 @@ San Gabriel (Ekwador)
 
 
 
-Guadalupe (Wyspy Świętego Tomasza i Książęca)
+
+
 
 
 
@@ -69741,7 +69741,7 @@ San Lorenzo
 
 
 
-Porto Real (Wyspy Świętego Tomasza i Książęca)
+
 
 
 
@@ -71286,7 +71286,6 @@ Tabwakea
 
 
 
-Villa Rica (Kolumbia)
 
 
 
@@ -71313,7 +71312,8 @@ Villa Rica (Kolumbia)
 
 
 
-La Argentina (Kolumbia)
+
+
 
 
 
@@ -73134,7 +73134,7 @@ Rawannawi
 
 
 
-Villa Rica (Kolumbia)
+
 
 
 
@@ -73241,7 +73241,7 @@ La Uribe
 
 
 
-Dolores (Kolumbia)
+
 
 
 
@@ -73655,7 +73655,7 @@ Jaunde
 
 
 
-Soa (Kamerun)
+Soa
 
 
 
@@ -77236,7 +77236,7 @@ Kemaman
 
 
 
-Paka (Malezja)
+
 
 
 
@@ -77545,10 +77545,8 @@ Mukim Batu Apoi
 
 
 
-La Palma (Kolumbia)
 
 
-Samaná (Kolumbia)
 
 
 
@@ -77721,9 +77719,9 @@ Samaná (Kolumbia)
 
 
 
-Santa Rosalía (Kolumbia)
 
 
+Santa Rosalía
 
 
 
@@ -77902,7 +77900,9 @@ Santa Rosalía (Kolumbia)
 
 
 
-Batavia (Surinam)
+
+
+
 
 
 
@@ -78237,7 +78237,7 @@ River Cess (miasto)
 
 
 
-Lakota (Wybrzeże Kości Słoniowej)
+
 
 
 
@@ -79991,7 +79991,7 @@ Val d'Or
 
 
 
-Marang (Malezja)
+
 
 
 
@@ -80978,7 +80978,7 @@ Duékoué
 
 
 
-Zou (Wybrzeże Kości Słoniowej)
+
 
 
 
@@ -83004,7 +83004,7 @@ Horana
 
 
 
-Hatton, Sri Lanka
+
 
 
 
@@ -83498,7 +83498,6 @@ Kota Bahru
 
 
 
-Toledo (Kolumbia)
 
 
 
@@ -83512,7 +83511,8 @@ Toledo (Kolumbia)
 
 
 
-Valdivia (Kolumbia)
+
+
 
 
 
@@ -83670,7 +83670,7 @@ Santa Ana del Táchira
 
 
 
-Cordero (Wenezuela)
+
 
 
 
@@ -87035,7 +87035,6 @@ Melekeok
 
 
 
-Laura (Wyspy Marshalla)
 
 
 
@@ -87089,7 +87088,8 @@ Laura (Wyspy Marshalla)
 
 
 
-San Vito (Kostaryka)
+
+
 
 
 
@@ -87340,7 +87340,7 @@ Panama
 
 
 
-Pueblo Nuevo (Kolumbia)
+
 
 
 
@@ -87382,7 +87382,6 @@ Monteria
 
 
 
-Guaranda (Kolumbia)
 
 
 
@@ -87436,7 +87435,8 @@ Guaranda (Kolumbia)
 
 
 
-El Carmen (Kolumbia)
+
+
 
 
 
@@ -87601,9 +87601,9 @@ Canagua
 
 
 
-Barrancas (Wenezuela)
 
-Santo Domingo (Wenezuela)
+
+
 
 
 
@@ -88002,7 +88002,7 @@ Ciudad de Nutrias
 
 
 
-El Palmar (Wenezuela)
+
 
 
 
@@ -88379,7 +88379,7 @@ Guéckédougou
 
 
 
-Touba (Wybrzeże Kości Słoniowej)
+
 
 
 
@@ -89792,7 +89792,7 @@ Warrap
 
 
 
-Leer, Sudan Południowy
+
 
 
 
@@ -90618,7 +90618,7 @@ Tirunelweli
 
 
 
-Mannar, Sri Lanka
+
 
 
 
@@ -91046,7 +91046,7 @@ San Vicente
 
 
 
-Buenos Aires (Kostaryka)
+
 
 
 
@@ -91388,7 +91388,6 @@ Miguel de la Borda
 
 
 
-Santa Apolonia (Wenezuela)
 
 
 
@@ -91433,7 +91432,6 @@ Santa Apolonia (Wenezuela)
 
 
 
-Santa Isabel (Wenezuela)
 
 
 
@@ -91459,7 +91457,9 @@ Santa Isabel (Wenezuela)
 
 
 
-El Playón (Wenezuela)
+
+
+
 
 
 
@@ -91607,7 +91607,7 @@ Ortíz
 San Juan de Los Morros
 
 
-San Sebastián (Wenezuela)
+
 
 
 
@@ -91627,7 +91627,6 @@ Valle de la Pascua
 
 
 
-Chaguaramas (Wenezuela)
 
 
 
@@ -91635,7 +91634,8 @@ Chaguaramas (Wenezuela)
 
 
 
-Barbacoas (Wenezuela)
+
+
 
 
 
@@ -93833,7 +93833,7 @@ Bantiu
 
 
 
-Mendi (Etiopia)
+Mendi
 
 
 
@@ -94934,7 +94934,6 @@ La Union
 
 
 
-Nicoya (Kostaryka)
 
 
 
@@ -94956,7 +94955,8 @@ Nicoya (Kostaryka)
 
 
 
-La Fortuna (Kostaryka)
+
+
 
 
 
@@ -94992,7 +94992,6 @@ Las Juntas
 
 
 
-Pital (Kostaryka)
 
 
 
@@ -95017,7 +95016,8 @@ Pital (Kostaryka)
 
 
 
-Matina (Kostaryka)
+
+
 
 
 
@@ -95447,10 +95447,10 @@ San Rafael del Moján
 Walencja
 
 
-Santa Cruz (Wenezuela)
 
 
-Santa Rita, Wenezuela
+
+
 
 
 
@@ -95657,7 +95657,7 @@ Penal
 
 
 
-Rio Claro (Trynidad i Tobago)
+
 
 
 
@@ -97147,7 +97147,7 @@ Bauczi
 
 
 
-Koza (Kamerun)
+
 
 
 
@@ -98839,7 +98839,7 @@ Santiago (Agusan del Norte)
 
 
 
-La Cruz (Kostaryka)
+
 
 
 
@@ -99061,7 +99061,7 @@ Santa Cruz de Los Taques
 
 
 
-Pueblo Nuevo (Wenezuela)
+
 
 
 
@@ -99081,7 +99081,7 @@ Tocuyo de la Costa
 
 
 
-La Guardia (Wenezuela)
+
 
 
 
@@ -100057,7 +100057,7 @@ Pama (miasto)
 
 
 
-Канди
+
 
 
 
@@ -101420,7 +101420,7 @@ Desje
 
 
 
-Bati (Etiopia)
+Bati
 
 
 
@@ -102690,7 +102690,7 @@ Saint David's
 
 
 
-São Domingos (Gwinea Bissau)
+
 
 
 
@@ -102722,7 +102722,7 @@ Thionck Essyl
 Bissora
 
 
-Bula (Gwinea Bissau)
+
 
 
 
@@ -102730,7 +102730,7 @@ Bula (Gwinea Bissau)
 
 Bissora
 
-São Vicente (Gwinea Bissau)
+São Vicente
 
 
 
@@ -106325,7 +106325,7 @@ Alamikamba
 
 
 
-Choiseul, Saint Lucia
+
 
 Anse la Raye
 
@@ -113487,7 +113487,7 @@ Pasig
 
 
 
-San Jose (Mariany Północne)
+San Jose
 
 
 
@@ -113775,7 +113775,6 @@ Fray Bartolomé de las Casas
 
 
 
-Santa Rita (Honduras)
 
 
 
@@ -113784,7 +113783,8 @@ Santa Rita (Honduras)
 
 
 
-Morazán (Honduras)
+
+
 
 
 
@@ -116287,7 +116287,7 @@ Science City of Muñoz
 
 
 
-San Antonio (Mariany Północne)
+San Antonio
 
 
 
@@ -116752,7 +116752,7 @@ San Pedro Columbia
 
 
 
-Bella Vista (Belize)
+
 
 
 Mango Creek
@@ -116825,7 +116825,7 @@ Tarrafal
 
 
 
-Terra Boa (Republika Zielonego Przylądka)
+
 
 
 
@@ -116925,7 +116925,7 @@ Kajhajdi
 
 
 
-Al-Kusajba (Mauretania)
+Al-Kusajba
 
 
 
@@ -119354,7 +119354,7 @@ San Ignacio Cayo
 
 
 Santa Martha
-Armenia, Belize
+
 
 Camalote
 
@@ -119430,7 +119430,7 @@ Lord's Bank
 
 Zions Hill
 
-Charlestown (Saint Kitts i Nevis)
+
 Figtree
 
 
@@ -122085,20 +122085,20 @@ Fonds-Parisien
 
 
 
-West End (Anguilla)
+West End
 Blowing Point
-South Hill (Anguilla)
+South Hill
 Sandy Ground
 
-North Hill (Anguilla)
+North Hill
 
 
 
 The Farrington
 
-North Side (Anguilla)
 
-East End (Anguilla)
+
+East End
 
 
 
@@ -124205,7 +124205,7 @@ Jalapa Enriques
 
 Georgetown
 
-East End (Kajmany)
+
 
 
 
@@ -124728,7 +124728,7 @@ Vasai-Virar
 
 Kalyan-Dombivali
 
-Kalyan (Indie)
+Kalyan
 
 
 
@@ -125315,7 +125315,7 @@ Chatrapur
 
 
 
-Ann, Mjanma
+
 
 
 
@@ -130632,7 +130632,7 @@ Uông Bí
 
 
 
-Dongxing, Kuangsi
+
 
 
 
@@ -131028,7 +131028,7 @@ Rosario
 
 
 
-Cárdenas (gmina w stanie San Luis Potosí)
+
 
 
 
@@ -134233,7 +134233,7 @@ Hawana
 
 
 
-George Town (Bahamy)
+
 
 
 
@@ -137149,7 +137149,7 @@ Durango
 
 
 Arthur's Town
-Cockburn Town (Bahamy)
+
 
 
 
@@ -140376,7 +140376,7 @@ Governor's Harbour
 
 
 
-Current (Bahamy)
+
 
 
 
@@ -141911,7 +141911,7 @@ Bhagalpur
 
 
 
-Sahebganj (Indie)
+Sahebganj
 
 
 
@@ -144011,7 +144011,7 @@ Dżirdża
 
 Sauhadż
 Achmim
-Tunis (Egipt)
+Tunis
 Sakulta
 Dżuhajna al-Gharbijja
 Al-Maragha
@@ -145167,7 +145167,7 @@ Gwalijar
 
 
 
-Morena (Indie)
+
 
 
 
@@ -145352,7 +145352,7 @@ Bikapur
 
 
 Harraiya
-Basti (Indie)
+Basti
 
 
 
@@ -145373,7 +145373,7 @@ Ghosi
 
 
 Jiyanpur
-Lar (Indie)
+
 Mahrajganj
 
 Barhalganj
@@ -146650,7 +146650,7 @@ Tangdongjie
 
 
 
-Xiayang, Yanling
+
 
 
 
@@ -151188,7 +151188,7 @@ Delicias
 
 
 
-St. Paul (hrabstwo San Patricio)
+St. Paul
 
 
 
@@ -152619,7 +152619,7 @@ Pilkhuwa
 
 
 
-Hapur (Indie)
+Hapur
 
 
 
@@ -152659,7 +152659,7 @@ Narora
 
 Babrala
 
-Shikarpur (Indie)
+Shikarpur
 
 Islamnagar
 Anupshahr
@@ -156368,7 +156368,7 @@ Hanumangarh
 
 
 
-Hansi (Indie)
+Hansi
 
 
 
@@ -156548,7 +156548,7 @@ Dogadda
 
 
 
-Suar (Indie)
+Suar
 
 
 
@@ -158556,7 +158556,7 @@ Caborca
 
 
 
-Altar (miasto)
+
 
 
 
@@ -161502,7 +161502,7 @@ Dzito
 
 
 
-Bolo, Powiat Gonjo
+
 
 
 
@@ -165388,7 +165388,7 @@ Rampur
 
 
 
-Banjar (Indie)
+Banjar
 
 
 
@@ -166220,7 +166220,7 @@ Garze
 
 
 
-Weizhou, Hrabstwo Wenchuan
+
 
 
 
@@ -167312,7 +167312,7 @@ Guadalupe Victoria
 
 
 
-Santa Isabel (Kalifornia Dolna)
+
 
 
 
@@ -168518,7 +168518,7 @@ Asfi
 
 
 
-Sidi Bunnur (Maroko)
+Sidi Bunnur
 
 
 
@@ -170364,7 +170364,7 @@ Darcha
 
 
 
-Pana, Tybet
+Pana
 
 
 
@@ -171350,7 +171350,7 @@ Chengguan
 
 
 
-Shou (powiat)
+Shou
 
 
 
@@ -173392,7 +173392,7 @@ Az-Zarat
 
 Adżim
 
-Katana (Tunezja)
+Katana
 Midun
 
 
@@ -175902,8 +175902,8 @@ Maebaru
 
 
 
-Miyako (Fukuoka)
-Shingū (Fukuoka)
+
+
 
 
 
@@ -176061,7 +176061,7 @@ Muroto
 
 
 
-Anan (miasto)
+
 
 
 
@@ -177927,7 +177927,7 @@ Ar-Rakab
 
 As-Schira
 Al-Gurajba
-Al-Mahras (Tunezja)
+Al-Mahras
 
 
 
@@ -177941,7 +177941,7 @@ Safakis
 Karmada
 Sakijat ad-Dair
 Sakijat az-Zajt
-Al-Ajn (Tunezja)
+Al-Ajn
 
 
 
@@ -180285,7 +180285,7 @@ Xuzhou
 
 
 
-haenamgun
+
 
 
 
@@ -182581,7 +182581,7 @@ Al-Masila
 
 
 
-Bitam (Algieria)
+
 
 Ajn at-Tuta
 
@@ -182690,7 +182690,7 @@ Tibissa
 
 
 Hajdra
-Tala (Tunezja)
+Tala
 
 Al-Kala al-Chasba
 
@@ -182715,7 +182715,7 @@ Subajtila
 Dżilma
 
 
-Nasr Allah (Tunezja)
+Nasr Allah
 
 
 
@@ -185250,7 +185250,7 @@ Linxia
 
 
 
-hwasungun
+
 
 
 
@@ -185327,7 +185327,7 @@ Gimje
 
 
 
-imsilgun
+
 
 
 
@@ -185575,7 +185575,7 @@ Higashi-Ōmi
 
 
 
-Ama (miasto)
+
 Nagoja
 
 
@@ -187734,7 +187734,7 @@ Dréan
 
 
 
-Al-Hadżar (Algieria)
+Al-Hadżar
 
 
 
@@ -187802,7 +187802,7 @@ Badża
 
 
 Taburba
-Al-Dżudajda (Tunezja)
+Al-Dżudajda
 
 
 
@@ -187820,13 +187820,13 @@ Zaghwan
 
 Nabul
 Dar Szaban
-Bani Chijar (Tunezja)
+Bani Chijar
 Dżabal al-Wust
 
 Kurba
 Kurunbalija
-Bani Challad (Tunezja)
-Al-Muhammadijja (Tunezja)
+Bani Challad
+Al-Muhammadijja
 Murnak
 
 Fuszana
@@ -187857,7 +187857,7 @@ Arjana
 Kartagina (współczesna)
 Sidi Bu Sajd
 Sukra
-Al-Marsa (Tunezja)
+Al-Marsa
 
 
 
@@ -189679,7 +189679,7 @@ Chahanwusu
 
 
 
-Weiyuan, Huzhu
+
 
 
 
@@ -190882,7 +190882,7 @@ Mun'gyŏng
 
 
 
-Kaga (miasto)
+
 
 
 
@@ -191816,7 +191816,7 @@ St. Paul
 
 
 
-Norwood (Missouri)
+
 
 
 
@@ -192828,7 +192828,7 @@ Huércal-Overa
 
 
 
-Coy (Hiszpania)
+
 
 
 Murcja
@@ -192864,7 +192864,7 @@ Bizerta
 
 
 
-Al-Alija (Tunezja)
+Al-Alija
 Gar al-Milh
 
 Al-Hawarijja
@@ -194338,7 +194338,7 @@ Dusti
 
 
 Garawuti
-Balch (Tadżykistan)
+Balch
 
 
 
@@ -200455,12 +200455,12 @@ Man’gyŏngdae
 
 
 
-hwacheongun
 
 
 
 
-cheolwongun
+
+
 
 
 
@@ -204815,7 +204815,7 @@ Tiencin
 
 
 
-dystrykt Fengrun
+
 
 
 
@@ -205481,7 +205481,7 @@ Rikuzentakata
 
 
 
-Midvale (Utah)
+
 
 
 
@@ -207645,7 +207645,7 @@ Polijiros
 
 
 
-Panorama (Grecja)
+Panorama
 
 
 
@@ -208555,7 +208555,7 @@ Biləcəri
 Xırdalan
 
 Aşağı Güzdək
-Zabrat (Azerbejdżan)
+
 
 
 
@@ -211674,13 +211674,6 @@ St. Marys
 
 Highland Lakes
 
-Warwick (wieś w stanie Nowy Jork)
-
-
-
-
-
-Goshen (wieś)
 
 
 
@@ -211695,7 +211688,14 @@ Goshen (wieś)
 
 
 
-Liberty (wieś)
+
+
+
+
+
+
+
+
 
 
 
@@ -212660,7 +212660,7 @@ Czaszka
 
 Wełes
 
-Łozowo (Macedonia Północna)
+Łozowo
 Sweti Nikołe
 
 Zełenikowo
@@ -212728,7 +212728,7 @@ Goce Dełczew
 
 Strumjani
 
-Kornica (Bułgaria)
+Kornica
 
 
 
@@ -215716,15 +215716,11 @@ Jewell Junction
 
 
 
-Potosi (wieś)
 
 
-Belmont (wieś)
 
 
 
-Bloomington (wieś)
-Linden (wieś)
 
 
 
@@ -215756,7 +215752,6 @@ Linden (wieś)
 
 
 
-Argyle (wieś)
 
 
 
@@ -215803,7 +215798,12 @@ Argyle (wieś)
 
 
 
-Waterford (wieś w stanie Wisconsin)
+
+
+
+
+
+
 
 
 
@@ -215933,7 +215933,7 @@ St. Joseph
 
 
 
-Perry (Michigan)
+
 De Witt
 
 
@@ -216070,7 +216070,7 @@ Strathroy-Caradoc
 
 
 
-Norfolk (Kanada)
+Norfolk
 
 
 
@@ -216087,7 +216087,6 @@ Norfolk (Kanada)
 
 
 
-Westfield (wieś)
 
 
 
@@ -216104,7 +216103,6 @@ Westfield (wieś)
 
 
 
-Bolivar (wieś)
 
 
 
@@ -216128,17 +216126,14 @@ Bolivar (wieś)
 
 
 
-Perry (wieś w stanie Nowy Jork)
 
 
 
 
-Attica (wieś)
 
 
 
 
-Alexander (wieś)
 
 
 
@@ -216150,33 +216145,27 @@ Alexander (wieś)
 
 
 
-Alfred (wieś)
 
 
 
 
 
-Avoca (wieś)
 
 
 
 
-Wayland (wieś)
 
 
 
 
 
-Mount Morris (wieś)
 
 
 
-Livonia (wieś)
 
 
 
 
-Le Roy (wieś)
 
 
 
@@ -216184,7 +216173,6 @@ Le Roy (wieś)
 
 
 
-Spencer (wieś w stanie Nowy Jork)
 
 
 
@@ -216193,7 +216181,6 @@ Spencer (wieś w stanie Nowy Jork)
 
 
 
-Marathon (wieś)
 
 
 
@@ -216206,7 +216193,6 @@ Marathon (wieś)
 
 
 
-Waterloo (wieś w hrabstwie Seneca)
 
 
 
@@ -216214,25 +216200,19 @@ Waterloo (wieś w hrabstwie Seneca)
 
 
 
-Windsor (wieś w stanie Nowy Jork)
 
 
 
-Walton (wieś)
 
 
 
-Bainbridge (wieś)
-Sidney (wieś)
 
 
 
 
-Oxford (wieś w stanie Nowy Jork)
 
 
 
-Morris (wieś)
 
 
 
@@ -216255,7 +216235,27 @@ Morris (wieś)
 
 
 
-Hunter (wieś)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -217283,7 +217283,7 @@ Dyłga łuka
 
 
 
-Breznik (Bułgaria)
+
 
 
 Tryn
@@ -217340,7 +217340,7 @@ Rakowski
 Apriłci (obwód Pazardżik)
 
 Lesiczowo
-Lubnica (Bułgaria)
+Lubnica
 
 Panagjuriszte
 Strełcza
@@ -217440,7 +217440,7 @@ Dimczewo
 
 
 
-Kameno (Bułgaria)
+
 Chadżiite
 Nesebyr
 Ajtos
@@ -219782,7 +219782,6 @@ St. Charles
 
 
 
-Eastman (wieś)
 
 
 
@@ -219880,7 +219879,8 @@ Eastman (wieś)
 
 
 
-Westfield (wieś w hrabstwie Marquette)
+
+
 
 
 
@@ -220146,7 +220146,6 @@ Lucan Biddulph
 
 
 
-Ancaster (Ontario)
 
 
 
@@ -220184,7 +220183,6 @@ Ancaster (Ontario)
 
 
 
-Albion (wieś)
 
 
 
@@ -220239,7 +220237,6 @@ Albion (wieś)
 
 
 
-Adams (wieś)
 
 
 
@@ -220249,7 +220246,6 @@ Adams (wieś)
 
 
 
-Newport (wieś w hrabstwie Herkimer)
 
 
 
@@ -220261,7 +220257,11 @@ Newport (wieś w hrabstwie Herkimer)
 
 
 
-Boonville (wieś)
+
+
+
+
+
 
 
 
@@ -220309,7 +220309,6 @@ St. Johnsville
 
 
 Glastonbury
-Cambridge (wieś)
 
 
 
@@ -220317,7 +220316,8 @@ Cambridge (wieś)
 
 
 
-Argyle (wieś w stanie Nowy Jork)
+
+
 
 
 
@@ -220453,7 +220453,7 @@ Wells
 
 
 
-Barrington (municipal district)
+
 
 
 
@@ -221180,7 +221180,6 @@ Gmina Lišane Ostrovičke
 
 
 
-Radanovci (Bośnia i Hercegowina)
 
 
 
@@ -221189,7 +221188,8 @@ Radanovci (Bośnia i Hercegowina)
 
 
 
-Vitina (Bośnia i Hercegowina)
+
+
 
 
 
@@ -221391,7 +221391,7 @@ Wyrszec
 Wraca
 Cakonica
 Berkowica
-Botunja (Bułgaria)
+Botunja
 Cziren
 Kriwodoł
 Georgi Damjanowo
@@ -221468,7 +221468,7 @@ Suchindoł
 Strażica
 Pawlikeni
 
-Winograd (Bułgaria)
+Winograd
 
 Lewski
 Połski Trymbesz
@@ -221510,7 +221510,7 @@ Popowo
 Beli Łom (miejscowość)
 Chitrino
 
-Opaka (Bułgaria)
+
 Poroiszte
 Samuił
 
@@ -221780,7 +221780,7 @@ Ałpatowo (Czeczenia)
 
 
 Centaroj (rejon nożaj-jurtowski)
-Dubki (Rosja)
+
 Dyłym
 Nożaj-Jurt
 Awtury
@@ -224017,7 +224017,6 @@ St. Louis Park
 
 
 
-Baldwin (wieś)
 
 
 
@@ -224072,10 +224071,8 @@ Baldwin (wieś)
 
 
 
-Hewitt (wieś)
 
 
-Spencer (wieś w stanie Wisconsin)
 
 
 
@@ -224110,7 +224107,10 @@ Spencer (wieś w stanie Wisconsin)
 
 
 
-Weston (wieś w stanie Wisconsin)
+
+
+
+
 
 Marathon City
 
@@ -224445,7 +224445,6 @@ Stirling-Rawdon
 
 
 
-Philadelphia (wieś)
 
 
 
@@ -224453,16 +224452,17 @@ Philadelphia (wieś)
 
 
 
-Gouverneur (hrabstwo St. Lawrence)
 
 
-Hammond (wieś w stanie Nowy Jork)
+
+
+
 
 DeKalb Junction
 
 
 
-Canton (wieś)
+
 
 
 
@@ -224499,7 +224499,7 @@ St. Regis Falls
 
 
 
-Massena (hrabstwo St. Lawrence)
+
 
 
 Middlebury
@@ -224549,11 +224549,11 @@ Middlebury
 
 
 
-Waterbury (hrabstwo Washington)
+
 
 
 St. Johnsbury
-St. Johnsbury (hrabstwo Caledonia)
+St. Johnsbury
 
 
 
@@ -224732,25 +224732,7 @@ Swan's Island
 
 
 
-Cornwallis Park (Nowa Szkocja)
-
-
-
-
-
-Bridgetown (Nowa Szkocja)
-Lawrencetown (Annapolis)
-
-
-
-
-
-
-
-
-
-
-Bridgewater (Kanada)
+Cornwallis Park
 
 
 
@@ -224768,7 +224750,25 @@ Bridgewater (Kanada)
 
 
 
-Greenwood (Kings)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -225348,7 +225348,7 @@ Ugljan (wieś)
 
 
 
-Krasno (Chorwacja)
+Krasno
 
 
 
@@ -225360,7 +225360,7 @@ Grabovac (żupania karlowacka)
 
 
 
-Strmica (Chorwacja)
+
 
 
 
@@ -225856,7 +225856,7 @@ Stăncuța (okręg Braiła)
 Rușețu
 Ulmu (okręg Braiła)
 Luciu (okręg Buzău)
-Tuzla (Rumunia)
+
 
 
 
@@ -226422,7 +226422,7 @@ Saryözek
 
 
 Bałpyk Bi
-Karabułak (Kazachstan)
+Karabułak
 
 
 
@@ -227237,7 +227237,7 @@ Czernigowka (Kraj Nadmorski)
 
 
 
-Chorol (Rosja)
+Chorol
 
 
 
@@ -228108,12 +228108,6 @@ St. Francis
 
 
 
-Emerald (hrabstwo St. Croix)
-
-
-
-
-Star Prairie (hrabstwo St. Croix)
 
 
 
@@ -228121,7 +228115,13 @@ Star Prairie (hrabstwo St. Croix)
 
 
 
-Turtle Lake (wieś w stanie Wisconsin)
+
+
+
+
+
+
+
 St. Croix Falls
 
 
@@ -228842,7 +228842,6 @@ Saint-Lin–Laurentides
 
 
 
-Aylesford (Kanada)
 
 
 
@@ -228902,7 +228901,6 @@ Aylesford (Kanada)
 
 
 
-Pugwash (miejscowość)
 
 
 
@@ -228918,11 +228916,9 @@ Pugwash (miejscowość)
 
 
 
-Westville (Kanada)
 
 
 
-Pictou (miasto)
 
 
 
@@ -228938,10 +228934,8 @@ Pictou (miasto)
 
 
 
-Dover (Nowa Szkocja)
 
 
-Guysborough (miejscowość)
 
 
 
@@ -228959,7 +228953,13 @@ Guysborough (miejscowość)
 
 
 
-Canso (miejscowość)
+
+
+
+
+
+
+
 
 
 
@@ -229631,7 +229631,7 @@ Gmina Mrkopalj
 
 Gmina Ravna Gora
 
-Dražice (Chorwacja)
+
 
 Gmina Klana
 
@@ -229640,7 +229640,7 @@ Podgrad (gmina Ilirska Bistrica)
 
 
 
-Prezid (Chorwacja)
+
 Gmina Kočevje
 
 
@@ -230050,7 +230050,7 @@ Rucăr (okręg Ardżesz)
 
 
 
-Bran (Rumunia)
+
 
 
 
@@ -230100,7 +230100,7 @@ Crasna (okręg Covasna)
 
 
 
-Zagon (Rumunia)
+
 
 
 
@@ -232255,7 +232255,6 @@ Kurilsk
 
 
 
-Sheldon (Dakota Północna)
 
 
 
@@ -232626,7 +232625,8 @@ Sheldon (Dakota Północna)
 
 
 
-Espanola (Kanada)
+
+
 
 
 
@@ -232880,7 +232880,6 @@ Quebec
 
 
 
-Woodstock (Nowy Brunszwik)
 
 
 
@@ -232944,7 +232943,6 @@ Woodstock (Nowy Brunszwik)
 
 
 
-Riverview (Kanada)
 
 
 
@@ -233006,7 +233004,9 @@ Riverview (Kanada)
 
 
 
-Inverness (miejscowość w Kanadzie)
+
+
+
 
 
 
@@ -233496,7 +233496,7 @@ Sankt Moritz
 
 
 
-Landquart (Szwajcaria)
+
 
 
 
@@ -234016,7 +234016,7 @@ Avram Iancu (okręg Bihor)
 
 
 
-Tinca (Rumunia)
+
 
 
 
@@ -234658,7 +234658,7 @@ Bogorodickoje (obwód rostowski)
 Salsk
 
 
-Celina (Rosja)
+Celina
 
 
 
@@ -235524,7 +235524,7 @@ Czojr
 
 
 
-Taikang, Powiat Dorbod
+Taikang
 
 
 
@@ -237029,7 +237029,7 @@ Grand-Sault
 
 
 
-Torbay (Kanada)
+
 
 
 
@@ -238121,7 +238121,7 @@ Farcașa (okręg Neamț)
 
 Watra Dorna
 Crucea (okręg Suczawa)
-Ostra (Rumunia)
+
 
 Ciocănești (okręg Suczawa)
 Kimpulung Mołdawski
@@ -238193,7 +238193,7 @@ Storești
 Ciprian Porumbescu (wieś)
 
 Udești
-Bosanci (Rumunia)
+
 Verești
 
 Lunca (okręg Botoszany)
@@ -240230,11 +240230,11 @@ Wzmorje
 
 
 
-Sidney (Kolumbia Brytyjska)
 
 
 
-Duncan (Kanada)
+
+
 
 
 
@@ -242458,7 +242458,7 @@ Kocmań
 Kołomyja
 Zastawna
 Stecowa
-Wikno (Ukraina)
+Wikno
 Gwoździec
 Zaleszczyki
 Korszów
@@ -246267,7 +246267,7 @@ Bardejów
 
 
 
-Łomna (Ukraina)
+Łomna
 
 
 
@@ -248542,7 +248542,6 @@ Poronajsk
 
 
 
-Lytton (Kanada)
 
 
 
@@ -248861,7 +248860,8 @@ Lytton (Kanada)
 
 
 
-Qu'Appelle (miasto)
+
+
 
 
 
@@ -250267,7 +250267,7 @@ Dobrotwór
 Radziechów
 Sosnówka
 Kulików
-Suszno (Ukraina)
+Suszno
 Bełz
 Szeptycki
 Marianówka
@@ -250675,7 +250675,7 @@ Wołczańsk
 Striłecza
 Kozacza Łopań
 
-Udy (Ukraina)
+
 Szebiekino
 
 Oktiabrskij
@@ -255049,7 +255049,7 @@ Bałaszow
 
 
 
-Turki (Rosja)
+
 
 
 
@@ -256014,7 +256014,7 @@ Czerga
 
 
 Ałtajskoje
-Aja (Rosja)
+Aja
 Gornoałtajsk
 
 
@@ -256281,7 +256281,7 @@ Nowopawłowka (Kraj Zabajkalski)
 
 
 
-Bada (Rosja)
+
 
 Nowokiżynginsk
 
@@ -256831,7 +256831,7 @@ SGang Gwaay
 
 
 
-Jasper (Kanada)
+
 
 
 
@@ -260291,7 +260291,7 @@ Kika (Buriacja)
 
 
 
-Turka (Rosja)
+
 
 
 
@@ -260778,7 +260778,6 @@ Tiermalnyj
 
 
 
-Hinton (Kanada)
 
 
 
@@ -260848,7 +260847,8 @@ Hinton (Kanada)
 
 
 
-Beaumont (Kanada)
+
+
 
 
 
@@ -262398,7 +262398,7 @@ Krzyczew
 
 
 
-Suraż (Rosja)
+Suraż
 
 
 
@@ -263137,7 +263137,7 @@ Ismakajewo
 
 
 
-Tukan (Rosja)
+
 
 
 
@@ -264668,7 +264668,6 @@ Koriaki
 
 
 
-Caniapiscau (regionalna gmina hrabstwa)
 
 
 
@@ -264676,7 +264675,8 @@ Caniapiscau (regionalna gmina hrabstwa)
 
 
 
-Postville, Nowa Fundlandia i Labrador
+
+
 
 
 
@@ -264713,7 +264713,7 @@ Tubbercurry
 
 
 
-Ardara (Irlandia)
+
 
 
 An Clochán Liath
@@ -265032,7 +265032,7 @@ Kilonia
 
 
 
-Humble (Dania)
+
 
 
 
@@ -267564,7 +267564,7 @@ Milkowo (Kraj Kamczacki)
 
 
 
-Kitsault, Kolumbia Brytyjska
+
 
 
 
@@ -267973,7 +267973,7 @@ Gmina Rødekro
 
 
 
-Gram (Dania)
+
 
 
 
@@ -268032,7 +268032,7 @@ Aarup
 
 
 
-Odder (Dania)
+
 
 Lundby
 
@@ -268064,7 +268064,7 @@ Gmina Gørlev
 
 
 
-Borre (Dania)
+
 
 Gmina Præstø
 
@@ -268150,7 +268150,7 @@ Aakirkeby
 
 
 
-Borrby (Szwecja)
+
 
 
 
@@ -268863,7 +268863,7 @@ Andriejewo (obwód włodzimierski)
 
 Aleksandrówka
 
-Wila (Rosja)
+Wila
 
 
 Wyksa
@@ -268971,7 +268971,7 @@ Kniaginino
 
 
 
-Kiria (Rosja)
+Kiria
 
 Porieckoje
 
@@ -270001,7 +270001,7 @@ Biełogorsk
 
 
 
-Тисуль
+
 
 
 
@@ -270552,7 +270552,7 @@ St. George
 
 
 
-Nain, Nowa Fundlandia i Labrador
+
 
 
 
@@ -270709,14 +270709,14 @@ Gmina Holstebro
 
 
 
-Agger (Dania)
 
 
 
 
 
 
-Ry (Dania)
+
+
 
 
 
@@ -270755,7 +270755,7 @@ Gmina Løgstør
 Aarhus
 
 
-Knebel (Dania)
+
 
 Gmina Hinnerup
 
@@ -270881,7 +270881,6 @@ Lagan (miejscowość w Szwecji)
 
 
 
-Konga (Szwecja)
 
 
 
@@ -270914,7 +270913,8 @@ Konga (Szwecja)
 
 
 
-Drag (Szwecja)
+
+
 
 
 
@@ -271616,7 +271616,7 @@ Gorbatow
 
 Wołodarsk
 Dzierżyńsk
-Pyra (Rosja)
+
 
 
 Bolszoje Kozino
@@ -271867,7 +271867,7 @@ Możga
 
 
 
-Uwa (Rosja)
+Uwa
 
 
 
@@ -273233,7 +273233,7 @@ Gmina Pandrup
 
 
 
-Hals (Dania)
+
 
 
 
@@ -273266,13 +273266,10 @@ Kovikshamn och Åkerhög
 
 
 
-Ätran (Szwecja)
 
 
-Bua (Szwecja)
 
 
-Åsa (Szwecja)
 
 
 
@@ -273333,7 +273330,6 @@ Bua (Szwecja)
 
 
 
-Bor (Szwecja)
 
 
 
@@ -273375,7 +273371,6 @@ Bor (Szwecja)
 
 
 
-Nye (Szwecja)
 
 
 
@@ -273384,7 +273379,6 @@ Nye (Szwecja)
 
 
 
-Vena (Szwecja)
 
 
 
@@ -273395,13 +273389,19 @@ Vena (Szwecja)
 
 
 
-Horn (Szwecja)
+
+
+
+
+
+
+
 
 Hestra (gmina Ydre)
 
 
 
-Ruda (Szwecja)
+
 
 
 
@@ -274324,7 +274324,7 @@ Jakszur-Bodja
 
 
 
-Szarkan (Rosja)
+Szarkan
 
 
 
@@ -274339,7 +274339,7 @@ Szarkan (Rosja)
 
 
 
-Kiez (Rosja)
+Kiez
 
 
 
@@ -275234,7 +275234,7 @@ Clark's Point
 
 
 
-latarnia morska Cape Spencer
+
 
 
 
@@ -275501,7 +275501,6 @@ Gmina Time
 
 
 
-Dingle (Szwecja)
 
 
 
@@ -275560,7 +275559,6 @@ Dingle (Szwecja)
 
 
 
-Jung (Szwecja)
 
 
 
@@ -275618,7 +275616,9 @@ Jung (Szwecja)
 
 
 
-Grebo (Szwecja)
+
+
+
 
 
 
@@ -276553,7 +276553,7 @@ Karagaj (Kraj Permski)
 
 
 
-Siwa (Rosja)
+Siwa
 Obwinsk
 
 
@@ -277767,7 +277767,7 @@ gmina Täby
 
 
 
-Karby (Szwecja)
+
 
 
 Bergshamra (gmina Norrtälje)
@@ -278458,7 +278458,7 @@ Maromica
 
 
 
-Letka (Rosja)
+
 
 
 
@@ -279602,7 +279602,7 @@ Enbacka och Mora
 
 
 
-Åmot (Szwecja)
+
 
 
 
@@ -280007,7 +280007,7 @@ Swirstroj
 Podporożje
 
 
-Ważyny (Rosja)
+Ważyny
 
 
 
@@ -281277,16 +281277,6 @@ Lom
 
 
 
-Selja (Szwecja)
-
-
-
-
-
-
-
-
-Rot (Szwecja)
 
 
 
@@ -281308,7 +281298,17 @@ Rot (Szwecja)
 
 
 
-Boda (Szwecja)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -284502,7 +284502,7 @@ Kristiansund (miasto)
 
 
 
-Husum (Szwecja)
+
 
 
 

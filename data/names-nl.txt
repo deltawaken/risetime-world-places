@@ -1,4 +1,4 @@
-#RWP1 nl 2026121201 290058
+#RWP1 nl 2026121202 290058
 Zuidpoolstation Amundsen-Scott
 
 
@@ -371,8 +371,8 @@ Fitz Roy, Santa Cruz
 
 
 
-Wyndham, New Zealand
-Edendale, New Zealand
+
+
 
 
 
@@ -467,13 +467,10 @@ Caleta Córdoba
 
 
 
-Mandeville, New Zealand
 
 
-Riversdale, New Zealand
 
 
-Lumsden, New Zealand
 
 
 
@@ -489,24 +486,20 @@ Lumsden, New Zealand
 
 
 
-Kelso, New Zealand
 
 
 
 
 
-Roxburgh, New Zealand
 
 
 
 
-Clyde, New Zealand
 
 
 
 
 
-Outram, New Zealand
 
 
 
@@ -515,7 +508,6 @@ Outram, New Zealand
 
 
 
-Middlemarch, New Zealand
 
 
 
@@ -523,16 +515,12 @@ Middlemarch, New Zealand
 
 
 
-Herbert, New Zealand
 
 
 
 
-Ranfurly, New Zealand
 
 
-Wedderburn, New Zealand
-Naseby, New Zealand
 
 
 
@@ -591,7 +579,6 @@ Naseby, New Zealand
 
 
 
-Paradise, New Zealand
 
 
 
@@ -599,7 +586,6 @@ Paradise, New Zealand
 
 
 
-Saint Bathans, New Zealand
 
 
 
@@ -621,7 +607,6 @@ Saint Bathans, New Zealand
 
 
 
-Cave, New Zealand
 
 
 
@@ -636,13 +621,28 @@ Cave, New Zealand
 
 
 
-Pleasant Point, New Zealand
 
 
 
 
 
-Ealing, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -738,23 +738,18 @@ Dolavon
 Hari Hari
 
 
-Hinds, New Zealand
 
 
 
 
 
-Valetta, New Zealand
 
 
 
-Methven, New Zealand
 
-Coalgate, New Zealand
 
 
 
-Cass, New Zealand
 
 
 
@@ -764,9 +759,7 @@ Cass, New Zealand
 
 
 
-Burnham, New Zealand
 
-Rolleston, New Zealand
 
 
 
@@ -915,7 +908,14 @@ Rolleston, New Zealand
 
 
 
-Ross, New Zealand
+
+
+
+
+
+
+
+
 
 Arthur's Pass
 
@@ -925,7 +925,7 @@ Arthur's Pass
 
 
 
-Moana, New Zealand
+
 
 
 
@@ -941,7 +941,7 @@ Moana, New Zealand
 
 
 Greta Valley
-Hawarden, New Zealand
+
 
 
 
@@ -1159,15 +1159,13 @@ St Marys
 
 
 
-Charleston, New Zealand
+
 
 
 
 
 Hector and Ngakawau
 
-Murchison, New Zealand
-Saint Arnaud, New Zealand
 
 
 
@@ -1194,7 +1192,6 @@ Saint Arnaud, New Zealand
 
 
 
-Renwick, New Zealand
 
 
 
@@ -1203,16 +1200,13 @@ Renwick, New Zealand
 
 
 
-Mapua, New Zealand
 
 
 
 
 
 
-Ward, New Zealand
 
-Seddon, New Zealand
 
 
 
@@ -1373,7 +1367,6 @@ Seddon, New Zealand
 
 
 
-San Javier, Argentina
 
 
 
@@ -1420,7 +1413,6 @@ San Javier, Argentina
 
 
 
-Takaka, New Zealand
 
 
 
@@ -1438,20 +1430,28 @@ Takaka, New Zealand
 
 
 
-Otaki, New Zealand
 
 
 
 
 
-Shannon, New Zealand
 
 
-Tokomaru, New Zealand
 
 
 
-Woodville, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Rongotea, Manawatu-Wanganui
@@ -1459,8 +1459,8 @@ Rongotea, Manawatu-Wanganui
 
 
 
-Marton, New Zealand
-Kimbolton, New Zealand
+
+
 Rātana pā
 
 
@@ -1649,7 +1649,7 @@ Arroyito
 
 
 
-Lamarque, Argentina
+
 Luis Beltrán
 
 
@@ -1763,7 +1763,7 @@ Waimarino
 
 
 
-Bay View, New Zealand
+
 
 
 
@@ -2145,11 +2145,9 @@ Adolfo Gonzales Chaves
 
 
 
-Narrawong, Victoria
 
 
 
-Heywood, Victoria
 
 
 
@@ -2157,12 +2155,10 @@ Heywood, Victoria
 
 
 
-Allansford, Victoria
 
 
 
 
-Orford, Victoria
 
 
 
@@ -2170,23 +2166,19 @@ Orford, Victoria
 
 
 
-Johanna, Victoria
 
 
 
 
 
-Beech Forest, Victoria
 
 
 
-Forrest, Victoria
 
 
 
 
 
-Cobden, Victoria
 
 
 
@@ -2196,22 +2188,15 @@ Cobden, Victoria
 
 
 
-Cressy, Victoria
 
 
 
-Ocean Grove, Victoria
 
 
 
 
 
-Indented Head, Victoria
-Bannockburn, Victoria
 
-Teesdale, Victoria
-Venus Bay, Victoria
-Cape Paterson, Victoria
 
 
 
@@ -2219,54 +2204,38 @@ Cape Paterson, Victoria
 
 
 
-Grantville, Victoria
 
 
 
 
 
 
-Nilma, Victoria
 
 
-Drouin, Victoria
 
 
 
 
-Darby River, Victoria
 
-Yanakie, Victoria
-Port Welshpool, Victoria
 
-Welshpool, Victoria
-Foster, Victoria
 
 
 
-Woodside, Victoria
 
 
 
 
 
-Churchill, Victoria
 
 
 
-Trafalgar, Victoria
 
-Rosedale, Victoria
-Willow Grove, Victoria
 
-Seaspray, Victoria
-Golden Beach, Victoria
 
 
 
 
 
-Waitara, New Zealand
 
 
 
@@ -2296,7 +2265,38 @@ Waitara, New Zealand
 
 
 
-Piopio, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2767,7 +2767,6 @@ Camet
 Edinburgh-of-the-Seven-Seas
 
 
-Robe, South Australia
 
 
 
@@ -2777,15 +2776,9 @@ Robe, South Australia
 
 
 
-Tantanoola, South Australia
-Millicent, South Australia
-Southend, South Australia
 
-Rendelsham, South Australia
-Nangwarry, South Australia
 
 
-Furner, South Australia
 
 
 
@@ -2802,10 +2795,8 @@ Furner, South Australia
 
 
 
-Digby, Victoria
 
 
-Merino, Victoria
 
 
 
@@ -2819,46 +2810,36 @@ Merino, Victoria
 
 
 
-Balmoral, Victoria
 
 
-Harrow, Victoria
 
 
 
 
-Hexham, Victoria
 
 
 
-Penshurst, Victoria
 
 
 
 
 
 
-Dunkeld, Victoria
-Glenthompson, Victoria
 
 
-Tatyoon, Victoria
 
 
 
 
 
 
-Moyston, Victoria
 
 
 
 
 
 
-Darlington, Victoria
 
-Lismore, Victoria
 
 
 
@@ -2868,7 +2849,6 @@ Lismore, Victoria
 
 
 
-Haddon, Victoria
 
 
 
@@ -2880,10 +2860,7 @@ Haddon, Victoria
 
 
 
-Lexton, Victoria
 
-Elmhurst, Victoria
-Talbot, Victoria
 
 
 
@@ -2897,17 +2874,14 @@ Talbot, Victoria
 
 
 
-Lal Lal, Victoria
 
 
 
-Bullengarook, Victoria
 
 
 
 
 
-Romsey, Victoria
 
 
 
@@ -2917,9 +2891,7 @@ Romsey, Victoria
 
 
 
-Campbells Creek, Victoria
 
-Redesdale, Victoria
 
 
 
@@ -2942,43 +2914,33 @@ Redesdale, Victoria
 
 
 
-Broadford, Victoria
 
 
 
-Yarck, Victoria
 
-Bonnie Doon, Victoria
 
-Heyfield, Victoria
 
-Rawson, Victoria
-Newry, Victoria
 
 
 
 
 
 
-Gaffneys Creek, Victoria
 
 
 
-Merrijig, Victoria
 
 
 
 
 
 
-Briagolong, Victoria
 
 
 
 
 
 
-Tambo Crossing, Victoria
 
 
 
@@ -3018,17 +2980,14 @@ Tambo Crossing, Victoria
 
 
 
-Genoa, Victoria
 
 
 
 
 
-Wonboyn, New South Wales
 
 
 
-Towamba, New South Wales
 
 
 
@@ -3082,7 +3041,48 @@ Towamba, New South Wales
 
 
 
-Matata, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3546,20 +3546,15 @@ Kingston
 
 
 
-Lucindale, South Australia
-Naracoorte, South Australia
 
 
-Hynam, South Australia
 
 
 
 
 
 
-Frances, South Australia
 
-Padthaway, South Australia
 
 
 
@@ -3567,26 +3562,21 @@ Padthaway, South Australia
 
 
 
-Wolseley, South Australia
 
 
 
 
 
 
-Keith, South Australia
 
-Apsley, Victoria
 
 
 
 
 
-Gymbowen, Victoria
 
 
 
-Nurcoung, Victoria
 
 
 
@@ -3602,30 +3592,23 @@ Nurcoung, Victoria
 
 
 
-Jeparit, Victoria
-Netherby, Victoria
 
 
 
 
 
-Glenorchy, Victoria
 
 
 
 
 
-Dooen, Victoria
-Marnoo, Victoria
 
 
-Pimpinio, Victoria
 
 
 
 
 
-Donald, Victoria
 
 
 
@@ -3634,23 +3617,16 @@ Donald, Victoria
 
 
 
-Brim, Victoria
-Willenabrina, Victoria
 
 
 
 
-Navarre, Victoria
 
 
-Laanecoorie, Victoria
-Stuart Mill, Victoria
 
 
-Newbridge, Victoria
 
 
-Bridgewater On Loddon, Victoria
 
 
 
@@ -3658,18 +3634,12 @@ Bridgewater On Loddon, Victoria
 
 
 
-Wedderburn, Victoria
-Dooboobetic, Victoria
-Korong Vale, Victoria
 
-Charlton, Victoria
 
 
 
-Corack East, Victoria
 
 
-Durham Ox, Victoria
 
 
 
@@ -3678,7 +3648,6 @@ Durham Ox, Victoria
 
 
 
-Shelbourne, Victoria
 
 
 
@@ -3687,17 +3656,12 @@ Shelbourne, Victoria
 
 
 
-Raywood, Victoria
-Elmore, Victoria
 
 
 
-Stanhope, Victoria
-Dingee, Victoria
 
 
 
-Lockington, Victoria
 
 
 
@@ -3705,17 +3669,12 @@ Lockington, Victoria
 
 
 
-Pyramid Hill, Victoria
 
 
 
-Merton, Victoria
 
 
-Avenel, Victoria
 
-Strathbogie, Victoria
-Longwood, Victoria
 
 
 
@@ -3725,13 +3684,10 @@ Longwood, Victoria
 
 
 
-Toolamba, Victoria
 
 
 
 
-Dookie, Victoria
-Devenish, Victoria
 
 
 
@@ -3741,18 +3697,13 @@ Devenish, Victoria
 
 
 
-Nathalia, Victoria
-Tolmie, Victoria
 
-Cheshunt, Victoria
 
 
 
-Bright, Victoria
 
 
 
-Moyhu, Victoria
 
 
 
@@ -3761,27 +3712,21 @@ Moyhu, Victoria
 
 
 
-Eldorado, Victoria
 
-Springhurst, Victoria
 
 
-Wilby, Victoria
 
 
 
 
-Yarrawonga, Victoria
 
 
 
 
 
 
-Mitta Mitta, Victoria
 
 
-Eskdale, Victoria
 
 
 
@@ -3793,9 +3738,7 @@ Eskdale, Victoria
 
 
 
-Bonegilla, Victoria
 
-Bellbridge, Victoria
 
 
 
@@ -3808,7 +3751,6 @@ Bellbridge, Victoria
 
 
 
-Thredbo, New South Wales
 
 
 
@@ -3821,27 +3763,18 @@ Thredbo, New South Wales
 
 
 
-Wyndham, New South Wales
-Pambula, New South Wales
 
 
-Tura Beach, New South Wales
-Cathcart, New South Wales
-Bibbenluke, New South Wales
 
 
-Tathra, New South Wales
 
 
 
-Bemboka, New South Wales
 
 
 
-Nimmitabel, New South Wales
 
 
-Cobargo, New South Wales
 
 
 
@@ -3859,8 +3792,75 @@ Cobargo, New South Wales
 
 
 
-Bodalla, New South Wales
-Tuross Head, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Manukau
@@ -3876,12 +3876,6 @@ Manukau
 
 
 
-Albany, New Zealand
-
-
-
-
-Warkworth, New Zealand
 
 
 
@@ -3893,17 +3887,23 @@ Warkworth, New Zealand
 
 
 
-Clevedon, New Zealand
 
 
 
 
 
-Ostend, New Zealand
 
 
 
-Colville, New Zealand
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4399,59 +4399,42 @@ Magdalena, Buenos Aires
 
 
 
-American River, South Australia
 
-Penneshaw, South Australia
 
-Kingscote, South Australia
 
-Emu Bay, South Australia
 
 
 
-Port Moorowie, South Australia
 
-Yorketown, South Australia
 
 
 
 
 
-Rapid Bay, South Australia
 
 
 
 
 
-Myponga, South Australia
-Ashbourne, South Australia
 
-Strathalbyn, South Australia
 
 
-Macclesfield, South Australia
 
 
-Bridgewater, South Australia
 
 
 
 
 
 
-Culburra, South Australia
 
 
-Meningie, South Australia
-Coonalpyn, South Australia
 
-Narrung, South Australia
 
 
 
 
 
-Peake, South Australia
 
 
 
@@ -4460,24 +4443,17 @@ Peake, South Australia
 
 
 
-Karoonda, South Australia
 
 
 
 
-Tintinara, South Australia
 
 
 
 
 
-Geranium, South Australia
 
 
-Lameroo, South Australia
-Parilla, South Australia
-Pinnaroo, South Australia
-Marama, South Australia
 
 
 
@@ -4489,83 +4465,107 @@ Marama, South Australia
 
 
 
-Panitya, Victoria
-Cowangie, Victoria
-Boinka, Victoria
-Mulcra, Victoria
 
 
 
 
-Beulah, Victoria
 
 
 
 
 
-Lascelles, Victoria
 
-Boigbeat, Victoria
 
 
 
 
 
-Nyarrin, Victoria
 
-Tempy, Victoria
-Nandaly, Victoria
 
 
 
 
-Galah, Victoria
 
 
-Kulwin, Victoria
 
 
 
 
 
-Kalpienung, Victoria
 
 
 
 
-Lalbert, Victoria
 
 
 
 
 
-Goschen, Victoria
-Ultima, Victoria
 
-Waitchie, Victoria
 
 
 
 
 
-Stony Crossing, New South Wales
 
 
-Gunbower, Victoria
-Womboota, New South Wales
 
 
 
 
-Bunnaloo, New South Wales
-Gulpa, New South Wales
 
-Caldwell, New South Wales
 
 
 
 
-Pretty Pine, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Morago
 
@@ -4579,81 +4579,48 @@ Morago
 
 
 
-Tuppal, New South Wales
 
-Finley, New South Wales
 
 
-Mairjimmy, New South Wales
 
 
-Coree, New South Wales
 
 
 
 
 
-Sloane, New South Wales
-Balldale, New South Wales
-Lowesdale, New South Wales
 
 
 
 
-Walla Walla, New South Wales
 
 
-Rand, New South Wales
 
 
 
-Pleasant Hills, New South Wales
 
-Osborne, New South Wales
 
-Cullivel, New South Wales
 
 
-Bundure, New South Wales
 
 
 
-Welaregang, New South Wales
 
 
-Talmalmo, New South Wales
 
-Munderoo, New South Wales
-Lankeys Creek, New South Wales
 
 
-Rosewood, New South Wales
-Morven, New South Wales
-Carabost, New South Wales
-Little Billabong, New South Wales
 
-Henty, New South Wales
 
-Pulletop, New South Wales
-Kyeamba, New South Wales
-Oberne, New South Wales
-The Rock, New South Wales
 
 
-Borambola, New South Wales
 
-Oura, New South Wales
 
-Wantabadgery, New South Wales
-Nangus, New South Wales
 
 
 
-Tooma, New South Wales
 
-Cabramurra, New South Wales
 
-Kiandra, New South Wales
 
 
 
@@ -4670,16 +4637,11 @@ Kiandra, New South Wales
 
 
 
-Brungle, New South Wales
-Wee Jasper, New South Wales
-Adjungbilly, New South Wales
 
 
 
-Bredbo, New South Wales
 
 
-Jerangle, New South Wales
 
 
 
@@ -4687,13 +4649,10 @@ Jerangle, New South Wales
 
 
 
-Captains Flat, New South Wales
 
-Majors Creek, New South Wales
 
 
 
-Braidwood, New South Wales
 
 
 
@@ -4702,7 +4661,6 @@ Braidwood, New South Wales
 
 
 
-Sutton, New South Wales
 
 
 
@@ -4713,15 +4671,57 @@ Sutton, New South Wales
 
 
 
-Nelligen, New South Wales
-Bawley Point, New South Wales
 
-Ulladulla, New South Wales
 
 
-Sussex Inlet, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Jervisbaaiterritorium
-Nerriga, New South Wales
+
 
 
 
@@ -5040,7 +5040,7 @@ General Arenales, Buenos Aires
 
 
 
-O'Brien, Argentina
+O'Brien
 
 
 
@@ -5238,7 +5238,7 @@ Juan Lacaze
 
 
 
-Barker, Uruguay
+
 La Horqueta
 
 
@@ -5274,7 +5274,7 @@ Villa María, San José
 
 
 
-Cardal, Uruguay
+
 
 
 
@@ -5291,22 +5291,6 @@ Veinticinco de Mayo
 
 
 
-Atlántida, Uruguay
-
-
-
-
-
-
-
-
-
-
-
-San Jacinto, Uruguay
-
-
-Montes, Uruguay
 
 
 
@@ -5326,7 +5310,23 @@ Montes, Uruguay
 
 
 
-Manantiales, Uruguay
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5448,12 +5448,10 @@ Clarkson, Eastern Cape
 
 
 
-Walpole, Western Australia
 
 
 
 
-Northcliffe, Western Australia
 
 
 
@@ -5462,9 +5460,7 @@ Northcliffe, Western Australia
 
 
 
-Deanmill, Western Australia
 
-Manjimup, Western Australia
 
 
 
@@ -5484,15 +5480,12 @@ Manjimup, Western Australia
 
 
 
-Kendenup, Western Australia
 
 
-Cranbrook, Western Australia
 
 
 
 
-Tambellup, Western Australia
 
 
 
@@ -5513,20 +5506,15 @@ Tambellup, Western Australia
 
 
 
-North Shields, South Australia
 
 
-Coffin Bay, South Australia
 
-Wangary, South Australia
 
 
 
-Yallunda Flat, South Australia
 
 
 
-Yeelanna, South Australia
 
 
 
@@ -5534,30 +5522,16 @@ Yeelanna, South Australia
 
 
 
-Warooka, South Australia
 
-Corny Point, South Australia
 
-Stansbury, South Australia
-Port Vincent, South Australia
-Minlaton, South Australia
-Curramulka, South Australia
-Port Rickaby, South Australia
 
-Pine Point, South Australia
 
-Port Victoria, South Australia
 
 
 
 
-Maitland, South Australia
-Balgowan, South Australia
 
-Arthurton, South Australia
 
-Moonta Bay, South Australia
-Paskeville, South Australia
 
 
 
@@ -5565,47 +5539,23 @@ Paskeville, South Australia
 
 
 
-Williamstown, South Australia
-Port Gawler, South Australia
-Lewiston, South Australia
-Gawler, South Australia
 
-Wasleys, South Australia
-Dublin, South Australia
-Freeling, South Australia
-Mallala, South Australia
 
-Hamley Bridge, South Australia
 
-Owen, South Australia
-Port Wakefield, South Australia
-Bowmans, South Australia
-Riverton, South Australia
-Balaklava, South Australia
 
-Whitwarta, South Australia
 
 
-Auburn, South Australia
 
-Perponda, South Australia
 
 
 
 
-Palmer, South Australia
 
-Copeville, South Australia
 
 
 
-Nildottie, South Australia
 
-Sedan, South Australia
-Swan Reach, South Australia
-Keyneton, South Australia
 
-Nuriootpa, South Australia
 
 
 
@@ -5614,33 +5564,83 @@ Nuriootpa, South Australia
 
 
 
-Waikerie, South Australia
-Sutherlands, South Australia
-Bower, South Australia
 
-Cadell, South Australia
-Morgan, South Australia
 
 
 
-Sandalwood, South Australia
-Peebinga, South Australia
 
 
-Mindarie, South Australia
 
-Wanbi, South Australia
-Alawoona, South Australia
-Paruna, South Australia
 
 
 
 
-Taplan, South Australia
 
 
 
-Loxton, South Australia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5656,26 +5656,15 @@ Kingston-On-Murray
 
 
 
-Morkalla, Victoria
-Merrinee, Victoria
-Cullulleraine, Victoria
 
 
 
-Bolton, Victoria
-Winnambool, Victoria
-Annuello, Victoria
 
-Wemen, Victoria
-Hattah, Victoria
-Bannerton, Victoria
 
 
 
 
 
-Carwarp, Victoria
-Iraak, Victoria
 
 
 
@@ -5684,16 +5673,13 @@ Iraak, Victoria
 
 
 
-Kooloonong, Victoria
 
 
 
 
 
 
-Maude, New South Wales
 
-Oxley, New South Wales
 
 
 
@@ -5701,13 +5687,10 @@ Oxley, New South Wales
 
 
 
-Warburn, New South Wales
 
-Galore, New South Wales
 
 
 
-Sandigo, New South Wales
 
 
 
@@ -5719,33 +5702,23 @@ Sandigo, New South Wales
 
 
 
-Willbriggie, New South Wales
-Colinroobie, New South Wales
 
 
 
-Kamarah, New South Wales
 
 
 
-Garoolgan, New South Wales
 
-Yalgogrin South, New South Wales
 
 
 
-Eurongilly, New South Wales
 
-Old Junee, New South Wales
 
 
 
 
 
-Rannock, New South Wales
-Dirnaseer, New South Wales
 
-Sebastopol, New South Wales
 
 
 
@@ -5760,34 +5733,25 @@ Sebastopol, New South Wales
 
 
 
-Burrinjuck, New South Wales
 
 
 
 
 
-Jugiong, New South Wales
-Bookham, New South Wales
-Muttama, New South Wales
 
-Bowning, New South Wales
 
 
 
-Galong, New South Wales
 
 
 
 
 
-Wombat, New South Wales
 
 
-Murringo, New South Wales
 
 
 
-Bendick Murrell, New South Wales
 
 
 
@@ -5801,19 +5765,16 @@ Bendick Murrell, New South Wales
 
 
 
-Dalton, New South Wales
 
 
 
 
 
-Bevendale, New South Wales
 
 
 
 
 
-Binda, New South Wales
 
 
 
@@ -5822,37 +5783,76 @@ Binda, New South Wales
 
 
 
-Bigga, New South Wales
 
-Callala Bay, New South Wales
 
 
-Nowra, New South Wales
-Shoalhaven Heads, New South Wales
 
-Berry, New South Wales
 
-Marulan, New South Wales
 
 
-Robertson, New South Wales
 
 
 
 
 
-High Range, New South Wales
 
 
-Bargo, New South Wales
 
-Wilton, New South Wales
-Tahmoor, New South Wales
 
 
 
 
-Oakdale, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6353,7 +6353,6 @@ Acebal
 
 
 
-Andresito, Uruguay
 
 
 
@@ -6394,7 +6393,8 @@ Andresito, Uruguay
 
 
 
-José Batlle y Ordóñez, Uruguay
+
+
 
 Sarandí del Yí
 
@@ -6417,7 +6417,7 @@ Sarandí del Yí
 
 
 
-José Pedro Varela, Uruguay
+
 
 
 
@@ -6648,7 +6648,7 @@ Colchester, Eastern Cape
 
 
 
-Enon, South Africa
+
 
 
 
@@ -6699,18 +6699,6 @@ Hamburg, Eastern Cape
 
 KuGompo City
 
-Nannup, Western Australia
-
-
-
-
-
-
-
-
-Jarrahwood, Western Australia
-
-Kirup, Western Australia
 
 
 
@@ -6720,7 +6708,19 @@ Kirup, Western Australia
 
 
 
-Capel, Western Australia
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6731,12 +6731,6 @@ Capel, Western Australia
 
 Benge
 
-Harvey, Western Australia
-Bridgetown, Western Australia
-
-
-
-Boyup Brook, Western Australia
 
 
 
@@ -6764,13 +6758,19 @@ Boyup Brook, Western Australia
 
 
 
-Broomehill, Western Australia
-Kojonup, Western Australia
 
 
 
 
-Katanning, Western Australia
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6783,7 +6783,6 @@ Cartmetcup
 
 
 
-Arthur River, Western Australia
 
 
 
@@ -6798,19 +6797,15 @@ Arthur River, Western Australia
 
 
 
-Gnowangerup, Western Australia
 
 
 
-Nyabing, Western Australia
 
 
 
 
 
-Kukerin, Western Australia
 
-Tarin Rock, Western Australia
 
 
 
@@ -6824,21 +6819,17 @@ Tarin Rock, Western Australia
 
 
 
-Hopetoun, Western Australia
 
 
 
 
-Munglinup, Western Australia
 
 
 
-Ravensthorpe, Western Australia
 
 
 
 
-Dalyup, Western Australia
 
 
 
@@ -6860,7 +6851,6 @@ Dalyup, Western Australia
 
 
 
-Elliston, South Australia
 
 
 
@@ -6888,20 +6878,16 @@ Elliston, South Australia
 
 
 
-Warramboo, South Australia
 
 
 
 
-Wudinna, South Australia
 
-Wharminda, South Australia
 
 
 
 
 
-Rudall, South Australia
 
 
 
@@ -6916,16 +6902,12 @@ Rudall, South Australia
 
 
 
-Kimba, South Australia
 
 
 
 
-Wallaroo, South Australia
 
-Tickera, South Australia
 
-Lucky Bay, South Australia
 
 
 
@@ -6936,38 +6918,27 @@ Lucky Bay, South Australia
 
 
 
-Lochiel, South Australia
 
 
-Blyth, South Australia
-Clare, South Australia
 
-Stanley Flat, South Australia
-Snowtown, South Australia
 
-Brinkworth, South Australia
 
 
 
 
 
 
-Spalding, South Australia
 
 
-Hallett, South Australia
 
 
 
-Gladstone, South Australia
 
 
-Laura, South Australia
 
 
 
 
-Wirrabara, South Australia
 
 
 
@@ -7000,16 +6971,11 @@ Wirrabara, South Australia
 
 
 
-Mossgiel, New South Wales
 
 
-Langtree, New South Wales
 
-Hillston, New South Wales
 
 
-Roto, New South Wales
-Trida, New South Wales
 
 
 
@@ -7034,7 +7000,6 @@ Trida, New South Wales
 
 
 
-Lake Cargelligo, New South Wales
 
 
 
@@ -7062,7 +7027,6 @@ Lake Cargelligo, New South Wales
 
 
 
-Ootha, New South Wales
 
 
 
@@ -7070,7 +7034,6 @@ Ootha, New South Wales
 
 
 
-Darbys Falls, New South Wales
 
 
 
@@ -7092,10 +7055,8 @@ Darbys Falls, New South Wales
 
 
 
-Cudal, New South Wales
 
 
-Manildra, New South Wales
 
 
 
@@ -7111,19 +7072,13 @@ Manildra, New South Wales
 
 
 
-Neville, New South Wales
-Rockley, New South Wales
 
-Lyndhurst, New South Wales
 
-Newbridge, New South Wales
 
 
-Tarana, New South Wales
 
 
 
-Spring Hill, New South Wales
 
 
 
@@ -7132,7 +7087,6 @@ Spring Hill, New South Wales
 
 
 
-Mullion Creek, New South Wales
 
 
 
@@ -7141,24 +7095,15 @@ Mullion Creek, New South Wales
 
 
 
-Blaxland, New South Wales
 
 
 
 
 
-Wilberforce, New South Wales
-Hartley Vale, New South Wales
-Bilpin, New South Wales
 
-Leets Vale, New South Wales
 
-Lower Macdonald, New South Wales
 
-Central Macdonald, New South Wales
-Cullen Bullen, New South Wales
 
-Mellong, New South Wales
 
 
 
@@ -7167,7 +7112,62 @@ Mellong, New South Wales
 
 
 
-Brooklyn, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7707,7 +7707,7 @@ La Constancia
 
 
 
-Chamberlain, Uruguay
+
 
 
 
@@ -7967,7 +7967,7 @@ Willowvale, Eastern Cape
 
 
 
-Meelon, Western Australia
+
 
 
 
@@ -7984,13 +7984,10 @@ Kwinana Beach
 
 
 
-Ranford, Western Australia
 
 
 
 
-Dwellingup, Western Australia
-Wandering, Western Australia
 
 
 
@@ -8007,15 +8004,12 @@ Wandering, Western Australia
 
 
 
-Tincurrin, Western Australia
 
 
-Narrogin, Western Australia
 
 
 
 
-Wickepin, Western Australia
 
 
 
@@ -8024,14 +8018,11 @@ Wickepin, Western Australia
 
 
 
-Pingelly, Western Australia
 
 
 
-Aldersyde, Western Australia
 
 
-Corrigin, Western Australia
 
 
 
@@ -8060,7 +8051,6 @@ Corrigin, Western Australia
 
 
 
-Karlgarin, Western Australia
 
 
 
@@ -8081,21 +8071,17 @@ Karlgarin, Western Australia
 
 
 
-Salmon Gums, Western Australia
 
 
 
 
 
-Norseman, Western Australia
 
-Caiguna, Western Australia
 
 
 
 
 
-Thevenard, South Australia
 
 
 
@@ -8103,7 +8089,21 @@ Thevenard, South Australia
 
 
 
-Streaky Bay, South Australia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8129,7 +8129,6 @@ Perlubie Landing
 
 
 
-Minnipa, South Australia
 
 
 
@@ -8141,7 +8140,6 @@ Minnipa, South Australia
 
 
 
-Iron Baron, South Australia
 
 
 
@@ -8161,13 +8159,11 @@ Iron Baron, South Australia
 
 
 
-Melrose, South Australia
 
 
 
 
 
-Morchard, South Australia
 
 
 
@@ -8194,13 +8190,10 @@ Morchard, South Australia
 
 
 
-Nackara, South Australia
-Paratoo, South Australia
 
 
 
 
-Mannahill, South Australia
 
 
 
@@ -8211,7 +8204,6 @@ Mannahill, South Australia
 
 
 
-Cockburn, South Australia
 
 
 
@@ -8219,11 +8211,8 @@ Cockburn, South Australia
 
 
 
-Ivanhoe, New South Wales
 
 
-Mount Hope, New South Wales
-Bundure, New South Wales
 
 
 
@@ -8259,16 +8248,13 @@ Bundure, New South Wales
 
 
 
-Trundle, New South Wales
 
 
-Fifield, New South Wales
 
 
 
 
 
-Tullamore, New South Wales
 
 
 
@@ -8276,19 +8262,14 @@ Tullamore, New South Wales
 
 
 
-Albert, New South Wales
 
-Tottenham, New South Wales
 
 
 
-Alectown, New South Wales
 
 
 
 
-Yeoval, New South Wales
-Peak Hill, New South Wales
 
 
 
@@ -8299,14 +8280,10 @@ Peak Hill, New South Wales
 
 
 
-Geurie, New South Wales
-Wongarbon, New South Wales
 
 
-Minore, New South Wales
 
 
-Ballimore, New South Wales
 
 
 
@@ -8319,11 +8296,8 @@ Ballimore, New South Wales
 
 
 
-Rylstone, New South Wales
-Mumbil, New South Wales
 
 
-Lue, New South Wales
 
 
 
@@ -8333,7 +8307,6 @@ Lue, New South Wales
 
 
 
-Goolma, New South Wales
 
 
 
@@ -8344,12 +8317,9 @@ Goolma, New South Wales
 
 
 
-Birriwa, New South Wales
 
 
-Dunedoo, New South Wales
 
-Putty, New South Wales
 
 
 
@@ -8360,11 +8330,9 @@ Putty, New South Wales
 
 
 
-Jerrys Plains, New South Wales
 
 
 
-Gungal, New South Wales
 
 
 
@@ -8372,8 +8340,6 @@ Gungal, New South Wales
 
 
 
-Bunnan, New South Wales
-Scone, New South Wales
 
 
 
@@ -8383,21 +8349,17 @@ Scone, New South Wales
 
 
 
-Broke, New South Wales
 
 
 
 
 
-Clarence Town, New South Wales
 
-Allworth, New South Wales
 
 
 
 
 
-Stroud, New South Wales
 
 
 
@@ -8413,16 +8375,54 @@ Stroud, New South Wales
 
 
 
-Tea Gardens, New South Wales
 
 
 
-Bulahdelah, New South Wales
 
 
-Bungwahl, New South Wales
 
-Forster, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9288,7 +9288,6 @@ Port St Johns
 
 
 
-Gingin, Western Australia
 
 
 
@@ -9297,11 +9296,8 @@ Gingin, Western Australia
 
 
 
-Lancelin, Western Australia
 
-Kalamunda, Western Australia
 
-Darlington (West-Australië)
 
 
 
@@ -9313,10 +9309,8 @@ Darlington (West-Australië)
 
 
 
-Northam, Western Australia
 
 
-Lower Chittering, Western Australia
 
 
 
@@ -9352,7 +9346,6 @@ Lower Chittering, Western Australia
 
 
 
-Tammin, Western Australia
 
 
 
@@ -9413,11 +9406,18 @@ Tammin, Western Australia
 
 
 
-Yellowdine, Western Australia
 
 
 
-Southern Cross, Western Australia
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9448,35 +9448,26 @@ Bullabulling
 
 
 
-Fowlers Bay, South Australia
-Coorabie, South Australia
 
 
-Nundroo, South Australia
 
 
 
 
-Penong, South Australia
 
 
-Pimba, South Australia
-Woomera, South Australia
 
 
-Hawker, South Australia
 
 
 
 
 
-Parachilna, South Australia
 
 
 
 
 
-Silverton, New South Wales
 
 
 
@@ -9489,9 +9480,7 @@ Silverton, New South Wales
 
 
 
-Coolabah, New South Wales
 
-Nevertire, New South Wales
 
 
 
@@ -9509,7 +9498,6 @@ Nevertire, New South Wales
 
 
 
-Collie, New South Wales
 
 
 
@@ -9529,9 +9517,7 @@ Collie, New South Wales
 
 
 
-Merrygoen, New South Wales
 
-Mendooran, New South Wales
 
 
 
@@ -9540,14 +9526,11 @@ Mendooran, New South Wales
 
 
 
-Binnaway, New South Wales
 
-Premer, New South Wales
 
 
 
 
-Tambar Springs, New South Wales
 
 
 
@@ -9562,17 +9545,13 @@ Tambar Springs, New South Wales
 
 
 
-Willow Tree, New South Wales
 
-Wallabadah, New South Wales
 
 
 
 
 
-Werris Creek, New South Wales
 
-Breeza, New South Wales
 
 
 
@@ -9584,30 +9563,21 @@ Breeza, New South Wales
 
 
 
-Ellerston, New South Wales
 
 
 
 
 
-Hanging Rock, New South Wales
-Nundle, New South Wales
 
 
 
 
 
 
-Weabonga, New South Wales
 
-Limbri, New South Wales
 
 
-Old Bar, New South Wales
-Taree, New South Wales
 
-Harrington, New South Wales
-Wingham, New South Wales
 
 
 
@@ -9615,24 +9585,54 @@ Wingham, New South Wales
 
 
 
-Herons Creek, New South Wales
-Bonny Hills, New South Wales
 
-Ellenborough, New South Wales
 
 
 
-Telegraph Point, New South Wales
 
 
 
 
-Kundabung, New South Wales
-Crescent Head, New South Wales
 
 
 
-Smithtown, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Lord Howe-eiland
 
 
@@ -10010,7 +10010,7 @@ Arrufó
 
 
 
-Belén, Uruguay
+
 
 
 
@@ -10040,7 +10040,7 @@ Mones Quintela
 Estación Libertad
 
 
-Sequeira, Uruguay
+Sequeira
 
 
 
@@ -10494,7 +10494,7 @@ Tabankulu
 
 
 
-Cedarville, South Africa
+
 
 
 
@@ -10545,10 +10545,8 @@ Scottsburgh
 
 
 
-Cervantes, Western Australia
 
 
-Jurien Bay, Western Australia
 
 
 
@@ -10587,7 +10585,6 @@ Jurien Bay, Western Australia
 
 
 
-Koorda, Western Australia
 
 
 
@@ -10598,7 +10595,6 @@ Koorda, Western Australia
 
 
 
-Beacon, Western Australia
 
 
 
@@ -10616,7 +10612,6 @@ Beacon, Western Australia
 
 
 
-Koolyanobbing, Western Australia
 
 
 
@@ -10651,8 +10646,6 @@ Koolyanobbing, Western Australia
 
 
 
-station Loongana
-Forrest, Western Australia
 
 
 
@@ -10661,55 +10654,36 @@ Forrest, Western Australia
 
 
 
-Tarcoola, South Australia
 
-Glendambo, South Australia
 
-Roxby Downs, South Australia
 
-Andamooka, South Australia
 
 
 
 
 
-Lyndhurst, South Australia
-Farina, South Australia
 
 
 
-Tilpa, New South Wales
 
-Louth, New South Wales
 
 
 
-Byrock, New South Wales
 
 
 
 
-Quambone, New South Wales
 
-Carinda, New South Wales
 
 
 
 
 
-Gwabegar, New South Wales
-Come By Chance, New South Wales
-Pilliga, New South Wales
-Burren Junction, New South Wales
 
-Cryon, New South Wales
 
 
-Baradine, New South Wales
 
-Kenebri, New South Wales
 
-Baan Baa, New South Wales
 
 
 
@@ -10718,19 +10692,17 @@ Baan Baa, New South Wales
 
 
 
-Edgeroi, New South Wales
 
 
 
 
 
-Somerton, New South Wales
 
+Come By Chance
 
 
 
 
-Manilla, New South Wales
 
 
 
@@ -10748,26 +10720,21 @@ Manilla, New South Wales
 
 
 
-Upper Horton, New South Wales
 
 
 
-Woolbrook, New South Wales
 
 
 
 
 
 
-Rocky River, New South Wales
 
 
 
 
 
-Yarrowyck, New South Wales
 
-Dumaresq, New South Wales
 
 
 
@@ -10775,14 +10742,13 @@ Dumaresq, New South Wales
 
 
 
-Bundarra, New South Wales
-Llangothlin, New South Wales
 
 
 
 
 
 
+Upper Horton
 
 
 
@@ -10791,7 +10757,6 @@ Llangothlin, New South Wales
 
 
 
-Bowraville, New South Wales
 
 
 
@@ -10808,12 +10773,47 @@ Bowraville, New South Wales
 
 
 
-Nambucca Heads, New South Wales
 
 
 
-Nana Glen, New South Wales
-Woolgoolga, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11770,7 +11770,6 @@ Gingindlovu
 
 
 
-Dongara, Western Australia
 
 
 
@@ -11785,12 +11784,13 @@ Dongara, Western Australia
 
 
 
-Mingenew, Western Australia
 
 
 
 
-Buntine, Western Australia
+
+
+
 
 
 
@@ -11828,8 +11828,8 @@ Yarri
 
 
 
-Milparinka, New South Wales
-Tibooburra, New South Wales
+
+
 
 
 
@@ -11846,60 +11846,41 @@ Tibooburra, New South Wales
 Angledool
 
 
-Rowena, New South Wales
-Merrywinebone, New South Wales
 
 
 
 
 
-Bellata, New South Wales
 
-Gurley, New South Wales
 
 
 
 
 
-Ashley, New South Wales
-Garah, New South Wales
-Neeworra, New South Wales
-Weemelah, New South Wales
 
 
 
 
 
 
-Bingara, New South Wales
 
 
 
 
-Delungra, New South Wales
 
-Gravesend, New South Wales
 
-Biniguy, New South Wales
 
 
-Graman, New South Wales
 
 
 
 
-Coolatai, New South Wales
 
-Croppa Creek, New South Wales
 
 
 
 
-Glencoe, New South Wales
-Gilgai, New South Wales
 
-Elsmore, New South Wales
-Red Range, New South Wales
 
 
 
@@ -11907,31 +11888,23 @@ Red Range, New South Wales
 
 
 
-Wellingrove, New South Wales
-Dundee, New South Wales
 
 
 
-Deepwater, New South Wales
-Ashford, New South Wales
 
-Torrington, New South Wales
 
-Bolivia, New South Wales
 
 
 
 
 
 
-Bonshaw, New South Wales
 
 
 
 
 
 
-Coutts Crossing, New South Wales
 
 
 
@@ -11945,9 +11918,6 @@ Coutts Crossing, New South Wales
 
 
 
-Whiporie, New South Wales
-Sandy Flat, New South Wales
-Baryulgil, New South Wales
 
 
 
@@ -11957,18 +11927,48 @@ Baryulgil, New South Wales
 
 
 
-Red Rock, New South Wales
 
 
 
 
 
-Lawrence, New South Wales
 
 
 
-Woombah, New South Wales
-New Italy, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12289,7 +12289,7 @@ Santa Lucía, Corrientes
 
 
 
-Chavarría, Argentina
+
 
 
 
@@ -13048,7 +13048,6 @@ Kwambonambi
 
 
 
-Gregory, Western Australia
 
 
 
@@ -13072,15 +13071,6 @@ Gregory, Western Australia
 
 
 
-Mount Magnet, Western Australia
-
-
-
-
-
-
-
-Leonora, Western Australia
 
 
 
@@ -13090,11 +13080,21 @@ Leonora, Western Australia
 
 
 
-William Creek, South Australia
 
 
 
-Moomba, South Australia
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13118,7 +13118,6 @@ Moomba, South Australia
 St George
 
 
-Boomi, New South Wales
 
 
 
@@ -13127,8 +13126,9 @@ Boomi, New South Wales
 
 
 
-North Star, New South Wales
-Yetman, New South Wales
+
+
+
 
 
 
@@ -13172,25 +13172,6 @@ Texas
 
 
 
-Drake, New South Wales
-
-Tabulam, New South Wales
-
-
-
-Bonalbo, New South Wales
-
-
-Liston, New South Wales
-
-
-
-
-
-
-
-
-Woodenbong, New South Wales
 
 
 
@@ -13205,11 +13186,6 @@ Woodenbong, New South Wales
 
 
 
-Coraki, New South Wales
-Wardell, New South Wales
-Casino, New South Wales
-
-Alstonville, New South Wales
 
 
 
@@ -13218,15 +13194,39 @@ Alstonville, New South Wales
 
 
 
-Ocean Shores, New South Wales
 
 
 
 
 
-Broadwater, New South Wales
 
-Tweed Heads, New South Wales
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13743,7 +13743,7 @@ San José, Misiones
 
 
 
-Trinidad, Paraguay
+
 
 
 
@@ -14355,7 +14355,6 @@ Schweizer Reneke
 
 
 
-Kalbarri, Western Australia
 
 
 
@@ -14365,20 +14364,21 @@ Kalbarri, Western Australia
 
 
 
-Sandstone, Western Australia
-
-Leinster, Western Australia
-Cosmo Newbery, Western Australia
-
-
-Mintabie, South Australia
 
 
 
 
 
 
-Innamincka, South Australia
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15689,10 +15689,6 @@ Ponta do Ouro
 
 
 
-Paroo, Western Australia
-
-
-Wiluna, Western Australia
 
 
 
@@ -15704,7 +15700,11 @@ Wiluna, Western Australia
 
 
 
-Chandler, South Australia
+
+
+
+
+
 
 
 
@@ -16199,7 +16199,7 @@ Nueva Colombia District
 
 Tebicuary Mí
 
-La Colmena, Paraguay
+
 
 
 
@@ -18164,7 +18164,7 @@ Chokwe
 
 
 
-Zavala, Mozambique
+Zavala
 
 
 
@@ -18832,7 +18832,6 @@ Ingeniero Juárez
 
 Nueva Germania
 
-Lima, Paraguay
 
 
 
@@ -18978,7 +18977,8 @@ Lima, Paraguay
 
 
 
-Tapejara (ort i Brasilien, Paraná, Tapejara, lat -23,73, long -52,87)
+
+
 
 
 
@@ -19726,7 +19726,6 @@ Modjajiskloof
 
 
 
-Maxixe, Mozambique
 
 
 
@@ -19921,12 +19920,10 @@ Maxixe, Mozambique
 
 
 
-Coral Bay, Western Australia
 
 
 
 
-Newman, Western Australia
 
 
 
@@ -20230,7 +20227,10 @@ Newman, Western Australia
 
 
 
-Bermejo, Bolivia
+
+
+
+
 
 
 
@@ -23008,7 +23008,7 @@ Kobojango
 
 
 
-Triangle, Zimbabwe
+
 
 
 
@@ -23353,9 +23353,6 @@ Behisatra
 
 
 
-Exmouth, Western Australia
-Onslow, Western Australia
-Pannawonica, Western Australia
 
 
 
@@ -23369,7 +23366,10 @@ Pannawonica, Western Australia
 
 
 
-Marble Bar, Western Australia
+
+
+
+
 
 
 
@@ -24600,7 +24600,6 @@ Komana
 
 
 Dukwi
-Sowa, Botswana
 
 
 
@@ -24647,7 +24646,8 @@ Sowa, Botswana
 
 
 
-Figtree, Zimbabwe
+
+
 
 
 
@@ -25039,22 +25039,22 @@ Baie-du-Tombeau
 
 
 
-Karratha, Western Australia
 
 
 
-Roebourne, Western Australia
-Wickham, Western Australia
 
 
 
-Goldsworthy, Western Australia
+
+
+
+
 
 
 
 
 Balgo
-Mulan Community, Western Australia
+Mulan Community
 
 
 
@@ -26211,7 +26211,7 @@ Mayor Pablo Lagerenza
 
 
 
-Chatsworth, Zimbabwe
+
 
 
 
@@ -26255,7 +26255,7 @@ Dorowa
 
 
 
-Cashel, Zimbabwe
+
 
 
 
@@ -26658,7 +26658,7 @@ Bemahatazana
 
 Tuapa
 
-Amuri, Cook Islands
+
 
 
 
@@ -27721,7 +27721,7 @@ Kamativi
 
 
 
-Nkayi, Zimbabwe
+
 
 
 
@@ -27742,38 +27742,6 @@ Munyati
 
 
 
-Golden Valley, Zimbabwe
-
-
-Chakari, Zimbabwe
-
-
-
-
-
-
-
-
-
-
-Beatrice, Zimbabwe
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Wilton, Zimbabwe
 
 
 
@@ -27791,7 +27759,6 @@ Wilton, Zimbabwe
 
 
 
-Manica, Mozambique
 
 
 
@@ -27804,8 +27771,41 @@ Manica, Mozambique
 
 
 
-Headlands, Zimbabwe
-Nyanga, Zimbabwe
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -28163,16 +28163,7 @@ Brickaville
 
 
 Kadjina
-Yungngora Community, Western Australia
-
-
-
-
-
-
-
-
-Fitzroy Crossing, Western Australia
+Yungngora Community
 
 
 
@@ -28184,7 +28175,16 @@ Fitzroy Crossing, Western Australia
 
 
 
-Halls Creek, Western Australia
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -28580,7 +28580,7 @@ Vila Vila
 
 
 
-Santa Rosa, Bolivia
+Santa Rosa
 
 
 
@@ -29639,10 +29639,10 @@ Binga village
 
 
 
-Trelawney, Zimbabwe
 
-Banket, Zimbabwe
-Concession, Zimbabwe
+
+
+
 
 
 Lion's Den
@@ -29758,7 +29758,7 @@ Lion's Den
 
 
 
-Caia, Mozambique
+
 
 
 
@@ -31088,7 +31088,7 @@ Torixoréu
 
 
 
-Gama, Federal District
+
 
 
 
@@ -31704,7 +31704,6 @@ Yona
 
 
 
-Mwami, Zimbabwe
 
 
 
@@ -31733,9 +31732,10 @@ Mwami, Zimbabwe
 
 
 
-Mount Darwin, Zimbabwe
 
-Centenary, Zimbabwe
+
+
+
 
 
 
@@ -32268,8 +32268,8 @@ Mananara Nord
 
 
 
-Beagle Bay (Kimberley)
-Lombadina, Western Australia
+
+
 
 
 
@@ -33197,7 +33197,7 @@ Ascención de Guarayos
 
 
 
-Guará (Federaal District)
+
 
 
 
@@ -33210,7 +33210,6 @@ Brasilia
 
 
 
-Planaltina, Federal District
 
 
 
@@ -33485,7 +33484,8 @@ Planaltina, Federal District
 
 
 
-Sacomar, Angola
+
+
 
 
 
@@ -34576,7 +34576,7 @@ Port Olry
 Siumu
 'Amanave
 
-Aua, American Samoa
+Aua
 
 
 Ofu-Olosega
@@ -36610,7 +36610,7 @@ Numbulwar
 
 
 
-Musgrave, Queensland
+
 
 
 
@@ -36653,7 +36653,7 @@ Matâ'utu
 
 Lepuia'i
 
-Taga, Samoa
+
 
 Satupa'itea
 
@@ -36665,7 +36665,7 @@ Fai'a'ai
 
 Aopo
 
-Asau, Samoa
+
 
 
 
@@ -38391,7 +38391,7 @@ Andoany
 
 Vohemar
 
-Rakula (plaats)
+
 
 
 
@@ -42619,7 +42619,7 @@ Ji-Paraná
 
 
 
-Capela (ort i Brasilien, Sergipe, Capela, lat -10,50, long -37,05)
+
 
 
 
@@ -43457,7 +43457,7 @@ Jadotstad
 
 
 
-Nachingwea, Tanzania
+
 
 
 
@@ -43707,7 +43707,7 @@ Baadale
 
 
 
-Lata, Solomon Islands
+
 
 
 
@@ -45080,7 +45080,7 @@ Cuango
 
 
 
-Kilwa, Democratic Republic of the Congo
+
 
 
 
@@ -48102,7 +48102,7 @@ Baucau
 
 
 
-Noro, Solomon Islands
+
 
 
 
@@ -48586,7 +48586,6 @@ Pau-d'Arco
 
 
 
-Santa Luzia (ort i Brasilien, Maranhão, Riachão)
 
 
 
@@ -48758,7 +48757,6 @@ Santa Luzia (ort i Brasilien, Maranhão, Riachão)
 
 
 
-Trindade (ort i Brasilien, Pernambuco, Trindade, lat -7,76, long -40,27)
 
 
 
@@ -48969,7 +48967,6 @@ Trindade (ort i Brasilien, Pernambuco, Trindade, lat -7,76, long -40,27)
 
 
 
-Bom Jardim (ort i Brasilien, Pernambuco, Bom Jardim)
 
 
 
@@ -49024,7 +49021,10 @@ Bom Jardim (ort i Brasilien, Pernambuco, Bom Jardim)
 
 
 
-Conde (ort i Brasilien, Paraíba, Conde, lat -7,26, long -34,91)
+
+
+
+
 
 
 
@@ -49606,7 +49606,7 @@ Kangola
 
 
 
-Manono, Democratic Republic of the Congo
+
 
 
 
@@ -51422,7 +51422,7 @@ Eldorado do Carajás
 
 
 
-São Bento (ort i Brasilien, Paraíba, Catolé do Rocha)
+
 
 
 
@@ -52201,7 +52201,7 @@ Kasongo Lunda
 
 
 
-Karema, Tanzania
+
 
 
 
@@ -53104,7 +53104,7 @@ Tanahmerah
 
 
 
-Buin, Papua New Guinea
+
 
 
 
@@ -54495,7 +54495,6 @@ Noqui
 
 
 
-Demba, Democratic Republic of the Congo
 
 
 
@@ -54605,7 +54604,8 @@ Demba, Democratic Republic of the Congo
 
 
 
-Lubao, Democratic Republic of the Congo
+
+
 
 
 
@@ -55052,7 +55052,7 @@ Chake-Chake
 
 
 
-Liwa, Indonesia
+
 
 
 
@@ -56546,7 +56546,7 @@ Buco-Zau
 
 
 
-Kayes, Republic of the Congo
+
 
 
 
@@ -57610,7 +57610,7 @@ La Passe, La Digue
 
 
 
-Sengkang, Indonesia
+
 
 
 
@@ -58706,7 +58706,6 @@ Raimundo Nina Rodrigues
 
 
 
-Cocal (ort i Brasilien, Piauí, Cocal)
 
 
 
@@ -58817,7 +58816,8 @@ Cocal (ort i Brasilien, Piauí, Cocal)
 
 
 
-São Gonçalo do Amarante (ort i Brasilien, Ceará, São Gonçalo do Amarante, lat -3,61, long -38,97)
+
+
 
 
 
@@ -59652,7 +59652,7 @@ King'ori
 
 
 
-Kahe, Tanzania
+
 
 
 
@@ -60271,7 +60271,7 @@ Afang Defol
 
 
 
-Lobo, Indonesia
+
 
 
 
@@ -61483,7 +61483,7 @@ Divénié
 
 
 
-Kutu, Democratic Republic of the Congo
+
 
 
 
@@ -62905,7 +62905,7 @@ Roreti
 
 
 
-Agua Blanca, Ecuador
+
 
 
 
@@ -63035,7 +63035,7 @@ San Miguel de Salcedo
 
 
 
-Ahuano, Ecuador
+
 
 
 
@@ -63769,7 +63769,7 @@ Lekoni
 
 
 
-Oyo, Republic of the Congo
+
 
 
 
@@ -65392,7 +65392,7 @@ Santo Domingo
 
 
 
-El Chaco, Ecuador
+
 
 
 
@@ -67280,7 +67280,7 @@ Padang Panjang
 
 
 
-Mega, Indonesia
+
 
 
 
@@ -68510,7 +68510,7 @@ Bunyala
 
 
 
-Luanda, Kenya
+
 
 
 
@@ -69741,11 +69741,11 @@ Pracuuba
 
 
 
-Porto Real, São Tomé and Príncipe
 
 
 
-Cogo, Equatorial Guinea
+
+
 
 
 
@@ -71691,7 +71691,7 @@ Olamze
 
 
 
-Oveng, Cameroon
+
 
 
 
@@ -72263,7 +72263,7 @@ Wamba, Haut-Uele District
 
 
 
-Aru, Democratic Republic of the Congo
+
 
 
 
@@ -73521,7 +73521,7 @@ Saint-Georges-de-l'Oyapock
 
 
 
-Moka, Equatorial Guinea
+Moka
 
 
 
@@ -73529,7 +73529,7 @@ Moka, Equatorial Guinea
 
 
 
-Rebola, Equatorial Guinea
+
 
 
 
@@ -73655,7 +73655,7 @@ Rebola, Equatorial Guinea
 
 
 
-Soa, Cameroon
+Soa
 
 
 
@@ -73989,7 +73989,6 @@ Abong-Mbang
 
 
 
-Bondo, Democratic Republic of the Congo
 
 
 
@@ -74177,7 +74176,8 @@ Bondo, Democratic Republic of the Congo
 
 
 
-Dungu, Democratic Republic of the Congo
+
+
 
 
 
@@ -75548,7 +75548,7 @@ Mainsi
 
 
 
-Kaw, French Guiana
+
 
 
 
@@ -75625,7 +75625,7 @@ Pleebo
 
 
 
-Grabo, Ivory Coast
+
 
 
 
@@ -75732,7 +75732,7 @@ Beku
 
 
 
-Bonny, Nigeria
+
 
 
 
@@ -75836,7 +75836,7 @@ Buéa
 
 
 
-Mbanga, Cameroon
+
 
 
 
@@ -75918,7 +75918,7 @@ Big Bekondo
 
 
 Evodoula
-Esse, Cameroon
+Esse
 
 
 
@@ -75933,7 +75933,7 @@ Esse, Cameroon
 
 
 
-Sa'a, Cameroon
+Sa'a
 
 
 
@@ -76216,12 +76216,12 @@ Ombessa
 
 
 
-Pissa, Central African Republic
 
 
 
 
-Karawa, Central African Republic
+
+
 
 Gbokopeteme
 
@@ -76257,7 +76257,6 @@ Gbokopeteme
 
 
 
-Damara, Central African Republic
 
 
 
@@ -76269,7 +76268,8 @@ Damara, Central African Republic
 
 
 
-Lombo, Democratic Republic of the Congo
+
+
 
 
 
@@ -76387,7 +76387,7 @@ Ouango, Mbomou
 
 
 
-Gambo, Central African Republic
+
 
 
 
@@ -76768,7 +76768,7 @@ Omorate
 
 
 
-Mega, Ethiopia
+Mega
 
 
 
@@ -77176,7 +77176,7 @@ Changkat Jering
 
 
 
-Ringlet, Malaysia
+
 
 
 
@@ -78201,7 +78201,7 @@ Grand Lahou
 
 
 
-Sago, Ivory Coast
+
 
 
 
@@ -78357,7 +78357,7 @@ Ahigbé-Koffikro
 
 
 
-Yaou, Ivory Coast
+
 
 
 
@@ -78813,7 +78813,6 @@ Uga, Anambra State Nigeria
 
 
 
-Melong, Cameroon
 
 
 
@@ -78873,7 +78872,8 @@ Melong, Cameroon
 
 
 
-Bana, Cameroon
+
+
 Kékem
 
 
@@ -78917,7 +78917,7 @@ Kékem
 
 
 
-Bali, Cameroon
+
 
 
 
@@ -79470,7 +79470,7 @@ Tumbura
 
 
 
-Lafon, South Sudan
+
 
 
 
@@ -80978,7 +80978,7 @@ Duékoué
 
 
 
-Zou, Ivory Coast
+
 
 
 
@@ -81985,12 +81985,12 @@ Obolo-Eke
 
 
 
-Bafut, Cameroon
+
 
 
 
 Mbiame
-Belo, Cameroon
+
 
 
 
@@ -82064,9 +82064,9 @@ Nkambé
 
 
 
-Gembu, Nigeria
 
-Banyo, Cameroon
+
+
 
 
 
@@ -82663,7 +82663,7 @@ Chencha
 
 
 
-Sodo (Ethiopië)
+Sodo
 
 
 
@@ -82673,7 +82673,7 @@ Sodo (Ethiopië)
 Boditi
 
 
-Kele, Ethiopia
+
 
 
 
@@ -82725,7 +82725,6 @@ Hagere Selam
 
 
 
-Dodola, Ethiopia
 
 
 
@@ -82781,7 +82780,8 @@ Dodola, Ethiopia
 
 
 
-Imi, Ethiopia
+
+Imi
 
 
 
@@ -82866,7 +82866,7 @@ Shilavo
 
 
 
-Werder, Ethiopia
+Werder
 
 
 
@@ -83004,7 +83004,7 @@ Horana
 
 
 
-Hatton, Sri Lanka
+
 Hanwella
 
 
@@ -84276,7 +84276,7 @@ Santa Rosa
 
 
 
-Zimmi, Sierra Leone
+
 
 
 
@@ -85219,7 +85219,7 @@ Ife
 
 
 Ilesha
-Iwo, Nigeria
+
 Effon-Alaiye
 
 
@@ -85255,7 +85255,7 @@ Ota
 
 
 
-Owo, Nigeria
+
 
 
 
@@ -86216,7 +86216,7 @@ Tepi
 
 
 
-Bedadi, Ethiopia
+Bedadi
 
 
 
@@ -87035,7 +87035,7 @@ Imeong
 
 
 
-Laura, Marshall Islands
+
 
 
 
@@ -88045,11 +88045,11 @@ Barrancas del Orinoco
 
 Dublin, Banana Islands
 
-Waterloo, Sierra Leone
 
-Regent, Sierra Leone
 
-Aberdeen, Sierra Leone
+
+
+
 
 
 
@@ -88186,7 +88186,7 @@ Baiima
 
 
 
-Pendembu, Sierra Leone
+
 
 
 
@@ -88448,7 +88448,7 @@ Banankoro, Beyla
 
 
 
-Kani, Ivory Coast
+
 
 
 
@@ -88649,7 +88649,7 @@ Laoudi-Ba
 
 
 
-Kamala, Ivory Coast
+
 
 
 
@@ -88911,17 +88911,6 @@ Shaki
 
 
 
-Offa, Nigeria
-
-
-
-
-
-
-
-
-
-Ilala, Nigeria
 
 
 
@@ -88951,7 +88940,6 @@ Ilala, Nigeria
 
 
 
-Share, Nigeria
 
 
 
@@ -88965,7 +88953,19 @@ Share, Nigeria
 
 
 
-Mopa, Nigeria
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -89650,7 +89650,7 @@ Kpakpale
 
 
 
-Raga, South Sudan
+Raga
 
 
 
@@ -89792,7 +89792,7 @@ Warrap
 
 
 
-Leer, South Sudan
+
 
 
 
@@ -90067,7 +90067,7 @@ Welkite
 
 
 
-Bilo, Ethiopia
+Bilo
 
 
 
@@ -90166,7 +90166,7 @@ Wenji Gefersa
 
 
 Abomsa
-Mojo, Ethiopia
+
 
 
 
@@ -91006,9 +91006,6 @@ Gamu
 
 
 
-Jacó, Costa Rica
-
-San Marcos, Costa Rica
 
 
 
@@ -91028,12 +91025,15 @@ San Marcos, Costa Rica
 
 
 
-San Pedro, Costa Rica
 
 
 
 
-San Vicente, Costa Rica
+
+
+
+
+San Vicente
 Purral District
 
 
@@ -91072,7 +91072,7 @@ San Isidro de El General
 Pejibaye District
 
 
-Paraíso, Costa Rica
+
 
 
 
@@ -91401,7 +91401,7 @@ Cartí Sugdup
 
 
 
-La Quebrada, Venezuela
+
 
 
 
@@ -91459,7 +91459,7 @@ San Rafael de Carvajal
 
 
 
-El Playón, Venezuela
+
 
 
 
@@ -91922,7 +91922,6 @@ Aragua de Maturín
 
 
 
-Kambia, Sierra Leone
 
 
 
@@ -92000,7 +91999,8 @@ Kambia, Sierra Leone
 
 
 
-Kobaia, Sierra Leone
+
+
 
 
 
@@ -92198,7 +92198,6 @@ Tokounou
 
 
 
-Bako, Ivory Coast
 
 
 
@@ -92229,7 +92228,8 @@ Bako, Ivory Coast
 
 
 
-Samango, Ivory Coast
+
+
 
 
 
@@ -92306,7 +92306,7 @@ Gbogui
 
 
 
-Baya, Ivory Coast
+
 
 
 
@@ -92374,7 +92374,7 @@ Ouangolodougou, Côte d'Ivoire
 
 
 
-Kong, Ivory Coast
+
 
 
 
@@ -92442,7 +92442,7 @@ Massadeyirikoro
 
 
 
-Kalamon, Ivory Coast
+
 
 
 
@@ -92766,10 +92766,10 @@ N'Dali
 
 
 
-Biro, Benin
 
 
-Ina, Benin
+
+
 
 
 
@@ -93833,7 +93833,7 @@ Am Harazé
 
 
 
-Mendi, Ethiopia
+Mendi
 
 
 
@@ -94023,7 +94023,7 @@ Debre Berhan
 
 
 
-Debre Sina, Ethiopia
+Debre Sina
 
 
 
@@ -94940,7 +94940,7 @@ La Union
 
 Santa Cruz District
 
-Tamarindo, Costa Rica
+
 
 
 
@@ -95652,7 +95652,6 @@ San Antonio de Capayacuar
 
 
 Penal
-La Brea, Trinidad and Tobago
 
 
 
@@ -95670,7 +95669,8 @@ La Brea, Trinidad and Tobago
 
 
 
-Valencia, Trinidad and Tobago
+
+
 
 
 
@@ -96205,7 +96205,7 @@ Nielle
 
 
 
-Ouangolodougou, Burkina Faso
+Ouangolodougou
 Dandougou, Mangodara
 
 
@@ -96219,7 +96219,7 @@ Linguekoro
 
 
 
-Kadio, Burkina Faso
+
 
 Gouera
 
@@ -96227,7 +96227,7 @@ Gouera
 
 
 Kangounadeni
-Bombora, Burkina Faso
+
 Dandougou, Sidéradougou
 
 
@@ -96240,15 +96240,15 @@ Toumousseni
 
 
 Wolonkoto Department
-Tanga, Burkina Faso
 
 
 
-Malon, Burkina Faso
 
 
 
-Mondon, Burkina Faso
+
+
+
 
 
 
@@ -96657,7 +96657,7 @@ Jujung
 
 
 
-Basso, Benin
+
 
 
 
@@ -97502,7 +97502,7 @@ Deba Habe
 
 
 
-Biem, South Sudan
+
 
 
 
@@ -97613,7 +97613,7 @@ Asosa
 
 
 
-Menge, Ethiopia
+Menge
 
 
 
@@ -97761,7 +97761,7 @@ Debre Werq
 
 
 
-Kobo, Ethiopia
+
 
 
 
@@ -99659,7 +99659,7 @@ Tella
 
 
 
-Dialakoro, Burkina Faso
+
 
 
 
@@ -99840,7 +99840,7 @@ Koena
 
 
 
-Laro, Burkina Faso
+
 
 
 
@@ -99915,10 +99915,10 @@ Guiaro Department
 
 
 
-Kou, Burkina Faso
 
 
-Binde, Burkina Faso
+
+Binde
 
 
 
@@ -100054,7 +100054,7 @@ Logobou Department
 
 
 
-Sam, Benin
+
 
 
 
@@ -100119,7 +100119,7 @@ Angaradébou
 
 
 
-Garou, Benin
+
 
 
 
@@ -101190,7 +101190,6 @@ Kaduqli
 
 
 
-Renk, South Sudan
 
 
 
@@ -101284,7 +101283,8 @@ Renk, South Sudan
 
 
 
-Mota, Ethiopia
+
+Mota
 
 
 
@@ -101420,7 +101420,7 @@ Debre Zebit
 
 
 
-Bati, Ethiopia
+Bati
 
 
 
@@ -102133,7 +102133,7 @@ Longvek
 
 
 
-Suong, Cambodia
+
 
 
 
@@ -102452,7 +102452,7 @@ Tacloban City
 
 
 
-Poneloya, Nicaragua
+
 
 
 
@@ -102666,7 +102666,7 @@ Ceru Colorado
 
 Rincon
 Saint George's
-St. David's, Grenada
+St. David's
 
 
 
@@ -102730,7 +102730,7 @@ Thionck Essyl
 
 
 
-São Vicente, Guinea-Bissau
+São Vicente
 
 
 Mansaba
@@ -105454,7 +105454,7 @@ Uthiramerur
 
 
 
-Arani (India)
+
 
 
 Dusi
@@ -106066,7 +106066,7 @@ San Jose De Buan
 
 
 
-San Marcos, El Salvador
+
 
 
 
@@ -106091,7 +106091,7 @@ Armenia, Sonsonate
 
 
 
-Aguilares, El Salvador
+
 
 
 
@@ -106177,7 +106177,7 @@ Alianza
 
 
 
-Nueva Esparta, El Salvador
+
 
 
 
@@ -107204,7 +107204,7 @@ Zana Mogo
 
 
 
-Poka, Burkina Faso
+
 
 
 
@@ -108610,7 +108610,7 @@ Debarq
 
 
 
-Abergele, Ethiopië
+Abergele
 
 
 
@@ -112049,7 +112049,7 @@ Al-Qadarif
 
 
 
-Ameli, Eritrea
+
 
 
 
@@ -112092,7 +112092,7 @@ Aksum
 
 
 
-Rama, Ethiopia
+
 
 
 
@@ -113487,7 +113487,7 @@ Carlagan
 
 
 
-San Jose, Northern Mariana Islands
+San Jose
 
 
 
@@ -113518,7 +113518,7 @@ La Esperanza
 
 
 
-Isla San José, Pijijiapan
+
 
 
 
@@ -113541,7 +113541,7 @@ Santo Domíngo
 
 Acapeteahua
 
-Escuintla, Escuintla
+
 
 
 
@@ -114991,7 +114991,7 @@ Khartoem-Noord
 
 Elit
 
-Chibabo, Eritrea
+
 
 
 
@@ -116328,7 +116328,7 @@ San Juan Bautista lo de Soto
 
 
 
-Acatepec, Ometepec
+
 
 
 
@@ -116374,7 +116374,7 @@ Santa María Zaniza
 
 
 
-Santa María Zacatepec, Oaxaca
+Santa María Zacatepec
 
 
 
@@ -116383,7 +116383,7 @@ Santa María Zacatepec, Oaxaca
 
 
 
-San Agustín Loxicha, San Agustín Loxicha
+
 
 
 
@@ -116392,7 +116392,7 @@ San Agustín Loxicha, San Agustín Loxicha
 
 Santa María Ozolotepec
 
-Rancho Conejo, San Pedro Mixtepec -Dto. 26 -
+
 
 
 San Pedro Mixtepec
@@ -116428,14 +116428,14 @@ San Pedro Totolapa
 
 Mitla
 
-Villa de Zaachila, Villa de Zaachila
-Tlacolula de Matamoros, Oaxaca
 
 
 
 
 
-San Francisco de Asís, San Pedro Huamelula
+
+
+
 
 
 
@@ -116477,7 +116477,6 @@ Matías Romero
 
 
 
-Las Varas, San Francisco del Mar
 
 
 
@@ -116489,13 +116488,14 @@ Las Varas, San Francisco del Mar
 
 
 
-San Dionisio del Mar, Oaxaca
+
+
 
 Nuevo Progreso
 
 
 
-Unión Hidalgo, Oaxaca
+
 
 
 Nueva Tenochtitlán
@@ -116512,7 +116512,6 @@ Monte Sinaí Dos
 
 
 
-Nuevo San Juan, Santa María Chimalapa
 
 
 
@@ -116530,7 +116529,8 @@ Nuevo San Juan, Santa María Chimalapa
 
 
 
-Villa Hidalgo (Northern Chiapas)
+
+
 
 
 
@@ -116572,7 +116572,7 @@ Simón Bolívar
 
 
 
-Nuevo Copal, La Concordia
+
 
 Comitán de Domínguez
 
@@ -116593,7 +116593,7 @@ Presidente Echeverría
 
 
 
-San Lucas (ort i Mexiko, Chiapas, San Lucas, lat 16,61, long -92,72)
+
 
 
 
@@ -116624,7 +116624,7 @@ San Andrés Larráinzar
 
 
 
-Nuevo Villaflores, Maravilla Tenejapa
+
 
 
 
@@ -116638,13 +116638,7 @@ San Bartolo
 
 
 
-Bonampak, Zona Arqueológica, Ocosingo
-
-
-
-
-
-Nueva Palestina (ort i Mexiko, Ocosingo)
+Bonampak
 
 
 
@@ -116673,16 +116667,22 @@ Nueva Palestina (ort i Mexiko, Ocosingo)
 
 
 
-El Naranjito, Benemérito de las Américas
 
 
 
 
 
-El Planchón, Benemérito de las Américas
 
 
-El Aguacate, Ocosingo
+
+
+
+
+
+
+
+
+
 
 
 
@@ -116752,7 +116752,7 @@ San Pedro Columbia
 
 
 
-Bella Vista, Belize
+
 
 
 
@@ -117487,7 +117487,7 @@ Afabet
 
 
 
-Khatib, Saudi Arabia
+Khatib
 
 
 
@@ -118840,9 +118840,9 @@ Lázaro Cárdenas
 
 
 
-San Isidro, Coyuca de Catalán
+
 La Laja
-Puerto de la Trampa, Coyuca de Catalán
+
 
 San José Casas Viejas
 
@@ -118863,7 +118863,7 @@ Tecpan de Galeana
 
 
 
-Puerto los Monos, General Heliodoro Castillo
+
 
 
 
@@ -118884,7 +118884,7 @@ Cuatro Cruces
 
 La Mesa
 
-Arroyo Zarco, Ajuchitlán del Progreso
+
 
 
 
@@ -118957,7 +118957,7 @@ Silacayoapam
 
 
 
-Santiago Tamazola, Santiago Tamazola
+
 
 
 
@@ -119002,14 +119002,14 @@ San Mateo Sosola
 
 Tamazulapan del Progreso
 
-Teotongo, Teotongo
 
-San Pedro Jocotipac, San Pedro Jocotipac
+
+
 
 Huajuapan de León
 
 Tlacotepec Plumas
-Llano Grande, San Francisco Teopan
+
 
 
 Santa María Tecomavaca
@@ -119063,7 +119063,7 @@ San Juan Bautista Cuicatlán
 
 
 
-Santa María Villa Hermosa, San Juan Mazatlán
+
 
 
 
@@ -119107,8 +119107,8 @@ Los Tigres
 
 
 
-Juan Rodríguez Clara, Juan Rodríguez Clara
-Los Manantiales, Santa María Chimalapa
+
+
 
 
 
@@ -119430,15 +119430,15 @@ La Vallee, United States Virgin Islands
 
 Zions Hill
 
-Charlestown (Saint Kitts en Nevis)
-Figtree, Saint Kitts and Nevis
+
+Figtree
 
 
-Newcastle, Saint Kitts and Nevis
-Trinity, Saint Kitts and Nevis
 
 
-Middle Island, Saint Kitts and Nevis
+
+
+
 
 
 
@@ -119448,7 +119448,7 @@ Saint Paul Capisterre
 
 
 
-Falmouth, Antigua and Barbuda
+
 
 
 
@@ -121001,15 +121001,6 @@ Alamagan
 
 
 
-Chocola, Aquila
-
-
-
-
-
-
-Cochumala, Coalcomán de Vázquez Pallares
-Las Joyas, Coalcomán de Vázquez Pallares
 
 
 
@@ -121018,9 +121009,18 @@ Las Joyas, Coalcomán de Vázquez Pallares
 
 
 
-El Izote, Coalcomán de Vázquez Pallares
 
-Coalcomán de Vázquez Pallares, Coalcomán de Vázquez Pallares
+
+
+
+
+
+
+
+
+
+
+
 Palos María
 
 
@@ -121038,32 +121038,32 @@ Guacamayas
 
 Nexpa
 
-El Pajal, Arteaga
-Ahuindo, Arteaga
 
 
 
-Barranca de la Guayabera, Arteaga
-Las Lajas, Arteaga
-Los Nuevos, Coalcomán de Vázquez Pallares
+
+
+
+
+
 La Lajita
 
-Sánchez, Tumbiscatío
-Potrero de las Higueras, Coalcomán de Vázquez Pallares
+
+
 
 
 El Guayabo Norte
-El Copal, Tumbiscatío
+
 Graciano Sánchez
-El Guayabillo, Tumbiscatío
 
 
 
 
-El Ahijadero, Apatzingán
 
 
-Los Desmontes, Coalcomán de Vázquez Pallares
+
+
+
 
 
 
@@ -121086,7 +121086,7 @@ Infiernillo
 
 
 
-El Terrero, Coahuayutla de José María Izazaga
+
 
 
 
@@ -121109,7 +121109,7 @@ Puerto San Simón
 
 
 
-Archimoro, Coyuca de Catalán
+
 Valle Galeana
 Ajuchitlán
 
@@ -121132,7 +121132,7 @@ El Varal
 
 
 
-San Lucas, Michoacán
+
 
 
 
@@ -121161,11 +121161,11 @@ Apaxtla de Castrejón
 
 
 
-Ciudad de Huitzuco, Huitzuco de los Figueroa
+
 Iguala
 
 San Martín Pachivia
-Huautla, Morelos
+
 
 
 
@@ -121173,7 +121173,6 @@ Taxco
 
 
 
-Jojutla, Jojutla
 
 
 
@@ -121184,9 +121183,10 @@ Jojutla, Jojutla
 
 
 
-Pilcaya, México
-Miacatlán, Morelos
-Xochitepec, Morelos
+
+
+
+
 
 
 
@@ -121201,7 +121201,7 @@ Colonia 3 de mayo
 
 
 
-Villa Guerrero, Villa Guerrero
+
 Tenancingo
 Piedras Anchas
 
@@ -121218,7 +121218,7 @@ Piedras Anchas
 
 
 
-Ciudad de Chiautla de Tapia, Chiautla
+Ciudad de Chiautla de Tapia
 
 
 
@@ -121251,7 +121251,7 @@ Hueyapan
 Santo Tomás Chautla
 San Juan Tianguismanalco
 
-Mahuizapa, Tepelmeme Villa de Morelos
+
 
 
 
@@ -121289,7 +121289,7 @@ Santa Maria la Alta
 
 
 
-Maltrata, Veracruz
+
 
 
 
@@ -121412,8 +121412,8 @@ Villa Nanchital
 
 
 
-Tatahuicapan, Tatahuicapan de Juárez
-Pajapan, Pajapan
+
+
 
 
 
@@ -121459,8 +121459,6 @@ Chilapa 1ra. Sección
 
 Villa Vicente Guerrero
 
-El Chochal, Jonuta
-San Lorenzo, Jonuta
 
 
 
@@ -121479,12 +121477,14 @@ San Lorenzo, Jonuta
 
 
 
-El Tamarindo, Carmen
-
-San Silverio, Palizada
 
 
-La Estrella, Carmen
+
+
+
+
+
+
 
 
 
@@ -121516,7 +121516,7 @@ Atastillo
 
 
 
-Alto Río Caribe, Escárcega
+
 
 
 
@@ -121534,14 +121534,14 @@ Alto Río Caribe, Escárcega
 Licenciado Gustavo Díaz Ordaz
 
 
-La Montaña, UMA, Calakmul
+La Montaña
 
 
 
 
 
 
-El Jobo, Carmen
+
 
 
 
@@ -121565,7 +121565,7 @@ Ingeniero Ricardo Payro Jene
 
 
 
-El Cedralito, Othón P. Blanco
+
 
 
 
@@ -121582,7 +121582,7 @@ Unión Veinte de Junio
 
 
 
-Cuatro Hermanos, Bacalar
+
 
 
 
@@ -121609,19 +121609,19 @@ Corozal Town
 
 
 
-La Cueva del Negro, Othón P. Blanco
 
 
 
 
 
 
-El Potrillo, Othón P. Blanco
 
 
 
 
-Chula Vista, Bacalar
+
+
+
 
 
 
@@ -121629,12 +121629,12 @@ Chula Vista, Bacalar
 
 Río Huach
 
-El Jabín, Othón P. Blanco
 
 
-El Oasis, Othón P. Blanco
-El Placer, Othón P. Blanco
-Villa de Cortés, Othón P. Blanco
+
+
+
+
 
 
 
@@ -121824,7 +121824,7 @@ Barahona
 
 
 
-El Palmar, Dominican Republic
+
 
 
 
@@ -121937,14 +121937,14 @@ Guayacanes,
 
 
 
-Don Juan, Dominican Republic
 
 
 
 
 
 
-Batey Gonzalo, Dominican Republic
+
+Batey Gonzalo
 
 
 
@@ -122050,7 +122050,7 @@ G. L. García
 
 Rosa Sánchez
 
-Isabel Segunda, Puerto Rico
+
 
 
 
@@ -122085,20 +122085,20 @@ The Settlement, British Virgin Islands
 
 
 Grand Case
-West End, Anguilla
-Blowing Point, Anguilla
-South Hill, Anguilla
+West End
+Blowing Point
+South Hill
 Sandy Ground
-George Hill, Anguilla
-North Hill, Anguilla
-The Quarter, Anguilla
+
+North Hill
+
 
 
 The Farrington
-Sandy Hill, Anguilla
-North Side, Anguilla
-Island Harbour, Anguilla
-East End, Anguilla
+
+
+
+East End
 
 
 
@@ -122150,7 +122150,7 @@ East End, Anguilla
 Tidjikdja
 
 
-Rachid, Mauritania
+
 
 
 
@@ -123543,7 +123543,7 @@ Laupahoehoe
 
 
 
-Jardines Playa Rosa, La Huerta
+
 
 
 
@@ -123559,8 +123559,8 @@ José María Pino Suárez
 
 La Culebra
 
-San Patricio, Jalisco
-Cihuatlán, Jalisco
+
+
 
 
 
@@ -123569,7 +123569,7 @@ Apazulco
 
 
 
-La Huerta, Jalisco
+
 
 
 
@@ -123592,7 +123592,7 @@ La Huerta, Jalisco
 Presidente
 
 
-La Palma de Macías, Tecalitlán
+
 
 
 
@@ -123605,7 +123605,7 @@ Villa de Álvarez
 
 
 
-La Palmita, Tamazula de Gordiano
+
 
 
 
@@ -123619,9 +123619,9 @@ Ciudad Guzmán CERESO
 
 
 
-San Gabriel, Jalisco
 
-La Garita, Jalisco
+
+
 
 
 San Andres Ixtlán
@@ -123633,7 +123633,7 @@ San Andres Ixtlán
 
 
 
-Nueva Italia, Michoacán
+Nueva Italia
 
 
 
@@ -123660,7 +123660,7 @@ Los Reyes
 Santas Marías, Quitupan
 
 Paracho
-Los Llanos, Quitupan
+
 
 
 
@@ -123691,7 +123691,7 @@ San Diego Curucupaseo
 Taretán
 
 
-Villa Madero (ort i Mexiko, Michoacán de Ocampo)
+
 
 
 
@@ -123713,11 +123713,11 @@ Nahuatzén
 
 
 
-Álvaro Obregón, Michoacán
+
 
 Cuitzeo
 Panindícuaro de la Reforma
-Huandacareo, Michoacán
+
 
 
 
@@ -123735,7 +123735,7 @@ Plan de Guadalupe, Tzitzio
 
 
 Zitácuaro
-Jungapeo, Michoacán
+Jungapeo
 
 Francisco Serrato
 
@@ -123795,7 +123795,7 @@ Tlahuac
 
 
 
-Coyoacán, Distrito Federal
+
 
 
 
@@ -123839,7 +123839,7 @@ Coacalco
 
 
 Santa María Tonatitla
-Jocotitlán, México
+Jocotitlán
 
 
 
@@ -123857,7 +123857,7 @@ Colonia Santa Teresa
 Tepeji de Ocampo
 
 Temascalcingo
-Jilotepec de Molina Enríquez, Jilotepec
+
 Acambay
 
 
@@ -123880,11 +123880,11 @@ Juchitepec de Mariano Riva Palacio
 
 Amecameca de Juárez
 Vicente Guerrero
-Domingo Arenas, Puebla
 
 
 
-Xicohtzinco, Xicohtzinco
+
+
 
 
 
@@ -123899,7 +123899,7 @@ Tlalmanalco
 
 San Felipe Teotlalcingo
 
-Teolocholco, Teolocholco
+
 Santa María Moyotzingo
 Chalco
 Tetlanohcán
@@ -123927,7 +123927,7 @@ Tlaxcala de Xicoténcatl
 
 
 
-Los Reyes, México
+Los Reyes
 Ciudad Nezahualcóyotl
 
 
@@ -123950,7 +123950,7 @@ Tepetlaoxtoc
 
 
 
-Emiliano Zapata, Emiliano Zapata
+
 
 
 
@@ -123965,7 +123965,7 @@ Tecamac de Felipe Villanueva
 Sahagun City
 
 
-Tlanalapa, Hidalgo
+
 
 
 
@@ -123974,7 +123974,7 @@ Tlanalapa, Hidalgo
 
 Municipio de Zempoala
 
-Singuilucan, Hidalgo
+
 
 Chocaman
 
@@ -123990,7 +123990,6 @@ Nopalucan de la Granja
 
 
 
-Guadalupe Victoria, Puebla
 
 
 
@@ -123999,7 +123998,8 @@ Guadalupe Victoria, Puebla
 
 
 
-Libres, Puebla
+
+
 
 
 
@@ -124012,7 +124012,7 @@ Emilio Carranza
 Municipio de Zaragoza
 
 
-Jalacingo, Puebla
+
 
 Teziutlán
 
@@ -124033,7 +124033,7 @@ Boca del Río
 
 
 Veracruz Llave
-Totutla, Veracruz
+
 
 Río Medio Granja
 
@@ -124043,7 +124043,7 @@ Río Medio Granja
 
 
 
-Ursulo Galván, Veracruz
+Ursulo Galván
 
 
 
@@ -124067,7 +124067,6 @@ San José la Huerta
 
 
 
-Pablo García, Champotón
 
 
 
@@ -124102,7 +124101,8 @@ Pablo García, Champotón
 
 
 
-El Edén, Hopelchén
+
+
 
 
 
@@ -124117,7 +124117,7 @@ El Edén, Hopelchén
 
 
 Dzibalchen
-El Pedregal, Hopelchén
+
 
 
 
@@ -124137,28 +124137,9 @@ Nueva Santa Cruz
 
 
 
-El Pedregal, Bacalar
-Los Cardenales, Bacalar
-Ninguno, Corredor Frutícola, Bacalar
 
 
-
-
-
-
-
-Nuevo Cunduacán, José María Morelos
-
-Ninguno, Felipe Carrillo Puerto
-
-
-
-
-
-
-
-
-Ninguno, Corredor Frutícola Uno, Felipe Carrillo Puerto
+Ninguno
 
 
 
@@ -124177,6 +124158,7 @@ Ninguno, Corredor Frutícola Uno, Felipe Carrillo Puerto
 
 
 
+Ninguno
 
 
 
@@ -124185,20 +124167,38 @@ Ninguno, Corredor Frutícola Uno, Felipe Carrillo Puerto
 
 
 
-Punta Pulticub, Bacalar
-
-
-Punta Herrero, Felipe Carrillo Puerto
 
 
 
 
-Santa Amalia, Felipe Carrillo Puerto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Javier Rojo Gómez
 
-La Maravilla, Felipe Carrillo Puerto
+
 
 
 
@@ -125920,7 +125920,7 @@ Provincia, Cabo Corrientes
 
 
 
-Las Mesas, Mascota
+
 Mismaloya
 
 
@@ -125957,21 +125957,6 @@ El Macuchi
 
 
 
-El Copal, Mascota
-
-
-
-
-Santa Ana, San Sebastián del Oeste
-
-
-San Marcos, Jalisco
-
-
-
-
-
-El Carrizalillo, Ixtlán del Río
 
 
 
@@ -125985,7 +125970,22 @@ El Carrizalillo, Ixtlán del Río
 
 
 
-Cocula, Jalisco
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -126017,7 +126017,7 @@ San Pedro Tlaquepaque
 
 Arenal
 Antonio Escobedo
-Amatitán, Jalisco
+
 
 
 
@@ -126042,13 +126042,13 @@ Vistahermosa de Negrete
 
 
 
-Yurécuaro (ort i Mexiko, Michoacán de Ocampo, Yurécuaro)
+
 La Piedad
 
 
 
 
-Degollado, Jalisco
+
 
 
 
@@ -126154,11 +126154,11 @@ Santa Cruz de Juventino Rosas
 
 
 Atitalaquía
-Tlaxcoapan, Hidalgo
 
-Tetepango, Hidalgo
+
+
 Gunyo Poniente
-Tlahuelilpan, Hidalgo
+
 
 
 
@@ -126176,8 +126176,6 @@ Progreso de Alvaro Obregon
 
 
 
-Tecozautla, Hidalgo
-Tasquillo, Hidalgo
 
 
 
@@ -126187,7 +126185,9 @@ Tasquillo, Hidalgo
 
 
 
-Zimapan, Hidalgo
+
+
+Zimapan
 
 
 
@@ -126195,14 +126195,14 @@ Zimapan, Hidalgo
 
 
 
-Almoloya (ort i Mexiko, Hidalgo, Cuautepec de Hinojosa)
+
 
 
 Cuautepec de Hinojosa
 
 
 
-Tulancingo, Hidalgo
+
 
 Pachuca
 
@@ -126214,7 +126214,6 @@ Colonia 28 de Mayo
 Atotonilco El Grande
 
 
-Tenango de Doria, Tenango de Doria
 
 
 
@@ -126227,7 +126226,8 @@ Tenango de Doria, Tenango de Doria
 
 
 
-Zacualtipán, Hidalgo
+
+
 
 
 
@@ -126236,7 +126236,7 @@ Zacualtipán, Hidalgo
 Molango
 
 
-Santa María (ort i Mexiko, Hidalgo, Juárez Hidalgo)
+
 
 
 Chicontepec de Tejada
@@ -126253,7 +126253,7 @@ Chicontepec de Tejada
 
 
 
-Coyutla, Coyutla
+
 
 
 
@@ -126267,7 +126267,7 @@ Papantla
 
 
 
-Venustiano Carranza (ort i Mexiko, Puebla, Venustiano Carranza, lat 20,51, long -97,67)
+
 Poza Rica
 
 
@@ -126319,7 +126319,7 @@ Tuxpan
 Bolonchén
 
 
-Bombahaltún, Oxkutzcab
+
 
 
 
@@ -126337,7 +126337,7 @@ Oxkutzcab
 
 
 
-Xocchel, Muna
+
 
 
 
@@ -126377,7 +126377,6 @@ Cacalchén
 
 
 
-San Miguel, Tahdziú
 
 
 
@@ -126408,19 +126407,18 @@ San Miguel, Tahdziú
 
 
 
-Paso Juana, Tulum
-
-Houston, Tulum
 
 
-Esmeralda K, Tulum
+
+
+
+
+
 Tulum Pueblo
 
 
 
 
-Laguna Madera, Tulum
-Iberostar, Cozumel
 
 
 
@@ -126432,11 +126430,13 @@ Iberostar, Cozumel
 
 
 
-Constituyentes del Setenta y Cuatro, Lázaro Cárdenas
-Felicidad, Solidaridad
 
 
-Los Álamos, Solidaridad
+
+
+
+
+
 
 
 
@@ -126451,8 +126451,8 @@ San Miguel de Cozumel
 
 
 
-El Pedregal, Benito Juárez
-Paraíso de la Bonita, Benito Juárez
+
+
 
 
 
@@ -126892,7 +126892,7 @@ Valsad
 
 
 
-Amli, India
+Amli
 
 
 
@@ -126906,7 +126906,7 @@ Amli, India
 
 Surgana
 
-સાપુતારા
+
 
 
 
@@ -128260,7 +128260,7 @@ Salt Lake
 
 
 
-Kailua (Honolulu county)
+
 
 
 
@@ -128304,12 +128304,6 @@ Estación Yago
 
 
 
-San Pedro Lagunillas, Nayarit
-Palmillas, La Yesca
-
-La Ciénega, La Yesca
-La Yesca, La Yesca
-Santa María del Oro, Nayarit
 
 
 
@@ -128317,7 +128311,13 @@ Santa María del Oro, Nayarit
 
 
 
-El Fortín, La Yesca
+
+
+
+
+
+
+
 
 
 
@@ -128376,7 +128376,6 @@ Florencia de Benito Juárez
 
 Temastián
 
-San Julián, Jalisco
 
 
 
@@ -128400,13 +128399,14 @@ San Julián, Jalisco
 
 
 
-Villa Hidalgo, Jalisco
 
 
 
 
 
-Hacienda San Marcos, Fraccionamiento, Aguascalientes
+
+
+Hacienda San Marcos
 
 
 
@@ -128490,14 +128490,6 @@ Tierranueva
 
 
 
-El Aliso, Rioverde
-
-
-
-
-
-
-Jacala, Hidalgo
 
 
 
@@ -128509,7 +128501,15 @@ Jacala, Hidalgo
 
 
 
-Valle de Guadalupe, Querétaro
+
+
+
+
+
+
+
+
+
 
 
 
@@ -128520,7 +128520,7 @@ San Diego
 
 
 
-San Ciro de Acosta, San Luis Potosí
+
 Tanlacut
 
 El Puente
@@ -128536,12 +128536,12 @@ El Puente
 
 
 
-Huautla (ort i Mexiko, Hidalgo, Huautla)
 
 
 
 
-Jaltocan, Hidalgo
+
+Jaltocan
 
 
 
@@ -128566,7 +128566,7 @@ Tancanhuitz de Santos
 
 
 
-Chicayán, Tempoal
+
 
 
 
@@ -128590,7 +128590,7 @@ Poblado Tierra y Libertad
 
 
 
-Chinampa de Gorostiza, Chinampa de Gorostiza
+
 
 
 
@@ -128602,7 +128602,7 @@ Isla del Toro, Tamiahua
 
 Ozuluama
 
-Aguacatal, Tampico Alto
+
 
 
 
@@ -128622,38 +128622,6 @@ Telchac
 
 Dzidzantún
 
-San Benito, Dzemul
-
-
-
-
-
-
-
-
-
-
-
-
-
-San Dimas, Sucilá
-
-
-Sonora, Dzilam González
-
-
-
-
-
-Yohdzadz, Río Lagartos
-
-
-
-
-
-
-
-Nueva Jerusalén, Benito Juárez
 
 
 
@@ -128674,16 +128642,48 @@ Nueva Jerusalén, Benito Juárez
 
 
 
-Boca Nueva, Isla Mujeres
 
-Península Resort, Benito Juárez
 
-Alfredo V. Bonfil, Quintana Roo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Cancun
 
-Cayo Sucio, Isla Mujeres
-Boca Iglesia, Isla Mujeres
-Cayo Cahum, Isla Mujeres
+
+
+
 
 
 
@@ -130632,7 +130632,7 @@ Uông Bí
 
 
 
-Dongxing, Guangxi
+
 
 
 
@@ -130804,7 +130804,6 @@ Kilauea
 
 
 
-El Corral de Piedra, Los Cabos
 
 
 
@@ -130825,9 +130824,10 @@ El Corral de Piedra, Los Cabos
 
 
 
-San Juan, Escuinapa
 
-La Ciénega, Escuinapa
+
+
+
 
 Escuinapa
 
@@ -130835,7 +130835,7 @@ Escuinapa
 
 
 
-La Vinata, Huajicori
+
 
 
 
@@ -130845,10 +130845,6 @@ La Vinata, Huajicori
 San Miguel
 
 
-Huejuquillita, Mezquitic
-
-
-Jesús María, Nayarit
 
 
 
@@ -130861,21 +130857,25 @@ Jesús María, Nayarit
 
 
 
-Los Cueros, Del Nayar
+
+
+
+
+
 Curachitos
 
 
 
 
-Potreros, Mezquital
-
-
-Agua Prieta, Mezquital
 
 
 
 
-Cerro Verde, Mezquital
+
+
+
+
+
 El Puentillo
 
 
@@ -130893,9 +130893,6 @@ Huejucar
 
 
 
-La Tinaja, Tepetongo
-
-Palmitos, Valparaíso
 
 
 
@@ -130924,11 +130921,14 @@ Palmitos, Valparaíso
 
 
 
-San Miguel de la Presa, Cuauhtémoc
-La Ordeña, Villanueva
 
 
-San Pedro Piedra Gorda, Cuauhtémoc
+
+
+
+
+
+
 
 
 
@@ -130962,7 +130962,7 @@ El Saucito
 Opština Loreto
 
 
-Villa Hidalgo (Santa Rita)
+
 Ahualulco
 
 
@@ -130985,7 +130985,7 @@ Ahualulco
 
 
 
-La Laguna de la Difunta, Villa de Ramos
+
 
 
 
@@ -131024,7 +131024,7 @@ Palo Seco
 
 
 
-Santo Domingo, Guadalcázar
+
 Entronque de Matehuala
 
 
@@ -131088,7 +131088,7 @@ Ciudad del Maiz
 
 
 
-Cuauhtémoc (ort i Mexiko, Tamaulipas)
+
 
 
 
@@ -131103,11 +131103,6 @@ Mante
 
 
 
-Aldama, Tamaulipas
-
-
-
-Ciudad Cuauhtémoc, Veracruz
 
 
 
@@ -131116,7 +131111,12 @@ Ciudad Cuauhtémoc, Veracruz
 
 
 
-El Tronconal, Aldama
+
+
+
+
+
+
 
 
 
@@ -133586,7 +133586,7 @@ Panyu
 
 
 
-Stanley (Hongkong)
+Stanley
 
 
 
@@ -133818,35 +133818,35 @@ Táidong
 
 
 
-El Setentaidós, La Paz
+
 
 La Joya del Mar Empacadora
-Las Playitas, La Paz
-Santa Gertrudis, La Paz
-
-La Palmilla, La Paz
-Los Bueyes, La Paz
 
 
 
-La Cruz, La Paz
-Los Altares, La Paz
-
-
-La Aguja, La Paz
 
 
 
-Las Dos Ballenas, Los Cabos
-
-La Cieneguita, Los Cabos
-Las Villas del Faro, Los Cabos
-El Garambullo, Los Cabos
 
 
-Mi Viejo San Juan, Los Cabos
-Santiago, Baja California Sur
-El Refugio, Los Cabos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -133860,7 +133860,6 @@ Walamo
 
 
 
-Santa Teresa, Mazatlán
 
 
 
@@ -133873,7 +133872,8 @@ Santa Teresa, Mazatlán
 
 
 
-El Verano, San Ignacio
+
+
 
 
 
@@ -133881,7 +133881,6 @@ El Verano, San Ignacio
 La Cruz de Elota
 
 
-Cueva Rasposa, Pueblo Nuevo
 
 
 
@@ -133890,20 +133889,21 @@ Cueva Rasposa, Pueblo Nuevo
 
 
 
-Las Cargas, Pueblo Nuevo
-
-Pie de Cuesta, Pueblo Nuevo
 
 
 
 
 
-La Enramada, Pueblo Nuevo
 
 
-San Blas, Durango
 
-La Soledad, Durango
+
+
+
+
+
+
+
 
 
 
@@ -133916,9 +133916,9 @@ El Palmillar
 
 
 
-Cofradía, San Ignacio
 
-Alamitos, Mezquital
+
+
 
 
 
@@ -133932,7 +133932,7 @@ Mesa de San Antonio
 Cuesta Blanca, Mezquital
 
 
-La Laja, Mezquital
+
 
 
 
@@ -133941,7 +133941,6 @@ La Laja, Mezquital
 
 Santa Adriana, Súchil
 
-Agustín Melgar, Durango
 
 
 
@@ -133957,10 +133956,11 @@ Agustín Melgar, Durango
 
 
 
-La Carreta, Valparaíso
-El Laurel, Jiménez del Teul
 
-Nogacha, Jiménez del Teul
+
+
+
+
 
 
 Vicente Guerrero
@@ -134041,15 +134041,6 @@ Benito Juárez Uno, Villa de Cos
 
 San Juan del Tuzal
 
-El Refugio, Charcas
-
-
-
-
-
-
-
-San Antonio de los Garza, Santo Domingo
 
 
 
@@ -134059,14 +134050,23 @@ San Antonio de los Garza, Santo Domingo
 
 
 
-La Merced, Santo Domingo
+
+
+
+
+
+
+
+
+
+
 
 
 
 Aldea de Codornices
 
 
-Guadalupe, Mazapil
+
 
 
 
@@ -134112,7 +134112,7 @@ Tula
 
 Emilio Portes Gil, Gómez Farías
 
-El Atravesaño, Jaumave
+
 
 Lázaro Cárdenas, Gómez Farías
 
@@ -134120,7 +134120,6 @@ Lázaro Cárdenas, Gómez Farías
 
 
 
-El Troncón, Jaumave
 
 
 
@@ -134135,18 +134134,6 @@ El Troncón, Jaumave
 
 
 
-Miquihuana, Miquihuana
-
-Alto Bonito, Victoria
-
-Ezequiel Puente, Miquihuana
-
-
-
-
-La Escondida, Güémez
-
-Cuauhtémoc, General Zaragoza
 
 
 
@@ -134157,11 +134144,24 @@ Cuauhtémoc, General Zaragoza
 
 
 
-La Torrecilla, González
 
 
-El Rodeo, Casas
-Valle de San José, Casas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -134169,9 +134169,6 @@ Doctor Rafael Villarreal, Soto la Marina
 
 
 
-San Antonio el Grande, Casas
-Guadalupe Adame, Soto la Marina
-El Aracate, Soto la Marina
 
 
 
@@ -134185,20 +134182,23 @@ El Aracate, Soto la Marina
 
 
 
-El Chamalito, Soto la Marina
-
-
-
-El Califas, Aldama
 
 
 
 
-Ocho de Mayo, Soto la Marina
-Las Palmas, Soto la Marina
 
 
-El Peregrino, Soto la Marina
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -134285,7 +134285,7 @@ Hajur
 
 
 
-Al Bustan, Saudi Arabia
+Al Bustan
 Al Akhal
 Al Madiq, Al Madinah
 
@@ -136683,57 +136683,57 @@ Puli
 
 Hualien
 
-San Carlos, Baja California Sur
-
-El Bateque, La Paz
-El Estero, La Paz
-
-Lomita Amarilla, La Paz
+San Carlos
 
 
 
-Puerto Cortés, Baja California Sur
-
-
-La Laguna del Rifle, La Paz
 
 
 
-La Fortuna del Bajío, La Paz
-
-Brisas del Desierto, Restaurante, La Paz
 
 
-El Refugio, Comondú
-San José de la Palmilla, La Paz
-Santa María de Toris, La Paz
 
 
-San Silvestre, Comondú
 
-Los Tamales, La Paz
+
+
+
+
+
+
+Brisas del Desierto
+
+
+
+
+
+
+
+
+
+
 
 Colonia Pitaya Secciones 1
 
 
 
-San Agustín, La Paz
-Las Vinoramas, La Paz
-El Pozo de Rodríguez, La Paz
-El Aguajito de Moreno, La Paz
-Puerto de Pichilingue, La Paz
 
 
 
 
-La Cieneguita, La Paz
 
-La Natividad, La Paz
 
-La Primer Agua, La Paz
-El Pardito, La Paz
-La Higuera, La Paz
-Los Llanos de Kakiwi, La Paz
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -136769,22 +136769,22 @@ Juan Aldama
 
 El Carrizo
 
-Campanillas, San Ignacio
+
 
 San José de Conitaca
 
-Güillapa, San Ignacio
-
-
-California, San Ignacio
 
 
 
 
-El Potrero, Tamazula
 
 
-La Sierrita, Tamazula
+
+
+
+
+
+
 
 
 
@@ -136812,7 +136812,6 @@ Tambores de Abajo
 
 
 
-Las Águilas de Abajo, San Dimas
 
 
 
@@ -136824,17 +136823,18 @@ Las Águilas de Abajo, San Dimas
 
 
 
-Las Latas, Canatlán
 
-Ciénega de Tres Encinos, San Dimas
+
+
+
 Ranchito de Juan Ángel, Santiago Papasquiaro
 
 
 
 
-San Francisco, Otáez
 
-Llano Blanco, Otáez
+
+
 
 
 Nuevo San Diego
@@ -136850,10 +136850,10 @@ Durango
 
 
 
-Hermenegildo Galeana, Canatlán
 
 
-Francisco I. Madero, Durango
+
+
 
 José Guadalupe Aguilera
 Ciudad Guadalupe Victoria
@@ -136867,7 +136867,7 @@ Ciudad Canatlán
 
 
 San Juan del Río
-El Tulillo, Peñón Blanco
+
 
 
 
@@ -136916,7 +136916,7 @@ Rancho el Coyote, General Francisco R. Murguía
 Cerrito Colorado
 
 Pacheco
-La Cantera, Mazapil
+
 
 
 
@@ -136925,16 +136925,16 @@ Luis Moya, General Francisco R. Murguía
 
 
 Las Norias
-Santa Cruz, Mazapil
 
 
 
 
-Nueva Reforma, San Juan de Guadalupe
+
+
 
 Vicente Guerrero
 San Rafael
-San Isidro, Mazapil
+
 
 
 Pozo Hidalgo
@@ -136950,12 +136950,12 @@ El Pavo
 
 
 Zaragoza
-La Fortuna, Mazapil
+
 
 San Martín de Minillas, Mazapil
 
 
-Gruñidora, Mazapil
+
 Cerritos de Jesús, Mazapil
 
 Ignacio Allende, Mazapil
@@ -136967,8 +136967,6 @@ El Charco, Concepción del Oro
 
 
 
-Arroyo Seco, Mazapil
-Majada Andrés Aguayo, Mazapil
 
 
 
@@ -136976,7 +136974,9 @@ Majada Andrés Aguayo, Mazapil
 
 
 
-Entronque a Ciénega, Concepción del Oro
+
+
+
 
 Tierra y Libertad
 
@@ -136987,7 +136987,7 @@ Tierra y Libertad
 
 
 
-La Cruz, Melchor Ocampo
+
 
 
 
@@ -137001,7 +137001,7 @@ La Cruz, Melchor Ocampo
 
 El Salado
 
-La Boquilla, Doctor Arroyo
+
 
 
 
@@ -137017,7 +137017,7 @@ La Boquilla, Doctor Arroyo
 
 La Esperanza
 
-Galeana, Nuevo León
+
 
 
 
@@ -137048,7 +137048,7 @@ El Chorrito
 
 
 
-Conrado Castillo, Villagrán
+
 
 
 Héroes de la Revolución, San Carlos
@@ -137056,19 +137056,14 @@ Héroes de la Revolución, San Carlos
 
 
 
-Las Laborcitas, Linares
+
 
 
 
 La Estrella
 
-San Antonio, Padilla
-Nuevo Padilla, Tamaulipas
 
-
-Los Brasiles, Jiménez
-
-La Antena, Padilla
+Nuevo Padilla
 
 
 
@@ -137080,43 +137075,48 @@ La Antena, Padilla
 
 
 
-El Venadito, San Carlos
 
-San Isidro, Cruillas
 
-Palo Blanco, Cruillas
 
-Lauro Villar, San Nicolás
+
+
+
+
+
+
+
+
+
 Las Norias
 
-La Esperanza, Cruillas
 
 
 
 
 
 
-San Vicente, Burgos
-
-
-El Recuerdo, Méndez
 
 
 
-Isla los Federales, Soto la Marina
 
-La Parra, Soto la Marina
+
+
+
+
+
+
+
 Magueyes, Soto la Marina
 
 
 
 
-El Retazo, San Fernando
 
 
 
 
-Isla el Carrizal, San Fernando
+
+
 
 
 
@@ -137207,7 +137207,7 @@ Masahili
 
 Sabil
 `Ajmiyah
-Asira, Saudi Arabia
+
 
 
 
@@ -137231,7 +137231,7 @@ Al Mufrihat
 Al-Jafr
 
 
-Sultanah, Saudi Arabia
+Sultanah
 
 
 
@@ -137540,7 +137540,7 @@ Rājo Khanāni
 
 
 
-Diplo, Pakistan
+
 
 
 
@@ -138440,7 +138440,7 @@ Sarishabari
 Bogra
 
 
-Jamalpur, Bangladesh
+Jamalpur
 
 
 
@@ -138950,7 +138950,7 @@ Tengchong
 
 
 
-Dajie, Jiangchuan County
+
 
 
 
@@ -139783,47 +139783,47 @@ Sanxia District
 
 
 
-Las Vacas, Comondú
-
-
-La Pila, Club Campestre, Comondú
 
 
 
+La Pila
 
 
 
 
 
-El Saucito, Comondú
-
-El Sauce, Comondú
-Jesús María, Comondú
-
-San Ignacio, Comondú
-El Desengaño, Comondú
-Las Cruces, Comondú
 
 
-Las Higueritas, Comondú
 
-Los Sestiaderos, Loreto
-Rancho Viejo, Loreto
+El Saucito
 
 
-El Mezquital Seco, Comondú
-
-El Jarillal, Comondú
-Parácuaro, Comondú
 
 
-Notri, Loreto
 
 
-El Palo Chino, Loreto
-Punta Alta, La Paz
-Ensenada de Cortés, La Paz
-La Palma Sola, La Paz
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 El Maviri
@@ -139897,9 +139897,9 @@ Cortijos de Guatenipa
 
 
 
-San José de Chiqueritos, Tamazula
 
-La Cañada de San Miguel, Santiago Papasquiaro
+
+
 
 
 
@@ -139908,29 +139908,29 @@ La Cañada de San Miguel, Santiago Papasquiaro
 
 Valle de Topía
 El Potrero de Hernández, Topia
-La Vega del Oso, Topia
-
-Barajas, Tepehuanes
-El Mineral del Catorce, Tepehuanes
-San Gerónimo, Tepehuanes
-
-Las Cruces, Tepehuanes
-El Gato, Tepehuanes
-Ciénega Verde, Tepehuanes
-El Conejo, Tepehuanes
-
-Yerbabuena, Tepehuanes
-
-El Gato de Arriba, Tepehuanes
-
-La Joya de Chiqueros, Tepehuanes
-
-Mesa de la Cruz, Guadalupe y Calvo
-
-Las Adjuntas, Guanaceví
 
 
-Los Órganos, Guanaceví
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -139954,7 +139954,6 @@ San Nicolás de Presidio
 
 
 
-El Sauz, Tepehuanes
 
 
 
@@ -139962,15 +139961,16 @@ El Sauz, Tepehuanes
 
 
 
-Paso de Álamos, El Oro
-
-
-El Agostadero, El Oro
 
 
 
-Santa María del Oro, El Oro
-El Venado, Guanaceví
+
+
+
+
+
+
+
 
 
 
@@ -139983,7 +139983,7 @@ San Pedro y Anexos, Rodeo
 
 
 
-Abasolo, Durango
+
 
 
 
@@ -139992,22 +139992,22 @@ Abasolo, Durango
 La Cabra, Nazas
 
 
-Tablones, Indé
-
-
-
-La Linterna, San Pedro del Gallo
-La Trinidad, Mapimí
-
-Cinco de Mayo, San Pedro del Gallo
 
 
 
 
 
 
-El Consuelo, Hidalgo
-Palito Prieto, Mapimí
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -140018,7 +140018,7 @@ Margarito Machado
 
 
 
-Estación Chocolate, Lerdo
+
 
 
 
@@ -140032,7 +140032,7 @@ Gabino Vázquez
 
 
 Lindavista
-Vallecillos, Lerdo
+
 
 
 Coyote
@@ -140089,7 +140089,6 @@ El Refugio, Parras
 
 Nuevo Sabanilla
 
-Santa Victoria, Saltillo
 
 
 
@@ -140103,18 +140102,19 @@ Santa Victoria, Saltillo
 
 
 
-La Noria de la Sabina, General Cepeda
-
-
-
-Las Bielas, General Cepeda
 
 
 
 
 
 
-San Miguel, Ramos Arizpe
+
+
+
+
+
+
+
 
 Nuevo Yucatán, Ramos Arizpe
 
@@ -140133,7 +140133,7 @@ Nuevo Yucatán, Ramos Arizpe
 Pablo L. Sidar
 
 
-Allende (kommunhuvudort i Mexiko, Nuevo León, Allende, lat 25,28, long -100,01)
+Allende
 
 
 
@@ -140145,7 +140145,7 @@ Allende (kommunhuvudort i Mexiko, Nuevo León, Allende, lat 25,28, long -100,01)
 
 
 
-Diecinueve de Marzo, Santa Catarina
+
 
 
 Juárez
@@ -140172,31 +140172,31 @@ El Carmen
 
 
 Huertas Estación
-Emiliano Zapata, General Terán
-
-San José de Belén, General Terán
 
 
-Rancho Nuevo, General Terán
+
+
+
+
 General Teran
 
-Monte de Huma, China
-Los Cuates, General Terán
-El Ebanito, General Terán
-
-
-La Rosita, China
 
 
 
-Azalea, China
 
 
 
-Las Presas, Los Ramones
 
 
-China, Nuevo León
+
+
+
+
+
+
+
+
+
 Vía Nueva, China
 
 
@@ -140210,40 +140210,40 @@ Alto los Coyotes, Burgos
 
 Jesús María Uno
 La Barreta
-La Lomita, San Fernando
 
 
 
-La Presa, Méndez
+
+
 
 
 Espiaderos Dos
 
 
 
-La Florida, China
-Palo Solo, Méndez
+
+
 La Unión, China
 Las Muchachitas, China
-Vista Hermosa, China
-Guadalupe, China
 
 
-San Bernardo, Nuevo León
+
+
+
 Pancho Villa
 
-La Unión, General Bravo
-El Potrillo, General Bravo
 
 
 
-Manuel Cavazos Lerma, Reynosa
 
 
-Lagunitas Uno, Reynosa
+
+
+
+
 Río Bravo
 El Barrancón del Tío Blas
-Boca Ciega, San Fernando
+
 
 
 
@@ -140252,19 +140252,19 @@ Boca Ciega, San Fernando
 General Francisco J. Mújica
 
 
-Isla la Quemada, Matamoros
+
 Guadalupe Victoria
 La Misión, Matamoros
-Ramón del Río Rosas, Matamoros
 
 
 
 
-Araguz Garza, Matamoros
 
 
 
-Isidoro García, Matamoros
+
+
+
 
 
 
@@ -140273,7 +140273,7 @@ Isidoro García, Matamoros
 
 Heroica Matamoros
 
-El Tule, Matamoros
+
 
 Boca Chica
 
@@ -143354,48 +143354,48 @@ Tamsui District
 
 
 
-San Juanico, Baja California Sur
-La Soledad, Comondú
-
-
-Tierras Blancas, Comondú
-
-
-Camino del Medio, Mulegé
-
-
-La Y, Mulegé
 
 
 
-El Cuarenta, Mulegé
 
 
 
-San Alfonso, Mulegé
-El Carpintero, Mulegé
-Vivelejos, Mulegé
-Santa Ana, Mulegé
-
-El Tanque de Sotelo, Mulegé
-
-
-Cerro Blanco, Loreto
-
-Lomas Altas, Loreto
-Palo Fierro, Comondú
-El Choyal, Comondú
 
 
 
-San Martín, Comondú
 
 
 
-Las Huertitas, Mulegé
-La Ramadita, Mulegé
 
-El Coyote, Mulegé
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -143407,14 +143407,14 @@ Alfonso G. Calderón
 
 
 
-Las Bocas, Sonora
 
 
 
 
 
 
-Jupagojori, Huatabampo
+
+
 
 
 
@@ -143432,9 +143432,9 @@ Agua Caliente de Cebada
 
 
 
-Las Lajas, Choix
 
-Las Praderas, El Fuerte
+
+
 
 
 
@@ -143448,12 +143448,12 @@ Agua Caliente Grande
 
 
 
-Mina Fría, Choix
 
 
 
 
-La Sierrita, Urique
+
+
 
 Choquinahui, Alamos
 
@@ -143479,19 +143479,19 @@ Tigre de San Rafael
 
 
 
-Coloradas de la Virgen, Guadalupe y Calvo
-El Durazno, Guadalupe y Calvo
 
 
 
-Orachi, Guachochi
+
+
+
 
 
 
 Polanco
 
 
-Mesa de la Laguna, Batopilas
+
 
 San Regis
 
@@ -143499,42 +143499,42 @@ San Regis
 Las Yerbitas Aserradero
 
 
-La Mesa de Coscomate, Guanaceví
+
 San Pedro de Chinatú
 
 
 
-Ranchería la Soledad, Guadalupe y Calvo
-
-La Cimbra, Ocampo
-El Carrizal, Guadalupe y Calvo
 
 
 
-Mesa Blanca, Balleza
 
 
 
-Los Llanitos, Balleza
-La Cumbre de Silverio, Guachochi
-
-Piedra Agujerada, Balleza
-Los Ingleses, Aserradero, Ocampo
-Arroyo del Rancho, Balleza
-Entronque a Balleza, Ocampo
 
 
 
-La Cruz, Balleza
 
 
 
-Huillorare, Guachochi
 
-San Bernardo, Durango
+
+
+Los Ingleses
+
+
+
+
+
+
+
+
+
+
+
+
 
 Alfredo V. Bonfil, Hidalgo
-La Joya de Casas, Guanaceví
+
 
 
 
@@ -143542,36 +143542,31 @@ La Joya de Casas, Guanaceví
 
 División del Norte
 Veinte de Abril
-Pueblo Nuevo, Ocampo
 
 
-El Aguaje, San Bernardo
+
+
 Ojos Azules
 
 
 
 
 Graciano Sánchez, Ocampo
-El Terrero, Ocampo
 
 
 
-La Parra, Matamoros
+
+
 Villa Coronado
 
 
-Santa Bárbara, Chihuahua
+
 Iturralde
 
 
 Parral
 Valle de Allende
 
-Morterillos, Hidalgo
-
-
-
-Nuevo San Juan, Hidalgo
 
 
 
@@ -143582,31 +143577,36 @@ Nuevo San Juan, Hidalgo
 
 
 
-San Bernardo, Chihuahua
-Los Ángeles, Mapimí
 
 
 
-Nueva Estrella, Mapimí
-
-El Consuelo, Jiménez
-
-El Milagro, Mapimí
 
 
-Las Cruces, Jiménez
 
 
-Ninguno, Jiménez
-Agua de Pinole, López
-Caracol, Jiménez
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 División del Norte, Jiménez
 
-Las Cuadras, Jiménez
-La Zorrilla, Mapimí
 
 
-El Veintiocho, Tlahualilo
+
+
+
 
 
 
@@ -143615,9 +143615,9 @@ El Veintiocho, Tlahualilo
 
 Morelos
 
-Felipe Ángeles, Francisco I. Madero
 
-Linda Vista, Francisco I. Madero
+
+
 
 
 
@@ -143630,8 +143630,8 @@ Vicente Guerrero Uno, Sierra Mojada
 Laguna de Palomas
 
 
-El Granjeno, Sierra Mojada
-Ejido Liberación, Jiménez
+
+
 
 
 Estanque del León
@@ -143648,15 +143648,15 @@ Estanque del León
 
 
 
-El Hundido, Cuatro Ciénegas
+
 Tanque Nuevo
-El Campizal, Cuatro Ciénegas
 
 
 
 
-Orozco, Cuatro Ciénegas
-San Lorenzo, Cuatro Ciénegas
+
+
+
 
 
 
@@ -143666,26 +143666,26 @@ Cuatro Ciénegas
 
 
 
-San Esteban, Ramos Arizpe
+
 Sacrificio, Ramos Arizpe
 
 
 
-Santa Genoveva, Castaños
+
 
 
 
 
 Estanque de Palomas
-Pablo García, Castaños
-
-El Madero, Cuatro Ciénegas
-Loma Verde, Cuatro Ciénegas
 
 
 
 
-San Antonio, Castaños
+
+
+
+
+
 
 
 
@@ -143696,52 +143696,52 @@ San Antonio, Castaños
 
 El Ya Merito, Monclova
 
-La Maroma, Monclova
 
 
 
 
 
 
-El Orégano, Salinas Victoria
-Rancho de Enmedio, Mina
 
-Los Arcos, Mina
-Emiliano Zapata, Mina
-La Ventura, Villaldama
-Juan José, Sabinas Hidalgo
+
+
+
+
+
+
+
 La Higuera, Villaldama
 Santa María, Mina
-La Esmeralda, Mina
-El Sauz, Mina
+
+
 Valle Escondido, Sabinas Hidalgo
 Sabinas Hidalgo
-Guanajuato, Mina
-
-El Porvenir, Mina
-La Lagunilla, Bustamante
-Rancho Escondido, Sabinas Hidalgo
-Las Enramadas, Sabinas Hidalgo
-
-San Pedro de la Piedra, Sabinas Hidalgo
-Los Cañones, Candela
-El Cándido, Candela
-
-
-Veintidós de Febrero, Candela
 
 
 
 
-Santa Francisca, Cerralvo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Cerralvo
 
-La Reyna Azteca, Miguel Alemán
 
-Los López, Miguel Alemán
+
+
 
 
 
@@ -143754,7 +143754,7 @@ Ciudad Mier
 
 
 
-Emiliano Zapata, Parás
+
 
 
 
@@ -143766,13 +143766,13 @@ Emiliano Zapata, Parás
 El Cuatro, Guerrero
 
 
-Las Peñas, Anáhuac
-Los González, Guerrero
 
-Cerritos, Guerrero
-Puente del Río Salado, Anáhuac
 
-Reforma, Doctor Coss
+
+
+
+
+
 
 
 
@@ -143810,7 +143810,7 @@ Ciudad Díaz Ordaz
 
 
 
-Nuevo Progreso, Río Bravo, Tamaulipas
+
 
 
 
@@ -143936,7 +143936,7 @@ Lake Worth
 
 
 
-Lucaya, Bahamas
+
 
 
 
@@ -145394,7 +145394,7 @@ Bansgaon
 
 
 
-Hata, India
+Hata
 Kushinagara
 
 Khalilabad
@@ -145555,7 +145555,7 @@ Araria
 Bahadurganj
 
 
-Shahbazpur, India
+
 
 
 
@@ -145602,7 +145602,7 @@ Dhankuta
 Islampur, Uttar Dinajpur
 
 
-Haldibari, India
+Haldibari
 
 
 Thakurganj
@@ -147046,41 +147046,41 @@ Tangdongjie
 
 
 
-El Aguajito, Mulegé
-
-
-
-
-Guadalupe, Mulegé
 
 
 
 
 
-El Chamizal, Mulegé
-
-Guillermo Prieto, Mulegé
-
-Las Juntas, Mulegé
-La Joya, Mulegé
-
-San Sebastián, Mulegé
-San Vicente, Mulegé
-El Rincón, Mulegé
-Santa Cruz, Mulegé
-
-El Agua Verde, Mulegé
-
-San Bruno, Baja California Sur
-
-
-
-San Ignacio, Baja California Sur
 
 
 
 
-El Carricito, Mulegé
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -147091,12 +147091,12 @@ San Carlos Nuevo Guaymas
 
 
 
-Demetrio Vallejo, San Ignacio Río Muerto
 
 
 
 
-La Huepa, Guaymas
+
+
 
 Vícam
 
@@ -147104,9 +147104,9 @@ Vícam
 
 
 Guásimas
-Machomobampo, Bácum
+
 Guaymas
-La Virgen, Guaymas
+
 
 
 El Paredoncito
@@ -147120,12 +147120,12 @@ Villa Juarez
 
 El Mocúzarit
 
-Las Palmitas, Quiriego
+
 Marte R. Gómez
-Joconabampo, Cajeme
+
 
 Cábora
-Machilibampo, Quiriego
+
 General Pablo Macías, Quiriego
 
 Zona de Granjas
@@ -147133,20 +147133,17 @@ Zona de Granjas
 
 
 
-Palo Verde, Quiriego
-El Rancho Viejo, Quiriego
-Avícola Rancho Grande, Cajeme
-Las Playas, Quiriego
 
-El Coyote, Quiriego
-Buenavista (ort i Mexiko, Sonora, Cajeme)
-Ninguno, Cajeme
+
+
+
+
+
+
+
 
 Rosario de Tesopaco
 El Nogal, Rosario
-El Pinalito, Rosario
-Los Tres Puertos, Cajeme
-San Antonio, Choix
 
 
 
@@ -147155,27 +147152,30 @@ San Antonio, Choix
 
 
 
-La Lobera, Chínipas
 
 
 
 
 
 
-Corarayvo, Guazapares
-
-Vaquibo, Guazapares
 
 
 
-Camino Ancho, Chínipas
 
 
 
-El Triguito, Chínipas
 
 
-El Puerto, Quiriego
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -147189,7 +147189,6 @@ Mesa de Rocheachi
 La Guitarra
 Piedras Verdes
 
-Sarabeachi, Guachochi
 
 
 
@@ -147198,7 +147197,8 @@ Sarabeachi, Guachochi
 
 
 
-Matachique, Guachochi
+
+
 
 
 
@@ -147218,39 +147218,39 @@ Talayotes
 
 
 
-El Tule, Chihuahua
 
 
 
 
 
-Las Canoas, Huejotitán
 
 
 
 
 
-Sitanachi, Guachochi
 
 
 
 
-Nacáruri, Carichí
 
 
-El Carrizo, Satevó
-Laguna de la Vaca, Valle de Zaragoza
 
 
-Arroyo Seco, Carichí
+
+
+
+
+
+
+
 
 
 
 El Porvenir, Satevó
 
 
-La Labor, San Francisco de Borja
-San Rafael, Satevó
+
+
 
 
 
@@ -147260,16 +147260,16 @@ Villa López
 
 
 
-Los Sauces, López
 
-El Pajarito, Hidalgo del Parral
-Sapién, Hidalgo del Parral
 
-Agua Fría, Hidalgo del Parral
-Cordero, Hidalgo del Parral
-Las Palmas, Hidalgo del Parral
 
-El Tulillo, Hidalgo del Parral
+
+
+
+
+
+
+
 
 La Laguna de las Vacas
 
@@ -147277,72 +147277,71 @@ La Laguna de las Vacas
 El Toro
 
 Boquilla de Babisas
-El Peñasco, San Francisco de Conchos
-El Parralito, Valle de Zaragoza
 
 
-El Socorro, Camargo
+
+
+
 Camargo
 
 Santa Gertrudis
 
-El Papalote, Saucillo
 
 
-La Puerta, La Cruz
+
+
 
 
 Ojos de Almoloya, Jiménez
 
 
 
-Codornices, Jiménez
-
-California (ort i Mexiko, Chihuahua)
-San Carlos, Jiménez
 
 
 
-La Gloria, Jiménez
+
+
+
+
+
 
 El Aguila
 
 
 
 
-Las Presitas, Jiménez
-
-Los Pozos, Camargo
-Benaske, Camargo
 
 
 
-El Roble, Camargo
-El Fuste, Camargo
 
 
 
-Rancho Cañón Obscuro, Camargo
+
+
+
+
+
+
+
 El Llano del Moro, Camargo
 
-San Fernando, Camargo
 
-San José de Madero, Sierra Mojada
+
+
 
 Laguna del Rey
-La Piedra, Ocampo
-
-Peñoles, Jiménez
 
 
 
 
-La Esperanza, Jiménez
+
+
+
+
 
 
 General Gregorio A. García, Ocampo
 
-Peña Blanca, Sierra Mojada
 
 
 
@@ -147350,10 +147349,11 @@ Peña Blanca, Sierra Mojada
 
 
 
-Agua Chico, Ocampo
-El Mirador, Ocampo
-Cerros de Leija, Sierra Mojada
-Santa Fé, Ocampo
+
+Agua Chico
+
+
+Santa Fé
 
 Hormigas, Camargo
 
@@ -147363,30 +147363,30 @@ La Alcanforada, Sierra Mojada
 
 
 
-El Juncal, Cuatro Ciénegas
-El Oso, Cuatro Ciénegas
-Casas Blancas, Ocampo
-
-Siete de Junio, Cuatro Ciénegas
-Chupaderos, Ocampo
-
-
-
-Ocampo, Coahuila
 
 
 
 
 
-Las Animas, Ocampo
-San Isidro, Ocampo
+
+
+
+
+
+
+
+
+
+
+Las Animas
+
 
 
 
 
 
 Charcos de Figueroa
-La Mora, Ocampo
+
 Nuevo Peñalba, Ocampo
 
 
@@ -147395,20 +147395,20 @@ San Lorenzo, Ocampo
 
 
 
-El Fortín, San Buenaventura
-
-
-Planta el Granjeno, Sigma Ingeniería, Monclova
 
 
 
-Abasolo, Coahuila
+Planta el Granjeno
 
 
 
 
 
-Cedros, Ocampo
+
+
+
+
+
 Colonia Menonita, Escobedo
 
 Veintinueve de Noviembre, Escobedo
@@ -147416,9 +147416,9 @@ La Angostura, San Buenaventura
 
 
 
-El Pelial, Progreso
 
-El Capulín, San Buenaventura
+
+
 
 
 
@@ -147435,24 +147435,17 @@ Melchor Múzquiz
 
 
 
-Lampazos de Naranjo, Nuevo León
 
 
 
 
-San Manolo, Lampazos de Naranjo
+
+
 
 
 Anáhuac:v
 
 
-El Trece, Lampazos de Naranjo
-Palo Blanco, Progreso
-
-
-Sección 22-0, Juárez
-Domínguez, Anáhuac
-San Esteban, Progreso
 
 
 
@@ -147460,37 +147453,44 @@ San Esteban, Progreso
 
 
 
-Palomas, Juárez
-Juan Tijerina Leyva, Sabinas
 
-Palo Blanco, Hidalgo
-Santa Margarita, Villa Unión
+
+
+
+
+
+
+
+
+
+
+
 Las Víboras, Guerrero
 
-El Papalote, Guerrero
-El Rodeo, Hidalgo
+
+
 
 
 
 
 San Ignacio
-San Alberto, Anáhuac
 
 
-La Burra, Anáhuac
-El Nogal, Guerrero
-Carlos Ramos, Nuevo Laredo
-Sergio Lugo, Nuevo Laredo
 
-Agua de Vida, Anáhuac
-La Bota, Anáhuac
+
+
+
+
+
+
+
 
 
 
 
 Nuevo Progreso
 
-La Vidriera, Anáhuac
+
 
 
 
@@ -150682,26 +150682,8 @@ Rui'an
 
 Tepeyac, Ensenada
 Punta Morro Redondo
-La Colorada, Ensenada
-La Pinta, Hotel, Mulegé
 
-
-
-
-Punta Prieta, Baja California
-Miraflores, Ensenada
-
-
-
-Colonia Agropecuaria el Paraíso, Ensenada
-
-
-La Unión, Ensenada
-Rancho Alegre, Ensenada
-
-
-Santa Cruz, Ensenada
-San Hipólito, Ensenada
+La Pinta
 
 
 
@@ -150711,26 +150693,44 @@ San Hipólito, Ensenada
 
 
 
-San Gregorio, Ensenada
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
 Bahía de Los Ángeles
 
-Campo Harchelón, Ensenada
 
 
 
 
 
-La Ilusión, Ensenada
 
-Los Anegados, Guaymas
-San Miguel, Guaymas
 
-El Chaparral, Hermosillo
-La Infamia, Hermosillo
+
+
+
+
+
+
 
 
 
@@ -150741,70 +150741,70 @@ La Pintada
 
 
 
-Santa Margarita, Hermosillo
 
-San Francisco, Hermosillo
+
+
 
 
 
 El Tobozal, Hermosillo
-Ejido Nuevo San Miguel, Hermosillo
 
 
 
-La Palma (ort i Mexiko, Sonora, Empalme)
-
-Bacatetito, Guaymas
-
-Agua Caliente, Bácum
-
-
-La Coyotera, Cajeme
-Los Cuates, Guaymas
 
 
 
-Las Cuatas, Guaymas
+
+
+
+
+
+
+
+
+
+
+
 5 de Marzo, Guaymas
 
-El Triguito, Guaymas
-La Tescalama, Suaqui Grande
-El Arenoso, Guaymas
 
-Las Peñitas, Guaymas
+
+
+
+
 
 San Pedro, La Colorada
 
 
 El Diamante, La Colorada
-Buenavista, La Colorada
-
-San Luis, Hermosillo
-Santa Eduwiges, La Colorada
-
-El Represo, La Colorada
-Rosario, La Colorada
 
 
-San Fermín, Mazatán
-La Presa, La Colorada
-La Misión, Hermosillo
-Las Cuevitas, Cajeme
-Las Igualamitas, Rosario
-Técori, Cajeme
-El Carrizal, Rosario
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Los Bajíos, Rosario
-Mesa de Abajo, Moris
-Los Amoles, Rosario
-Tacupeto, Rosario
 
-Las Animas, Suaqui Grande
 
-Cuba, Onavas
-Potrero de Galindo, Onavas
+
+
+Las Animas
+
+
+
 
 
 
@@ -150812,11 +150812,11 @@ Potrero de Galindo, Onavas
 
 
 Tonichi
-El Tule, Bacanora
 
 
 
-Agua Nueva, San Javier
+
+
 
 
 
@@ -150824,7 +150824,7 @@ Agua Nueva, San Javier
 
 El Represo, Villa Pesqueira
 
-Arivechi, Arivechi
+
 
 
 
@@ -150836,13 +150836,6 @@ Arivechi, Arivechi
 
 
 Mesa Blanca
-Jesús del Monte, Ocampo
-
-Los Pilares, Yécora
-
-Sabinoso, Yécora
-
-El Salto, Temósachi
 
 
 
@@ -150850,57 +150843,64 @@ El Salto, Temósachi
 
 
 
-San Antonio, Temósachi
 
-El Barro, Temósachi
+
+
+
+
+
+
+
+
+
 
 
 
 Ciénega del Oso, Madera
 
 
-La Silla, Temósachi
 
 
 
 
-El Barro, Guerrero
+
+
 
 
 Temechi
 Cuevecillas
 
 
-Rancho de Arriba, Guerrero
 
 
 
 
 
 
-Corralitos, Guerrero
+
+
 
 
 
 Vicente Guerrero
 
 
-Las Chepas, Bachíniva
 
 
 
-La Culebra, Temósachi
 
 
-Arroyo Blanco, Cuauhtémoc
+
+
+
 
 
 Temósachi
 
 
-La Esperanza, San Francisco de Borja
 
-La Purísima, Cusihuiriachi
+
+
 
 Colonia Cusi
 
@@ -150919,33 +150919,33 @@ Anáhuac
 Sierra Azul
 
 
-Rancho de Arriba, Riva Palacio
+
 Chihuahua
 
 
 
-Coscomate de Arriba, Riva Palacio
-El Peñasco, Chihuahua
+Coscomate de Arriba
+
 
 San Isidro
 El Lobo, Cuauhtémoc
 
 
-La Prieta, Delicias
 
 
 
-El Peñasco, Rosales
 
 
 
-Rosales, Chihuahua
+
+
+Rosales
 Delicias
 
 
 
 
-La Herradura, Chihuahua
+
 Cárdenas
 
 
@@ -150956,7 +150956,7 @@ Cárdenas
 
 San Diego de Alcalá
 
-El Carnereño, Julimes
+
 
 Enmedio, Aldama
 
@@ -150966,48 +150966,48 @@ El Potrero del Llano, Aldama
 
 
 
-San José, Aldama
-
-
-El Casco, Camargo
-
-El Palomino, Camargo
-Las Boquillas, Camargo
-
-
-San Juan, Camargo
 
 
 
-La Perla, Jiménez
-Agua Clara, Camargo
 
 
-La Palma, Camargo
-
-La Morita, Camargo
-Providencia, Camargo
 
 
-Santa Fe, Camargo
-
-Santa Rosa, Camargo
-Las Cruces, Ojinaga
-Las Palmas, Julimes
-El Picacho, Manuel Benavides
-El Espejo, Ojinaga
-Trincheras, Julimes
 
 
-Charcos de Afuera, Manuel Benavides
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Santa Elena Dos, Ocampo
 
 
-San Rafael, Sierra Mojada
-Juan de la Cruz Borrego, Ocampo
+
+
 
 
 
@@ -151015,39 +151015,6 @@ Juan de la Cruz Borrego, Ocampo
 El Lobo, Ocampo
 
 
-La Rana, Camargo
-
-
-El Palmo, Sierra Mojada
-
-
-
-La División, Manuel Benavides
-Peña Blanca, Ocampo
-Laguna de Montoya, Manuel Benavides
-La Colonia, Ocampo
-El Encampanado, Manuel Benavides
-
-Los Morteros, Manuel Benavides
-Los Álamos de Márquez, Ocampo
-
-El Tubo, Manuel Benavides
-La Monilla, Manuel Benavides
-
-Cuesta de San Antonio, Manuel Benavides
-
-
-
-
-La Rueda, Ocampo
-
-
-
-
-
-
-
-Acebuches, Ocampo
 
 
 
@@ -151058,61 +151025,63 @@ Acebuches, Ocampo
 
 
 
-Cielo Norteño, Ocampo
+
+
+
+
+Los Álamos de Márquez
+
+
+
+
+Cuesta de San Antonio
 
 
 
 
 
-Entronque San Vicente, Ocampo
-
-
-
-Los Lirios, Múzquiz
 
 
 
 
 
 
-José Luis Valdez, Sabinas
-El Milagro, Sabinas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 El Nacimiento
 Agua Linda, San Juan de Sabinas
 El Encino Solo, San Juan de Sabinas
 
 
-El Durazno, Sabinas
-
-
-
-
-
-El Macho, Zaragoza
-
-
-
-Cedro Solo, Zaragoza
-
-Las Hermanas, Zaragoza
-
-Barrancos, Zaragoza
-El Durazno, Zaragoza
-El Pensamiento, Zaragoza
-Margaritas, Zaragoza
-El Pobre, Zaragoza
-
-La Lajita, Jiménez
-
-El Pájaro, Zaragoza
-La Escondida, Zaragoza
-
-Los Caballos, Zaragoza
-
-La Lipa, Zaragoza
-
-La Gloria, Guerrero
-Antonio Frías, Villa Unión
 
 
 
@@ -151124,21 +151093,52 @@ Antonio Frías, Villa Unión
 
 
 
-Morelos, Coahuila
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Los Basureros, Nava
 
 
 
 
 
-Colonia Santo Domingo, Nava
-San Pablo, Zaragoza
 
 
 
 
-La Salada, Jiménez
-El Papatote, Zaragoza
+
+
+
+El Papatote
 
 
 
@@ -151531,7 +151531,7 @@ El-Idwa
 
 
 
-Biba, Egypt
+Biba
 
 
 
@@ -152139,7 +152139,7 @@ Khash
 
 
 
-Surab, Pakistan
+
 
 
 
@@ -153101,7 +153101,7 @@ Sakya
 
 
 
-Gala, Tibet
+
 
 
 
@@ -154488,7 +154488,6 @@ Kikai
 
 
 
-El Ranchito, Ensenada
 
 
 
@@ -154497,7 +154496,6 @@ El Ranchito, Ensenada
 
 
 
-Parador Punta Prieta, Ensenada
 
 
 
@@ -154506,7 +154504,9 @@ Parador Punta Prieta, Ensenada
 
 
 
-El Gato Uno, Ensenada
+
+
+
 
 
 
@@ -154516,7 +154516,7 @@ El Gato Uno, Ensenada
 Punta Final
 
 
-Punta Bufeo, Campo Turístico, Ensenada
+Punta Bufeo
 
 
 
@@ -154540,7 +154540,7 @@ Punta Bufeo, Campo Turístico, Ensenada
 
 
 
-El Electrón, Hermosillo
+
 
 Santa Inés Uno
 
@@ -154550,85 +154550,85 @@ Santa Inés Uno
 
 
 
-El Represo, Hermosillo
+
 
 
 
 El Potrerito, Hermosillo
-Rancho Nuevo, Hermosillo
 
 
 
 
 
-Las Duraznillas, Hermosillo
+
+
 
 Santa María, Pitiquito
-El Mojino, Carbó
+
 
 El Picasso, Pitiquito
-El Ranchito, Carbó
 
-San Juan, Pitiquito
+
+
 
 
 La Casa Grande, Pitiquito
 
 
 
-El Papalote, Hermosillo
-
-
-El Colorado, Ures
-
-
-
-El Bamuco, Ures
-
-
-
-Pozo Enrique, San Miguel de Horcasitas
-Ures, Sonora
-El Torreón, Villa Pesqueira
-
-
-
-
-El Estribo, Ures
-
-
-El Introito, Carbó
 
 
 
 
 
-La Poza, Carbó
 
 
 
 
-La Tinaja, Soyopa
+
+
+
+Ures
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 Matape
 
 
-Nuevo Suaqui, San Pedro de la Cueva
-Conrado Encinas, San Pedro de la Cueva
-Topisco, Ures
 
 
 
 
-El Ancón, San Pedro de la Cueva
-
-La Jécota, San Pedro de la Cueva
-El Saucito, San Pedro de la Cueva
 
 
-Quiodehuachi, Nácori Chico
+
+
+
+
+
+
+
+
 
 
 
@@ -154643,38 +154643,38 @@ Moctezuma
 
 
 
-Los Muertos, Madera
+
 Natora
 
 La Junta de Gocopa, Sahuaripa
 
-Tunapa, Sahuaripa
+
 Ciudad Madera
-Santo Niño, Madera
 
 
 
 
-El Gavilán, Madera
-El Jagüey, Madera
-La Soledad, Madera
-La Lagunita, Madera
+
+
+
+
+
 
 Las Varas (ort i Mexiko, Chihuahua, Madera)
-Napopa, Nácori Chico
-Arturo Gámiz, Madera
 
 
 
 
 
 
-El Ancla, Madera
+
+
+
 El Largo Maderal
 
-San Juan de Enmedio, Madera
-Rancho el Cócono, Madera
-Kilómetro el Veinticuatro, Casas Grandes
+
+
+
 La Mesa Tres Ríos
 
 
@@ -154692,39 +154692,15 @@ Cerro Pelón, Namiquipa
 
 
 
-Las Canoas, Gómez Farías
 
-Valentín Gómez Farías, Chihuahua
+
+
 Emiliano Zapata
 
 
 
 
 
-Ignacio Zaragoza, Chihuahua
-
-
-
-
-
-
-
-
-Presón, Ignacio Zaragoza
-Palanganas, Casas Grandes
-Ojo Caliente, Buenaventura
-
-
-
-
-Ninguno, Chihuahua
-
-
-
-
-
-
-El Diamante, Chihuahua
 
 
 
@@ -154747,56 +154723,80 @@ El Diamante, Chihuahua
 
 
 
-Ninguno, Buenaventura
 
 
 
 
 
 
-La Palma, Aldama
-Los Pozos, Aldama
-
-San Juan, Aldama
 
 
 
-El Mimbre, Coyame del Sotol
-El Pastor, Aldama
 
-La Purísima, Aldama
-Nuevo Porvenir, Aldama
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 El Cuarenta y Ocho, Aldama
 
-El Sacramento, Aldama
-Los Charcos, Coyame del Sotol
+
+
 Coyame
-El Dos, Aldama
 
 
-El Milagro, Coyame del Sotol
-Los Gemelos, Aldama
-Agua de Elías, Coyame del Sotol
+
+
+
+
 
 
 Galilea, Coyame del Sotol
 
 
-Tres Castillos, Coyame del Sotol
-Alpine, Coyame del Sotol
-
-
-El Escondido, Coyame del Sotol
-El Rómulo, Coyame del Sotol
-Las Tuzas, Coyame del Sotol
-La Lágrima, Coyame del Sotol
-
-El Pino, Manuel Benavides
 
 
 
 
-Nuevo Oasis, Ojinaga
+
+
+
+
+
+
+
+
+
+
+
 
 Potrero del Llano,Chihuahua
 
@@ -154808,7 +154808,7 @@ Potrero del Llano,Chihuahua
 
 
 
-El Tecolote, Ojinaga
+
 Ojinaga
 
 
@@ -154816,10 +154816,10 @@ Ojinaga
 
 
 
-El Ciprés, Ojinaga
 
-Vado de Piedra, Ojinaga
-El Murciélago, Coyame del Sotol
+
+
+
 
 
 
@@ -154828,8 +154828,8 @@ El Murciélago, Coyame del Sotol
 
 Benito Juárez, Manuel Benavides
 
-Rancho Blanco, Manuel Benavides
-San Nicolás, Manuel Benavides
+
+
 
 
 
@@ -154845,53 +154845,53 @@ El Bonito, Acuña
 
 
 
-La Mula, Acuña
-
-
-Venustiano Carranza, Acuña
-Los Papalotes, Acuña
-
-La Borrada, Acuña
-La Virgen, Acuña
 
 
 
 
 
 
-San Esteban, Acuña
-
-
-
-Los Indios, Acuña
-
-
-Agua Verde, Acuña
-La Chulita, Acuña
-
-
-
-Agua de Julián, Zaragoza
-
-Los Castellanos, Zaragoza
-El Pino, Zaragoza
-Jesús de Luna, Zaragoza
-
-Los Barrancos, Zaragoza
-
-
-La Margarita, Acuña
-Campo del Flaco, Zaragoza
-Esperanza, Casa Hogar, Acuña
-Chupadero del Caballo, Acuña
-
-Rancho Seco, Acuña
-El Cinco, Acuña
 
 
 
 
-Alfredo V. Bonfil, Acuña
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Esperanza
+
+
+
+
+
+
+
+
+
 
 
 
@@ -154904,12 +154904,12 @@ Alfredo V. Bonfil, Acuña
 
 
 Emiliano Zapata
-Jiménez, Coahuila
 
 
 
 
-Omar Pimentel Rodríguez, Acuña
+
+
 
 
 
@@ -156163,7 +156163,7 @@ Kohlu Tehsil
 
 
 
-Asni, Pakistan
+
 
 
 
@@ -156938,7 +156938,7 @@ Nyamo
 
 
 
-Ramba, Tibet
+
 
 
 
@@ -157855,20 +157855,20 @@ Hechuan District
 
 
 
-Kongkeshu, Sangzhi
 
 
 
 
 
-Guluoshan, Sangzhi
 
 
 
-Kuzhuping, Sangzhi
-Xilian, Sangzhi
-Changtanping, Sangzhi
-Baishi, Sangzhi
+
+
+
+
+Changtanping
+
 
 
 
@@ -158456,16 +158456,16 @@ Shengzhou
 
 
 
-San Felipe, Agrícola, Ensenada
+San Felipe
 El Bramadero, Ensenada
 
 
 
-El Descanso, Ensenada
 
 
 
-Ejido Valle Tranquilo, Ensenada
+
+
 
 
 
@@ -158476,26 +158476,26 @@ Luis Rodríguez
 
 
 
-Plan Nacional Agrario, Ensenada
+
 
 Colonia Lomas de San Ramón
-Vicente Guerrero, Baja California
 
 
 
-Arco del Triunfo, Centro de Rehabilitación, Ensenada
+
+Arco del Triunfo
 
 
 
-Nuevo Amanecer, Ensenada
+
 San Juan del Mar
-Las Casitas, Campo, Ensenada
-Cimarrón, Campo, Ensenada
+Las Casitas
+Cimarrón
 
-El Vergel, Campo, Ensenada
+El Vergel
 
 Gutiérrez Polanco
-La Hacienda, Mexicali
+
 
 
 
@@ -158516,7 +158516,7 @@ Trasquila, Pitiquito
 
 
 
-María Isabel de los Olivos, Caborca
+
 
 
 
@@ -158526,41 +158526,41 @@ Caborca
 La Alameda
 
 Santa Eduwiges
-El Basurón, Caborca
 
 
-El Coyote, Caborca
-
-Lauro G. Caloca, Caborca
-
-Las Cruces, Trincheras
-Buenos Aires, Benjamín Hill
-El Carrizo, Benjamín Hill
-
-El Ranchito, Trincheras
 
 
-La Ciénega, Pitiquito
+
+
+
+
+
+
+
+
+
+
+
 
 El Represo, Benjamín Hill
 La Salada, Trincheras
-San Diego, Benjamín Hill
 
-El Campito, Trincheras
 
-San Antonio, Trincheras
-Ejido la Playa, Trincheras
 
-El Alamito, Altar
+
+
+
+
+
 María Eugenia, Altar
-San Pascual, Oquitoa
-
-Palo Verde, Tubutama
 
 
 
-Santa María, Altar
-San Lázaro, Magdalena
+
+
+
+
+
 Atil
 
 
@@ -158571,42 +158571,42 @@ Atil
 
 
 
-La Otra Banda, Opodepe
-
-
-
-Los Janos, Cucurpe
 
 
 
 
 
-Los Tablones, Arizpe
-Comateto, Arizpe
-La Brisca, Cucurpe
-6 de Enero, Cucurpe
-
-El Recodo, Magdalena
-El Batamote, Cucurpe
-
-
-El Alamillo, Imuris
 
 
 
-Alvelais, Imuris
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 16 de Septiembre, Cananea
-La Escondida, Bacoachi
-Las Moras, Cananea
-El Orégano, Imuris
-La Bellota, Imuris
 
 
 
 
 
-Los Hoyos (ort i Mexiko, Sonora, Cumpas)
+
+
+
+
+
 
 Kilómetro Cinco
 
@@ -158616,54 +158616,54 @@ El Tápiro, Cumpas
 
 
 
-La Calerita, Nacozari de García
-
-Las Palomas, Arizpe
 
 
 
 
 
-El Paredón Colorado, Fronteras
-
-
-Los Caballos, Bavispe
-
-
-Las Glorias, Fronteras
 
 
 
 
-Los Chales, Casas Grandes
+
+
+
+
+
+
+
+
+
+
+
 Ejido Hernández
 
 Ejido Ignacio Zaragoza, Casas Grandes
-El Coconito, Casas Grandes
 
-Barrio el Adobe, Casas Grandes
+
+
 
 
 Ejido Vicente Guerrero, Casas Grandes
 
 
-Colonia Juárez, Chihuahua
-La Micha, Casas Grandes
-Altamirano, Chihuahua
 
 
 
 
 
 
-La Mora (ort i Mexiko, Sonora, Bavispe)
-El Fuste, Bavispe
+
+
+
+
+
 El Cuervo, Janos
 
-El Vado, Janos
-Los Alisos, Janos
 
-Puerto de Janos, Janos
+
+
+
 
 
 
@@ -158678,42 +158678,6 @@ Harvard And Sons Ranch, Galeana
 
 
 
-Rancho las Carretas, Galeana
-Arroyo Seco, Nuevo Casas Grandes
-Agua Zarca, Galeana
-
-
-
-
-
-
-
-
-
-El Mezquital, Nuevo Casas Grandes
-
-
-
-
-El Cinco de Mayo, Nuevo Casas Grandes
-
-San Pedro Corralitos, Nuevo Casas Grandes
-
-
-
-
-
-
-Santa María, Ascensión
-
-
-
-
-
-
-
-
-Ejido Benito Juárez (ort i Mexiko, Chihuahua)
 
 
 
@@ -158729,7 +158693,6 @@ Ejido Benito Juárez (ort i Mexiko, Chihuahua)
 
 
 
-Potrero del Llano, Ahumada
 
 
 
@@ -158737,7 +158700,44 @@ Potrero del Llano, Ahumada
 
 
 
-San Fernando, Ahumada
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Campo Tres, Ahumada
 
 
@@ -158747,36 +158747,36 @@ Campo Tres, Ahumada
 
 
 
-El Quemado, Coyame del Sotol
-El Dos, Coyame del Sotol
-
-El Pino, Coyame del Sotol
-
-La Jarita, Coyame del Sotol
 
 
 
 
 
-El Colorado, Coyame del Sotol
-Rancho el Sabino, Guadalupe
 
 
 
 
 
-Río Grande, Guadalupe
-Las Tunas, Ahumada
-La Parra, Guadalupe
-
-
-Campo Ocho, Guadalupe
 
 
 
 
-El Cuatraldo, Coyame del Sotol
-Agua de Roque, Ojinaga
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -159570,7 +159570,7 @@ Oulad Teima
 
 
 
-Tadrart, Morocco
+
 
 
 
@@ -161256,7 +161256,7 @@ Sêrdê
 
 
 
-Codoi Township, Lhari County
+Codoi Township
 
 
 
@@ -161371,7 +161371,7 @@ Dêrtang
 
 
 
-Zito, Tibet
+
 
 
 
@@ -162676,17 +162676,17 @@ Fengxian
 
 
 
-Loma Linda, Ensenada
+
 
 San José, Ensenada
 
 Puente los Novatos
 
-Tampico, Ensenada
 
-Agua Blanca, Ensenada
-El Zacatón, Ensenada
-La Bocana, Ensenada
+
+
+
+
 
 Ejido 18 de Marzo
 
@@ -162699,12 +162699,12 @@ Maneadero
 El Sauzal
 
 
-La Campana, Ensenada
 
 
 
 
-Mikes Sky Ranch, Ensenada
+
+
 
 
 Arroyo de León
@@ -162721,34 +162721,30 @@ Crucero Valle de la Trinidad
 La Ventana, Mexicali
 
 
-Pino Colorado, Ensenada
-
-
-Burócratas, Centro Vacacional, Mexicali
 
 
 
-
-La Capital del Desierto, San Luis Río Colorado
-Las Sinitas, Puerto Peñasco
-Playa San Jorge, Puerto Peñasco
-Playa Encanto, Puerto Peñasco
+Burócratas
 
 
-Orfanatorio, Puerto Peñasco
 
 
-José María Dávila, Puerto Peñasco
+
+
+
+
+
+
+
+
+
+
 
 
 
 El Futuro, Altar
 
 
-Rancho Zapata, Caborca
-
-Tojuca, Caborca
-Juan Álvarez, Caborca
 
 
 
@@ -162764,37 +162760,25 @@ Juan Álvarez, Caborca
 
 
 
-América, General Plutarco Elías Calles
+
+
+
+
+
 Jalisco, Caborca
 
 
-El Mirador, Café, General Plutarco Elías Calles
-Palo Verde Dos, General Plutarco Elías Calles
-Nueva Creación Cajeme, General Plutarco Elías Calles
+El Mirador
+
+
 
 Sonoita
 
-Aragón, General Plutarco Elías Calles
+
 
 
 
 Lorenzo León Félix, Altar
-La Salada, Tubutama
-
-Las Delicias, Altar
-
-Ruben Martínez Fimbres, Nogales
-
-Sombreretillo, Sáric
-Represo de los Franceses, Tubutama
-El Cerro del Chile, Sáric
-
-La Calera, Sáric
-
-
-
-
-El Bajío, Altar
 
 
 
@@ -162809,7 +162793,23 @@ El Bajío, Altar
 
 
 
-Las Cabañas, Cananea
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Cibuta
 
@@ -162819,9 +162819,9 @@ Cibuta
 
 
 Francisco Miguel Cárdenas Valdez
-El Tule, Naco
 
-San Antonio, Santa Cruz
+
+
 
 
 
@@ -162851,12 +162851,8 @@ San Antonio, Santa Cruz
 
 
 Enrique Amador Camacho, Agua Prieta
-David Muñoz Orona, Agua Prieta
+
 18 de Agosto, Agua Prieta
-La Morita, Naco
-
-
-San Bernardino, Sonora
 
 
 
@@ -162873,8 +162869,12 @@ San Bernardino, Sonora
 
 
 
-Colonia México, Janos
-Las Arenillas, Janos
+
+
+
+
+
+
 
 
 Buenavista, Janos
@@ -162884,15 +162884,6 @@ El Cenzontle, Janos
 
 
 
-Los Ojos Calientes, Agua Prieta
-Las Praderas, Janos
-
-
-
-
-Casa Verde, Ascensión
-
-El Oasis, Ascensión
 
 
 
@@ -162901,7 +162892,16 @@ El Oasis, Ascensión
 
 
 
-El Duraznito, Ascensión
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -162910,7 +162910,7 @@ El Duraznito, Ascensión
 
 
 Bismark
-Año Nuevo, Ascensión
+
 San Manuel, Ascensión
 
 
@@ -162920,7 +162920,7 @@ El Espía, Ascensión
 Entronque
 
 
-Hermanos Nava Uno, Ascensión
+
 
 
 
@@ -162934,27 +162934,27 @@ Puerto Palomas
 
 
 
-El Milagro, Guadalupe
 
 
 
 
 
 
-San Fernando, Guadalupe
+
+
 
 
 Las Lomas, Praxedis G. Guerrero
 
-Santa Teresa, Juárez
+
 Práxedis G. Guerrero
 
-El Traque, Juárez
+
 Ninguno CERESO
 
 
 
-Misión en Acción, Juárez
+
 
 
 
@@ -164350,7 +164350,7 @@ Mahis
 Qatraneh
 
 
-Al Qunaytirah, Jordan
+Al Qunaytirah
 
 Azraq
 
@@ -164363,7 +164363,7 @@ Sahab
 
 
 
-Al-Haditha, Saudi Arabia
+Al-Haditha
 
 
 
@@ -165295,7 +165295,7 @@ Shahkot
 Goraya
 
 Jandiala
-Banga, India
+
 Sultanpur Lodhi
 Phagwara
 
@@ -165828,7 +165828,7 @@ Zhala
 
 Yala
 
-Shela, Tibet
+
 
 
 
@@ -167249,28 +167249,28 @@ Islas Coronado
 
 
 
-Úrsulo Galván, Ensenada
 
 
 
 
-La Rosca, Playas de Rosarito
-
-
-Potrero de León, Tecate
-Agua Viva, Tecate
 
 
 
 
-Villa del Prado, Baja California
 
 
 
 
-El Vivero, Tecate
 
-Villa del Campo, Baja California
+
+Villa del Prado
+
+
+
+
+
+
+
 
 
 
@@ -167294,13 +167294,13 @@ Jacumba
 
 
 
-San Luis, Mexicali
+
 La Casa de las Curvas
 
 
 Alberto Oviedo Mota
 
-Guadalupe Victoria, Baja California
+Guadalupe Victoria
 
 
 Poblado Lázaro Cárdenas
@@ -167308,7 +167308,7 @@ Poblado Lázaro Cárdenas
 
 
 Sinaloa
-Ninguno, Tecate
+
 
 
 Emiliano Zapata, Mexicali
@@ -167330,11 +167330,11 @@ Ejido Doctor Alberto Oviedo Mota
 
 
 Estación Coahuila
-La Joya, San Luis Río Colorado
 
 
-El Sinaloense, San Luis Río Colorado
-Flor del Desierto, San Luis Río Colorado
+
+
+
 
 
 
@@ -167354,7 +167354,7 @@ Tecolots
 
 
 
-5 de Mayo, San Luis Río Colorado
+
 
 
 
@@ -168287,7 +168287,7 @@ Fort Benning South
 
 
 
-Pine Mountain, Harris County
+
 
 
 
@@ -168719,7 +168719,7 @@ Khénifra
 
 
 
-Zoubia, Algeria
+
 
 
 
@@ -168996,7 +168996,7 @@ Kiryat Bialik
 
 
 Sachnin
-Maghar, Israel
+Maghar
 Karmiël
 Majd al-Krum
 Akko
@@ -170364,7 +170364,7 @@ Têmarxung
 
 
 
-Pana, Tibet
+Pana
 
 
 
@@ -170399,7 +170399,6 @@ Sêrkang
 
 
 
-Par, Tibet
 
 
 
@@ -170441,7 +170440,8 @@ Par, Tibet
 
 
 
-Mamta, Tibet
+
+
 
 
 
@@ -172077,7 +172077,7 @@ Mira Loma
 
 
 
-San Marcial, New Mexico
+
 
 
 
@@ -172655,7 +172655,7 @@ Slate Springs
 
 
 
-Hamilton, Mississippi
+
 
 
 
@@ -173115,7 +173115,7 @@ St. Stephen
 
 
 
-Mellila, Morocco
+
 
 
 
@@ -175851,7 +175851,7 @@ Ureshino
 
 
 
-Setaka, Fukuoka
+Setaka
 
 
 
@@ -175904,7 +175904,7 @@ Maebaru
 
 
 Shingu
-Miyata, Fukuoka
+
 
 
 
@@ -176939,7 +176939,7 @@ DeValls Bluff
 
 
 
-Woodlawn, Lonoke County, Arkansas
+
 
 
 
@@ -177448,7 +177448,7 @@ JAARS
 
 
 
-Bingham, South Carolina
+
 
 
 
@@ -177763,7 +177763,7 @@ Sidi Djillali
 
 
 
-Mansourah, Algeria
+
 
 
 
@@ -177776,7 +177776,7 @@ Mansourah, Algeria
 Ras El Ma, Sid Bel Abbés
 
 
-Dhaya, Algeria
+
 El Hacaiba
 Telagh
 
@@ -177889,11 +177889,11 @@ Mdhila
 
 
 Métlaoui
-El Guettar, Tunisia
 
 
 
-Moularès, Tunisia
+
+
 
 
 
@@ -179006,7 +179006,7 @@ Batwar
 
 
 
-Haripur, Pakistan
+
 
 Zaida, Khyber Pakhtunkhwa
 Topi, Khyber Pakhtunkhwa
@@ -180369,7 +180369,7 @@ Kwangyang
 
 
 
-Goseong (Qìng Shàng Nán Dào)
+
 
 
 
@@ -180920,7 +180920,7 @@ El Paso de Robles
 
 
 
-Little Lake, Inyo County, California
+
 
 
 
@@ -182063,7 +182063,7 @@ Fairgarden
 
 
 
-Pittsburg, North Carolina
+
 
 
 
@@ -182153,7 +182153,7 @@ Fort Liberty
 
 
 
-Green Level, Wake County, North Carolina
+
 
 
 
@@ -182250,12 +182250,12 @@ Swan Quarter
 
 
 
-Hatteras, North Carolina
 
 
 
 
-Rodanthe, North Carolina
+
+
 
 
 
@@ -182650,7 +182650,7 @@ Kais
 
 El Mezerra
 Tlidjene
-Babar, Algeria
+
 
 
 
@@ -182900,7 +182900,7 @@ Avlona, Karpathos
 
 Kattavia
 
-Kampos, Cyprus
+
 Argaka
 Lefka
 
@@ -184035,7 +184035,7 @@ Parun
 
 
 
-Anjuman, Afghanistan
+
 
 
 
@@ -184044,7 +184044,7 @@ Asmar
 
 
 
-Dir, Pakistan
+
 
 
 
@@ -185967,7 +185967,7 @@ Ryugasaki
 
 
 
-Millers Ranch, Butte County, California
+
 
 
 
@@ -187308,7 +187308,7 @@ Middlesborough
 
 
 
-Moyock, North Carolina
+
 
 
 
@@ -187425,7 +187425,7 @@ San Pedro de Alcántara
 
 
 
-Abdera, Spain
+Abdera
 
 
 
@@ -187580,7 +187580,7 @@ Boumerdès
 Bordj El Bahri
 
 Zemmouri
-Raïs Hamidou, Algeria
+Raïs Hamidou
 
 
 
@@ -187588,7 +187588,7 @@ Raïs Hamidou, Algeria
 Bordj Bou Arréridj
 
 
-Mansoura, Algeria
+Mansoura
 
 El Hadjadj
 
@@ -187724,7 +187724,7 @@ M'Daourouch
 
 
 
-Héliopolis, Algeria
+
 
 
 
@@ -189261,7 +189261,7 @@ Farghamiru
 
 
 
-Jorm, Afghanistan
+Jorm
 Darayem
 Tashkan
 
@@ -190894,7 +190894,7 @@ Heung-hai
 
 
 
-Mattō, Ishikawa
+Mattō
 
 
 
@@ -191210,7 +191210,7 @@ San José
 
 
 
-Ulmar, Livermore, California
+
 
 
 
@@ -191994,7 +191994,7 @@ Cave-In-Rock
 
 
 
-Derby, Saline County, Illinois
+
 
 
 
@@ -193011,7 +193011,7 @@ Pellana
 Agios Petros, Arcadia
 
 Megalopolis
-Astros, Greece
+Astros
 
 Tripolis
 Achladokampos
@@ -193024,7 +193024,7 @@ Vytina
 
 Mykines
 Kandila, Arcadia
-Dara, Greece
+Dara
 Nemea
 
 Stymfalia
@@ -194170,7 +194170,7 @@ Dowlatabad, Dargaz
 
 Chapeshlu
 
-Kaka, Turkmenistan
+
 
 Shur Kal
 
@@ -194207,7 +194207,7 @@ Dushak
 
 
 
-Murgap, Turkmenistan
+
 
 
 
@@ -194366,7 +194366,7 @@ Rustaq
 
 
 
-Chah Ab, Afghanistan
+Chah Ab
 
 
 Farkhar
@@ -194580,7 +194580,7 @@ Yecheng
 
 
 
-Guma, Pishan County
+
 
 
 
@@ -197151,7 +197151,7 @@ Lexington
 
 
 
-Ryan, Kentucky
+
 
 
 
@@ -198187,7 +198187,7 @@ Amarynthos
 Akraifnia
 Chalkis
 
-Seta, Greece
+Seta
 Psachna
 
 
@@ -198719,7 +198719,7 @@ Elaziğ
 
 
 
-Hani, Turkey
+
 
 
 
@@ -199186,7 +199186,7 @@ Yangi-Nishon
 
 
 
-Beshkent, Uzbekistan
+
 
 
 
@@ -200590,7 +200590,7 @@ Tendo
 
 
 
-Furukawa, Miyagi
+
 Osaki
 
 
@@ -201017,7 +201017,6 @@ St. Mary's
 
 
 
-Parker (Colorado)
 
 
 
@@ -201054,7 +201053,8 @@ Parker (Colorado)
 
 
 
-Shamrock, Colorado
+
+
 
 
 
@@ -201917,7 +201917,7 @@ Whitehall
 
 
 
-Augusta, West Virginia
+
 
 
 
@@ -202143,7 +202143,7 @@ Bath
 
 
 
-Bayville, New Jersey
+
 
 
 
@@ -203746,7 +203746,7 @@ Galaasiya
 
 
 
-Koson, Uzbekistan
+
 
 
 
@@ -203779,7 +203779,7 @@ Koson, Uzbekistan
 
 Sachrisabz
 
-Kitab, Uzbekistan
+
 
 
 
@@ -203845,7 +203845,7 @@ Bulungur
 
 
 
-Zarafshan, Tajikistan
+Zarafshan
 
 
 Gaznich
@@ -203912,7 +203912,7 @@ Ghonchi
 
 
 
-Raut, Kyrgyzstan
+
 
 
 Bulakbashi
@@ -205231,7 +205231,6 @@ Tono
 
 
 
-Bull Creek, California
 
 
 
@@ -205280,7 +205279,8 @@ Bull Creek, California
 
 
 
-Rosewood, Tehama County, California
+
+
 
 
 
@@ -206207,7 +206207,7 @@ State Line City
 
 
 Grissom Air Reserve Base
-Georgetown, Cass County, Indiana
+
 
 
 
@@ -206882,7 +206882,7 @@ Parsippany-Troy Hills
 
 
 
-Vagos, Portugal
+
 
 
 
@@ -207558,7 +207558,7 @@ Samarina
 Megalo Seirini
 
 Aiani
-Servia, Greece
+Servia
 
 Metamorfosi, Kozani
 Tsotyli
@@ -208364,7 +208364,7 @@ Gülyüzü
 
 
 
-Geghard, Armenia
+
 Edzjmiatsin
 Jerevan
 
@@ -208415,7 +208415,7 @@ Dilidzjan
 Gədəbəy
 
 
-Barum, Azerbaijan
+Barum
 
 
 
@@ -208817,7 +208817,7 @@ Shadymyr
 
 
 
-Kim, Tajikistan
+
 
 
 
@@ -208854,7 +208854,7 @@ Vadil
 
 
 
-Rishton, Uzbekistan
+
 Farg'ona
 Altyariq
 
@@ -208899,11 +208899,11 @@ Baytant
 
 
 
-Aravan, Kyrgyzstan
+
 Osj
 
 
-Asaka, Uzbekistan
+
 Khodjaobad
 
 Kara-Suu
@@ -211819,7 +211819,7 @@ Mansfield
 
 
 
-Westport, Massachusetts
+Westport
 
 
 
@@ -213303,7 +213303,7 @@ Lələpaşa
 Dedoplistskaro
 Əliabad
 
-Qalal, Azerbaijan
+
 
 
 Beretbinə
@@ -213315,7 +213315,7 @@ Balakən
 
 Lagodechi
 
-Bum, Azerbaijan
+
 
 
 
@@ -213349,13 +213349,13 @@ Chutschni
 
 
 
-Adur, Azerbaijan
+
 
 Khinalug
 
 Dəvəçi
 Qırızdəhnə
-Bad, Azerbaijan
+
 
 
 
@@ -213571,7 +213571,7 @@ Gazalkent
 
 
 
-Angren, Uzbekistan
+
 
 
 
@@ -215450,7 +215450,7 @@ St. Charles
 
 
 
-Laurel (Nebraska)
+
 
 
 
@@ -216080,7 +216080,7 @@ Strathroy-Caradoc
 
 
 
-Lakewood, New York
+
 
 
 
@@ -216241,7 +216241,7 @@ LeRoy
 
 
 
-Hamilton (New York)
+
 
 
 
@@ -216334,7 +216334,7 @@ Lew Beach
 
 
 
-Palmer (CDP)
+
 
 
 
@@ -217155,7 +217155,7 @@ Gruda, Konavle
 
 
 
-Bogë, Albania
+
 
 
 
@@ -217344,7 +217344,7 @@ Lesitsjovo
 
 
 
-Hisarya, Bulgaria
+
 
 
 
@@ -217970,7 +217970,7 @@ Karakungey
 
 
 
-Ivanovka, Kyrgyzstan
+
 
 
 
@@ -219501,7 +219501,7 @@ St. Anthony
 
 
 
-Stamford, South Dakota
+
 
 
 
@@ -220085,7 +220085,6 @@ Village of Lake Isabella
 
 
 
-St. Joseph, Huron County, Ontario
 
 
 
@@ -220162,7 +220161,8 @@ St. Joseph, Huron County, Ontario
 
 
 
-Willowdale, Toronto
+
+
 
 
 
@@ -220379,7 +220379,7 @@ St. Johnsville
 
 
 
-Lee, New Hampshire
+
 
 
 
@@ -220448,25 +220448,25 @@ Wells
 
 
 
-Brenton, Nova Scotia
-The Hawk, Nova Scotia
 
 
-Blanche, Nova Scotia
-
-Clyde River, Nova Scotia
-East Pubnico, Nova Scotia
-Lower Jordan Bay, Nova Scotia
 
 
-Shelburne, Nova Scotia
-Argyle, Nova Scotia
-Middle Clyde River, Nova Scotia
 
-Quinan, Nova Scotia
-Middle Ohio, Nova Scotia
-Port L'Hebert, Nova Scotia
-Port Joli, Nova Scotia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -221189,7 +221189,7 @@ Murter-Kornati
 
 
 
-Vitina, Bosnia and Herzegovina
+
 
 
 
@@ -222041,7 +222041,7 @@ Cholakkorgan
 
 
 
-Shu, Kazakhstan
+
 
 
 
@@ -223492,7 +223492,7 @@ Malokoerilskoje
 
 
 
-Robinette, Oregon
+
 
 
 
@@ -224313,7 +224313,7 @@ St. Helen
 
 
 
-Balaclava, Grey County, Ontario
+
 
 
 
@@ -224332,7 +224332,6 @@ Whitchurch–Stouffville
 
 
 
-Beaverton, Ontario
 
 
 
@@ -224484,7 +224483,8 @@ Beaverton, Ontario
 
 
 
-Vermontville, New York
+
+
 
 
 
@@ -224683,7 +224683,6 @@ Swan's Island
 
 
 
-Hancock, Maine
 
 
 
@@ -224712,26 +224711,27 @@ Hancock, Maine
 
 
 
-Meteghan Station, Nova Scotia
-Freeport, Nova Scotia
-Central Grove, Nova Scotia
-Tiverton, Nova Scotia
+
+
+
+
+
 
 Grand Manan Island
 
-North Head, New Brunswick
-
-Forest Glen, Nova Scotia
-East Kemptville, Nova Scotia
-
-
-Southville, Nova Scotia
 
 
 
-Morganville, Nova Scotia
 
-Digby, Nova Scotia
+
+
+
+
+
+
+
+
+
 Cornwallis Park
 
 
@@ -224739,37 +224739,6 @@ Cornwallis Park
 
 
 
-Lawrencetown, Annapolis County
-Outram, Nova Scotia
-
-Liverpool, Nova Scotia
-
-Cherry Hill, Nova Scotia
-
-Dublin Shore, Nova Scotia
-
-
-Hebbville, Nova Scotia
-
-
-Midville Branch, Nova Scotia
-Pleasant River, Nova Scotia
-Bayswater, Nova Scotia
-Chester, Nova Scotia
-New Germany, Nova Scotia
-Walden, Nova Scotia
-
-Hubbards, Nova Scotia
-Parkdale, Lunenburg, Nova Scotia
-
-
-
-Aldersville, Nova Scotia
-Bloomington, Nova Scotia
-
-
-Greenwood, Nova Scotia
-Nicholsville, Nova Scotia
 
 
 
@@ -224779,15 +224748,46 @@ Nicholsville, Nova Scotia
 
 
 
-Bedford, Nova Scotia
-
-Lower Sackville, Nova Scotia
 
 
 
-Mount Uniacke, Nova Scotia
 
-Enfield, Nova Scotia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -226422,7 +226422,7 @@ Saryözek
 
 
 
-Karabulak, Kazakhstan
+
 
 
 
@@ -228379,7 +228379,7 @@ St. Francis
 
 
 
-Lost Channel, Parry Sound District, Ontario
+
 
 
 
@@ -228410,7 +228410,7 @@ Doe Meer
 
 
 
-Loring, Port Loring and District, Ontario
+Loring
 
 
 
@@ -228496,7 +228496,7 @@ Loring, Port Loring and District, Ontario
 
 
 
-Bridlewood, Ottawa
+
 
 
 
@@ -228510,7 +228510,7 @@ Bridlewood, Ottawa
 
 Orleans
 
-Fallingbrook, Ottawa
+
 
 
 
@@ -228774,7 +228774,6 @@ St. Andrews
 
 
 
-McAdam, New Brunswick
 
 
 
@@ -228783,16 +228782,13 @@ McAdam, New Brunswick
 
 
 
-Canterbury, New Brunswick
 
 
 
 
 
 
-Utopia, New Brunswick
 
-Lorneville, New Brunswick
 
 
 
@@ -228805,12 +228801,9 @@ Lorneville, New Brunswick
 
 
 
-Bailey, New Brunswick
 
 
-Geary, New Brunswick
 
-Rusagonis, New Brunswick
 
 
 
@@ -228828,12 +228821,9 @@ Rusagonis, New Brunswick
 
 
 
-Norton, New Brunswick
 
 
 
-Penobsquis, New Brunswick
-Elgin, New Brunswick
 
 
 
@@ -228841,114 +228831,70 @@ Elgin, New Brunswick
 
 
 
-Brooklyn, Hants County, Nova Scotia
-Aylesford, Nova Scotia
 
 
 
-Centreville, Kings, Nova Scotia
-Canada Creek, Nova Scotia
 
-Pembroke, West Hants, Nova Scotia
 
-Fraserville, Nova Scotia
 
 
 
 
 
-West Brook, Nova Scotia
-Shulie, Nova Scotia
 
-Alma, New Brunswick
 
 
-Chignecto, Nova Scotia
 
 
 
 
 
-Hillsborough, New Brunswick
 
-Midgic, New Brunswick
 
 
 
-Rawdon Gold Mines, Nova Scotia
 
 
 
 
-Otter Brook, Nova Scotia
-Brookfield, Nova Scotia
 
 
 
 
-Greenfield, Colchester County
 
 
 
-Nuttby, Nova Scotia
-Williamsdale, Nova Scotia
 
 
 
 
 
 
-Oxford, Nova Scotia
-River John, Nova Scotia
 
 
-Pugwash, Nova Scotia
 
-Spanish Ship Bay, Nova Scotia
-New Chester, Nova Scotia
 
 
 
 
-Cameron Settlement, Nova Scotia
-Newtown, Nova Scotia
 
-Lansdowne, Nova Scotia
-Bridgeville, Nova Scotia
-Garden of Eden, Nova Scotia
 
 
-Westville, Nova Scotia
 
 
-Piedmont, Nova Scotia
 
-Knoydart, Nova Scotia
-Caribou, Nova Scotia
-Big Marsh, Antigonish County
 
 
-Georgeville, Nova Scotia
 
 
-Wine Harbour, Nova Scotia
 
-Jordanville, Nova Scotia
-New Harbour, Nova Scotia
-Middle Country Harbour, Nova Scotia
 
-Lundy, Nova Scotia
 
 
-Goshen, Nova Scotia
-Guysborough, Nova Scotia
 
 
 
-Lincolnville, Nova Scotia
 
-New France, Antigonish County
-Louisdale, Nova Scotia
 
 
 
@@ -228958,12 +228904,66 @@ Louisdale, Nova Scotia
 
 
 
-Whycocomagh, Nova Scotia
 
-Point Michaud, Nova Scotia
-St. Peter's, Nova Scotia
 
-Fourchu, Nova Scotia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -229640,7 +229640,7 @@ Triëst
 
 
 
-Prezid, Croatia
+
 
 
 
@@ -231373,7 +231373,7 @@ Pingfang District
 Bin
 
 
-Sanbao Township, Heilongjiang
+Sanbao Township
 
 
 
@@ -232878,7 +232878,6 @@ Quebec
 
 
 
-Millville, New Brunswick
 
 
 
@@ -232889,15 +232888,6 @@ Millville, New Brunswick
 
 
 
-Juniper, New Brunswick
-
-
-
-Upper Kintore, New Brunswick
-
-
-
-Plaster Rock, New Brunswick
 
 
 
@@ -232908,10 +232898,6 @@ Plaster Rock, New Brunswick
 
 
 
-Upper Miramichi, New Brunswick
-Priceville, New Brunswick
-
-Doaktown, New Brunswick
 
 
 
@@ -232922,34 +232908,48 @@ Doaktown, New Brunswick
 
 
 
-Chipman, New Brunswick
-
-
-Canaan Station, New Brunswick
-
-
-
-
-Harcourt, New Brunswick
-
-Saint-Joseph, New Brunswick
-
-
-Howard, New Brunswick
-
-Collette, New Brunswick
-Quarryville, New Brunswick
-
-Sunny Corner, New Brunswick
-
-
-Baie Verte, New Brunswick
 
 
 
 
 
-Lutes Mountain, New Brunswick
+
+
+
+
+
+
+
+
+
+
+
+
+Canaan Station
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -232959,18 +232959,12 @@ Lutes Mountain, New Brunswick
 Abrams Village
 
 
-Hebron, Prince Edward Island
 
 
 
-O'Leary, Prince Edward Island
-Saint-Louis-de-Kent, New Brunswick
 
 
-Miminegash, Prince Edward Island
-Tignish, Prince Edward Island
-Pointe-Sapin, New Brunswick
-Cape Tormentine, New Brunswick
+Saint-Louis-de-Kent
 
 
 
@@ -232979,38 +232973,28 @@ Cape Tormentine, New Brunswick
 
 
 
-Breadalbane, Prince Edward Island
 
 
 
 
 
-Malpeque Bay, Prince Edward Island
 
 
-Murray Harbour, Prince Edward Island
 
 
-Belfast, Prince Edward Island
 
 
 
 
 
-Mount Stewart, Prince Edward Island
-Morell, Prince Edward Island
 
 
 
-Port Hood, Nova Scotia
 
-Mabou, Nova Scotia
 
-Inverness, Nova Scotia
 
 
 
-East Point, Prince Edward Island
 
 
 
@@ -233024,28 +233008,20 @@ East Point, Prince Edward Island
 
 
 
-Kingross, Nova Scotia
 
 
 
-Neils Harbour, Nova Scotia
 
 
-White Point, Victoria, Nova Scotia
-Dingwall, Nova Scotia
 
 
-Glace Bay, Nova Scotia
 
 
 
 
 
-St. Lawrence, Newfoundland and Labrador
-Lawn, Newfoundland and Labrador
 
 
-St. Shott's, Newfoundland and Labrador
 
 
 
@@ -233053,7 +233029,31 @@ St. Shott's, Newfoundland and Labrador
 
 
 
-Riverhead, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -234326,7 +234326,7 @@ Hîncești
 
 
 
-Codru, Moldova
+
 Grozești
 
 
@@ -234943,7 +234943,7 @@ Kulsary
 
 
 
-Aral, Kazakhstan
+
 
 
 
@@ -236440,7 +236440,6 @@ St. Ignatius
 
 
 
-Medicine Hole, North Dakota
 
 
 
@@ -236556,7 +236555,8 @@ Medicine Hole, North Dakota
 
 
 
-Kempton, North Dakota
+
+
 
 
 
@@ -236883,57 +236883,7 @@ St. Agatha
 
 
 Grand-Sault
-Saint-André, New Brunswick
-
-Riley Brook, New Brunswick
-
-
-
-
-
-
-
-Saint-Quentin, New Brunswick
-
-
-Saint-Jean-Baptiste-de-Restigouche, New Brunswick
-
-
-
-
-
-
-
-Simpsons Field, New Brunswick
-
-
-
-Tide Head, New Brunswick
-
-
-Miramichi, New Brunswick
-
-
-Wayerton, New Brunswick
-
-
-Fairisle, New Brunswick
-
-
-Allardville, New Brunswick
-
-
-
-Janeville, New Brunswick
-
-
-Bertrand, New Brunswick
-
-Grande-Anse, New Brunswick
-Belledune, New Brunswick
-Baie-Sainte-Anne, New Brunswick
-
-Rivière-du-Portage, New Brunswick
+Saint-André
 
 
 
@@ -236954,14 +236904,59 @@ Rivière-du-Portage, New Brunswick
 
 
 
-South Branch, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Baie-Sainte-Anne
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Rose Blanche-Harbour le Cou
-La Poile, Newfoundland and Labrador
-
-
-
-Bay de Loup, Newfoundland and Labrador
 
 
 
@@ -236976,40 +236971,6 @@ Bay de Loup, Newfoundland and Labrador
 
 
 
-Great Jervais, Newfoundland and Labrador
-
-
-
-
-
-
-St. Alban's, Newfoundland and Labrador
-
-
-Parker's Cove, Newfoundland and Labrador
-
-
-
-
-
-
-Bar Haven, Newfoundland and Labrador
-Swift Current, Newfoundland and Labrador
-
-
-Colinet, Newfoundland and Labrador
-Placentia, Newfoundland and Labrador
-
-
-Whitbourne, Newfoundland and Labrador
-
-
-
-
-
-
-
-Whiteway, Newfoundland and Labrador
 
 
 
@@ -237019,7 +236980,46 @@ Whiteway, Newfoundland and Labrador
 
 
 
-Winterton, Newfoundland and Labrador
+
+
+
+
+
+
+Parker's Cove
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238577,7 +238577,7 @@ Sjirokyne
 
 
 
-Sartana (Oekraïne)
+
 
 
 
@@ -239315,7 +239315,7 @@ Tūghyl
 
 
 
-Beitun, Xinjiang
+
 
 
 
@@ -240195,21 +240195,6 @@ Wsmorje
 
 
 
-Bamfield, British Columbia
-
-
-
-
-
-
-
-
-Jordan River, British Columbia
-
-
-
-
-Youbou, British Columbia
 
 
 
@@ -240232,13 +240217,28 @@ Youbou, British Columbia
 
 
 
-Koksilah, British Columbia
 
 
 
-Saturna, British Columbia
-North Cowichan, British Columbia
-Ganges, British Columbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -240768,7 +240768,7 @@ Rocklake
 St. Thomas
 
 
-Glasston, North Dakota
+
 
 
 
@@ -240867,7 +240867,7 @@ St. Hilaire
 
 
 
-Buyck (Minnesota)
+
 
 
 
@@ -241126,10 +241126,6 @@ Rivière-au-Renard
 
 
 
-Flat Bay, Newfoundland and Labrador
-
-
-Stephenville, Newfoundland and Labrador
 
 
 
@@ -241144,10 +241140,6 @@ Stephenville, Newfoundland and Labrador
 
 
 
-Terra Nova, Newfoundland and Labrador
-
-
-Hare Bay, Newfoundland and Labrador
 
 
 
@@ -241157,11 +241149,6 @@ Hare Bay, Newfoundland and Labrador
 
 
 
-Lethbridge, Newfoundland and Labrador
-
-
-
-Plate Cove West, Newfoundland and Labrador
 
 
 
@@ -241170,7 +241157,20 @@ Plate Cove West, Newfoundland and Labrador
 
 
 
-Dover, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -242379,7 +242379,7 @@ Hruschowo
 
 
 Choest
-Dubove, Ukraine
+
 Zakarpatska
 
 
@@ -244538,7 +244538,6 @@ Sovjetskaja Gavan
 
 
 
-Hot Springs Cove, British Columbia
 
 
 
@@ -244556,28 +244555,29 @@ Hot Springs Cove, British Columbia
 
 
 
-Oyster River, British Columbia
-
-
-Lantzville, British Columbia
-
-
-Parksville, British Columbia
-
-
-
-Bowser, British Columbia
-
-
-
-Madeira Park, British Columbia
-
-Courtenay, British Columbia
 
 
 
 
-Lund, British Columbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -244591,17 +244591,12 @@ Riley Park–Little Mountain
 
 
 
-Gibsons, British Columbia
-Langdale, British Columbia
 
 
 
-Sechelt, British Columbia
 
-Squamish, British Columbia
 
 
-Brackendale, British Columbia
 
 
 
@@ -244612,7 +244607,6 @@ Brackendale, British Columbia
 
 
 
-Dewdney, British Columbia
 
 
 
@@ -244622,47 +244616,29 @@ Dewdney, British Columbia
 
 
 
-Alvin, British Columbia
-Tipella, British Columbia
 
 
 
 
-Popkum, British Columbia
-Agassiz, British Columbia
 
 
-Flood, British Columbia
 
 
-Haig, British Columbia
-Yale, British Columbia
 
 
-Spuzzum, British Columbia
 
-Boston Bar, British Columbia
 
 
-Eastgate, British Columbia
-Copper Mountain, British Columbia
-Hedley, British Columbia
-Princeton, British Columbia
-Tulameen, British Columbia
 
 
 
+Flood
 
-Brookmere, British Columbia
 
-Chopaka, British Columbia
 
-Camp McKinney, British Columbia
-Fairview, British Columbia
 
 
 
-Olalla, British Columbia
 
 
 
@@ -244670,28 +244646,18 @@ Olalla, British Columbia
 
 
 
-Peachland, British Columbia
 
-Westbank, British Columbia
 
 
 
 
-Grand Forks, British Columbia
-Christina Lake, British Columbia
 
 
-Greenwood, British Columbia
-Eholt, British Columbia
-Paulson, British Columbia
 
-Renata, British Columbia
 
-Edgewood, British Columbia
 
 
 
-Nelway, British Columbia
 
 
 
@@ -244699,16 +244665,13 @@ Nelway, British Columbia
 
 
 
-Castlegar, British Columbia
 
 
 
 
 
 
-Lebahdo, British Columbia
 
-Burton, British Columbia
 
 
 
@@ -244717,37 +244680,74 @@ Burton, British Columbia
 
 
 
-Boswell, British Columbia
-Balfour, British Columbia
 
-Kootenay Bay, British Columbia
-Riondel, British Columbia
 
 
-Moyie, British Columbia
-Elko, British Columbia
-Jaffray, British Columbia
-Morrissey, British Columbia
-Wardner, British Columbia
 
 
 
-Old Town, British Columbia
 
-Kimberley, British Columbia
-Wasa, British Columbia
-Skookumchuck, British Columbia
 
 
 
 
-Corbin, British Columbia
-Hosmer, British Columbia
 
 
 
 
-Sparwood, British Columbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -245004,7 +245004,6 @@ Saint Victor
 
 
 
-Pierson, Manitoba
 
 
 
@@ -245030,11 +245029,9 @@ Pierson, Manitoba
 
 
 
-Minto, Manitoba
 
 
 
-Pipestone, Manitoba
 
 
 
@@ -245059,7 +245056,6 @@ Pipestone, Manitoba
 
 
 
-Cypress River, Manitoba
 
 
 
@@ -245075,14 +245071,17 @@ Cypress River, Manitoba
 
 
 
-La Rivière, Manitoba
 
-Miami, Manitoba
+
+
+
+
+
+
 
 
 
 Notre-Dame-de-Lourdes
-Holland, Manitoba
 
 
 
@@ -245103,7 +245102,6 @@ Holland, Manitoba
 
 
 
-Rosenort, Manitoba
 
 
 
@@ -245111,12 +245109,10 @@ Rosenort, Manitoba
 
 
 
-Elm Creek, Manitoba
 
 
 
 
-Elie, Manitoba
 
 
 
@@ -245127,14 +245123,12 @@ Elie, Manitoba
 
 
 
-St. Malo, Manitoba
 
 
 
 
 
 
-Richer, Manitoba
 
 
 
@@ -245185,11 +245179,9 @@ Richer, Manitoba
 
 
 
-McIntosh, Kenora District, Ontario
 
 
 
-Dryden, Ontario
 
 
 
@@ -245305,11 +245297,8 @@ Dryden, Ontario
 
 
 
-Howley, Newfoundland and Labrador
 
-Cormack, Newfoundland and Labrador
 
-Rocky Harbour, Newfoundland and Labrador
 
 
 
@@ -245319,40 +245308,43 @@ Rocky Harbour, Newfoundland and Labrador
 
 
 
-Hampden, Newfoundland and Labrador
 
 
-Middle Arm, Baie Verte Peninsula, Newfoundland and Labrador
 
-Burlington, Newfoundland and Labrador
-Westport, Newfoundland and Labrador
 
 
-Baie Verte, Newfoundland and Labrador
 
 
 
 
 
 
-Embree, Newfoundland and Labrador
 
 
 
-Triton, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
 La Scie
-Woodstock, Newfoundland and Labrador
-
-Campbellton, Newfoundland and Labrador
-
-
-
-
-Summerford, Newfoundland and Labrador
 
 
 
@@ -245363,9 +245355,17 @@ Summerford, Newfoundland and Labrador
 
 
 
-Valleyfield, Newfoundland and Labrador
 
-Lumsden, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
 
 
 Scilly-eilanden
@@ -246424,7 +246424,7 @@ Volotsjysk
 
 
 
-Antoniny, Ukraine
+
 
 
 
@@ -248482,8 +248482,6 @@ Smirnych
 
 
 
-Winter Harbour, British Columbia
-Holberg, British Columbia
 
 
 
@@ -248491,37 +248489,27 @@ Holberg, British Columbia
 
 
 
-Coal Harbour, British Columbia
 
-Port Hardy, British Columbia
 
 
-Woss, British Columbia
 
 
 
 
 
 
-Simoom Sound, British Columbia
-Thompson Sound, British Columbia
 
 
-Kingcome Inlet, British Columbia
 
-Heriot Bay, British Columbia
 
 
 
-Rock Bay, British Columbia
 
 
 
-Jackson Bay, British Columbia
 
 
 
-Mansons Landing, British Columbia
 
 
 
@@ -248534,58 +248522,38 @@ Mansons Landing, British Columbia
 
 
 
-Birken, British Columbia
-D'Arcy, British Columbia
-Seton Portage, British Columbia
 
 
-Gold Bridge, British Columbia
-Moha, British Columbia
 
 
 
-Spences Bridge, British Columbia
 
 
 
 
 
-Pavilion, British Columbia
-Merritt, British Columbia
 
-Quilchena, British Columbia
 
 
-Stump Lake, British Columbia
 
-Logan Lake, British Columbia
 
 
 
 
 
 
-Savona, British Columbia
 
 
 
 
 
-Oyama, British Columbia
 
-Coldstream, British Columbia
 
 
 
-Armstrong, British Columbia
-Westwold, British Columbia
-Falkland, British Columbia
 
-Enderby, British Columbia
 
 
-Monte Creek, British Columbia
-Pritchard, British Columbia
 
 
 
@@ -248595,28 +248563,60 @@ Pritchard, British Columbia
 
 
 
-Cherryville, British Columbia
 
 
 
-Sicamous, British Columbia
-Malakwa, British Columbia
-Taft, British Columbia
-Rosebery, British Columbia
-Zincton, British Columbia
 
 
 
 
-Poplar Creek, British Columbia
 
-Trout Lake, British Columbia
-Galena Bay, British Columbia
-Beaton, British Columbia
-Camborne, British Columbia
 
 
-Argenta, British Columbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -248626,14 +248626,11 @@ Panorama Mountain Village
 
 
 
-Spillimacheen, British Columbia
 
 
-Fairmont Hot Springs, British Columbia
 
 
 
-Elkford, British Columbia
 
 
 
@@ -248707,7 +248704,10 @@ Elkford, British Columbia
 
 
 
-Cavendish, Alberta
+
+
+
+
 
 
 
@@ -248916,36 +248916,6 @@ St. Lazare
 
 
 
-Inglis, Manitoba
-
-
-
-
-
-
-
-
-
-
-
-
-Sandy Lake, Manitoba
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Plumas, Manitoba
 
 
 
@@ -248967,7 +248937,6 @@ Plumas, Manitoba
 
 
 
-Alonsa, Manitoba
 
 
 
@@ -248976,7 +248945,38 @@ Alonsa, Manitoba
 
 
 
-Warren, Manitoba
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -249099,7 +249099,6 @@ Cochrane District
 Kegashka
 
 
-La Romaine, Quebec
 
 
 
@@ -249113,7 +249112,8 @@ La Romaine, Quebec
 
 
 
-Great Harbour Deep, Newfoundland and Labrador
+
+
 
 
 
@@ -251126,7 +251126,7 @@ Kamysjin
 
 
 
-Chapaev, Kazakhstan
+Chapaev
 
 
 
@@ -251553,7 +251553,7 @@ Ossakarowka
 
 
 
-Tokarevka, Kazakhstan
+
 
 Aqtau
 Quschoqy
@@ -252561,62 +252561,53 @@ Severo-Koerilsk
 
 
 
-Namu, British Columbia
-Tatlayoko Lake, British Columbia
-Tatla Lake, British Columbia
-
-Nemaiah Valley, British Columbia
-Big Creek, British Columbia
-Hanceville, British Columbia
-
-Dog Creek, British Columbia
-Riske Creek, British Columbia
 
 
 
 
 
 
-70 Mile House, British Columbia
+
+
+
+
+
+
+
+
+
+
+
 93 Mile House
 
 
-108 Mile Ranch, British Columbia
 
 
 
 
 
 
-Barriere, British Columbia
 
-Little Fort, British Columbia
-Bridge Lake, British Columbia
+Barriere
 
 
-Clearwater, British Columbia
-Canim Lake, British Columbia
 
 
 
-Vavenby, British Columbia
 
 
 
 
-Albert Canyon, British Columbia
 
 
 
 
 
-Donald, British Columbia
 
 
 
 
 
-Lake Louise (Canada)
 
 
 
@@ -252944,7 +252935,6 @@ Lake Louise (Canada)
 
 
 
-Ochre River, Manitoba
 
 
 
@@ -252959,7 +252949,17 @@ Ochre River, Manitoba
 
 
 
-Ashern, Manitoba
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -253025,18 +253025,18 @@ Old Fort
 
 
 
-Anchor Point, Newfoundland and Labrador
-
-Green Island Cove, Newfoundland and Labrador
 
 
-Big Brook, Newfoundland and Labrador
-
-Croque, Newfoundland and Labrador
-Goose Cove, Hare Bay, Newfoundland and Labrador
 
 
-Raleigh, Newfoundland and Labrador
+
+
+
+
+
+
+
+
 
 
 
@@ -256773,60 +256773,60 @@ Tsjegdomin
 
 
 SG̱ang Gwaay Llnaagay
-Rose Harbour, British Columbia
 
 
 
 
 
 
-Bella Bella, British Columbia
-Klemtu, British Columbia
-Ocean Falls, British Columbia
-
-
-Bella Coola, British Columbia
-
-Tallheo, British Columbia
-Hagensborg, British Columbia
-
-
-
-
-Nimpo Lake, British Columbia
-
-
-
-
-Alexis Creek, British Columbia
-Redstone, British Columbia
-Baker Creek, British Columbia
-
-
-Williams Lake, British Columbia
-
-
-
-
-Australian, British Columbia
 
 
 
 
 
-Horsefly, British Columbia
-
-Likely, British Columbia
-Quesnel Forks, British Columbia
-Keithley Creek, British Columbia
-
-Blue River, British Columbia
 
 
 
 
 
-Tête Jaune Cache, British Columbia
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tête Jaune Cache
 
 
 
@@ -257186,10 +257186,10 @@ Keewaywin First Nation
 
 
 
-Charlottetown (Labrador)
 
 
-St. Lewis, Newfoundland and Labrador
+
+
 
 
 
@@ -259761,7 +259761,7 @@ Balkasjino
 
 
 
-Aksu, Kazakhstan
+
 
 
 
@@ -260706,21 +260706,16 @@ Paratoenka
 
 Queen Charlotte
 
-Juskatla, British Columbia
 
 
 
-New Clew, British Columbia
-Cumshewa, British Columbia
 
 
 
-Kitkatla, British Columbia
 
 
 
 
-Kemano, British Columbia
 
 
 
@@ -260731,7 +260726,6 @@ Kemano, British Columbia
 
 
 
-Nazko, British Columbia
 
 
 
@@ -260742,7 +260736,6 @@ Nazko, British Columbia
 
 
 
-Cottonwood, British Columbia
 
 
 
@@ -260756,11 +260749,7 @@ Cottonwood, British Columbia
 
 
 
-Stanley, British Columbia
 
-Wells, British Columbia
-Dome Creek, British Columbia
-Longworth, British Columbia
 
 
 
@@ -261101,7 +261090,6 @@ Longworth, British Columbia
 
 
 
-Emeril, Newfoundland and Labrador
 
 
 
@@ -261115,7 +261103,19 @@ Emeril, Newfoundland and Labrador
 
 
 
-Batteau, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -264447,17 +264447,11 @@ Korjaki
 
 
 
-Prince Rupert, British Columbia
 
-Port Essington, British Columbia
 
-Gingolx, British Columbia
-Kitimat, British Columbia
 
 
 
-Usk, British Columbia
-Rosswood, British Columbia
 
 
 
@@ -264466,7 +264460,6 @@ Rosswood, British Columbia
 
 
 
-Houston, British Columbia
 
 
 
@@ -264480,9 +264473,7 @@ Houston, British Columbia
 
 
 
-Middle River, British Columbia
 
-Vanderhoof, British Columbia
 
 
 
@@ -264490,20 +264481,12 @@ Vanderhoof, British Columbia
 
 
 
-Pinchi Lake, British Columbia
 
-Grand Rapids, British Columbia
 
-Giscome, British Columbia
 
-Salmon Valley, British Columbia
-Aleza Lake, British Columbia
-Summit Lake, British Columbia
 
 
 
-McGregor, British Columbia
-Upper Fraser, British Columbia
 
 
 
@@ -264628,7 +264611,6 @@ Upper Fraser, British Columbia
 
 
 
-Cranberry Portage, Manitoba
 
 
 
@@ -264676,7 +264658,25 @@ Cranberry Portage, Manitoba
 
 
 
-Postville, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -264808,7 +264808,7 @@ Port St Mary
 
 
 
-Dalby, Isle of Man
+
 Braddan
 
 
@@ -265603,7 +265603,7 @@ Katyn
 
 Roednja
 
-Ostyor, Russia
+Ostyor
 
 
 
@@ -265744,7 +265744,7 @@ Cherepet'
 
 Doebna (Toelskaja oblast)
 
-Peremyshl, Russia
+Peremyshl
 
 
 
@@ -267561,18 +267561,8 @@ Milkovo
 
 
 
-Laxgalts'ap, British Columbia
 
-Gitwinksihlkw, British Columbia
-Kitsault, British Columbia
-Stewart, British Columbia
-Cedarvale, British Columbia
-Kitwanga, British Columbia
 
-Nass Camp, British Columbia
-Cranberry Junction, British Columbia
-Moricetown, British Columbia
-Kitseguecla, British Columbia
 
 
 
@@ -267583,7 +267573,6 @@ Kitseguecla, British Columbia
 
 
 
-Manson Creek, British Columbia
 
 
 
@@ -267594,19 +267583,14 @@ Manson Creek, British Columbia
 
 
 
-Chetwynd, British Columbia
 
 
-Tumbler Ridge, British Columbia
 
 
-Tomslake, British Columbia
 
 
 
 
-Sunset Prairie, British Columbia
-Farmington, British Columbia
 
 
 
@@ -267646,7 +267630,6 @@ Farmington, British Columbia
 
 
 
-Dunvegan, Alberta
 
 
 
@@ -267725,7 +267708,24 @@ Dunvegan, Alberta
 
 
 
-Pelican Narrows, Saskatchewan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -268053,7 +268053,7 @@ Lundby
 
 
 
-Svinninge, Denmark
+
 
 
 
@@ -268100,7 +268100,7 @@ Kopenhagen
 
 
 
-Stenløse, Denmark
+
 
 
 
@@ -268181,7 +268181,7 @@ Sovjetsk
 
 
 
-Priekulė, Lithuania
+
 
 
 
@@ -270424,12 +270424,9 @@ Nikolskoje
 
 
 
-Stikine, British Columbia
-Fowler, British Columbia
 
 
 
-Meziadin Junction, British Columbia
 
 
 
@@ -270437,7 +270434,6 @@ Meziadin Junction, British Columbia
 
 
 
-Beryl Prairie, British Columbia
 
 
 
@@ -270445,25 +270441,15 @@ Beryl Prairie, British Columbia
 
 
 
-Hudson's Hope, British Columbia
 
-Attachie, British Columbia
 
 
-Wonowon, British Columbia
-Buick, British Columbia
 
 
 
 
-Clayhurst, British Columbia
 
 
-Charlie Lake, British Columbia
-Cecil Lake, British Columbia
-Goodlow, British Columbia
-North Pine, British Columbia
-Montney, British Columbia
 
 
 
@@ -270551,7 +270537,21 @@ Montney, British Columbia
 
 
 
-Umiujaq, Quebec
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270923,7 +270923,7 @@ Drag en Söregärde
 
 
 
-Šventoji, Lithuania
+
 
 
 
@@ -273034,11 +273034,11 @@ Saint Paul
 
 
 
-Jacksons, British Columbia
-Telegraph Creek, British Columbia
 
 
-Iskut, British Columbia
+
+
+
 
 
 
@@ -273484,7 +273484,7 @@ Lūžņa
 
 
 
-Ance, Latvia
+
 
 
 
@@ -273508,7 +273508,7 @@ Ance, Latvia
 
 
 
-Ragana, Latvia
+
 
 
 
@@ -274046,7 +274046,7 @@ Soedislavl
 
 
 
-Lukh, Russia
+
 
 
 
@@ -275247,24 +275247,6 @@ Clark's Point
 
 
 
-Tulsequah, British Columbia
-
-
-
-
-Tahltan, British Columbia
-
-
-
-
-Dease Lake, British Columbia
-
-
-Toad River, British Columbia
-Muncho Lake, British Columbia
-
-
-Prophet River, British Columbia
 
 
 
@@ -275311,7 +275293,25 @@ Prophet River, British Columbia
 
 
 
-Hebron, Newfoundland and Labrador
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -275468,7 +275468,7 @@ Hauge
 
 
 
-Flaten, Norway
+
 
 
 
@@ -277250,17 +277250,6 @@ Yakutat City and Borough
 
 
 
-Bennett, British Columbia
-
-Atlin, British Columbia
-
-McDame, British Columbia
-Good Hope Lake, British Columbia
-
-Lower Post, British Columbia
-Liard River, British Columbia
-
-Smith River, British Columbia
 
 
 
@@ -277279,8 +277268,19 @@ Smith River, British Columbia
 
 
 
-Fond-du-Lac, Saskatchewan
-Black Lake, Saskatchewan
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -279168,7 +279168,6 @@ Champagne Landing
 
 
 
-Trout Lake, Northwest Territories
 
 
 
@@ -279178,7 +279177,8 @@ Trout Lake, Northwest Territories
 
 
 
-Fort Smith, Northwest Territories
+
+
 
 
 
@@ -279309,7 +279309,7 @@ Vinje, Hordaland
 
 
 
-Osa, Norway
+
 
 
 
@@ -280978,7 +280978,7 @@ Kennecott
 
 
 
-Tungsten, Northwest Territories
+
 
 
 
@@ -282397,7 +282397,7 @@ Nizjniy Bestjach
 
 
 
-Teligi, Russia
+
 
 
 
@@ -282691,7 +282691,7 @@ Aukrasanden
 
 
 
-Bud, Norway
+
 
 
 
@@ -283855,7 +283855,7 @@ Berdigestjach
 
 
 Jakoetsk
-Magan, Russia
+
 Zjatay
 
 
@@ -284140,14 +284140,14 @@ McKinley Park
 
 
 
-Wrigley, Northwest Territories
 
 
 
 
 
 
-Apex, Iqaluit
+
+
 
 
 
@@ -286245,7 +286245,7 @@ Keng-Kyuyol, Verkhnevilyuysky District, Sakha Republic
 
 
 
-Kirovo, Russia
+
 
 
 
@@ -286486,7 +286486,7 @@ Leknes, Nord-Trøndelag
 
 
 
-Lande, Norway
+
 
 
 
@@ -288022,7 +288022,7 @@ Nesjkan
 
 
 
-Colville Lake, Northwest Territories
+
 
 
 
@@ -288279,7 +288279,7 @@ Slyuda, Murmansk Oblast
 
 
 
-Yona, Russia
+Yona
 
 
 
@@ -289651,7 +289651,7 @@ Karaoel
 
 
 
-Ебељах
+
 
 
 

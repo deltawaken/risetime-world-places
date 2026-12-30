@@ -1,4 +1,4 @@
-#RWP1 pl 2026121201 3784
+#RWP1 pl 2026121202 3784
 
 
 
@@ -613,14 +613,14 @@ Hebei
 
 
 Sinciang
-Tybetański Region Autonomiczny
+Tybet
 
 Kuangsi
 Kuejczou
 
 Mongolia Wewnętrzna
 Ningxia
-
+Pekin
 Szanghaj
 
 Szantung
@@ -1468,53 +1468,53 @@ Adżlun
 Akaba
 Dżarasz
 Madaba
-Prefektura Aichi
-Prefektura Akita
-Prefektura Aomori
-Prefektura Chiba
-Prefektura Ehime
-Prefektura Fukui
-Prefektura Fukuoka
-Prefektura Fukushima
-Prefektura Gifu
-Prefektura Gunma
-Prefektura Hiroszima
-prefektura Hokkaido
-Prefektura Hyōgo
-Prefektura Ibaraki
-Prefektura Ishikawa
-Prefektura Iwate
-Prefektura Kagawa
-Prefektura Kagoshima
-Prefektura Kanagawa
-Prefektura Kōchi
-Prefektura Kumamoto
-Prefektura Kioto
-Prefektura Mie
-Prefektura Miyagi
-Prefektura Miyazaki
-Prefektura Nagano
-Prefektura Nagasaki
-Prefektura Nara
-Prefektura Niigata
-Prefektura Ōita
-Prefektura Okayama
-Prefektura Osaka
-Prefektura Saga
-Prefektura Saitama
-Prefektura Shiga
-Prefektura Shimane
-Prefektura Shizuoka
-Prefektura Tochigi
-Prefektura Tokushima
+Aichi
+
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroszima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
+Kochi
+
+Kioto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
 Tokio
-Prefektura Tottori
-Prefektura Toyama
-Prefektura Wakayama
-Prefektura Yamagata
-Prefektura Yamaguchi
-Prefektura Yamanashi
-Prefektura Okinawa
+
+Toyama
+
+Yamagata
+
+
+
 Hrabstwo Nairobi
 
 
@@ -1630,7 +1630,7 @@ Rasŏn
 
 Czedżu
 Jeolla Północna
-Ch'ungch'ŏng Północny
+Chungcheong Północny
 
 Pusan
 Seul
@@ -2219,7 +2219,7 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-Meksyk
+Stan Meksyk
 Michoacán
 Morelos
 Nayarit

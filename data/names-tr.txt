@@ -1,4 +1,4 @@
-#RWP1 tr 2026121201 290058
+#RWP1 tr 2026121202 290058
 Amundsen-Scott Güney Kutbu İstasyonu
 
 
@@ -314,7 +314,7 @@ Puerto San Julian
 
 
 
-Cochrane, Şili
+
 
 
 
@@ -557,7 +557,7 @@ Fairfield, Dunedin
 
 
 
-Lago Verde, Şili
+
 
 
 
@@ -655,7 +655,7 @@ Waitangi, Chatham Adaları
 
 
 
-Palena, Şili
+
 
 
 
@@ -1237,13 +1237,13 @@ Māpua
 
 
 
-Río Negro, Şili
 
 
 
 
-San Pablo, Şili
-La Unión, Şili
+
+
+
 
 
 
@@ -1817,7 +1817,7 @@ Nūhaka
 
 
 
-Padre Las Casas, Şili
+
 
 
 
@@ -2143,7 +2143,7 @@ Miramar, Buenos Aires
 
 
 
-Portland, Victoria
+
 
 
 
@@ -2264,7 +2264,7 @@ Warnambool
 
 
 
-Sale, Victoria
+
 
 
 
@@ -2357,7 +2357,6 @@ Wainui Beach
 
 
 
-Cañete, Şili
 
 
 
@@ -2376,7 +2375,8 @@ Cañete, Şili
 
 
 
-Arauco, Şili
+
+
 
 Lota (şehir)
 
@@ -2834,7 +2834,6 @@ Yedi Deniz Edinburgh
 
 
 
-Hamilton, Victoria
 
 
 
@@ -2850,7 +2849,8 @@ Hamilton, Victoria
 
 
 
-Ararat, Avustralya
+
+
 
 
 
@@ -3118,7 +3118,6 @@ Concepcion
 
 
 
-Florida, Şili
 
 
 
@@ -3144,7 +3143,6 @@ Florida, Şili
 
 
 
-El Carmen, Şili
 
 
 
@@ -3168,7 +3166,9 @@ El Carmen, Şili
 
 
 
-Pinto, Şili
+
+
+
 
 
 
@@ -3922,7 +3922,6 @@ Waitakere City
 
 
 
-Empedrado, Şili
 
 
 
@@ -3949,7 +3948,6 @@ Empedrado, Şili
 
 
 
-San Javier, Şili
 
 
 
@@ -3957,7 +3955,9 @@ San Javier, Şili
 
 
 
-San Rafael, Şili
+
+
+
 
 
 
@@ -4771,7 +4771,7 @@ Whangārei
 
 
 
-Sagrada Familia, Şili
+
 
 
 
@@ -5866,7 +5866,7 @@ Te Hāpua
 Ngātaki
 
 Navidad (belediye)
-San Pedro, Şili
+
 
 
 
@@ -5906,7 +5906,7 @@ Valparaiso
 
 
 
-Maipú, Şili
+
 
 
 
@@ -7113,7 +7113,7 @@ KuGompo City
 
 
 
-Oberon, Yeni Güney Galler
+
 
 
 
@@ -7179,7 +7179,6 @@ Sidney
 
 
 
-La Cruz, Şili
 
 
 
@@ -7190,7 +7189,8 @@ La Cruz, Şili
 
 
 
-Cabildo, Şili
+
+
 
 
 
@@ -7202,10 +7202,10 @@ Cabildo, Şili
 Los Andeles
 
 
-San Esteban, Şili
 
 
-Santa María, Şili
+
+
 
 
 
@@ -7818,7 +7818,7 @@ Rio Branco
 
 
 
-Rio Grande, Rio
+
 
 
 
@@ -7974,7 +7974,7 @@ Clanwilliam, Batı Kap
 
 
 
-Garden Adası (VIII)
+Garden Adası
 
 
 Cockburn Şehri
@@ -8378,13 +8378,6 @@ Cockburn Şehri
 
 
 
-Newcastle, Yeni Güney Galler
-
-
-
-
-
-Maitland, Yeni Güney Galler
 
 
 
@@ -8434,7 +8427,14 @@ Maitland, Yeni Güney Galler
 
 
 
-Canela, Şili
+
+
+
+
+
+
+
+
 
 
 
@@ -10820,7 +10820,7 @@ Baradin
 
 
 
-La Higuera, Şili
+
 
 
 
@@ -12384,7 +12384,6 @@ Santo Tome
 
 
 
-São Nicolau, Rio Grande do Sul
 
 
 
@@ -12405,7 +12404,6 @@ São Nicolau, Rio Grande do Sul
 
 
 
-Eugênio de Castro, Rio Grande do Sul
 
 
 
@@ -12441,7 +12439,6 @@ Eugênio de Castro, Rio Grande do Sul
 
 
 
-Cruz Alta, Rio Grande do Sul
 
 
 
@@ -12463,13 +12460,11 @@ Cruz Alta, Rio Grande do Sul
 
 
 
-Condor, Rio Grande do Sul
 
 
 
 
 
-chapada
 
 
 
@@ -12483,7 +12478,6 @@ chapada
 
 
 
-Alto Alegre, Rio Grande do Sul
 
 
 
@@ -12494,8 +12488,6 @@ Alto Alegre, Rio Grande do Sul
 
 
 
-Colorado, Rio Grande do Sul
-Ernestina, Rio Grande do Sul
 
 
 
@@ -12536,7 +12528,15 @@ Ernestina, Rio Grande do Sul
 
 
 
-Casca, Rio Grande do Sul
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13736,7 +13736,6 @@ Obera
 
 Encarnacion
 
-San Ignacio, Arjantin
 
 
 
@@ -13807,7 +13806,6 @@ San Ignacio, Arjantin
 
 
 
-São Martinho, Rio Grande do Sul
 
 
 
@@ -13829,9 +13827,7 @@ São Martinho, Rio Grande do Sul
 
 
 
-Planalto, Rio Grande do Sul
 
-Caiçara, Rio Grande do Sul
 
 
 
@@ -13843,11 +13839,15 @@ Caiçara, Rio Grande do Sul
 
 
 
-Sertão, Rio Grande do Sul
 
 
 
-Charrua, Rio Grande do Sul
+
+
+
+
+
+
 
 
 
@@ -19726,7 +19726,6 @@ Sao Paulo
 
 
 
-Maxixe, Mozambik
 
 
 
@@ -20133,7 +20132,8 @@ Maxixe, Mozambik
 
 
 
-Heron Adası (I)
+
+Heron Adası
 
 
 
@@ -23354,7 +23354,7 @@ Selibe-Phikwe
 
 
 
-Onslow, Batı Avustralya
+
 
 
 
@@ -24600,7 +24600,7 @@ Atílio Vivacqua
 
 
 
-Sowa, Botswana
+
 
 
 
@@ -31088,7 +31088,7 @@ Tiwanaku
 
 
 
-Gama, Federal Bölgesi
+
 
 
 
@@ -33197,7 +33197,7 @@ Aguas Lindas de Goias
 
 
 
-Guara, Federal Bölgesi
+Guara
 
 
 
@@ -33208,9 +33208,9 @@ Brezilya
 
 
 
-Sobradinho, Distrito Federal
 
-Planaltina, Federal Bölgesi
+
+
 
 
 
@@ -36565,7 +36565,7 @@ Iuiú
 
 
 
-Katherine, Kuzey Toprakları
+
 
 
 
@@ -40060,7 +40060,7 @@ West Adası (X)
 
 
 
-Palmerston, Kuzey Toprakları
+
 
 
 
@@ -45494,7 +45494,7 @@ Boigu Adası
 
 
 
-Mer Adası, Queensland
+Mer Adası
 
 
 
@@ -50667,7 +50667,7 @@ Kota Batu
 
 Tanrake Köyü
 
-Asau, Tuvalu
+Asau
 
 
 
@@ -51387,7 +51387,6 @@ Eldorado do Carajás
 
 
 
-São Miguel, Rio Grande do Norte
 
 
 
@@ -51432,11 +51431,9 @@ São Miguel, Rio Grande do Norte
 
 
 
-Martins, Rio Grande do Norte
 
 
 
-Portalegre, Rio Grande do Norte
 
 
 
@@ -51450,7 +51447,6 @@ Portalegre, Rio Grande do Norte
 
 
 
-Ouro Branco, Rio Grande do Norte
 
 
 
@@ -51469,10 +51465,7 @@ Ouro Branco, Rio Grande do Norte
 
 
 
-Campo Redondo, Rio Grande do Norte
 
-Santa Cruz, Rio Grande do Norte
-São Vicente, Rio Grande do Norte
 
 
 
@@ -51518,12 +51511,19 @@ São Vicente, Rio Grande do Norte
 
 
 
-Sítio Novo, Rio Grande do Norte
 
 
-Monte Alegre, Rio Grande do Norte
 
-Vera Cruz, Rio Grande do Norte
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -53141,8 +53141,8 @@ Taro Adası
 
 
 
-Tonga, Tuvalu
-Tokelau, Tuvalu
+Tonga
+Tokelau
 Kulia Köyü
 
 
@@ -53984,25 +53984,6 @@ Kulia Köyü
 
 
 
-São Rafael, Rio Grande do Norte
-
-
-Lajes, Rio Grande do Norte
-
-Itajá, Rio Grande do Norte
-
-
-
-Pedra Preta, Rio Grande do Norte
-
-
-
-
-
-
-
-
-Jandaíra, Rio Grande do Norte
 
 
 
@@ -54017,14 +53998,33 @@ Jandaíra, Rio Grande do Norte
 
 
 
-Bom Jesus, Rio Grande do Norte
-Barcelona, Rio Grande do Norte
 
 
 
 
 
-Riachuelo, Rio Grande do Norte
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -82688,7 +82688,7 @@ Obolo-Eke
 
 
 
-Dile, Etiyopya
+Dile
 
 
 
@@ -83004,7 +83004,7 @@ Kolombo
 
 
 
-Hatton, Sri Lanka
+
 
 
 
@@ -84148,7 +84148,7 @@ Cucuta
 
 
 
-El Callao, Venezuela
+
 
 
 
@@ -85255,7 +85255,7 @@ Ota
 
 
 
-Owo, Nijerya
+
 
 
 
@@ -85967,7 +85967,7 @@ Ngaoundere
 
 
 
-Wau, Güney Sudan
+
 
 
 
@@ -87540,7 +87540,7 @@ Convensión
 
 
 
-Ejido, Venezuela
+
 Merida
 
 El Vigia
@@ -88045,7 +88045,7 @@ Ciudad Bolivar
 
 
 
-Waterloo, Sierra Leone
+
 
 
 
@@ -88911,7 +88911,7 @@ Shaki
 
 
 
-Offa, Nijerya
+
 
 
 
@@ -89707,7 +89707,6 @@ Kuajok
 
 
 
-Aweil, Güney Sudan
 
 
 
@@ -89792,7 +89791,6 @@ Aweil, Güney Sudan
 
 
 
-Leer, Güney Sudan
 
 
 
@@ -89926,7 +89924,9 @@ Leer, Güney Sudan
 
 
 
-Gambela, Etiyopya
+
+
+Gambela
 
 
 
@@ -90618,7 +90618,7 @@ Nagercoil
 
 
 
-Mannar, Sri Lanka
+
 
 
 
@@ -95450,7 +95450,7 @@ Guigue
 
 
 
-Santa Rita, Venezuela
+
 
 
 
@@ -96244,7 +96244,7 @@ Boke
 
 
 
-Malon, Burkina Faso
+
 
 
 
@@ -97018,7 +97018,7 @@ Deba Habe
 
 
 
-Gombe, Nijerya
+
 
 
 
@@ -101190,7 +101190,7 @@ El-Fula
 
 
 
-Renk, Güney Sudan
+
 
 
 
@@ -106120,7 +106120,7 @@ El Trasito
 
 
 
-San Vicente, El Salvador
+
 
 
 San Francisco Gotera
@@ -106325,7 +106325,7 @@ Alamikamba
 
 
 
-Choiseul, Saint Lucia
+
 Soufriere
 
 
@@ -109915,7 +109915,7 @@ Sinajana
 
 
 
-Mazatán, Chiapas
+
 Tapachula
 
 
@@ -113506,7 +113506,6 @@ San Pedro Mixtepec -Distrito 22-
 
 
 
-San Miguel del Puerto (belediye)
 
 
 
@@ -113541,7 +113540,8 @@ San Miguel del Puerto (belediye)
 
 
 
-Escuintla, Chiapas
+
+
 
 
 
@@ -115035,7 +115035,7 @@ Kuzey Hartum
 
 
 
-Keren, Eritrea
+
 
 
 
@@ -116297,9 +116297,9 @@ Munoz
 
 
 
-Las Vigas, Guerrero
 
-San Marcos, Guerrero
+
+
 
 
 Acapulco
@@ -116322,9 +116322,6 @@ Santiago Pinotepa Nacional
 
 San Juan Bautista lo de Soto
 
-Copala, Guerrero
-
-Juchitán, Guerrero
 
 
 
@@ -116357,7 +116354,10 @@ Juchitán, Guerrero
 
 
 
-San Pedro Juchatengo (belediye)
+
+
+
+San Pedro Juchatengo
 
 
 
@@ -116372,15 +116372,6 @@ San Lorenzo Texmelucan
 
 Santa María Zaniza
 
-San Vicente Lachixío (belediye)
-
-
-
-
-
-
-
-San Antonio Huitepec (belediye)
 
 
 
@@ -116389,8 +116380,17 @@ San Antonio Huitepec (belediye)
 
 
 
-San Miguel Suchixtepec (belediye)
-Santa María Ozolotepec (belediye)
+
+
+
+
+
+
+
+
+
+
+Santa María Ozolotepec
 
 
 
@@ -116405,15 +116405,12 @@ San Pedro Mixtepec -Distrito 26-
 
 
 
-Yogana (belediye)
 
 
-Santa María Zoquitlán (belediye)
+
+
 
 Ejutla de Crespo
-La Pe (belediye)
-
-San Pedro Totolápam (belediye)
 
 
 
@@ -116421,7 +116418,10 @@ San Pedro Totolápam (belediye)
 
 
 
-San Bernardo Mixtepec (belediye)
+
+
+
+
 
 
 
@@ -116454,12 +116454,11 @@ San Bernardo Mixtepec (belediye)
 Juchitán de Zaragoza
 
 
-El Espinal, Oaxaca
+
 
 
 Ciudad Ixtepec
 
-Santa María Totolapilla (belediye)
 
 
 
@@ -116470,7 +116469,8 @@ Santa María Totolapilla (belediye)
 
 
 
-Matías Romero, Oaxaca
+
+Matías Romero
 
 
 
@@ -116490,12 +116490,12 @@ San Francisco del Mar
 
 
 
-San Francisco del Mar (belediye)
+
 
 San Francisco Ixhuatán
 
 
-Unión Hidalgo, Oaxaca
+
 
 
 
@@ -116567,40 +116567,6 @@ Tuxtla Gutiérrez
 
 
 
-La Concordia, Chiapas
-
-La Trinitaria, Chiapas
-
-
-
-
-
-
-
-
-
-
-
-Las Rosas, Chiapas
-
-
-
-
-
-
-
-
-
-
-
-
-
-Chanal, Chiapas
-
-
-
-
-Ixtapa, Chiapas
 
 
 
@@ -116621,7 +116587,41 @@ Ixtapa, Chiapas
 
 
 
-Las Margaritas, Chiapas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -118846,7 +118846,7 @@ Lazaro Cardenas
 
 
 
-La Unión, Guerrero
+
 
 
 
@@ -118943,12 +118943,12 @@ Chilpancingo de los Bravo
 
 
 
-San Sebastián Tecomaxtlahuaca (belediye)
+San Sebastián Tecomaxtlahuaca
 
 
 
 
-Silacayoápam (belediye)
+
 
 
 
@@ -118985,69 +118985,69 @@ San Miguel El Grande
 Tlaxiaco
 
 
-San Miguel Achiutla (belediye)
 
 
 
 
 
-Santiago Yolomécatl (belediye)
+
+
 
 San Pedro y San Pablo Teposcolula
 
 
 
-Tezoatlán de Segura y Luna (belediye)
+
 
 
 Villa de Tamazulápam del Progreso
-Santa María Texcatitlán (belediye)
 
-San Juan Bautista Coixtlahuaca (belediye)
+
+
 
 
 Huajuapan de León
 
-Tlacotepec Plumas (belediye)
+Tlacotepec Plumas
 
 
 
-Santa María Tecomavaca (belediye)
+Santa María Tecomavaca
 
 Cuilapan de Guerrero
 
-Santa Cruz Xoxocotlán (belediye)
-San Antonio de la Cal (belediye)
 
-Santa María del Tule (belediye)
+
+
+
 Oaxaca de Juárez
 
 
-Santa María Peñoles (belediye)
 
 
 
 
 
-San Pedro Cajonos (belediye)
-Villa Hidalgo, Oaxaca
 
 
-
-San Francisco Telixtlahuaca (belediye)
-
-
-Teococuilco de Marcos Pérez (belediye)
-
-San Miguel Aloápam (belediye)
-
-San Juan Atepec (belediye)
+Villa Hidalgo
 
 
 
 
 
-San Juan Quiotepec (belediye)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -119055,7 +119055,6 @@ San Juan Quiotepec (belediye)
 
 
 San Juan Bautista Cuicatlán
-Santos Reyes Pápalo (belediye)
 
 
 
@@ -119163,9 +119162,7 @@ Santos Reyes Pápalo (belediye)
 
 
 
-Ocotepec, Chiapas
 
-Ixhuatán, Chiapas
 
 
 
@@ -119180,7 +119177,6 @@ Ixhuatán, Chiapas
 
 
 
-Juárez, Chiapas
 
 
 
@@ -119204,7 +119200,6 @@ Juárez, Chiapas
 
 
 
-El Bosque, Chiapas
 
 
 
@@ -119217,7 +119212,6 @@ El Bosque, Chiapas
 
 
 
-Tila, Chiapas
 
 
 
@@ -119268,7 +119262,13 @@ Tila, Chiapas
 
 
 
-Palenque, Chiapas
+
+
+
+
+
+
+
 
 
 
@@ -121011,7 +121011,6 @@ Thakhek
 
 
 
-Aquila, Michoacán
 
 
 
@@ -121019,7 +121018,8 @@ Aquila, Michoacán
 
 
 
-Villa Victoria, Michoacán
+
+
 
 
 
@@ -121112,7 +121112,6 @@ Villa Victoria, Michoacán
 
 
 Ajuchitlán
-San Miguel Totolapan (belediye)
 
 
 
@@ -121132,7 +121131,8 @@ San Miguel Totolapan (belediye)
 
 
 
-San Lucas, Michoacán
+
+
 
 
 
@@ -121156,7 +121156,7 @@ San Lucas, Michoacán
 Apaxtla de Castrejón
 
 
-Cocula, Guerrero
+
 
 
 
@@ -121174,34 +121174,34 @@ Taxco
 
 
 Jojutla de Juárez
-Tlaquiltenango (belediye)
-
-Zacatepec de Hidalgo (belediye)
 
 
 
-Xoxocotla, Morelos
-
-Zacualpan, Meksika
 
 
 
-Xochitepec, Morelos
+
+
+
+
+
+
+
 Tonatico
 
-Emiliano Zapata, Morelos
 
 
 
 
 
 
-Yautepec (belediye)
 
 
 
 
-Villa Guerrero, Meksika
+
+
+
 
 
 
@@ -121239,10 +121239,6 @@ Jonacatepec
 
 
 
-Cuautla, Morelos
-Yecapixtla (belediye)
-
-Barrio de San Miguel, Morelos
 
 
 
@@ -121252,16 +121248,20 @@ Barrio de San Miguel, Morelos
 
 
 
-San Pedro y San Pablo Tequixtepec (belediye)
 
 
 
 
-Caltepec (belediye)
+
+
+
+
+
+
 Santiago Chazumba
 
 
-Coxcatlán, Puebla
+
 
 
 
@@ -121319,7 +121319,7 @@ Acatzingo de Hidalgo
 San Juan Bautista Tuxtepec
 
 
-San Mateo Yoloxochitlán (belediye)
+
 
 
 
@@ -121361,7 +121361,7 @@ Fortin de las Flores
 
 
 
-Loma Bonita (belediye)
+
 
 
 
@@ -121480,7 +121480,7 @@ Minatitlan
 
 
 
-Candelaria (şehir)
+
 
 
 
@@ -122085,20 +122085,20 @@ The Settlement, Britanya Virjin Adaları
 
 
 
-West End, Anguilla
-Blowing Point, Anguilla
-Suth Hill, Anguilla
+West End
+Blowing Point
+Suth Hill
 Sandy ground
-George Hill, Anguilla
-North Hill, Anguilla
-The Quarter, Anguilla
+
+North Hill
+
 
 
 The Farrington
-Sandy Hill, Anguilla
-North Side, Anguilla
-Island Harbour, Anguilla
-East End, Anguilla
+
+
+
+East End
 
 
 
@@ -123600,16 +123600,6 @@ Villa Purificación
 Villa de Álvarez
 
 
-Cuauhtémoc, Colima
-
-
-
-
-
-
-
-
-Tuxpan, Jalisco
 
 
 
@@ -123622,7 +123612,6 @@ Tuxpan, Jalisco
 
 
 
-Tonaya (belediye)
 
 
 
@@ -123631,7 +123620,18 @@ Tonaya (belediye)
 
 
 
-San José de Gracia, Michoacán
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -123639,7 +123639,7 @@ Apatzingan
 
 
 
-Lombardía, Michoacán
+
 
 
 
@@ -123713,7 +123713,6 @@ Zamora
 
 
 
-Álvaro Obregón, Michoacán
 
 
 
@@ -123726,10 +123725,11 @@ Zamora
 
 
 
-Tuzantla (belediye)
 
 
-Benito Juárez, Michoacán
+
+
+
 
 
 
@@ -123739,13 +123739,12 @@ Zitácuaro
 
 
 
-Tuxpan, Michoacán
+
 
 Angangueo
 
 
 
-Ciudad Hidalgo, Michoacán
 
 
 
@@ -123756,7 +123755,8 @@ Ciudad Hidalgo, Michoacán
 
 
 
-Contepec (belediye)
+
+
 
 
 
@@ -123770,7 +123770,7 @@ Santiago Tianguistenco
 
 
 
-Chapultepec (Meksika Eyaleti)
+
 
 
 
@@ -123880,14 +123880,14 @@ Calpan
 
 Amecameca de Juárez
 
-Domingo Arenas, Puebla
 
 
 
 
 
 
-Temamatla (belediye)
+
+
 
 
 
@@ -123945,7 +123945,7 @@ Texcoco
 
 Chiconcuac de Juárez
 
-Tezoyuca, Meksika
+
 
 
 
@@ -123981,14 +123981,14 @@ Tecámac
 
 
 
-Acajete, Puebla
 
 
 
 
 
 
-Rafael J. García, Puebla
+
+
 
 
 
@@ -124078,7 +124078,7 @@ Xalapa de Enriquez
 
 
 
-Champotón, Campeche
+
 
 
 
@@ -124397,7 +124397,7 @@ San Francisco de Macoris
 
 
 
-Esperanza, Dominik Cumhuriyeti
+
 
 
 
@@ -125951,12 +125951,6 @@ Kihei
 
 
 
-Talpa de Allende (belediye)
-
-
-
-
-Ameca, Jalisco
 
 
 
@@ -125965,7 +125959,13 @@ Ameca, Jalisco
 
 
 
-San Marcos, Jalisco
+
+
+
+
+
+
+
 
 
 
@@ -126006,7 +126006,6 @@ San Martín de Hidalgo
 
 
 
-Tala, Jalisco
 
 
 
@@ -126017,7 +126016,8 @@ Tala, Jalisco
 
 
 
-Amatitán, Jalisco
+
+
 
 
 
@@ -126056,7 +126056,6 @@ Atotonilco El Alto
 
 
 
-Arandas, Jalisco
 
 
 
@@ -126065,7 +126064,8 @@ Arandas, Jalisco
 
 
 
-Villa Morelos, Michoacán
+
+
 
 
 
@@ -126246,7 +126246,7 @@ Pachuca
 
 
 
-Ayotoxco de Guerrero (belediye)
+
 
 
 
@@ -128283,7 +128283,6 @@ Ewa Beach
 
 
 
-San Blas, Nayarit
 
 
 
@@ -128291,14 +128290,11 @@ San Blas, Nayarit
 
 
 
-Ruiz, Nayarit
 
 
 
 
-Ahuacatlán, Nayarit
 
-Jala, Nayarit
 
 
 
@@ -128306,10 +128302,8 @@ Jala, Nayarit
 
 
 
-Compostela, Nayarit
 
 
-Santa María del Oro, Nayarit
 
 
 
@@ -128377,7 +128371,13 @@ Santa María del Oro, Nayarit
 
 
 
-San Miguel el Alto (belediye)
+
+
+
+
+
+
+
 
 
 
@@ -130632,7 +130632,7 @@ Cam Pha
 
 
 
-Dongxing, Guangxi
+
 
 
 
@@ -130807,15 +130807,6 @@ Huzahou
 
 
 
-Rosamorada, Nayarit
-
-
-
-
-
-
-
-Tecuala (belediye)
 
 
 
@@ -130848,7 +130839,16 @@ Tecuala (belediye)
 
 
 
-Jesús María, Nayarit
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -133209,7 +133209,7 @@ Ha Giang
 
 
 
-Pingxiang, Guangşi
+
 
 
 
@@ -133605,7 +133605,7 @@ San Hui
 
 Merkez
 
-Van Çay, Hong Kong
+Van Çay
 
 
 
@@ -133909,7 +133909,6 @@ Yuen Long
 
 
 
-El Salto, Durango
 
 
 
@@ -133952,9 +133951,8 @@ El Salto, Durango
 
 
 
-Del Nayar (belediye)
 
-Villa Unión, Durango
+Del Nayar
 
 
 
@@ -133982,7 +133980,9 @@ Villa Unión, Durango
 
 
 
-Vicente Guerrero, Durango
+
+
+
 
 
 
@@ -136853,7 +136853,7 @@ Hualien
 
 
 
-Francisco I. Madero, Durango
+
 
 
 Ciudad Guadalupe Victoria
@@ -136866,9 +136866,8 @@ Ciudad Canatlán
 
 
 
-San Juan del Río, Durango
+San Juan del Río
 
-Peñón Blanco, Durango
 
 
 
@@ -137017,7 +137016,6 @@ Peñón Blanco, Durango
 
 
 
-Galeana, Nuevo León
 
 
 
@@ -137026,7 +137024,6 @@ Galeana, Nuevo León
 
 
 
-Aramberri (belediye)
 
 
 
@@ -137049,12 +137046,15 @@ Aramberri (belediye)
 
 
 
-Iturbide, Nuevo León
 
 
 
 
-Linares, Nuevo León
+
+
+
+
+
 
 
 
@@ -137149,7 +137149,7 @@ Siyah Nokta
 
 
 Arthur's Town
-Cockburn Town, Bahamalar
+
 
 
 
@@ -137444,7 +137444,7 @@ Suhar
 
 
 
-Hatta, Birleşik Arap Emirlikleri
+Hatta
 
 
 
@@ -139969,7 +139969,6 @@ Los Mıchis
 
 
 
-Santa María del Oro, Durango
 
 
 
@@ -139977,7 +139976,6 @@ Santa María del Oro, Durango
 
 
 
-Rodeo, Durango
 
 
 
@@ -140027,8 +140025,6 @@ Rodeo, Durango
 
 
 
-Matamoros, Coahuila
-Lerdo, Durango
 
 
 
@@ -140077,7 +140073,6 @@ Lerdo, Durango
 
 
 
-San Pedro, Coahuila
 
 
 
@@ -140141,8 +140136,13 @@ San Pedro, Coahuila
 
 
 
-Santiago, Nuevo León
-Arteaga, Coahuila
+
+
+
+
+
+
+
 
 
 
@@ -140159,18 +140159,18 @@ San Pedro Garza Garcia
 Apodaca
 
 
-García, Nuevo León
+
 General Escobedo
 
 
 
 
 
-Carmen, Nuevo León
 
 
-Higueras, Nuevo León
-Hidalgo, Nuevo León
+
+
+
 
 
 
@@ -140196,7 +140196,7 @@ General Terán
 
 
 
-China, Nuevo León
+
 
 
 
@@ -140326,7 +140326,7 @@ Rio Bravo
 
 
 
-Sweetwater, Miami-Dade County, Florida
+
 
 
 
@@ -140690,11 +140690,11 @@ Cebel Ali
 
 
 
-Meliha, Birleşik Arap Emirlikleri
+Meliha
 
 
 
-Zeyd, Birleşik Arap Emirlikleri
+Zeyd
 
 Şarika
 
@@ -143379,7 +143379,6 @@ Tamsui
 
 
 
-Loreto, Baja California Sur
 
 
 
@@ -143481,7 +143480,6 @@ Loreto, Baja California Sur
 
 
 
-Morelos, Chihuahua
 
 
 
@@ -143531,7 +143529,6 @@ Morelos, Chihuahua
 
 
 
-San Bernardo, Durango
 
 
 
@@ -143548,7 +143545,10 @@ San Bernardo, Durango
 
 
 
-Villa Ocampo, Durango
+
+
+
+
 
 
 
@@ -143559,8 +143559,8 @@ Villa Ocampo, Durango
 
 Villa Coronado
 
-Mariano Matamoros, Chihuahua
-Santa Bárbara, Chihuahua
+
+
 
 
 
@@ -143577,7 +143577,7 @@ Valle de Allende
 
 
 
-Villa Hidalgo, Durango
+
 
 
 
@@ -143717,7 +143717,6 @@ Ciudad Frontera
 
 Sabinas Hidalgo
 
-Bustamante, Nuevo León
 
 
 
@@ -143727,17 +143726,18 @@ Bustamante, Nuevo León
 
 
 
-Candela, Coahuila
 
 
 
 
 
 
-Melchor Ocampo, Nuevo León
 
 
-Cerralvo (belediye)
+
+
+
+Cerralvo
 
 
 
@@ -143758,7 +143758,7 @@ Ciudad Mier
 
 
 
-Vallecillo, Nuevo León
+
 
 
 
@@ -146650,7 +146650,7 @@ Tangdongjie
 
 
 
-Xianyang, Yangling
+Xianyang
 
 
 
@@ -147078,7 +147078,7 @@ Xianyang, Yangling
 
 
 
-Santa Rosalía, Baja California Sur
+
 
 
 
@@ -147183,7 +147183,7 @@ Ciudad Obregon
 
 
 
-Batopilas, Chihuahua
+Batopilas
 
 
 
@@ -147218,7 +147218,7 @@ Batopilas, Chihuahua
 
 
 
-El Tule, Chihuahua
+
 
 
 
@@ -147288,7 +147288,6 @@ Camargo
 
 
 
-La Cruz, Chihuahua
 
 
 
@@ -147372,7 +147371,6 @@ La Cruz, Chihuahua
 
 
 
-Ocampo, Coahuila
 
 
 
@@ -147396,13 +147394,10 @@ Ocampo, Coahuila
 
 
 
-Sacramento, Coahuila
 
 
 
-San Buenaventura, Coahuila
 
-Abasolo, Coahuila
 
 
 
@@ -147427,7 +147422,12 @@ Abasolo, Coahuila
 
 
 
-Sabinas, Coahuila
+
+
+
+
+
+
 Santa Rosa de Múzquiz
 
 
@@ -147443,21 +147443,6 @@ Santa Rosa de Múzquiz
 
 
 
-Anáhuac, Nuevo León
-
-
-
-
-
-Progreso, Coahuila
-
-
-
-
-
-
-
-Juárez, Coahuila
 
 
 
@@ -147497,7 +147482,22 @@ Juárez, Coahuila
 
 
 
-Hidalgo, Coahuila
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -150832,7 +150832,6 @@ Rui'an
 
 
 
-Moris, Chihuahua
 
 
 
@@ -150882,8 +150881,8 @@ Moris, Chihuahua
 
 
 
-Vicente Guerrero, Chihuahua
 
+Vicente Guerrero
 
 
 
@@ -150908,14 +150907,15 @@ Vicente Guerrero, Chihuahua
 
 
 
-Santa Isabel, Chihuahua
 
 
 
 
 
 
-San Andrés, Chihuahua
+
+
+
 
 
 
@@ -150953,7 +150953,6 @@ Delicias
 
 
 
-Santa Eulalia, Chihuahua
 
 
 
@@ -150963,7 +150962,6 @@ Santa Eulalia, Chihuahua
 
 
 
-Juan Aldama, Chihuahua
 
 
 
@@ -151117,18 +151115,20 @@ Juan Aldama, Chihuahua
 
 
 
-Villa Unión, Coahuila
 
 
 
 
-Allende, Coahuila
 
-Morelos, Coahuila
 
-Nava, Coahuila
 
-Zaragoza, Coahuila
+
+
+
+
+
+
+
 
 
 
@@ -151393,7 +151393,7 @@ Casselbery
 
 
 
-Edgewater, Volusia County, Florida
+
 
 
 San Sebastián de La Gomera
@@ -154694,14 +154694,14 @@ Ciudad Madera
 
 
 
-Valentín Gómez Farías, Chihuahua
 
 
 
 
 
 
-Ignacio Zaragoza, Chihuahua
+
+
 
 
 
@@ -154904,7 +154904,7 @@ Ojinaga
 
 
 
-Jiménez, Coahuila
+
 
 
 
@@ -155406,7 +155406,7 @@ Sidi İfni
 
 
 
-Tata, Fas
+
 
 
 
@@ -156953,7 +156953,7 @@ Xigazê
 
 
 
-གནམ
+
 
 
 
@@ -158668,14 +158668,14 @@ Shengzhou
 
 
 
-Janos, Chihuahua
 
 
 
 
 
 
-Hermenegildo Galeana, Chihuahua
+
+
 
 
 
@@ -159925,7 +159925,7 @@ Tafile
 
 
 
-El-Cafer, Ürdün
+El-Cafer
 
 
 
@@ -160453,7 +160453,7 @@ Ketta
 
 
 
-Ziyaret, Pakistan
+Ziyaret
 
 
 
@@ -160710,7 +160710,7 @@ Mültan
 
 
 
-Okara, Pakistan
+
 
 
 
@@ -161502,7 +161502,7 @@ Dzito
 
 
 
-Bolo, Daerah Gonjo
+
 
 
 
@@ -162905,7 +162905,6 @@ El Golfo de Santa Clara
 
 
 
-Ascensión, Chihuahua
 
 
 
@@ -162947,7 +162946,8 @@ Ascensión, Chihuahua
 
 
 
-Práxedis Gilberto Guerrero, Chihuahua
+
+Práxedis Gilberto Guerrero
 
 
 
@@ -164359,7 +164359,7 @@ Saheb
 
 
 
-Kureyyet, Suudi Arabistan
+Kureyyet
 
 
 
@@ -166220,7 +166220,7 @@ Garze
 
 
 
-Weizhu, Wenchuan County
+Weizhu
 
 
 
@@ -167363,7 +167363,7 @@ Kagoşima
 
 
 
-Camp Horn, Arizona
+Camp Horn
 
 
 
@@ -167384,7 +167384,7 @@ Camp Horn, Arizona
 
 
 
-Midway, Maricopa County, Arizona
+
 
 
 
@@ -168428,7 +168428,6 @@ LaFayette
 
 
 Hilton Head Adası
-Pritchardville, Güney Karolina
 
 
 
@@ -168440,7 +168439,6 @@ Pritchardville, Güney Karolina
 
 
 
-Seabrook Island, Güney Karolina
 
 
 
@@ -168449,11 +168447,13 @@ Seabrook Island, Güney Karolina
 
 
 
-Fechtig, Güney Karolina
-Jacksonboro, Güney Karolina
 
 
-Islandton, Güney Karolina
+
+
+
+
+
 
 
 
@@ -168501,7 +168501,7 @@ Esfi
 
 
 
-Yusufiye, Fas
+Yusufiye
 
 
 
@@ -168952,7 +168952,7 @@ Aclun
 
 
 Batı Baka
-Cenin, Filistin
+Cenin
 
 El Husun
 
@@ -169325,7 +169325,7 @@ Baba Haydar
 Şehrikürd
 
 
-Saman, İran
+Saman
 Çelgerd
 
 
@@ -170364,7 +170364,7 @@ Dharamsala
 
 
 
-Pana, Tibet
+Pana
 
 
 
@@ -171701,7 +171701,7 @@ Kawa-Minami
 
 
 
-Tsuno, Miyazaki
+Tsuno
 
 
 
@@ -171724,7 +171724,7 @@ Tsuno, Miyazaki
 
 
 
-Takamori, Kumamoto
+
 
 
 
@@ -172928,7 +172928,6 @@ Newman
 
 
 
-Clarks Hill, Güney Karolina
 
 
 
@@ -172988,13 +172987,14 @@ Clarks Hill, Güney Karolina
 
 
 
-Pittsburg, Güney Karolina
 
 
 
 
 
-Smoaks, Güney Karolina
+
+
+
 
 
 St. George
@@ -173014,25 +173014,25 @@ St. George
 
 
 
-Davis Station, Güney Karolina
+
 
 
 St. Matthews
-Wilson, Güney Karolina
 
 
 
 
 
 
-Wateree, Güney Karolina
 
 
 
 
-Hopkins, Güney Karolina
 
-Stateburg, Güney Karolina
+
+
+
+
 
 
 
@@ -176171,7 +176171,6 @@ Doğu Los Angeles
 
 
 
-Green Valley, Los Angeles County, Kaliforniya
 
 
 
@@ -176223,7 +176222,6 @@ Green Valley, Los Angeles County, Kaliforniya
 
 
 
-Oak Hills, San Bernardino County, Kaliforniya
 
 
 
@@ -176265,7 +176263,6 @@ Oak Hills, San Bernardino County, Kaliforniya
 
 
 
-Calico, San Bernardino County, Kaliforniya
 
 
 
@@ -176277,7 +176274,10 @@ Calico, San Bernardino County, Kaliforniya
 
 
 
-Essex, San Bernardino County, Kaliforniya
+
+
+
+
 
 
 
@@ -177267,7 +177267,7 @@ Henegar
 
 
 
-Long Creek, Güney Karolina
+Long Creek
 
 
 
@@ -177299,10 +177299,8 @@ Long Creek, Güney Karolina
 
 
 
-Honea Path, Güney Karolina
 
 
-Fair Play, Güney Karolina
 
 
 
@@ -177311,7 +177309,6 @@ Fair Play, Güney Karolina
 
 
 
-Piedmont, Güney Karolina
 
 
 
@@ -177329,7 +177326,6 @@ Piedmont, Güney Karolina
 
 
 
-Saluda, Güney Karolina
 
 
 
@@ -177338,7 +177334,6 @@ Saluda, Güney Karolina
 
 
 
-Chappells, Güney Karolina
 
 
 
@@ -177358,10 +177353,7 @@ Chappells, Güney Karolina
 
 
 
-Cross Keys, Güney Karolina
-Enoree, Güney Karolina
 
-Gayle Mill, Güney Karolina
 
 
 
@@ -177384,7 +177376,6 @@ Gayle Mill, Güney Karolina
 
 
 
-Elgin, Kershaw County, Güney Karolina
 
 
 
@@ -177392,12 +177383,10 @@ Elgin, Kershaw County, Güney Karolina
 
 
 
-Lydia, Güney Karolina
 
 
 
 
-Cassatt, Güney Karolina
 
 
 
@@ -177410,12 +177399,10 @@ Cassatt, Güney Karolina
 
 
 
-Elgin, Lancaster County, Güney Karolina
 
 
 
 
-Pageland, Güney Karolina
 
 
 
@@ -177455,7 +177442,6 @@ Pageland, Güney Karolina
 
 
 
-Clio, Güney Karolina
 
 
 
@@ -177549,7 +177535,21 @@ Clio, Güney Karolina
 
 
 
-Lookout Burnu, Kuzey Karolina
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lookout Burnu
 
 
 
@@ -177889,7 +177889,7 @@ Medile
 
 
 Mitlevi
-El-Kitar, Tunus
+El-Kitar
 Rudeyif
 Kafsa
 
@@ -177935,13 +177935,13 @@ Mahris
 
 
 Bir Ali bin Halife
-Akarib, Tunus
+Akarib
 Safakes
 
 Karmada
 Sakiyet'üd Dayir
 Sakiyetü'z-Zit
-El-Ayn, Tunus
+El-Ayn
 
 
 
@@ -180369,7 +180369,7 @@ Boseong İlçesi
 
 
 
-Goseong, Güney Gyeongsang
+
 
 
 
@@ -180769,7 +180769,7 @@ Minami-chita
 
 
 
-Mori, Şizuoka
+
 
 
 
@@ -180842,7 +180842,7 @@ Baywood-Los Osos
 
 
 
-San Miguel, San Luis Obispo County, Kaliforniya
+
 
 
 
@@ -181438,7 +181438,7 @@ Whitecone
 
 
 
-Checotah, Oklahoma
+
 
 
 
@@ -181941,9 +181941,6 @@ Leington
 
 
 
-Rocky Bottom, Güney Karolina
-
-Fingerville, Güney Karolina
 
 
 
@@ -181982,9 +181979,12 @@ Fingerville, Güney Karolina
 
 
 
-Tirzah, Güney Karolina
 
-Boiling Springs, Güney Karolina
+
+
+
+
+
 
 
 
@@ -182689,7 +182689,7 @@ Kassarin
 Tebessa
 
 
-Haydare, Tunus
+Haydare
 Tala
 
 Kaletü'l-Hasba
@@ -182715,7 +182715,7 @@ Sidi Bu Zeyd
 Cilme
 
 
-Nasrullah, Tunus
+Nasrullah
 
 
 
@@ -182907,7 +182907,7 @@ Aşağı Pirgo
 Güzelyurt
 Akdeniz
 Kliru
-Dali, Kıbrıs
+Dali
 
 Avgoru
 Lakadamya
@@ -183013,7 +183013,7 @@ Hanasır
 
 
 
-Banan (Suriye)
+Banan
 
 
 
@@ -183139,7 +183139,7 @@ Abu Khashab
 
 
 
-Хавиджа
+
 
 
 
@@ -185487,7 +185487,6 @@ Gōtsu
 
 
 
-Kamikawa, Hyōgo
 
 
 
@@ -185497,7 +185496,8 @@ Kamikawa, Hyōgo
 
 
 
-Wakasa, Tottori
+
+
 
 
 
@@ -185553,7 +185553,7 @@ Tamba
 
 
 
-Hino, Shiga
+
 
 
 
@@ -185634,7 +185634,7 @@ Godo
 
 
 
-Ikeda, Fukui
+
 
 
 
@@ -185712,7 +185712,7 @@ Otaki
 
 
 
-Nanbu, Yamanashi
+Nanbu
 
 
 
@@ -187136,7 +187136,7 @@ Pryor Crek
 
 
 
-Danbury, Kuzey Carolina
+
 
 
 
@@ -187773,7 +187773,7 @@ Ayn Drahim
 
 
 
-Sers, Tunus
+
 Silyana
 
 
@@ -187826,12 +187826,12 @@ Cebelü'l-Vast
 Kurbe
 Kurambeliye
 Beni Halid
-Muhammediye, Tunus
+Muhammediye
 Murnak
 
 Fuşana
 
-Süleyman, Tunus
+Süleyman
 El-Muruc
 Hamamü'l-Linf
 Ben Arus
@@ -187926,7 +187926,7 @@ Duraklı
 
 
 Monolithos
-Oia, Yunanistan
+Oia
 
 Eskinos
 
@@ -189679,7 +189679,7 @@ Chahanwusu
 
 
 
-Weiyuan, Huzhu
+
 
 Qiatou
 
@@ -190979,7 +190979,7 @@ Nyuzen
 
 
 
-Aoki (köy)
+
 
 
 
@@ -191268,7 +191268,7 @@ Bayview–Hunters Point
 
 
 
-Mono Hot Springs, Kaliforniya
+
 
 
 
@@ -191528,7 +191528,6 @@ Chalfant
 
 
 
-Springfield, Colorado
 
 
 
@@ -192511,7 +192510,8 @@ Springfield, Colorado
 
 
 
-Boston, Accomack County, Virginia
+
+
 
 
 
@@ -192864,7 +192864,7 @@ Menzil Cemil
 
 
 
-El-Aliye, Tunus
+El-Aliye
 Ğar el-Mileh
 
 El-Huvariye
@@ -192987,7 +192987,7 @@ Zaharo
 
 Alifeira
 Olimpiya
-Pirgos, Yunanistan
+Pirgos
 
 
 
@@ -194170,7 +194170,7 @@ Kelat
 
 Çapeşlu
 
-Kaka, Türkmenistan
+
 Dergez
 
 
@@ -197409,7 +197409,6 @@ St. Albans
 
 
 
-Woodlawn, Fairfax County, Virginia
 
 
 
@@ -197421,7 +197420,8 @@ Woodlawn, Fairfax County, Virginia
 
 
 
-Rose Hill, Fairfax County, Virginia
+
+
 
 
 
@@ -197450,7 +197450,7 @@ Bailey's Crossroads
 
 
 
-Oak Hill, Fairfax County, Virginia
+
 
 
 
@@ -200456,7 +200456,6 @@ Songnim
 
 
 
-Yanggu, Güney Kore
 
 
 
@@ -200530,14 +200529,15 @@ Yanggu, Güney Kore
 
 
 
-Sado, Japonya
 
 
 
 
 
 
-Oguni, Yamagata
+
+
+
 
 
 
@@ -200569,7 +200569,7 @@ Oguni, Yamagata
 
 
 
-Kawasaki, Miyagi
+
 
 
 
@@ -200603,7 +200603,7 @@ Oishida
 
 
 
-Kaneyama, Yamagata
+
 
 
 
@@ -201960,7 +201960,7 @@ Belbrook
 
 
 
-damascus maryland
+
 Brusnwick
 
 
@@ -206623,7 +206623,7 @@ St. Marys
 
 
 
-Quakertown, Pensilvanya
+
 
 
 
@@ -206766,7 +206766,7 @@ Parsippany-Troy Hills
 Fire Adası
 
 
-Baldwin, Nassau County, New York
+
 
 
 
@@ -206796,7 +206796,7 @@ Baldwin, Nassau County, New York
 
 Lewittown
 
-Islip (köy)
+
 
 
 
@@ -206850,8 +206850,8 @@ Bronx
 
 
 
-Southampton (köy)
-Riverhead (sayım yerleşimi)
+
+
 
 
 
@@ -208557,7 +208557,7 @@ Hırdalan
 Aşağı Güzdək
 
 
-Mehdiabad, Azerbaycan
+
 
 
 Sumgayıt
@@ -211321,7 +211321,6 @@ Schereville
 
 
 
-Addison, Michigan
 
 
 
@@ -211501,7 +211500,8 @@ Addison, Michigan
 
 
 
-Titusville, Pensilvanya
+
+
 
 
 
@@ -211676,7 +211676,6 @@ St. Marys
 
 
 
-Florida, Orange County, New York
 
 
 
@@ -211728,8 +211727,8 @@ Florida, Orange County, New York
 
 
 
-Carmel (sayım yerleşimi)
 
+Carmel
 
 
 
@@ -211738,23 +211737,24 @@ Carmel (sayım yerleşimi)
 
 
 
-Watertown (sayım yerleşimi)
 
 
 
 
 
 
-Amenia (sayım yerleşimi)
+
+
+
 Winchester
 
 
 
 
-Pine Plains (sayım yerleşimi)
 
-Southold (sayım yerleşimi)
-Greenport, Suffolk County, New York
+
+
+
 
 
 
@@ -211777,7 +211777,7 @@ Montville
 
 
 
-Colchester (sayım yerleşimi)
+
 
 
 
@@ -211793,7 +211793,7 @@ Colchester (sayım yerleşimi)
 
 Mansfield
 
-Manchester (sayım yerleşimi)
+
 
 
 
@@ -212774,7 +212774,7 @@ Rakitova
 
 Kozlukebir
 Gümülcine
-Sirkeli (Yunanistan)
+Sirkeli
 Yassıköy
 
 
@@ -213349,13 +213349,13 @@ Kurah
 
 
 
-Adur, Azerbaycan
+
 
 Kınalık
 
 Şabran
 Qırızdəhnə
-Bad, Azerbaycan
+
 
 
 
@@ -213387,7 +213387,7 @@ Karaboğaz
 
 
 
-Köroğlu, Türkmenistan
+Köroğlu
 
 Andalıp
 Daşoğuz
@@ -215007,7 +215007,7 @@ Manpo
 
 
 
-Fukushima (köy)
+
 
 
 
@@ -215022,7 +215022,7 @@ Oma
 
 
 
-Esashi, Hiyama
+
 
 
 
@@ -216107,7 +216107,6 @@ Strathroy-Caradoc
 
 
 
-Randolph (sayım yerleşimi)
 
 
 
@@ -216125,7 +216124,6 @@ Randolph (sayım yerleşimi)
 
 
 
-Holland (sayım yerleşimi)
 
 
 
@@ -216136,7 +216134,6 @@ Holland (sayım yerleşimi)
 
 
 
-Cheektowaga (sayım yerleşimi)
 
 
 
@@ -216160,16 +216157,15 @@ Cheektowaga (sayım yerleşimi)
 
 
 
-Dansville, Livingston County, New York
 
 
 
 
-Springwater (sayım yerleşimi)
 
 
 
 
+Springwater
 
 
 
@@ -216188,11 +216184,11 @@ Springwater (sayım yerleşimi)
 
 
 
-Newfield (sayım yerleşimi)
 
 
 
 
+Newfield
 
 
 
@@ -216202,12 +216198,10 @@ Newfield (sayım yerleşimi)
 
 
 
-Aurora, Cayuga County, New York
 
 
 
 
-Seneca Falls (sayım yerleşimi)
 
 
 
@@ -216236,7 +216230,13 @@ Seneca Falls (sayım yerleşimi)
 
 
 
-Edmeston (sayım yerleşimi)
+
+
+
+
+
+
+
 
 
 
@@ -216267,7 +216267,6 @@ Lew Beach
 
 
 
-Worcester (sayım yerleşimi)
 
 
 
@@ -216294,7 +216293,6 @@ Worcester (sayım yerleşimi)
 
 
 
-Ghent (sayım yerleşimi)
 
 
 
@@ -216313,7 +216311,6 @@ Ghent (sayım yerleşimi)
 
 
 
-Rotterdam (sayım yerleşimi)
 
 
 
@@ -216334,12 +216331,15 @@ Rotterdam (sayım yerleşimi)
 
 
 
-Palmer (sayım yerleşimi)
 
 
 
 
-Ware (sayım yerleşimi)
+
+
+
+
+
 
 
 
@@ -216378,7 +216378,6 @@ Brattleboro (sayım yerleşimi
 
 
 
-Spencer (sayım yerleşimi)
 
 
 
@@ -216455,7 +216454,8 @@ Spencer (sayım yerleşimi)
 
 
 
-Derry (sayım yerleşimi)
+
+
 
 
 
@@ -217529,14 +217529,14 @@ Tshinvali
 
 Saçhere
 
-Cava, Gürcistan
+Cava
 
 
 
 
 
 
-Oni, Gürcistan
+
 
 
 
@@ -219155,7 +219155,7 @@ Kyogoku
 
 
 
-Ikeda, Hokkaidō
+
 
 
 
@@ -220185,10 +220185,8 @@ County of Brant
 
 
 
-Newfane (sayım yerleşimi)
 
 
-Barker, Niagara County, New York
 
 
 
@@ -220206,12 +220204,9 @@ Barker, Niagara County, New York
 
 
 
-Brighton, Monroe County, New York
 
 
 
-Ontario (sayım yerleşimi)
-Williamson (sayım yerleşimi)
 
 
 
@@ -220222,7 +220217,6 @@ Williamson (sayım yerleşimi)
 
 
 
-Savannah (sayım yerleşimi)
 
 
 
@@ -220230,7 +220224,6 @@ Savannah (sayım yerleşimi)
 
 
 
-Fulton, Oswego County, New York
 
 
 
@@ -220277,7 +220270,14 @@ Fulton, Oswego County, New York
 
 
 
-St. Johnsville (kasaba)
+
+
+
+
+
+
+
+St. Johnsville
 
 
 
@@ -220395,7 +220395,7 @@ Brandon (sayım yerleşimi
 
 
 
-Meredith (sayım yerleşimi)
+
 
 
 
@@ -221345,7 +221345,7 @@ Sokobanja
 
 
 
-Köprü, Sırbistan
+Köprü
 
 
 
@@ -221715,7 +221715,7 @@ Nalçik
 
 
 
-Karabulak, Rusya
+
 
 
 
@@ -223228,7 +223228,6 @@ Tobetsu
 
 
 
-Shimizu, Hokkaidō
 
 
 
@@ -223247,7 +223246,8 @@ Shimizu, Hokkaidō
 
 
 
-Kamikawa, Hokkaidō
+
+
 
 
 
@@ -224268,7 +224268,7 @@ Kaukana
 
 
 
-Hubbard Lake, Alcona County, Michigan
+
 
 
 
@@ -224572,7 +224572,6 @@ Stowe (sayım yerleşimi
 
 
 
-Lincoln (sayım yerleşimi)
 
 
 
@@ -224580,10 +224579,11 @@ Lincoln (sayım yerleşimi)
 
 
 
-Littleton (sayım yerleşimi)
 
 
-Gorham (sayım yerleşimi)
+
+
+
 
 
 
@@ -225508,7 +225508,7 @@ Semendire Palankası
 
 
 
-Ub, Sırbistan
+
 
 
 
@@ -225563,7 +225563,7 @@ Aktabya
 
 
 
-Bor, Sırbistan
+
 
 
 
@@ -227365,10 +227365,10 @@ Shimokawa
 
 
 
-Nakagawa, Hokkaidō
 
 
-Esashi, Sōya
+
+
 
 
 
@@ -228742,7 +228742,7 @@ Milo (sayım yerleşimi
 Seboeis Plantation
 Lincoln (sayım yerleşimi
 
-Carroll Plantation, Maine
+Carroll Plantation
 
 
 
@@ -228751,7 +228751,7 @@ Carroll Plantation, Maine
 
 
 
-Reed Plantation, Maine
+Reed Plantation
 
 
 
@@ -228816,7 +228816,7 @@ St. Andrews
 
 
 
-Fredericton, New Brunswick
+
 
 
 
@@ -229827,7 +229827,7 @@ Valkovar
 
 
 
-Vrbas, Sırbistan
+
 
 
 
@@ -230637,7 +230637,7 @@ Blagodarni
 
 
 
-Lagan, Rusya
+Lagan
 
 
 
@@ -233013,14 +233013,14 @@ Saint-Louis-de-Kent
 
 
 
-Albert Bridge, Yeni İskoçya
 
 
 
 
 
 
-Florence, Yeni İskoçya
+
+
 
 
 
@@ -233948,7 +233948,7 @@ Keçkemet
 
 
 
-Kanije, Sırbistan
+Kanije
 
 
 
@@ -234351,7 +234351,7 @@ Căușeni
 
 
 
-Slobozia, Moldova
+
 Pervomaysk
 
 
@@ -234967,7 +234967,7 @@ Astrahan
 
 
 
-Priozersk, Kazakistan
+
 
 
 
@@ -235345,7 +235345,7 @@ Arvayker
 
 
 
-Choir, Moğolistan
+
 
 
 
@@ -235524,7 +235524,7 @@ Ulan Hot
 
 
 
-Taikang, Dorbod County
+Taikang
 
 
 
@@ -236064,7 +236064,7 @@ Yujno-Sahalinsk
 
 
 
-Cottage Lake, Washington
+
 
 
 
@@ -237816,7 +237816,7 @@ Guessing
 
 
 
-Herend, Macaristan
+
 
 
 
@@ -238327,7 +238327,7 @@ Rîbniţa
 
 Jerebkove
 
-Balta, Ukrayna
+
 Plot
 Şerşentsi
 
@@ -238506,7 +238506,7 @@ Dudçany
 
 
 
-Tokmak, Ukrayna
+
 
 
 
@@ -238643,7 +238643,7 @@ Azak
 
 
 Rostov-na-Donu
-Aksay, Rusya
+
 
 
 
@@ -239351,7 +239351,7 @@ Burçin İlçesi
 
 
 
-Altay (şehir)
+Altay
 
 
 
@@ -240823,7 +240823,7 @@ Pender Adası
 
 
 
-Warroad, Minnesota
+
 
 
 
@@ -242509,7 +242509,7 @@ Dunayivtsi
 
 
 
-Yeniköy (Moldova)
+Yeniköy
 Tırnova (Dondușeni)
 
 Crișcăuți
@@ -242932,7 +242932,7 @@ Sieverodonetsk
 
 Sorokıne
 
-Donetsk, Rusya
+
 
 
 
@@ -244598,7 +244598,6 @@ Sovetskaya Gavan
 
 
 
-Squamish, British Columbia Eyaleti, Kanada
 
 
 
@@ -244721,7 +244720,8 @@ Squamish, British Columbia Eyaleti, Kanada
 
 
 
-Riondel, Britanya Kolumbiyası
+
+
 
 
 
@@ -246298,7 +246298,7 @@ Truhaniv
 
 
 
-Turka, Ukrayna
+
 
 Strıy
 
@@ -246435,7 +246435,7 @@ Kremençuki
 
 
 
-Bar, Ukrayna
+
 
 
 
@@ -250841,7 +250841,7 @@ Pavlovsk, Voronej Oblastı
 
 
 
-Kalaç, Rusya
+Kalaç
 
 
 
@@ -251531,7 +251531,7 @@ Arkalık
 
 
 
-Temirtav, Kazakistan
+Temirtav
 
 
 
@@ -251653,7 +251653,7 @@ Temirtav, Kazakistan
 
 
 
-Kurçatov, Kazakistan
+Kurçatov
 
 
 
@@ -252799,7 +252799,7 @@ Aleksandrovsk-Sahalinski
 
 
 
-Dunblane, Saskatchewan
+
 
 
 
@@ -257246,7 +257246,7 @@ SGang Gwaay
 
 
 
-Shannon, İrlanda
+
 
 
 
@@ -261162,7 +261162,7 @@ Vilyuçinsk
 
 
 
-Ballygar (İrlanda)
+
 
 
 
@@ -261184,7 +261184,7 @@ Ballygar (İrlanda)
 Port Laoise
 
 
-Clonaslee (İrlanda)
+
 
 
 
@@ -264452,7 +264452,7 @@ Petropavlovsk-Kamçatski
 
 
 
-Kitimat, Tỉnh bang British Columbia
+
 
 
 
@@ -265178,9 +265178,9 @@ Gdansk
 
 
 
-Hel, Polonya
 
-Reda, Polonya
+
+
 Góra-1
 
 
@@ -265241,7 +265241,7 @@ Guryevsk, Kaliningrad Oblastı
 
 
 
-Svetlogorsk, Rusya
+
 Pionerski
 
 
@@ -265962,7 +265962,7 @@ Krasnoslobodsk, Mordovya
 
 
 
-Pervomaysk, Rusya
+
 
 
 
@@ -267553,7 +267553,6 @@ Nijneudinsk
 
 
 
-Metlakatla, Alaska
 
 
 
@@ -267564,7 +267563,8 @@ Metlakatla, Alaska
 
 
 
-Kitsault, British Columbia
+
+
 
 
 
@@ -272373,7 +272373,7 @@ Suhoy Log
 
 
 
-Tara, Rusya
+
 
 
 
@@ -273399,7 +273399,7 @@ Güney Vi
 
 
 
-Kisa, İsveç
+
 
 
 
@@ -273587,7 +273587,7 @@ Jaunpiebalga
 
 
 
-Valga, Estonya
+
 
 
 
@@ -275421,7 +275421,6 @@ Novaya İgirma
 
 
 
-Mandal, Norveç
 
 
 
@@ -275756,7 +275755,6 @@ Mandal, Norveç
 
 
 
-Sindi, Estonya
 
 
 
@@ -275814,7 +275812,6 @@ Sindi, Estonya
 
 
 
-Elva, Estonya
 
 
 
@@ -275841,7 +275838,10 @@ Elva, Estonya
 
 
 
-Põlva, Estonya
+
+
+
+
 
 
 
@@ -277640,7 +277640,7 @@ Tonsberg
 
 
 
-Örebro, İsveç
+
 
 
 
@@ -279309,7 +279309,7 @@ Volçansk
 
 
 
-Osa, Norveç
+
 
 
 
@@ -288197,7 +288197,7 @@ Udaçni
 
 
 
-Levi, Finlandiya
+
 
 
 

@@ -2,6 +2,17 @@
 
 One entry per data version (most recent first). `npm run package` adds the entry; edit it to add notes.
 
+## 2026.12.12+r02 (schema 1.1)
+- Sources: see `SOURCES.lock` and `data/SOURCES.md`.
+- Places: 290058.
+- Reviewed name corrections (`corrections.tsv`, empty until now): 15 521 rows, written by `scripts/corrections-from-tables.py`.
+- Cities: names without a redundant qualifier or repeated country, with the right capital letter and the right script (ar cs de en es fr id it ja ko ms nl pl ru tr); English names also lose administrative words.
+- Regions: names of the first-level divisions of nine countries (ar cs de en es fr id it ja ko ms nl pl ru tr).
+- Portuguese: `pt` is corrected towards European Portuguese and the `pt-br` files carry the Brazilian differences (cities and regions).
+- `en-ca`, `en-gb`, `en-us`: a name that only repeated a corrected English name follows it where the name tables carry it.
+- `names-int*.txt` and `ids.bin` keep the same names and places; every binary file and names header carries data version 2026121202.
+- Zip: `world-places-2026121202.zip`, sha256 `aa3b06af76eaeca57874577db1cbf3425a45263dd9f9ee3932bf930d2f2104ae`.
+
 ## 2026.12.12+r01 (schema 1.1)
 - Sources: see `SOURCES.lock` (GeoNames dump of 2026-12-12, timezone-boundary-builder 2026f).
 - Places: 290 058.

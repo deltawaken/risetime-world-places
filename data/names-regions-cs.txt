@@ -1,4 +1,4 @@
-#RWP1 cs 2026121201 3784
+#RWP1 cs 2026121202 3784
 
 
 
@@ -533,7 +533,7 @@ Fribourg
 Ženeva
 Glarus
 Graubünden
-Kanton Jura
+Jura
 Lucern
 Neuchâtel
 Nidwalden
@@ -620,7 +620,7 @@ Kuej-čou
 Liao-ning
 Vnitřní Mongolsko
 Ning-sia
-
+Peking
 Šanghaj
 Šan-si
 Šan-tung
@@ -629,7 +629,7 @@ Tchien-ťin
 Jün-nan
 Kuang-tung
 Chaj-nan
-S'-čchuan
+S’-čchuan
 Čchung-čching
 
 Antioquia
@@ -1468,53 +1468,53 @@ Adžlún
 
 Džaraš
 
-Prefektura Aiči
-Prefektura Akita
-Prefektura Aomori
-Prefektura Čiba
-Prefektura Ehime
-Prefektura Fukui
-Prefektura Fukuoka
-Prefektura Fukušima
-Prefektura Gifu
-Prefektura Gunma
-Prefektura Hirošima
-prefektura Hokkaidó
-Prefektura Hjógo
-Prefektura Ibaraki
-Prefektura Išikawa
-Prefektura Iwate
-Prefektura Kagawa
-Prefektura Kagošima
-Prefektura Kanagawa
-Prefektura Kóči
-Prefektura Kumamoto
-Prefektura Kjóto
-Prefektura Mie
-Prefektura Mijagi
-Prefektura Mijazaki
-Prefektura Nagano
-Prefektura Nagasaki
-Prefektura Nara
-Prefektura Niigata
-Prefektura Óita
-prefektura Okajama
-Prefektura Ósaka
-Prefektura Saga
-Prefektura Saitama
-Prefektura Šiga
-Prefektura Šimane
-Prefektura Šizuoka
-Prefektura Točigi
-Prefektura Tokušima
+Aiči
+
+Aomori
+Čiba
+
+
+Fukuoka
+Fukušima
+
+Gunma
+Hirošima
+Hokkaidó
+Hjógo
+
+Išikawa
+
+Kagawa
+Kagošima
+
+Kóči
+
+Kjóto
+Mie
+Mijagi
+Mijazaki
+Nagano
+Nagasaki
+Nara
+Niigata
+Óita
+Okajama
+Ósaka
+Saga
+Saitama
+Šiga
+Šimane
+Šizuoka
+Točigi
+Tokušima
 Tokio
-Prefektura Tottori
-prefektura Tojama
-Prefektura Wakajama
-prefektura Jamagata
-Prefektura Jamaguči
-Prefektura Jamanaši
-prefektura Okinawa
+
+Tojama
+Wakajama
+Jamagata
+Jamaguči
+Jamanaši
+
 
 
 
@@ -2219,7 +2219,7 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-México
+Stát México
 Michoacán
 Morelos
 Nayarit

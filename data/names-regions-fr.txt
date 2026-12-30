@@ -1,4 +1,4 @@
-#RWP1 fr 2026121201 3784
+#RWP1 fr 2026121202 3784
 
 
 
@@ -349,7 +349,7 @@ Saint-Eustache
 
 
 
-Céará
+
 District fédéral
 
 
@@ -523,32 +523,32 @@ Brazzaville
 
 
 
-Canton d’Argovie
-Canton d’Appenzell Rhoden-Intérieur
-Canton d’Appenzell Rhoden-Extérieur
-
-Canton de Bâle-Campagne
-Canton de Bâle-Ville
-
-
-Canton de Glaris
-Canton des Grisons
-Canton du Jura
-Canton de Lucerne
-
-Canton de Nidwald
-Canton d’Obwald
-Canton de Saint-Gall
-Canton de Schaffhouse
-Canton de Soleure
-Canton de Schwytz
-Canton de Thurgovie
-Canton du Tessin
-Canton d’Uri
-
-
-Canton de Zoug
-Canton de Zurich
+Argovie
+Appenzell Rhodes-Intérieures
+Appenzell Rhodes-Extérieures
+Berne
+Bâle-Campagne
+Bâle-Ville
+Fribourg
+Genève
+Glaris
+Grisons
+Jura
+Lucerne
+Neuchâtel
+Nidwald
+Obwald
+Saint-Gall
+Schaffhouse
+Soleure
+Schwytz
+Thurgovie
+Tessin
+Uri
+Vaud
+Valais
+Zoug
+Zurich
 District du Bas-Sassandra
 District du Denguélé
 District des Montagnes
@@ -600,37 +600,37 @@ Centre
 Extreme-Nord
 Région du Nord
 Sud
-Province d'Anhui
-Province de Zhejiang
-Province de Jiangxi
-Province de Jiangsu
-Province de Jilin
-Province de Qinghai
-Province de Fujian
-Province de Heilongjiang
-Province de Henan
-Province de Hebei
-Province de Hunan
-Province de Hubei
+
+
+
+
+
+
+
+Heilongjiang
+
+Hebei
+
+
 Xinjiang
 Tibet
-Province de Gansu
+
 Guangxi
-Province de Guizhou
-Province de Liaoning
+
+
 Mongolie-Intérieure
 Ningxia
-Municipalité de Pékin
-Municipalité de Shanghai
-Province de Shanxi
-Province de Shandong
-Province de Shaanxi
-Municipalité de Tianjin
-Province de Yunnan
-Province de Guangdong
-Province de Hainan
+Pékin
+Shanghai
 
-Municipalité de Chongqing
+
+
+Tianjin
+
+
+
+
+Chongqing
 
 Antioquia
 Arauca
@@ -1468,52 +1468,52 @@ Ajlun
 Aqaba
 
 Madaba
-préfecture d'Aichi
-préfecture d'Akita
-préfecture d'Aomori
-préfecture de Chiba
-préfecture d'Ehime
-préfecture de Fukui
-préfecture de Fukuoka
-préfecture de Fukushima
-Préfecture de Gifu
-préfecture de Gunma
-préfecture de Hiroshima
+Aichi
 
-préfecture de Hyōgo
-préfecture d'Ibaraki
-préfecture d'Ishikawa
-préfecture d'Iwate
-préfecture de Kagawa
-préfecture de Kagoshima
-préfecture de Kanagawa
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroshima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
 Kochi
-préfecture de Kumamoto
-Préfecture de Kyoto
-préfecture de Mie
-préfecture de Miyagi
-préfecture de Miyazaki
-préfecture de Nagano
-Préfecture de Nagasaki
-préfecture de Nara
-préfecture de Niigata
-Préfecture de Oita
-préfecture d'Okayama
-préfecture d'Osaka
-préfecture de Saga
-préfecture de Saitama
-préfecture de Shiga
-préfecture de Shimane
-préfecture de Shizuoka
-préfecture de Tochigi
-préfecture de Tokushima
-Préfecture de Tokyo
-préfecture de Tottori
-préfecture de Toyama
-Préfecture de Wakayama
-préfecture de Yamagata
-préfecture de Yamaguchi
-préfecture de Yamanashi
+
+Kyoto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
+Tokyo
+
+Toyama
+
+Yamagata
+
+
 
 
 comté de Baringo
@@ -1628,23 +1628,23 @@ Pyongan du Sud
 Hamgyong du Nord
 Rasŏn
 
-
-Jeollabuk-do
+Jeju
+Jeolla du Nord
 Chungcheong du Nord
-Gangwon-do
+
 
 Séoul
 
+Gyeonggi
+Gyeongsang du Nord
+
+Jeolla du Sud
+Chungcheong du Sud
 
 
+Gyeongsang du Sud
 
-
-
-
-
-
-
-
+Sejong
 Al Asimah
 Al Ahmadi
 Al Jahra
@@ -2206,7 +2206,7 @@ Malawi central
 Région Nord
 Sud
 Aguascalientes
-Basse-Californie du Nord
+Basse-Californie
 Basse-Californie du Sud
 Campeche
 Chiapas
@@ -2215,7 +2215,7 @@ Coahuila
 Colima
 Mexico
 Durango
-État de Guanajuato
+Guanajuato
 Guerrero
 Hidalgo
 Jalisco

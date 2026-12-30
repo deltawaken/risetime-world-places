@@ -1,4 +1,4 @@
-#RWP1 it 2026121201 3784
+#RWP1 it 2026121202 3784
 parrocchia di Canillo
 parrocchia di Encamp
 parrocchia di La Massana
@@ -355,7 +355,7 @@ Distretto Federale
 
 
 
-Stato di Minas Gerais
+
 
 
 
@@ -369,7 +369,7 @@ Stato di Minas Gerais
 San Paolo
 
 
-Stato di Pernambuco
+
 
 Bimini
 Cat
@@ -523,32 +523,32 @@ Brazzaville
 Dipartimento di Cuvette
 Dipartimento di Cuvette-Ovest
 
-Canton Argovia
-Canton Appenzello Interno
-Canton Appenzello Esterno
-Canton Berna
-Canton Basilea Campagna
-Canton Basilea Città
-Canton Friburgo
-Canton Ginevra
-Canton Glarona
-Cantone dei Grigioni
-Canton Giura
-Canton Lucerna
-Cantone Neuchâtel
-Canton Nidvaldo
-Canton Obvaldo
-Canton San Gallo
-Canton Sciaffusa
-Canton Soletta
-Canton Svitto
-Canton Turgovia
-Canton Ticino
-Canton Uri
-Canton Vaud
-Canton Vallese
-Canton di Zugo
-Cantone di Zurigo
+Argovia
+Appenzello Interno
+Appenzello Esterno
+Berna
+Basilea Campagna
+Basilea Città
+Friburgo
+Ginevra
+Glarona
+Grigioni
+Giura
+Lucerna
+Neuchâtel
+Nidvaldo
+Obvaldo
+San Gallo
+Sciaffusa
+Soletta
+Svitto
+Turgovia
+Ticino
+Uri
+Vaud
+Vallese
+Zugo
+Zurigo
 Distretto di Bas-Sassandra
 Distretto di Denguélé
 Distretto di Montagnes
@@ -613,19 +613,19 @@ Hebei
 
 
 Xinjiang
-regione autonoma del Tibet
+Tibet
 
 Guangxi
 
 
 Mongolia Interna
 Ningxia
-
+Pechino
 Shanghai
 
 
 
-Tientsin
+Tianjin
 
 
 
@@ -1468,53 +1468,53 @@ governatorato di Ajlun
 governatorato di Aqaba
 governatorato di Jerash
 governatorato di Madaba
-prefettura di Aichi
-prefettura di Akita
-prefettura di Aomori
-prefettura di Chiba
-prefettura di Ehime
-prefettura di Fukui
-prefettura di Fukuoka
-prefettura di Fukushima
-Prefettura di Gifu
-prefettura di Gunma
-prefettura di Hiroshima
-prefettura di Hokkaidō
-prefettura di Hyōgo
-prefettura di Ibaraki
-prefettura di Ishikawa
-prefettura di Iwate
-prefettura di Kagawa
-prefettura di Kagoshima
-prefettura di Kanagawa
-prefettura di Kōchi
-prefettura di Kumamoto
-prefettura di Kyoto
-prefettura di Mie
-prefettura di Miyagi
-prefettura di Miyazaki
-prefettura di Nagano
-prefettura di Nagasaki
-prefettura di Nara
-prefettura di Niigata
-prefettura di Ōita
-prefettura di Okayama
-prefettura di Osaka
-prefettura di Saga
-prefettura di Saitama
-prefettura di Shiga
-prefettura di Shimane
-prefettura di Shizuoka
-prefettura di Tochigi
-prefettura di Tokushima
+Aichi
+
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroshima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
+Kochi
+
+Kyoto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
 Tokyo
-prefettura di Tottori
-prefettura di Toyama
-Prefettura di Wakayama
-prefettura di Yamagata
-prefettura di Yamaguchi
-prefettura di Yamanashi
-prefettura di Okinawa
+
+Toyama
+
+Yamagata
+
+
+
 Contea di Nairobi
 contea di Baringo
 Contea di Bomet
@@ -1628,7 +1628,7 @@ Sud Pyongan
 Nord Hamgyong
 Rasŏn
 
-
+Jeju
 Nord Jeolla
 Nord Chungcheong
 
@@ -1642,7 +1642,7 @@ Sud Jeolla
 Sud Chungcheong
 
 
-Gyeongsang Meridionale
+Sud Gyeongsang
 
 Sejong
 Governatorato della Capitale
@@ -2219,7 +2219,7 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-Messico
+Stato del Messico
 Michoacán
 Morelos
 Nayarit

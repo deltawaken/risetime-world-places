@@ -1,4 +1,4 @@
-#RWP1 de 2026121201 3784
+#RWP1 de 2026121202 3784
 
 
 
@@ -350,14 +350,14 @@ Departamento Tarija
 
 
 
-Distrito Federal
+Bundesdistrikt
 
 
 
 
 
 
-Paraiba
+
 
 
 
@@ -453,13 +453,13 @@ Wizebskaja Woblasz
 
 Toledo
 
-Britisch-Kolumbien
 
-Neubraunschweig
-Neufundland
-Neuschottland
 
-Prinz-Edward-Insel
+New Brunswick
+Neufundland und Labrador
+
+
+
 
 
 
@@ -523,32 +523,32 @@ Brazzaville
 
 
 
-
-
-
-Kanton Bern
-
-
-Kanton Freiburg
-Kanton Genf
-
-
-Kanton Jura
-
-Kanton Neuenburg
-
-
-
-
-
-
-
-Kanton Tessin
-
-Kanton Waadt
-Kanton Wallis
-
-
+Aargau
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
+Bern
+Basel-Landschaft
+Basel-Stadt
+Freiburg
+Genf
+Glarus
+Graubünden
+Jura
+Luzern
+Neuenburg
+Nidwalden
+Obwalden
+St. Gallen
+Schaffhausen
+Solothurn
+Schwyz
+Thurgau
+Tessin
+Uri
+Waadt
+Wallis
+Zug
+Zürich
 
 
 Berge
@@ -621,7 +621,7 @@ Guangxi
 Innere Mongolei
 Ningxia
 Peking
-Regierungsunmittelbare Stadt Shanghai
+Shanghai
 
 
 
@@ -630,7 +630,7 @@ Tianjin
 
 
 
-Regierungsunmittelbare Stadt Chongqing
+Chongqing
 Departamento del Amazonas
 
 Departamento del Arauca
@@ -1468,53 +1468,53 @@ Gouvernement Adschlun
 Aqaba
 Gouvernement Dscharasch
 Gouvernement Madaba
-Präfektur Aichi
-Präfektur Akita
-Präfektur Aomori
-Präfektur Chiba
-Präfektur Ehime
-Präfektur Fukui
-Präfektur Fukuoka
-Präfektur Fukushima
-Präfektur Gifu
-Präfektur Gunma
-Präfektur Hiroshima
+Aichi
 
-Präfektur Hyogo
-Präfektur Ibaraki
-Präfektur Ishikawa
-Präfektur Iwate
-Präfektur Kagawa
-Präfektur Kagoshima
-Präfektur Kanagawa
-Präfektur Kōchi
-Präfektur Kumamoto
-Präfektur Kyōto
-Präfektur Mie
-Präfektur Miyagi
-Präfektur Miyazaki
-Präfektur Nagano
-Präfektur Nagasaki
-Präfektur Nara
-Präfektur Niigata
-Präfektur Ōita
-Präfektur Okayama
-Präfektur Osaka
-Präfektur Saga
-Präfektur Saitama
-Präfektur Shiga
-Präfektur Shimane
-Präfektur Shizuoka
-Präfektur Tochigi
-Präfektur Tokushima
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroshima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
+Kochi
+
+Kyoto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
 Tokio
-Präfektur Tottori
-Präfektur Toyama
-Präfektur Wakayama
-Präfektur Yamagata
-Präfektur Yamaguchi
-Präfektur Yamanashi
-Präfektur Okinawa
+
+Toyama
+
+Yamagata
+
+
+
 Nairobi City County
 Baringo County
 Bomet County
@@ -1628,23 +1628,23 @@ Südpyongan
 Nordhamgyong
 Rasŏn
 
-
-Jeollabuk-do
+Jeju
+Nord-Jeolla
 Nord-Chungcheong
-Gangwon-do
 
 
 
 
+Gyeonggi
+Nord-Gyeongsang
+
+Süd-Jeolla
+Süd-Chungcheong
 
 
+Süd-Gyeongsang
 
-
-
-
-
-
-
+Sejong
 Al Asimah
 Gouvernement Ahmadi
 Gouvernement al-Dschahra
@@ -2219,7 +2219,7 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-México
+Bundesstaat México
 Michoacán
 Morelos
 Nayarit
@@ -3574,7 +3574,7 @@ Kalifornien
 
 
 
-Pennsylvanien
+
 
 
 

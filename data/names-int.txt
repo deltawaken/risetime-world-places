@@ -1,4 +1,4 @@
-#RWP1 int 2026121201 290058
+#RWP1 int 2026121202 290058
 Amundsen-Scott South Pole Station
 Thiel Mountains AWS
 Serre Che

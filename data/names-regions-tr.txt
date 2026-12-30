@@ -1,4 +1,4 @@
-#RWP1 tr 2026121201 3784
+#RWP1 tr 2026121202 3784
 
 
 
@@ -455,12 +455,12 @@ Vitsebsk Voblastı
 
 Britanya Kolumbiyası
 
-Yeni Brunswick
+New Brunswick
 Newfoundland ve Labrador
 Yeni İskoçya
 
 Prens Edward Adası
-
+Quebec
 
 
 Kuzeybatı Toprakları
@@ -528,8 +528,8 @@ Appenzell Innerrhoden
 Appenzell Ausserrhoden
 Bern
 Basel-Landschaft
-Basel-Kent
-Freiburg
+Basel-Stadt
+Fribourg
 Cenevre
 Glarus
 Graubünden
@@ -612,15 +612,15 @@ Heilongjiang
 Hebei
 
 
-Doğu Türkistan
-Tibet Özerk Bölgesi
+Sincan
+Tibet
 Kansu
-Guangxi Zhuang Özerk Bölgesi
+Guangxi
 
 
 İç Moğolistan
-Ningxia Huizu Özerk Bölgesi
-
+Ningxia
+Pekin
 Şanghay
 Şanşi
 Şantung
@@ -1471,37 +1471,37 @@ Madaba Yönetimi
 Aichi
 
 Aomori
-Chiba ili
+Chiba
 
 
 Fukuoka
-Fukuşima Prefektörlüğü
+Fukuşima
 
 Gunma
 Hiroşima
 
-Hyōgo ili
+Hyogo
 
 Ishikawa
 
 Kagawa
-Kagoşima prefektörlüğü
-Kanagawa ili
-Kōchi
+Kagoşima
+
+Kochi
 
 Kyoto
-Mie ili
+Mie
 Miyagi
 
 Nagano
 Nagasaki
 Nara
 Niigata
-Ōita
+Oita
 Okayama
-Osaka ili
+Osaka
 Saga
-Saitama ili
+Saitama
 
 Shimane
 
@@ -1512,7 +1512,7 @@ Tokyo
 Toyama
 
 Yamagata
-Yamaguchi Prefecture
+
 
 
 Nairobi County
@@ -1629,17 +1629,17 @@ Kuzey Hamgyong
 
 
 Jeju
-Kuzey Jeolla Province
-Kuzey Çungçeong
-Kangvon
+Kuzey Jeolla
+Kuzey Chungcheong
+
 
 Seul
-İncheon
+
 Gyeonggi
 Kuzey Gyeongsang
 
 Güney Jeolla
-Güney Çungçeong
+Güney Chungcheong
 
 
 Güney Gyeongsang
@@ -2219,7 +2219,7 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-Meksika
+Meksika Eyaleti
 Michoacán
 Morelos
 Nayarit

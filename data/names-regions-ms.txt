@@ -1,4 +1,4 @@
-#RWP1 ms 2026121201 3784
+#RWP1 ms 2026121202 3784
 
 
 
@@ -346,17 +346,17 @@ Tarija
 
 
 
-Amapa
-
-
-Ceara
-Wilayah Persekutuan Brazil
 
 
 
 
+Daerah Persekutuan
 
-Para
+
+
+
+
+
 Paraiba
 
 
@@ -456,7 +456,7 @@ Daerah Belize
 
 
 New Brunswick
-
+Newfoundland dan Labrador
 
 
 Pulau Putera Edward
@@ -528,27 +528,27 @@ Appenzell Innerrhoden
 Appenzell Ausserrhoden
 Bern
 Basel-Landschaft
-Bandar Basel
+Basel-Stadt
 Fribourg
-Kanton Geneva
-Canton of Glarus
+Geneva
+Glarus
 Graubünden
-Wilayah Jura
+Jura
 Lucerne
 Neuchâtel
 Nidwalden
 Obwalden
-Saint Gallen
-Canton of Schaffhausen
+St. Gallen
+Schaffhausen
 Solothurn
-
-St. Thurgau
+Schwyz
+Thurgau
 Ticino
 Uri
 Vaud
 Valais
-Canton of Zug
-Canton of Zurich
+Zug
+Zurich
 Bas-Sassandra District
 Denguele District
 Pergunungan
@@ -1468,53 +1468,53 @@ Ajloun Governorate
 Aqaba
 Jerash Governorate
 Madaba Governorate
-Wilayah Aichi
-Wilayah Akita
-Wilayah Aomori
-Wilayah Chiba
-Wilayah Ehime
-Wilayah Fukui
-Wilayah Fukuoka
-Wilayah Fukushima
-Wilayah Gifu
-Wilayah Gunma
-Wilayah Hiroshima
+Aichi
 
-Wilayah Hyōgo
-Wilayah Ibaraki
-Wilayah Ishikawa
-Wilayah Iwate
-Wilayah Kagawa
-Wilayah Kagoshima
-Wilayah Kanagawa
-Wilayah Kōchi
-Wilayah Kumamoto
-Wilayah Kyoto
-Wilayah Mie
-Wilayah Miyagi
-Wilayah Miyazaki
-Wilayah Nagano
-Wilayah Nagasaki
-Wilayah Nara
-Wilayah Niigata
-Wilayah Ōita
-Wilayah Okayama
-Wilayah Osaka
-Wilayah Saga
-Wilayah Saitama
-Wilayah Shiga
-Wilayah Shimane
-Wilayah Shizuoka
-Wilayah Tochigi
-Wilayah Tokushima
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroshima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
+Kochi
+
+Kyoto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
 Tokyo
-Wilayah Tottori
-Wilayah Toyama
-Wilayah Wakayama
-Wilayah Yamagata
-Wilayah Yamaguchi
-Wilayah Yamanashi
-Wilayah Okinawa
+
+Toyama
+
+Yamagata
+
+
+
 Nairobi County
 
 Daerah Bomet
@@ -1628,23 +1628,23 @@ Pyongan Selatan
 Hamgyong Utara
 
 
-
-Jeollabuk-do
+Jeju
+Jeolla Utara
 Chungcheong Utara
-Gangwon-do
 
 
 
 
+Gyeonggi
+Gyeongsang Utara
+
+Jeolla Selatan
+Chungcheong Selatan
 
 
+Gyeongsang Selatan
 
-
-
-
-
-
-
+Sejong
 Al Asimah
 Al Ahmadi Governorate
 Kegabenoran Jahra
@@ -2219,11 +2219,11 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-Mexico
+Negeri Mexico
 Michoacán
 Morelos
 Nayarit
-Nuevo Leon
+Nuevo León
 Oaxaca
 Puebla
 Querétaro

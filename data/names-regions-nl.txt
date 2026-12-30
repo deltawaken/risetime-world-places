@@ -1,4 +1,4 @@
-#RWP1 nl 2026121201 3784
+#RWP1 nl 2026121202 3784
 
 
 
@@ -460,10 +460,10 @@ Newfoundland en Labrador
 
 
 Prins Edwardeiland
+Quebec
 
 
 
-Noordwest Territoria
 
 Équateur
 
@@ -531,15 +531,15 @@ Basel-Landschaft
 Basel-Stadt
 Fribourg
 Genève
-
+Glarus
 Graubünden
-Kanton Jura
+Jura
 Luzern
 Neuchâtel
 Nidwalden
 Obwalden
-
-
+Sankt Gallen
+Schaffhausen
 Solothurn
 Schwyz
 Thurgau
@@ -547,8 +547,8 @@ Ticino
 Uri
 Vaud
 Wallis
-
-
+Zug
+Zürich
 
 
 
@@ -613,14 +613,14 @@ Hebei
 
 
 Sinkiang
-Tibetaanse Autonome Regio
+Tibet
 
 Guangxi
 
 
 Binnen-Mongolië
 Ningxia
-
+Peking
 Shanghai
 
 
@@ -1479,7 +1479,7 @@ Fukushima
 
 Gunma
 Hiroshima
-Prefectuur Hokkaido
+
 Hyogo
 
 Ishikawa
@@ -1489,7 +1489,7 @@ Kagoshima
 
 Kochi
 
-Prefectuur Kioto
+Kioto
 Mie
 Miyagi
 
@@ -1510,7 +1510,7 @@ Tokushima
 Tokio
 
 Toyama
-Prefectuur Wakayama
+
 Yamagata
 
 
@@ -1628,21 +1628,21 @@ P'yŏngan-namdo
 Hamgyŏng-pukto
 Rasŏn
 
+Jeju
+Noord-Jeolla
+Noord-Chungcheong
 
-Jeollabuk-do
-
-Gangwon-do
 
 Seoel
 
+Gyeonggi
+Noord-Gyeongsang
+
+Zuid-Jeolla
+Zuid-Chungcheong
 
 
-
-
-
-
-
-
+Zuid-Gyeongsang
 
 Sejong
 Al-Asimah
@@ -2211,7 +2211,7 @@ Baja California Sur
 Campeche
 Chiapas
 Chihuahua
-Coahuila de Zaragoza
+Coahuila
 Colima
 Mexico-Stad
 Durango
@@ -2219,8 +2219,8 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-Mexico
-Michoacán de Ocampo
+Deelstaat Mexico
+Michoacán
 Morelos
 Nayarit
 Nuevo León
@@ -3564,7 +3564,7 @@ Hawaï
 
 
 
-Noord-Dakota
+
 
 
 

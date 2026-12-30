@@ -32,6 +32,7 @@ A scheduled job checks GeoNames once a month, rebuilds when it changed (GeoNames
 
 | Version | Date | Zip | Size | SHA-256 |
 |---|---|---|---|---|
+| 2026.12.12+r02 | 2026-12-12 | [world-places-2026121202.zip](https://github.com/deltawaken/risetime-world-places/releases/download/v2026121202/world-places-2026121202.zip) | 13.87 MB | `aa3b06af76eaeca57874577db1cbf3425a45263dd9f9ee3932bf930d2f2104ae` |
 | 2026.12.12+r01 | 2026-12-12 | [world-places-2026121201.zip](https://github.com/deltawaken/risetime-world-places/releases/download/v2026121201/world-places-2026121201.zip) | 13.96 MB | `8a73b6a217a89483b7a9ed638d89bc549afd557af63f3be7c36f37dd6ee90ea6` |
 
 <!-- releases:end -->
@@ -100,7 +101,7 @@ npm run all        # fetch (679 862 572 bytes) + build (3 min 34 s, 2.4 GB peak 
 
 ### Corrections
 
-`corrections.tsv` (repository root) holds manual fixes of generated names: `gid`, `lang` (a code or `int`), `name`, `source`, `reason`, `date`, tab-separated, one header line, `#` comments allowed. The build applies it last, over the name tables, to places, regions and countries, and prints `correction no longer needed: <gid> <lang>` for a line the generated data already satisfies. A wrong name is fixed by a pull request adding a line, which a maintainer reviews; the line is removed when upstream is fixed and the build reports it unnecessary. See FORMAT.md section 10. The file may have no row at all (it ships with only its header today).
+`corrections.tsv` (repository root) holds manual fixes of generated names: `gid`, `lang` (a code or `int`), `name`, `source`, `reason`, `date`, tab-separated, one header line, `#` comments allowed. The build applies it last, over the name tables, to places, regions and countries, and prints `correction no longer needed: <gid> <lang>` for a line the generated data already satisfies. A wrong name is fixed by a pull request adding a line, which a maintainer reviews; the line is removed when upstream is fixed and the build reports it unnecessary. See FORMAT.md section 10. Since 2026.12.12+r02 it holds the reviewed corrections of city and region names in 15 languages and pt-BR; `scripts/corrections-from-tables.py` wrote these rows from the review tables.
 
 ### Subset build
 

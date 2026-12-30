@@ -1,4 +1,4 @@
-#RWP1 id 2026121201 3784
+#RWP1 id 2026121202 3784
 
 
 
@@ -456,7 +456,7 @@ Distrik Toledo
 
 
 New Brunswick
-
+Newfoundland dan Labrador
 
 
 Pulau Pangeran Edward
@@ -523,32 +523,32 @@ Brazzaville
 Wilayah Cuvette
 
 
-
-
-
+Aargau
+Appenzell Innerrhoden
+Appenzell Ausserrhoden
 Bern
-Kanton Basel-Negeri
-Kanton Basel-Kota
-Kanton Fribourg
-Kanton Jenewa
-
-
-Kanton Jura
-
-Kanton Neuchâtel
-
-
-
-
-
-
-
-Kanton Ticino
-
-Kanton Vaud
-Kanton Valais
-
-
+Basel-Landschaft
+Basel-Stadt
+Fribourg
+Jenewa
+Glarus
+Graubünden
+Jura
+Luzern
+Neuchâtel
+Nidwalden
+Obwalden
+St. Gallen
+Schaffhausen
+Solothurn
+Schwyz
+Thurgau
+Ticino
+Uri
+Vaud
+Valais
+Zug
+Zürich
 Distrik Bas-Sassandra
 Distrik Denguélé
 Distrik Montagnes
@@ -613,14 +613,14 @@ Hebei
 
 
 Xinjiang
-Daerah Otonom Tibet
+Tibet
 
 Guangxi
 
 
 Mongolia Dalam
 Ningxia
-
+Beijing
 Shanghai
 
 
@@ -1468,53 +1468,53 @@ Kegubernuran Ajloun
 Kegubernuran Aqaba
 Kegubernuran Jerash
 Kegubernuran Madaba
-Prefektur Aichi
-Prefektur Akita
-Prefektur Aomori
-Prefektur Chiba
-Prefektur Ehime
-Prefektur Fukui
-Prefektur Fukuoka
-Prefektur Fukushima
-Prefektur Gifu
-Prefektur Gunma
-Prefektur Hiroshima
-Prefektur Hokkaido
-Prefektur Hyogo
-Prefektur Ibaraki
-Prefektur Ishikawa
-Prefektur Iwate
-Prefektur Kagawa
-Prefektur Kagoshima
-Prefektur Kanagawa
-Prefektur Kōchi
-Prefektur Kumamoto
-Prefektur Kyoto
-Prefektur Mie
-Prefektur Miyagi
-Prefektur Miyazaki
-Prefektur Nagano
-Prefektur Nagasaki
-Prefektur Nara
-Prefektur Niigata
-Prefektur Oita
-Prefektur Okayama
-Prefektur Osaka
-Prefektur Saga
-Prefektur Saitama
-Prefektur Shiga
-Prefektur Shimane
-Prefektur Shizuoka
-Prefektur Tochigi
-Prefektur Tokushima
-Prefektur Tokyo
-Prefektur Tottori
-Prefektur Toyama
-Prefektur Wakayama
-Prefektur Yamagata
-Prefektur Yamaguchi
-Prefektur Yamanashi
-Prefektur Okinawa
+Aichi
+
+Aomori
+Chiba
+
+
+Fukuoka
+Fukushima
+
+Gunma
+Hiroshima
+
+Hyogo
+
+Ishikawa
+
+Kagawa
+Kagoshima
+
+Kochi
+
+Kyoto
+Mie
+Miyagi
+
+Nagano
+Nagasaki
+Nara
+Niigata
+Oita
+Okayama
+Osaka
+Saga
+Saitama
+
+Shimane
+
+
+Tokushima
+Tokyo
+
+Toyama
+
+Yamagata
+
+
+
 Nairobi County
 County Baringo
 County Bomet
@@ -1640,11 +1640,11 @@ Gyeongsang Utara
 
 Jeolla Selatan
 Chungcheong Selatan
-Gwangju, Korea Selatan
+
 
 Gyeongsang Selatan
 
-Kota Sejong
+Sejong
 Kegubernuran Al-Asimah
 Kegubernuran Al-Ahmadi
 Kegubernuran Al-Jahra
@@ -2219,11 +2219,11 @@ Guanajuato
 Guerrero
 Hidalgo
 Jalisco
-Meksiko
+Negara Bagian Meksiko
 Michoacán
 Morelos
 Nayarit
-León Baru
+Nuevo León
 Oaxaca
 Puebla
 Querétaro
@@ -3576,8 +3576,8 @@ Dakota Utara
 
 
 
-
-
+Carolina Selatan
+Dakota Selatan
 
 
 

@@ -31,6 +31,8 @@ REGIONAL = {"en": ("en-ca", "en-gb", "en-us")}
 # Rows the build of 2026.12.12+r02 reported as "correction no longer needed" (GeoNames already gives the name).
 NOT_NEEDED = {(2966022, "pt-br"), (5134693, "pt-br"), (5744337, "pt-br")}
 
+SWISS_EN_CA = (2657895, 2657907, 2658563, 2658760, 2659495, 2659810, 2660207)
+
 def rows(path):
     with open(path, encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -103,6 +105,10 @@ def main():
     if errors: sys.exit("nothing written:\n" + "\n".join(errors[:40]) + f"\n{len(errors)} error(s)")
 
     for key in NOT_NEEDED & out.keys(): del out[key]
+    # No macron on Japanese names: the Brazilian layer would otherwise inherit "Hyōgo" under the corrected pt name.
+    out[(1862047, "pt-br")] = ("Hyogo", "pt-br_sans_macron")
+    # Swiss cantons: en-ca follows en (GeoNames gives it "Canton of ...", not found in the name tables).
+    for g in SWISS_EN_CA: out[(g, "en-ca")] = out[(g, "en")]
     with open(CORRECTIONS, encoding="utf-8", newline="\n") as f: old_lines = f.read().split("\n")
     head = [l for l in old_lines if l.startswith("#") or l.startswith("gid\t")]
     manual = [l for l in old_lines if l and l not in head and l.split("\t")[3] != SOURCE]

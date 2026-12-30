@@ -1,4 +1,4 @@
-#RWP1 pt 2026121201 3784
+#RWP1 pt 2026121202 3784
 
 
 
@@ -1480,7 +1480,7 @@ Fukushima
 Gunma
 Hiroshima
 
-
+Hyogo
 
 Ishikawa
 
@@ -1628,23 +1628,23 @@ Pyongan do Sul
 Hamgyong do Norte
 
 
-
+Jeju
 Jeollabuk-do
 Chungcheong do Norte
 Gangwon-do
 
 Seul
 
+Gyeonggi
+Gyeongsang do Norte
+
+Jeolla do Sul
+Chungcheong do Sul
 
 
+Gyeongsang do Sul
 
-
-
-
-
-
-
-
+Sejong
 Al Asimah
 Al Ahmadi
 Al Jahra
@@ -3573,9 +3573,9 @@ Novo México
 Nova Iorque
 
 Oclaoma
-Oregão
+
 Pensilvânia
-Ilha de Rodes
+
 Carolina do Sul
 Dakota do Sul
 Tenessi

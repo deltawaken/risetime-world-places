@@ -1,4 +1,4 @@
-#RWP1 it 2026121201 290058
+#RWP1 it 2026121202 290058
 base Amundsen-Scott
 
 
@@ -498,7 +498,7 @@ Distretto di Queenstown
 
 
 
-Alexandra (Nuova Zelanda)
+
 
 
 
@@ -1459,7 +1459,7 @@ Distretto di Masterton
 
 
 
-Marton (Nuova Zelanda)
+
 
 
 
@@ -2240,7 +2240,7 @@ Adolfo Gonzales Chaves
 
 
 
-Foster (Victoria)
+
 
 
 
@@ -2834,11 +2834,9 @@ Edimburgo dei Sette Mari
 
 
 
-Hamilton (Victoria)
 
 
 
-Dunkeld, Victoria
 
 
 
@@ -3029,7 +3027,6 @@ Dunkeld, Victoria
 
 
 
-Eden (Australia)
 
 
 
@@ -3073,7 +3070,10 @@ Eden (Australia)
 
 
 
-Thames (Nuova Zelanda)
+
+
+
+
 
 
 
@@ -3833,7 +3833,7 @@ Kingston SE
 
 
 
-Bega (Australia)
+
 
 
 
@@ -4600,7 +4600,7 @@ Brandsen
 
 
 
-Walla Walla (Nuovo Galles del Sud)
+
 
 
 
@@ -5375,10 +5375,10 @@ Bettysbaai
 
 
 
-Elim (Sudafrica)
 
-Napier (Sudafrica)
-Stanford (Sudafrica)
+
+
+
 
 
 
@@ -5431,7 +5431,6 @@ Albertinia
 Oesterbaai
 
 
-Clarkson (Sudafrica)
 
 
 
@@ -5511,9 +5510,7 @@ Clarkson (Sudafrica)
 
 
 
-Duck Ponds (Australia Meridionale)
 
-North Shields (Australia)
 
 
 
@@ -5546,7 +5543,10 @@ North Shields (Australia)
 
 
 
-Port Victoria (Australia)
+
+
+
+
 
 
 
@@ -6483,14 +6483,11 @@ Città del Capo
 
 
 
-Porterville (Sudafrica)
 
 
-McGregor (Sudafrica)
 
 
 
-Robertson (Sudafrica)
 
 
 
@@ -6507,11 +6504,9 @@ Robertson (Sudafrica)
 
 
 
-Gouda (Sudafrica)
 
 
 
-Saron (Sudafrica)
 
 
 
@@ -6539,7 +6534,6 @@ Saron (Sudafrica)
 
 
 
-Zoar (Sudafrica)
 
 
 
@@ -6573,16 +6567,22 @@ Zoar (Sudafrica)
 
 
 
-Coldstream (Sudafrica)
-Kurland (Sudafrica)
 
 
 
 
 
-Haarlem (Sudafrica)
 
-Uniondale (Sudafrica)
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6921,7 +6921,7 @@ Makhanda
 
 
 
-Wallaroo (Australia Meridionale)
+
 
 
 
@@ -7823,7 +7823,7 @@ minuano
 
 
 
-Paternoster (Sudafrica)
+
 
 
 Berg
@@ -7831,7 +7831,7 @@ Berg
 
 
 
-Aurora (Sudafrica)
+
 
 
 
@@ -9447,7 +9447,6 @@ Port St Johns
 
 
 
-municipalità aborigena di Yalata
 
 
 
@@ -9476,7 +9475,6 @@ municipalità aborigena di Yalata
 
 
 
-Silverton (Australia)
 
 
 
@@ -9633,7 +9631,9 @@ Silverton (Australia)
 
 
 
-isola di Lord Howe
+
+
+
 
 
 
@@ -11454,7 +11454,7 @@ Pinheiros
 
 
 
-Steinkopf (Sudafrica)
+
 
 
 
@@ -11968,7 +11968,7 @@ Ballito
 
 
 
-New Italy (Nuovo Galles del Sud)
+
 
 
 
@@ -13207,7 +13207,7 @@ St. George
 
 
 
-Casino (Australia)
+
 
 
 
@@ -14214,7 +14214,6 @@ Monte Carlo
 
 
 
-Warden (Sudafrica)
 
 
 
@@ -14308,7 +14307,6 @@ Warden (Sudafrica)
 
 
 
-Pongola (Sudafrica)
 
 
 
@@ -14372,7 +14370,9 @@ Pongola (Sudafrica)
 
 
 
-Marla (Australia)
+
+
+
 
 
 
@@ -19221,7 +19221,7 @@ Nueva Germania
 
 
 
-regione metropolitana di Baixada Santista
+
 
 
 
@@ -32315,7 +32315,7 @@ Mananara Nord
 
 
 
-capo Tribulation
+
 
 
 
@@ -43707,7 +43707,7 @@ Arcidiocesi di Kasama
 
 
 
-Lata, Isole Salomone
+
 
 
 
@@ -58007,13 +58007,13 @@ Pare-Pare
 
 
 
-Balsas (Ecuador)
 
 
 
 
 
-Saraguro (Ecuador)
+
+
 
 
 
@@ -58031,10 +58031,10 @@ cantone di Chilla
 
 
 
-El Guabo (Ecuador)
+El Guabo
 
 
-Girón (Ecuador)
+
 
 
 
@@ -60547,7 +60547,7 @@ General Villamil
 
 
 
-Naranjal (Ecuador)
+
 
 
 
@@ -60573,7 +60573,7 @@ cantone di Suscal
 
 
 Durán
-Naranjito (Ecuador)
+
 
 Yaguachi
 
@@ -62916,7 +62916,6 @@ Pangkal Pinang
 
 
 
-Sucre (Ecuador)
 
 
 
@@ -62929,7 +62928,8 @@ Sucre (Ecuador)
 
 
 
-Simón Bolívar (Ecuador)
+
+
 
 
 
@@ -62985,21 +62985,21 @@ Salinas de Guaranda
 
 
 
-Chambo (Ecuador)
 
 
 
 
 
 
-Mera (Ecuador)
-Mocha (Ecuador)
 
 
 
 
 
-Cevallos (Ecuador)
+
+
+
+
 
 
 
@@ -65296,7 +65296,7 @@ cantone di San Vicente
 
 
 
-Valencia (Ecuador)
+
 
 
 
@@ -67452,7 +67452,7 @@ cantone di Ibarra
 
 
 
-San Gabriel (Ecuador)
+
 
 
 
@@ -69404,7 +69404,7 @@ Reggenza di Sintang
 
 
 
-Valdez (Ecuador)
+
 
 San Lorenzo
 
@@ -72129,7 +72129,7 @@ Ebolowa
 
 
 
-Wamba (Repubblica Democratica del Congo)
+
 
 
 
@@ -75592,7 +75592,7 @@ Caienna
 
 
 
-Tabou (Costa d'Avorio)
+
 
 
 
@@ -77902,7 +77902,7 @@ Santa Rosalía
 
 
 
-Batavia (Suriname)
+
 
 
 
@@ -78201,7 +78201,7 @@ Serihio
 
 
 
-Sago (Costa d'Avorio)
+
 
 
 
@@ -89792,7 +89792,7 @@ Warrap (città)
 
 
 
-Leer, South Sudan
+
 
 
 
@@ -99253,7 +99253,7 @@ Boé
 
 
 
-Koumbia (Guinea)
+
 
 
 
@@ -104367,7 +104367,7 @@ N’Djamena
 
 
 
-Yao (Ciad)
+
 
 
 
@@ -104509,7 +104509,7 @@ Goz Beïda
 
 
 
-Abdi (Ciad)
+
 
 
 
@@ -106317,12 +106317,12 @@ El Coperna
 
 
 
-Port Elizabeth (Saint Vincent e Grenadine)
 
 
 
 
-Georgetown (Saint Vincent e Grenadine)
+
+
 
 
 
@@ -107959,7 +107959,7 @@ Kablewa
 
 
 
-Mondo (Ciad)
+
 
 
 
@@ -116752,7 +116752,6 @@ San Andrés Larráinzar
 
 
 
-Bella Vista, Belize
 
 
 
@@ -116804,7 +116803,8 @@ Bella Vista, Belize
 
 
 
-São Pedro (Capo Verde)
+
+
 
 
 
@@ -118956,7 +118956,7 @@ Tixtla
 
 
 
-Alpoyeca (città)
+
 
 
 
@@ -119354,7 +119354,7 @@ Pueblo Nuevo Solistahuacán
 
 
 Santa Martha
-Armenia, Belize
+
 
 
 
@@ -119430,7 +119430,7 @@ Belize
 
 Hell's Gate
 
-Charlestown (Saint Kitts e Nevis)
+
 Figtree
 
 
@@ -119438,7 +119438,7 @@ Figtree
 
 
 
-Middle Island (Saint Kitts e Nevis)
+
 
 
 
@@ -122085,27 +122085,27 @@ The Settlement (Isole Vergini Britanniche)
 
 
 
-West End, Anguilla
-Blowing Point, Anguilla
-South Hill, Anguilla
+West End
+Blowing Point
+South Hill
 Sandy Ground
-George Hill, Anguilla
-North Hill, Anguilla
-The Quarter, Anguilla
+
+North Hill
+
 
 
 The Farrington
-Sandry Hill, Anguilla
-North Side, Anguilla
-Island Harbour, Anguilla
-East End, Anguilla
+Sandry Hill
+
+
+East End
 
 
 
 
 
 
-Arafat (Mauritania)
+
 
 
 
@@ -125315,7 +125315,7 @@ Konark
 
 
 
-Ann, Birmania
+
 
 
 
@@ -130632,7 +130632,7 @@ Distretto di Viet Yen
 
 
 
-Dongxing, Guangxi
+
 
 
 
@@ -130948,7 +130948,7 @@ Kilauea
 
 
 
-Víctor Rosales (Zacatecas)
+
 
 
 
@@ -133209,7 +133209,7 @@ Ha Giang
 
 
 
-Pingxiang (Guangxi)
+
 
 
 
@@ -150877,7 +150877,7 @@ Rui'an
 
 
 
-La Junta (Chihuahua)
+
 
 
 
@@ -159587,7 +159587,7 @@ Oulad Teima
 
 
 
-Assads, Morocco
+
 
 
 
@@ -159792,7 +159792,7 @@ Zueitina
 
 
 
-Tala (Egitto)
+Tala
 
 
 
@@ -161502,7 +161502,7 @@ Dzito
 
 
 
-Bolo, Contea di Gonjo
+
 
 
 
@@ -162247,7 +162247,7 @@ Tianmen
 
 
 
-distretto di Jiangxia
+
 
 
 
@@ -166220,7 +166220,7 @@ Garzê
 
 
 
-Weizhou, Contea di Wenchuan
+
 
 
 
@@ -166949,7 +166949,7 @@ Distretto di Sanshan
 
 
 
-contea di Gaochun
+
 
 
 
@@ -166984,7 +166984,7 @@ Ma'anshan
 
 
 
-distretto di Yuhuatai
+
 
 
 
@@ -170364,7 +170364,7 @@ Keylong
 
 
 
-Pana, Tibet
+Pana
 
 
 
@@ -171192,7 +171192,7 @@ Contea di Qingchuan
 
 
 
-contea di Tongbai
+
 
 
 
@@ -171445,7 +171445,7 @@ Nanchino
 
 
 
-distretto di Luhe
+
 
 
 
@@ -171946,7 +171946,6 @@ Mira Loma
 
 
 
-diga di Gillespie
 
 
 
@@ -172090,7 +172089,6 @@ diga di Gillespie
 
 
 
-Riverside (contea di Lincoln, Nuovo Messico)
 
 
 
@@ -172281,7 +172279,9 @@ Riverside (contea di Lincoln, Nuovo Messico)
 
 
 
-Corinth (contea di Denton, Texas)
+
+
+
 
 
 
@@ -172381,7 +172381,7 @@ St. Jo
 
 
 
-Reno (contea di Lamar, Texas)
+
 
 
 
@@ -177263,7 +177263,7 @@ New Houlka
 
 
 
-Helen, Georgia
+
 
 
 
@@ -177493,7 +177493,7 @@ JAARS
 
 
 
-Evergreen (Carolina del Nord)
+
 
 
 
@@ -179275,7 +179275,7 @@ Contea di Madoi
 
 
 
-prefettura autonoma tibetana di Golog
+
 
 
 
@@ -180072,7 +180072,7 @@ Peixian
 
 
 
-distretto di Tongshan
+
 
 
 
@@ -181997,7 +181997,6 @@ Fairgarden
 
 
 
-Stanley (Carolina del Nord)
 
 
 
@@ -182096,7 +182095,8 @@ Stanley (Carolina del Nord)
 
 
 
-Bennett (Carolina del Nord)
+
+
 
 
 
@@ -182884,7 +182884,7 @@ San Nicolò
 Neapoli
 Malia
 
-Gazi (Grecia)
+Gazi
 Candia
 
 Paleocastro
@@ -187831,7 +187831,7 @@ Béni Khiar
 
 
 
-Soliman (Tunisia)
+
 
 Hammam Lif
 
@@ -189696,7 +189696,7 @@ Chahanwusu
 
 
 
-prefettura di Haidong
+
 
 
 
@@ -190582,7 +190582,7 @@ Distretto di Jiyang
 
 
 
-Changyi, Shadong
+
 
 
 
@@ -195858,7 +195858,7 @@ Taebaek
 
 
 
-contea di Pyeongchang
+
 
 
 
@@ -197408,7 +197408,7 @@ Addison
 
 
 
-Bristow_(Virginia)
+
 
 
 
@@ -201017,7 +201017,7 @@ St. Mary's
 
 
 
-Parker (Colorado)
+
 
 
 
@@ -201497,7 +201497,7 @@ St. Joseph
 
 St. Elmo
 
-Altamont (Illinois)
+
 
 
 
@@ -202093,7 +202093,7 @@ Baltimora
 
 
 
-Pennsville (CDP, New Jersey)
+
 
 
 
@@ -204036,7 +204036,6 @@ Contea di Peyziwat
 
 
 
-prefettura autonoma kirghisa di Kizilsu
 
 
 
@@ -204098,7 +204097,8 @@ prefettura autonoma kirghisa di Kizilsu
 
 
 
-contea di Ruoqiang
+
+
 
 
 
@@ -205640,7 +205640,7 @@ Gojōme
 
 Raymer
 
-Sterling (Colorado)
+
 
 
 
@@ -211104,7 +211104,7 @@ DePue
 
 
 
-Earlville (Illinois)
+
 
 
 
@@ -213174,7 +213174,7 @@ Distretto di Hanak
 
 
 
-Abastumani (Georgia)
+
 
 
 
@@ -213813,7 +213813,7 @@ Contea di Xayar
 
 
 
-Contea di Xinhe (Xinjiang)
+Contea di Xinhe
 
 
 
@@ -215459,7 +215459,7 @@ St. Charles
 
 
 
-Lindy (Nebraska)
+
 
 
 
@@ -216039,7 +216039,6 @@ St. Clair
 
 
 
-Blenheim (Canada)
 
 
 
@@ -216081,7 +216080,6 @@ Blenheim (Canada)
 
 
 
-Jamestown (New York)
 
 
 
@@ -216263,7 +216261,9 @@ Jamestown (New York)
 
 
 
-Greenville (CDP)
+
+
+
 
 
 
@@ -217277,7 +217277,7 @@ Kjustendil
 
 
 
-Radomir (Bulgaria)
+
 
 
 
@@ -217536,7 +217536,6 @@ municipalità di Tkibuli
 
 
 
-Oni (Georgia)
 
 
 
@@ -217571,7 +217570,8 @@ Oni (Georgia)
 
 
 
-Resi (Georgia)
+
+
 St'epants'minda
 
 
@@ -217965,7 +217965,7 @@ Kočkor
 
 
 
-Rot-Front (Kirghizistan)
+
 
 
 
@@ -220145,7 +220145,6 @@ St. Charles
 
 
 
-Grimsby (Canada)
 
 
 
@@ -220188,7 +220187,8 @@ Grimsby (Canada)
 
 
 
-Barker (Contea di Niagara, New York)
+
+
 
 
 
@@ -224072,7 +224072,7 @@ Buffalo
 
 
 
-Hewitt (Contea di Wood, Wisconsin)
+
 
 
 
@@ -234658,7 +234658,7 @@ Pesčanokopskoe
 Sal'sk
 
 
-Celina (Russia)
+Celina
 
 
 
@@ -235524,7 +235524,7 @@ Ulan Hot
 
 
 
-Taikang, Contea di Dorbod
+Taikang
 
 
 
@@ -236933,7 +236933,7 @@ Grand-Sault
 
 
 
-rivière du Portage
+
 
 
 
@@ -239687,7 +239687,7 @@ Distretto di Fularji
 
 
 
-contea di Longjiang
+
 
 
 
@@ -240232,7 +240232,7 @@ Cholmsk
 
 
 
-Koksilah (Columbia Britannica)
+
 
 
 
@@ -241173,7 +241173,7 @@ Percé
 
 
 
-isola Baccalieu
+
 
 
 
@@ -244545,7 +244545,6 @@ Vachrušev
 
 
 
-Gold River (Columbia Britannica)
 
 
 
@@ -244668,7 +244667,6 @@ Gold River (Columbia Britannica)
 
 
 
-Summerland (Columbia Britannica)
 
 
 
@@ -244707,7 +244705,6 @@ Summerland (Columbia Britannica)
 
 
 
-Slocan (Columbia Britannica)
 
 
 
@@ -244722,7 +244719,10 @@ Slocan (Columbia Britannica)
 
 
 
-Kaslo (Columbia Britannica)
+
+
+
+
 
 
 
@@ -248551,7 +248551,6 @@ Poronajsk
 
 
 
-Merritt, British Columbia
 
 
 
@@ -248606,7 +248605,8 @@ Merritt, British Columbia
 
 
 
-Nakusp (Columbia Britannica)
+
+
 
 
 
@@ -248628,7 +248628,7 @@ Panorama Mountain Resort
 
 
 
-Canal Flats (Columbia Britannica)
+
 
 
 
@@ -253047,7 +253047,7 @@ Barriere
 
 
 
-Schull (Irlanda)
+
 
 
 
@@ -253123,7 +253123,7 @@ Haverfordia
 
 
 
-Risca (Regno Unito)
+
 
 
 
@@ -253385,7 +253385,7 @@ Enfield
 
 
 
-Lenham (Regno Unito)
+
 
 
 
@@ -257080,7 +257080,7 @@ Ozernovskij
 
 
 
-Muenster (Canada)
+
 
 
 
@@ -261200,7 +261200,7 @@ Port Laoise
 
 
 
-Lanesborough (Irlanda)
+
 
 
 
@@ -263202,7 +263202,7 @@ Lokomotivnyj
 Parigi
 
 
-Varna (Russia)
+
 Novyj Mir
 
 
@@ -264470,7 +264470,6 @@ Korjaki
 
 
 
-Granisle (Columbia Britannica)
 
 
 
@@ -264484,7 +264483,8 @@ Granisle (Columbia Britannica)
 
 
 
-Fraser Lake (Columbia Britannica)
+
+
 
 
 
@@ -264676,7 +264676,7 @@ Lac la Biche
 
 
 
-Postville, Terranova e Labrador
+
 
 
 
@@ -267564,7 +267564,7 @@ Mil'kovo
 
 
 
-Kitsault, British Columbia
+
 
 
 
@@ -267884,7 +267884,7 @@ Jura
 
 
 
-Armadale (Regno Unito)
+
 
 Bathgate (Scozia)
 
@@ -271437,7 +271437,7 @@ Novozavidovskij
 
 
 
-Orša (Russia)
+Orša
 
 
 
@@ -271899,7 +271899,7 @@ Iževsk
 
 
 
-Камбарка
+
 Janaul
 
 
@@ -273375,7 +273375,7 @@ Göteborg
 
 
 
-Nye (Svezia)
+
 
 
 
@@ -273692,7 +273692,7 @@ Porchov
 
 
 
-Krasnyj Luč (Russia)
+Krasnyj Luč
 
 
 
@@ -275534,7 +275534,7 @@ Birkeland (Aust-Adger)
 
 
 
-Tun (Svezia)
+
 
 
 
@@ -277398,7 +277398,7 @@ Ydstebøhavn
 
 
 
-Dalen (Norvegia)
+
 
 
 
@@ -277622,7 +277622,7 @@ Kirkebygden
 
 
 
-Nordmark (Svezia)
+
 
 
 
@@ -279170,7 +279170,7 @@ Marsh Lake
 
 Sambaa K'e
 
-Enterprise (Canada)
+
 
 
 
@@ -279383,7 +279383,6 @@ Simen Brekkhus
 
 
 
-Roa (Norvegia)
 
 
 
@@ -279393,9 +279392,10 @@ Roa (Norvegia)
 
 
 
-Lena (Norvegia)
 
-Hov (Norvegia)
+
+
+
 
 
 
@@ -280847,7 +280847,7 @@ Ust'-Maja
 
 
 
-Palatka (Russia)
+
 
 
 
@@ -281193,7 +281193,7 @@ Vikøyri
 
 
 
-Rena (Norvegia)
+
 
 
 

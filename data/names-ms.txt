@@ -1,4 +1,4 @@
-#RWP1 ms 2026121201 290058
+#RWP1 ms 2026121202 290058
 
 
 
@@ -361,25 +361,6 @@ Puerto San Julian
 
 
 
-Oban, New Zealand
-
-Bluff, New Zealand
-
-
-
-
-
-Riverton, New Zealand
-
-Wyndham, New Zealand
-Edendale, New Zealand
-
-
-
-
-Winton, New Zealand
-
-Gore, New Zealand
 
 
 
@@ -391,11 +372,30 @@ Gore, New Zealand
 
 
 
-Kaitangata, New Zealand
 
-Balclutha, New Zealand
-Clinton, New Zealand
-Milton, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -473,16 +473,6 @@ Alto Rio Senguer
 
 
 
-Lumsden, New Zealand
-
-
-
-
-
-
-
-
-Queenstown, New Zealand
 
 
 
@@ -495,14 +485,24 @@ Queenstown, New Zealand
 
 
 
-Roxburgh, New Zealand
-
-
-Alexandra, New Zealand
 
 
 
-Cromwell, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -515,24 +515,24 @@ Pelabuhan Chalmers
 
 
 
-Middlemarch, New Zealand
-Palmerston, New Zealand
 
 
 
 
 
 
-Herbert, New Zealand
 
 
 
 
-Ranfurly, New Zealand
 
 
 
-Naseby, New Zealand
+
+
+
+
+
 
 
 
@@ -590,16 +590,6 @@ Jose de San Martin
 
 
 
-Glenorchy, New Zealand
-
-
-
-
-
-
-
-
-Saint Bathans, New Zealand
 
 
 
@@ -613,7 +603,6 @@ Saint Bathans, New Zealand
 
 
 
-Duntroon, New Zealand
 
 
 
@@ -625,7 +614,6 @@ Duntroon, New Zealand
 
 
 
-Fairlie, New Zealand
 
 
 
@@ -635,12 +623,24 @@ Fairlie, New Zealand
 
 
 
-Timaru, New Zealand
-Pleasant Point, New Zealand
 
 
 
-Geraldine, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -722,7 +722,6 @@ Waitangi, Kepulauan Chatham
 
 
 
-Haast, New Zealand
 
 
 
@@ -731,7 +730,8 @@ Haast, New Zealand
 
 
 
-Franz Josef, New Zealand
+
+
 
 
 
@@ -741,14 +741,13 @@ Hari Hari
 
 
 
-Ashburton, New Zealand
+
 
 
 
 Gunung Somers
 
 
-Methven, New Zealand
 
 
 
@@ -760,24 +759,19 @@ Methven, New Zealand
 
 
 
-Little River, New Zealand
 
 
 
 
 
-Rolleston, New Zealand
 
 
 
 
 
-Darfield, New Zealand
 
 
-Oxford, New Zealand
 
-Amberley, New Zealand
 
 
 
@@ -923,9 +917,15 @@ Amberley, New Zealand
 
 
 
-Kumara, New Zealand
 
-Moana, New Zealand
+
+
+
+
+
+
+
+
 
 
 
@@ -1162,12 +1162,12 @@ Norquinco
 
 
 
-Westport, New Zealand
 
 
 
-Murchison, New Zealand
-Saint Arnaud, New Zealand
+
+
+
 
 
 
@@ -1194,26 +1194,26 @@ Saint Arnaud, New Zealand
 Lembah Wairau
 
 
-Renwick, New Zealand
-
-
-
-
-Havelock, New Zealand
-
-Nelson, New Zealand
-
-Mapua, New Zealand
 
 
 
 
 
 
-Ward, New Zealand
 
-Seddon, New Zealand
-Picton, New Zealand
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1231,10 +1231,10 @@ Hutt Bawah
 
 
 Hutt Atas
-Featherston, New Zealand
 
 
-Carterton, New Zealand
+
+
 Pantai Riversdale
 
 
@@ -1420,10 +1420,6 @@ Piedra del Aguila
 
 
 
-Takaka, New Zealand
-
-
-Collingwood, New Zealand
 
 
 
@@ -1438,28 +1434,32 @@ Collingwood, New Zealand
 
 
 
-Otaki, New Zealand
 
 
-Levin, New Zealand
 
 
-Shannon, New Zealand
 
-Foxton, New Zealand
+
+
+
+
+
+
+
+
 
 Pantai Foxton
 
 Palmerston Utara
-Woodville, New Zealand
 
 
 
 
-Bulls, New Zealand
 
 
-Marton, New Zealand
+
+
+
 
 
 
@@ -1712,12 +1712,12 @@ Picun Leufu
 
 
 
-Stratford, New Zealand
 
 
 
 
-Inglewood, New Zealand
+
+
 
 
 
@@ -2266,7 +2266,6 @@ Loberia
 
 
 
-Waitara, New Zealand
 
 
 
@@ -2296,12 +2295,13 @@ Waitara, New Zealand
 
 
 
-Piopio, New Zealand
 
 
 
 
-Otorohanga, New Zealand
+
+
+
 
 
 
@@ -3032,7 +3032,6 @@ Edinburgh Tujuh Lautan
 
 
 
-Raglan, New Zealand
 
 
 
@@ -3044,14 +3043,15 @@ Raglan, New Zealand
 
 
 
-Cambridge, New Zealand
 
 
 
 
 
 
-Hamilton, New Zealand
+
+
+
 
 
 
@@ -3073,7 +3073,6 @@ Pantai Waihi
 
 
 
-Thames, New Zealand
 
 
 
@@ -3082,7 +3081,8 @@ Thames, New Zealand
 
 
 
-Matata, New Zealand
+
+
 
 
 
@@ -3267,7 +3267,7 @@ Algarrobo del Aguila
 
 
 
-Santa Rosa, Argentina
+
 
 
 
@@ -3808,10 +3808,8 @@ Mar del Tuyu
 
 
 
-Thredbo, New South Wales
 
 
-Jindabyne, New South Wales
 
 
 
@@ -3858,7 +3856,6 @@ Jindabyne, New South Wales
 
 
 
-Narooma, New South Wales
 
 
 
@@ -3876,16 +3873,13 @@ Narooma, New South Wales
 
 
 
-Albany, New Zealand
 
 
 
 
-Warkworth, New Zealand
 
 
 
-Leigh, New Zealand
 
 
 
@@ -3893,17 +3887,23 @@ Leigh, New Zealand
 
 
 
-Clevedon, New Zealand
 
 
 
 
 
 
-Coromandel, New Zealand
 
 
-Colville, New Zealand
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5800,7 +5800,6 @@ San Jose de Mayo
 
 
 
-Goulburn, New South Wales
 
 
 
@@ -5827,13 +5826,14 @@ Goulburn, New South Wales
 
 
 
-Nowra, New South Wales
 
 
-Berry, New South Wales
 
 
-Kiama, New South Wales
+
+
+
+
 
 
 
@@ -6725,7 +6725,6 @@ Port Elizabeth
 
 
 
-Bunbury, Australia Barat
 
 
 
@@ -6770,7 +6769,6 @@ Bunbury, Australia Barat
 
 
 
-Katanning, Australia Barat
 
 
 
@@ -7072,7 +7070,6 @@ Katanning, Australia Barat
 
 
 
-Cowra, New South Wales
 
 
 
@@ -7162,7 +7159,10 @@ Cowra, New South Wales
 
 
 
-Parramatta, New South Wales
+
+
+
+
 
 
 
@@ -7818,7 +7818,7 @@ Kolon
 
 
 
-Rio Grande, Rio Grande do Sul
+
 
 
 
@@ -9628,7 +9628,7 @@ Tacuarembo
 
 
 
-Crescent Head, New South Wales
+
 
 
 
@@ -10758,7 +10758,6 @@ Federacion
 
 
 
-Uralla, New South Wales
 
 
 
@@ -10784,7 +10783,6 @@ Uralla, New South Wales
 
 
 
-Bellbrook, New South Wales
 
 
 
@@ -10795,7 +10793,9 @@ Bellbrook, New South Wales
 
 
 
-Bellingen, New South Wales
+
+
+
 
 
 
@@ -11371,7 +11371,7 @@ Curuzu Cuatia
 
 
 
-Bento Goncalves, Rio Grande do Sul
+Bento Goncalves
 
 
 
@@ -11965,7 +11965,7 @@ Bento Goncalves, Rio Grande do Sul
 
 
 
-Yamba, New South Wales
+
 
 
 
@@ -12441,7 +12441,6 @@ Santo Tome
 
 
 
-Cruz Alta, Rio Grande do Sul
 
 
 
@@ -13214,7 +13213,8 @@ Cruz Alta, Rio Grande do Sul
 
 
 
-Byron Bay, New South Wales
+
+
 
 
 
@@ -14863,7 +14863,7 @@ General Jose de San Martin
 
 
 
-Formosa, Argentina
+
 
 
 
@@ -19726,7 +19726,7 @@ Sao Caetano do Sul
 
 
 
-Maxixe, Mozambique
+
 
 
 
@@ -24600,7 +24600,7 @@ Kone
 
 
 
-Sowa, Botswana
+
 
 
 
@@ -27791,7 +27791,7 @@ Potosi
 
 
 
-Manica, Mozambique
+
 
 
 
@@ -30131,7 +30131,7 @@ Kalai
 
 
 
-Burketown, Queensland
+
 
 
 
@@ -30218,7 +30218,6 @@ Port Vila
 
 
 
-Nadi, Fiji
 
 
 
@@ -31088,7 +31087,8 @@ Nadi, Fiji
 
 
 
-Gama, Federal District
+
+
 
 
 
@@ -33197,7 +33197,7 @@ Aguas Lindas de Goias
 
 
 
-Guara, Federal District
+Guara
 
 
 
@@ -33210,7 +33210,7 @@ Guara, Federal District
 
 
 
-Planaltina, Federal District
+
 
 
 
@@ -33508,7 +33508,7 @@ Chiange-Sede
 
 
 
-Jau, Angola
+
 
 Chibia-sede
 
@@ -37654,7 +37654,7 @@ Hungulo
 
 
 Kachingues
-Sambo, Angola
+
 
 
 
@@ -39302,13 +39302,13 @@ Baia Farta
 
 
 
-Chila, Angola
+
 
 
 Ukuma
 
 
-Kalima, Angola
+Kalima
 
 Ukuma
 Kaála
@@ -41149,7 +41149,7 @@ Nharea
 Kassumbe
 
 
-Kwanza, Angola
+Kwanza
 
 
 
@@ -41158,7 +41158,6 @@ Santo António da Muinha
 
 
 
-Gamba, Angola
 
 
 
@@ -41177,7 +41176,8 @@ Gamba, Angola
 
 
 
-Dando, Angola
+
+
 
 
 
@@ -43707,7 +43707,7 @@ Kota Kupang
 
 
 
-Lata, Solomon Islands
+
 
 
 
@@ -46494,7 +46494,7 @@ Kampung Atafu
 
 
 
-Benfica, Angola
+
 
 
 
@@ -46625,7 +46625,7 @@ Kateco-Kangola
 
 
 
-Tango, Angola
+
 
 
 
@@ -51536,7 +51536,7 @@ Kinzau
 
 
 
-Kelo, Angola
+Kelo
 
 
 
@@ -55868,7 +55868,7 @@ Kota Tual
 
 
 
-Leticia, Colombia
+
 
 
 
@@ -73517,7 +73517,7 @@ Inirida
 
 
 
-Saint-Georges, Guiana Perancis
+
 
 
 
@@ -73655,7 +73655,7 @@ Saint-Georges, Guiana Perancis
 
 
 
-Soa, Cameroon
+Soa
 
 
 
@@ -74756,7 +74756,7 @@ Sungai Way-Subang 2
 
 
 Hulu Kelang
-Elmina (Malaysia)
+
 
 
 
@@ -75625,7 +75625,7 @@ Remire-Montjoly
 
 
 
-Grabo, Ivory Coast
+
 
 
 
@@ -75809,7 +75809,7 @@ Bamuso
 Mudemba
 
 
-Limbe, Cameroon
+
 
 
 
@@ -75836,7 +75836,7 @@ Buéa
 
 
 
-Mbanga, Cameroon
+
 
 
 
@@ -75850,7 +75850,7 @@ Ekondo-Titi
 
 
 
-Loum, Cameroon
+
 
 
 
@@ -75918,7 +75918,7 @@ Loum, Cameroon
 
 
 Evodoula
-Esse, Cameroon
+Esse
 
 
 
@@ -75933,7 +75933,7 @@ Esse, Cameroon
 
 
 
-Sa'a, Cameroon
+Sa'a
 
 
 
@@ -75992,7 +75992,7 @@ Ombessa
 
 
 
-Minta, Cameroon
+
 
 
 
@@ -76225,7 +76225,6 @@ Berberati
 
 
 
-Bimbo, Central African Republic
 
 
 
@@ -76657,7 +76656,8 @@ Bimbo, Central African Republic
 
 
 
-Juba, Sudan Selatan
+
+
 
 
 
@@ -78200,8 +78200,6 @@ Sérihi
 
 
 
-Dahiri, Ivory Coast
-Sago, Ivory Coast
 
 
 
@@ -78236,7 +78234,9 @@ Sago, Ivory Coast
 
 
 
-Divo, Ivory Coast
+
+
+
 
 
 
@@ -78288,7 +78288,7 @@ Bakanou
 
 
 
-Gomon, Ivory Coast
+
 
 
 
@@ -78357,7 +78357,7 @@ Ahigbé-Koffikro
 
 
 
-Yaou, Ivory Coast
+
 Yakassé-Mé
 
 
@@ -78813,7 +78813,7 @@ Ashiaman
 
 
 
-Melong, Cameroon
+
 
 
 
@@ -78873,7 +78873,7 @@ Mamfé
 
 
 
-Bana, Cameroon
+
 Kékem
 
 
@@ -78917,7 +78917,6 @@ Kékem
 
 
 
-Bali, Cameroon
 
 
 
@@ -78969,7 +78968,8 @@ Bali, Cameroon
 
 
 
-Yoko, Cameroon
+
+
 
 
 
@@ -80978,7 +80978,6 @@ Duékoué
 
 
 
-Zou, Ivory Coast
 
 
 
@@ -81008,7 +81007,8 @@ Zou, Ivory Coast
 
 
 
-Issia, Ivory Coast
+
+
 
 
 
@@ -81048,7 +81048,7 @@ Idibouo-Zépréguhé
 
 
 
-Goudi, Ivory Coast
+
 
 
 
@@ -81112,7 +81112,7 @@ Lolobo, Yamoussoukro
 N’Zianouan
 
 
-Rubino, Ivory Coast
+
 
 
 Attobrou
@@ -81159,7 +81159,7 @@ M’batto
 
 
 
-Andé, Ivory Coast
+
 
 
 
@@ -81214,7 +81214,7 @@ Diangobo, Abengourou
 
 
 
-Arrah, Ivory Coast
+
 
 
 
@@ -81985,12 +81985,12 @@ Akiza
 
 
 
-Bafut, Cameroon
+
 
 
 
 Mbiame
-Belo, Cameroon
+
 
 
 
@@ -82066,7 +82066,7 @@ Nkambé
 
 
 
-Banyo, Cameroon
+
 
 
 
@@ -82688,7 +82688,7 @@ Meiganga
 
 
 
-Dila, Ethiopia
+Dila
 
 
 
@@ -83004,7 +83004,7 @@ Sri Jayawardenapura-Kotte
 
 
 
-Hatton, Sri Lanka
+
 
 
 
@@ -84529,7 +84529,7 @@ N'Zérékoré
 
 
 
-Man, Ivory Coast
+
 
 
 
@@ -85255,7 +85255,7 @@ Ife
 
 
 
-Owo, Nigeria
+
 
 
 
@@ -87540,7 +87540,7 @@ El Carmen, Norte de Santander
 
 
 
-Ejido, Venezuela
+
 Merida
 
 El Vigia
@@ -88045,7 +88045,7 @@ Ciudad Bolivar
 
 
 
-Waterloo, Sierra Leone
+
 
 
 
@@ -88379,7 +88379,6 @@ Santa, Touba
 
 
 
-Touba, Ivory Coast
 
 
 
@@ -88394,7 +88393,8 @@ Touba, Ivory Coast
 
 
 
-Koro, Ivory Coast
+
+
 
 
 
@@ -88429,8 +88429,6 @@ Dioulatièdougou
 
 
 
-Sandala,Ivory Coast
-Dualla, Ivory Coast
 
 
 
@@ -88448,7 +88446,9 @@ Dualla, Ivory Coast
 
 
 
-Kani, Ivory Coast
+
+
+
 Kato, Séguéla
 
 
@@ -88649,7 +88649,7 @@ Laoudi-Ba
 
 
 
-Kamala, Ivory Coast
+
 
 
 
@@ -88911,7 +88911,6 @@ Ouèssè
 
 
 
-Offa, Nigeria
 
 
 
@@ -89357,7 +89356,8 @@ Offa, Nigeria
 
 
 
-Poli, Cameroon
+
+
 
 
 
@@ -89707,7 +89707,6 @@ Kuajok
 
 
 
-Aweil, Sudan Selatan
 
 
 
@@ -89792,7 +89791,6 @@ Aweil, Sudan Selatan
 
 
 
-Leer, Sudan Selatan
 
 
 
@@ -89926,7 +89924,9 @@ Leer, Sudan Selatan
 
 
 
-Gambela, Ethiopia
+
+
+Gambela
 
 
 
@@ -90618,7 +90618,7 @@ Thoothukkudi
 
 
 
-Mannar, Sri Lanka
+
 
 
 
@@ -91922,7 +91922,7 @@ Maturin
 
 
 
-Kambia, Sierra Leone
+
 
 
 
@@ -92198,7 +92198,7 @@ Tokounou
 
 
 
-Bako, Ivory Coast
+
 
 
 
@@ -92229,7 +92229,7 @@ Tiémé
 
 
 
-Samango, Ivory Coast
+
 N’Goloblasso
 
 
@@ -92306,7 +92306,7 @@ N’Goloblasso
 
 
 
-Baya, Ivory Coast
+
 
 N’déou
 
@@ -92348,7 +92348,7 @@ N’déou
 
 
 
-Tawara, Ivory Coast
+
 
 N’Ganon
 
@@ -92364,7 +92364,6 @@ N’Ganon
 
 
 
-Ouangolodougou, Ivory Coast
 
 
 
@@ -92374,7 +92373,6 @@ Ouangolodougou, Ivory Coast
 
 
 
-Kong, Ivory Coast
 
 
 
@@ -92437,12 +92435,10 @@ Kong, Ivory Coast
 
 
 
-Gogo, Ivory Coast
 
 
 
 
-Kalamon, Ivory Coast
 
 
 
@@ -92464,7 +92460,11 @@ Kalamon, Ivory Coast
 
 
 
-Bouna, Ivory Coast
+
+
+
+
+
 
 
 
@@ -92766,10 +92766,10 @@ N'Dali
 
 
 
-Biro, Benin
 
 
-Ina, Benin
+
+
 
 
 
@@ -94466,7 +94466,7 @@ Arookutty
 
 
 
-Kochi, India
+
 
 
 
@@ -95450,7 +95450,7 @@ Guigue
 
 
 
-Santa Rita, Venezuela
+
 
 
 
@@ -95902,7 +95902,7 @@ Passayah
 
 
 
-Banko, Guinea
+
 
 
 
@@ -96657,7 +96657,7 @@ Kalalè
 
 
 
-Basso, Benin
+
 
 
 
@@ -97018,7 +97018,7 @@ Bensékou
 
 
 
-Gombe, Nigeria
+
 
 
 
@@ -99253,37 +99253,6 @@ La Asuncion
 
 
 
-Koumbia, Guinea
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Diari, Guinea
 
 
 
@@ -99318,7 +99287,38 @@ Diari, Guinea
 
 
 
-Kalinko, Guinea
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -100054,7 +100054,7 @@ Po
 
 
 
-Sam, Benin
+
 
 
 
@@ -100119,7 +100119,6 @@ Angaradébou
 
 
 
-Garou, Benin
 
 
 
@@ -100608,7 +100607,8 @@ Garou, Benin
 
 
 
-Mora, Cameroon
+
+
 
 
 
@@ -101190,7 +101190,7 @@ Kaduqli
 
 
 
-Renk, South Sudan
+
 
 
 
@@ -105206,7 +105206,7 @@ Kudlu
 Kotekara
 
 
-Pudu, India
+
 Mangalore
 
 
@@ -106120,7 +106120,7 @@ El Transito
 
 
 
-San Vicente, El Salvador
+
 
 
 San Francisco Gotera
@@ -106325,7 +106325,7 @@ Alamikamba
 
 
 
-Choiseul, Saint Lucia
+
 Soufriere
 
 
@@ -115035,7 +115035,7 @@ N'Gourti
 
 
 
-Keren, Eritrea
+
 
 
 
@@ -116831,7 +116831,7 @@ Tarrafal de Sao Nicolau
 
 
 
-Ndiago, Mauritania
+
 
 
 
@@ -118059,7 +118059,7 @@ Chilakaluripet
 
 
 
-Guntur, India
+
 
 
 
@@ -119460,7 +119460,7 @@ Bolands
 
 
 
-Porto Novo, Cape Verde
+
 
 
 
@@ -120168,7 +120168,7 @@ L.B. Nagar
 
 
 
-Hyderabad, India
+
 
 
 
@@ -122042,7 +122042,7 @@ Catano
 
 
 
-San Juan, Puerto Rico
+
 
 
 
@@ -122085,30 +122085,30 @@ Loiza
 
 
 
-West End, Anguilla
-Blowing Point, Anguilla
-South Hill, Anguilla
+West End
+Blowing Point
+South Hill
 Sandy Ground
-George Hill, Anguilla
-North Hill, Anguilla
-The Quarter, Anguilla
+
+North Hill
+
 
 Tanah Berbatu
 The Farrington
-Sandy Hill, Anguilla
-North Side, Anguilla
-Island Harbour, Anguilla
-East End, Anguilla
+
+
+
+East End
 
 
 
 
 
 
-Arafat, Mauritania
 
 
-Ksar, Mauritania
+
+
 Dar-Naim
 
 
@@ -130632,7 +130632,7 @@ Cam Pha
 
 
 
-Dongxing, Guangxi
+
 
 
 
@@ -132186,7 +132186,7 @@ Gaurella
 
 
 Sakti
-Champa, India
+Champa
 
 Bilaspur, Bilaspur
 
@@ -140430,7 +140430,7 @@ Telaga Sepanyol
 
 
 
-Armant, Mesir
+
 
 
 
@@ -141743,7 +141743,7 @@ Rasra
 
 
 
-Mau, India
+
 
 
 
@@ -145151,11 +145151,11 @@ Kheragarh
 
 
 
-Lahar, India
+Lahar
 
 Morar Cantt.
 
-Mau, India
+
 
 
 
@@ -145273,7 +145273,7 @@ Auras
 Malihabad
 
 
-Salon, India
+
 
 
 
@@ -145482,7 +145482,7 @@ Janakpur Road
 
 
 
-Dhaka, India
+Dhaka
 
 
 
@@ -146650,7 +146650,7 @@ Tangdongjie
 
 
 
-Xiayang, Yanling
+
 
 
 
@@ -147717,7 +147717,7 @@ El Aaiún
 
 
 
-Adrar, Algeria
+
 
 
 
@@ -147745,7 +147745,7 @@ Idri
 
 
 
-Farafra, Egypt
+Farafra
 
 
 
@@ -148851,7 +148851,7 @@ Deeg
 
 Mathura, Mathura
 
-Raya, India
+Raya
 Vrindavan
 
 Kaman
@@ -149428,7 +149428,7 @@ Pemagatshel
 
 
 
-Tawang, India
+Tawang
 
 
 
@@ -152101,7 +152101,7 @@ Khash
 
 
 
-Kharan, Pakistan
+
 
 
 
@@ -152456,7 +152456,7 @@ Jhunjhunu
 Baggar
 
 Chirawa
-Bissau, India
+Bissau
 
 Surajgarh
 
@@ -153101,7 +153101,7 @@ Gambaxoi
 
 
 
-Gala, Tibet
+
 
 
 
@@ -153272,7 +153272,7 @@ Gyantse
 
 
 
-Along, India
+
 
 
 
@@ -155107,7 +155107,7 @@ Kikai
 
 
 
-Galveston, Texas
+
 
 
 
@@ -155577,7 +155577,7 @@ Bandar Kuwait
 
 
 
-Al Ahmadi, Kuwait
+Al Ahmadi
 
 
 
@@ -156938,7 +156938,7 @@ Namlingxoi
 
 
 
-Ramba, Tibet
+
 
 
 
@@ -157115,7 +157115,7 @@ Doxong
 
 
 
-Bayi, Daerah Nyingchi
+
 
 
 
@@ -160710,7 +160710,7 @@ Amanzi
 
 
 
-Okara, Pakistan
+
 
 
 
@@ -160760,7 +160760,7 @@ Fiozpur
 
 
 
-Zira, India
+
 Bhikhi
 
 
@@ -161076,7 +161076,7 @@ Günsang
 
 
 
-Xagar (Tibet)
+
 
 
 
@@ -161371,7 +161371,6 @@ Dêrtang
 
 
 
-Zito, Tibet
 
 
 
@@ -161385,7 +161384,8 @@ Zito, Tibet
 
 
 
-Baima, Daerah Baxoi
+
+
 
 
 
@@ -161502,7 +161502,7 @@ Yêndum
 
 
 
-Bolo, Daerah Gonjo
+
 
 
 
@@ -165388,7 +165388,7 @@ Rampur
 
 
 
-Banjar, India
+Banjar
 
 
 
@@ -165822,13 +165822,13 @@ Bandar Biru
 
 
 Qagzê
-Zala, Tibet
+
 
 
 
 Yala
 
-Shela, Tibet
+
 
 
 
@@ -166220,7 +166220,7 @@ Kandze
 
 
 
-Weizhou, Wenchuan County
+
 
 
 
@@ -167803,7 +167803,7 @@ San Luis Roo Colorado
 
 
 
-Terrell, Texas
+
 
 
 
@@ -170256,7 +170256,7 @@ Napug
 
 
 
-Yudo, Tibet
+
 
 
 
@@ -170364,7 +170364,7 @@ Têmarxung
 
 
 
-Pana, Tibet
+Pana
 
 
 
@@ -170399,7 +170399,6 @@ Sêrkang
 
 
 
-Par, Tibet
 
 
 
@@ -170441,7 +170440,8 @@ Par, Tibet
 
 
 
-Mamta, Tibet
+
+
 
 
 
@@ -175873,7 +175873,7 @@ Okawa
 
 
 
-Tachiarai, Fukuoka
+
 
 
 
@@ -175891,19 +175891,19 @@ Kasugai
 
 Onojo
 
-Umi, Fukuoka
-Sue, Fukuoka
 
 
 
 
-Sasaguri, Fukuoka
 
 
 
 
-Miyako, Fukuoka
-Shingū, Fukuoka
+
+
+
+
+
 
 
 
@@ -176914,10 +176914,10 @@ Gobo
 
 
 
-Lodge Corner, Arkansas
 
 
-St. Charles, Arkansas
+
+St. Charles
 
 
 
@@ -177776,7 +177776,7 @@ Ujda
 Ras El Ma
 
 
-Dhaya, Algeria
+
 El Hacaiba
 Telagh
 
@@ -177793,7 +177793,7 @@ Sidi Ali Benyoub
 
 
 
-Saïda, Algeria
+
 
 
 
@@ -177860,7 +177860,7 @@ Aïn El Melh
 
 
 
-Tolga, Algeria
+
 
 
 
@@ -179088,7 +179088,7 @@ Kupwara
 
 
 
-Uri, India
+
 
 
 
@@ -180477,7 +180477,7 @@ Otake
 
 
 
-Kawamoto, Shimane
+
 
 
 
@@ -180568,7 +180568,7 @@ Shobara
 
 
 
-Akō, Hyōgo
+Akō
 
 
 
@@ -180584,7 +180584,7 @@ Akō, Hyōgo
 
 
 Tatsuno
-Kamigōri, Hyōgo
+
 
 
 
@@ -180662,7 +180662,7 @@ Yamatokoriyama
 
 Daito
 
-Amagasaki, Hyōgo
+
 
 
 
@@ -182383,7 +182383,7 @@ Hammam Bouhadjar
 
 
 
-Sig, Algeria
+
 Boutlélis
 
 
@@ -182419,7 +182419,7 @@ Ain El Hadid
 
 
 
-Mascara, Algeria
+
 
 
 
@@ -182650,7 +182650,7 @@ Kais
 
 
 
-Babar, Algeria
+
 
 
 
@@ -185481,13 +185481,13 @@ Oda
 
 
 
-Sayō, Hyōgo
 
 
 
 
 
-Kamikawa, Hyōgo
+
+
 
 
 
@@ -185755,7 +185755,6 @@ Minamiboso
 
 
 
-Yugawara, Kanagawa
 
 
 
@@ -185763,11 +185762,12 @@ Yugawara, Kanagawa
 
 
 
-Ninomiya, Kanagawa
 
 
 
-Ōiso, Kanagawa
+
+
+
 
 
 
@@ -187519,7 +187519,7 @@ Oued El Alleug
 
 
 
-Kolea, Algeria
+
 
 
 Chéraga
@@ -187678,7 +187678,7 @@ Ain Smara
 
 
 
-Constantine, Algeria
+
 
 
 
@@ -187724,7 +187724,7 @@ M'Daourouch
 
 
 
-Héliopolis, Algeria
+
 
 
 
@@ -189679,7 +189679,7 @@ Chahanwusu
 
 
 
-Weiyuan, Huzhu
+
 
 
 
@@ -190902,7 +190902,7 @@ Cheongju-si
 
 
 
-Tsubata, Ishikawa
+
 
 
 
@@ -190988,8 +190988,8 @@ Tomi
 
 
 
-Nakanojō, Gunma
-Kusatsu, Gunma
+
+
 
 
 
@@ -191065,9 +191065,9 @@ Yuki
 Kiryu
 
 
-Mibu, Tochigi
 
-Kaminokawa, Tochigi
+
+
 
 
 
@@ -191115,10 +191115,10 @@ Nikko
 
 Moka
 
-Mashiko, Tochigi
 
 
-Motegi, Tochigi
+
+
 
 Hitachiomiya
 Hitachiota
@@ -191151,7 +191151,7 @@ Otawara
 
 
 
-Menlo Park, California
+
 
 
 
@@ -193546,7 +193546,7 @@ Sanliurfa
 
 
 
-Samsat, Turki
+
 
 
 
@@ -195911,7 +195911,7 @@ Taebaek
 
 
 
-Anamizu, Ishikawa
+
 
 
 
@@ -196006,7 +196006,7 @@ Aizuwakamatsu
 
 
 
-Nasu, Tochigi
+
 
 
 
@@ -197623,7 +197623,7 @@ Quinta do Conde
 
 
 
-Queluz, Portugal
+
 
 
 
@@ -197690,7 +197690,7 @@ Setubal
 
 
 
-Benavente, Portugal
+
 
 
 
@@ -198719,7 +198719,6 @@ Hazro, Wilayah Diyarbakır
 
 
 
-Hani, Turki
 
 
 
@@ -198759,7 +198758,8 @@ Hani, Turki
 
 
 
-Kulp, Turki
+
+
 
 
 
@@ -198919,7 +198919,7 @@ Marakan
 Hadishahr
 Dəstə
 Qarah Zia od Din
-Julfa, Azerbaijan
+
 Sabirkənd
 
 Basmenj
@@ -199015,7 +199015,7 @@ Chenaqrud
 
 Namin
 Astara
-Astara, Azerbaijan
+
 Chat Qayah
 Kijoba
 
@@ -199027,7 +199027,7 @@ Kələxan
 
 Alikaran
 
-Lerik, Azerbaijan
+
 
 
 Lərmərud
@@ -199100,7 +199100,7 @@ Narli Aji Su
 
 
 
-Abadan, Turkmenistan
+
 
 
 
@@ -199322,7 +199322,7 @@ Abadan, Turkmenistan
 
 Qal'ah-ye Kuf
 
-Leningrad, Tajikistan
+Leningrad
 
 
 
@@ -200537,7 +200537,6 @@ Nampo
 
 
 
-Oguni, Yamagata
 
 
 
@@ -200555,21 +200554,15 @@ Oguni, Yamagata
 
 
 
-Shōnai, Yamagata
+
+Shōnai
 
 
 
 
 
 
-Ōgawara, Miyagi
-
-Iwanuma, Miyagi
-Murata, Miyagi
-
-
-
-Kawasaki, Miyagi
+Ōgawara
 
 
 
@@ -200577,10 +200570,17 @@ Kawasaki, Miyagi
 
 
 
-Rifu, Miyagi
+
+
+
+
+
+
+
+
 Tendo
 
-Tomiya, Miyagi
+
 
 
 
@@ -200592,7 +200592,7 @@ Tomiya, Miyagi
 
 
 Osaki
-Ōishida, Yamagata
+
 
 
 
@@ -200603,7 +200603,6 @@ Shinjo
 
 
 
-Kaneyama, Yamagata
 
 
 
@@ -200613,16 +200612,17 @@ Kaneyama, Yamagata
 
 
 
-Matsushima, Miyagi
-
-
-Higashimatsushima, Miyagi
 
 
 
 
 
-Wakuya, Miyagi
+
+
+
+
+
+
 
 
 
@@ -202213,7 +202213,7 @@ Santarem
 
 
 
-Fronteira, Portugal
+
 
 
 
@@ -203383,7 +203383,7 @@ Kirsehir
 
 
 
-Tutak, Turki
+
 
 
 
@@ -203509,7 +203509,7 @@ Aghavnadzor, Vayots Dzor
 
 
 
-Tsav, Armenia
+
 Tu Ali-ye Olya
 
 İçəri
@@ -203601,7 +203601,7 @@ Biləsuvar
 
 Səmədabad
 
-Salyan, Azerbaijan
+
 Hacırüstəmli
 
 
@@ -203845,7 +203845,7 @@ Chorbok
 
 
 
-Zarafshan, Tajikistan
+Zarafshan
 
 
 Gaznich
@@ -203853,7 +203853,7 @@ Gaznich
 
 
 
-Ayni, Tajikistan
+Ayni
 
 
 
@@ -205130,7 +205130,7 @@ Hamhung
 
 
 
-Yuza, Yamagata
+
 
 
 
@@ -206882,7 +206882,6 @@ Perbandaran Soure
 
 
 
-Vagos, Portugal
 
 
 
@@ -206903,7 +206902,8 @@ Vagos, Portugal
 
 
 
-Arouca, Portugal
+
+
 
 
 
@@ -208360,7 +208360,7 @@ Akyaka (Daerah)
 
 
 
-Guy, Armenia
+Guy
 
 
 
@@ -208415,7 +208415,7 @@ Echmiadzin
 Gədəbəy
 
 
-Barum, Azerbaijan
+Barum
 
 
 
@@ -208438,7 +208438,7 @@ Qasapet
 
 
 
-Maraga, Azerbaijan
+Maraga
 Terter
 
 Yuxarı Ağcakənd
@@ -208478,17 +208478,17 @@ Zardob
 Bəyimli
 
 
-Barda, Azerbaijan
 
 
 
 
 
-Ucar, Azerbaijan
+
+Ucar
 
 
 
-Agdash, Azerbaijan
+Agdash
 Goeycay
 
 
@@ -208777,7 +208777,7 @@ Khamid Aliev
 Qizily
 
 
-Nau, Tajikistan
+Nau
 
 
 
@@ -208817,7 +208817,7 @@ Takeli
 
 
 
-Kim, Tajikistan
+
 
 
 
@@ -209097,7 +209097,7 @@ Jalal-Abad
 
 
 
-Aral, Xinjiang
+
 
 
 
@@ -213303,7 +213303,7 @@ Lələpaşa
 
 Əliabad, Zaqatala
 
-Qalal, Azerbaijan
+
 Zaqatala
 
 Beretbinə
@@ -213322,7 +213322,7 @@ Oguz
 
 
 
-Shaki, Azerbaijan
+Shaki
 Köndələn
 
 
@@ -213370,7 +213370,7 @@ Khachmaz
 
 Khudat
 
-Samur, Azerbaijan
+
 
 
 
@@ -217444,7 +217444,6 @@ Dolna Nevlja
 
 
 
-Emona, Bulgaria
 
 
 
@@ -217455,7 +217454,8 @@ Emona, Bulgaria
 
 
 
-Sinop, Turki
+
+
 
 
 
@@ -219318,7 +219318,7 @@ Oshamanbe
 
 
 
-Arco, Idaho
+
 
 
 
@@ -221408,7 +221408,7 @@ Knjaževac
 
 
 
-Lom, Bulgaria
+
 
 
 
@@ -226422,7 +226422,7 @@ Constanța
 
 
 
-Karabulak, Kazakhstan
+
 
 
 
@@ -229809,7 +229809,7 @@ Samac
 
 
 
-Irig, Serbia
+
 
 
 
@@ -229837,7 +229837,7 @@ Irig, Serbia
 Bogaraš (Bačka Topola)
 
 
-Stanišić, Serbia
+
 
 
 
@@ -230807,7 +230807,7 @@ Molaly
 
 
 
-Matay, Kazakhstan
+
 
 
 
@@ -233349,7 +233349,7 @@ Chastel
 
 
 
-Onex, Switzerland
+
 
 
 
@@ -233399,7 +233399,7 @@ Onex, Switzerland
 St. Niklaus
 
 
-Sion, Switzerland
+Sion
 
 
 
@@ -233859,7 +233859,6 @@ Hodos
 
 
 
-Sand, Hungary
 
 
 
@@ -233883,7 +233882,6 @@ Sand, Hungary
 
 
 
-Baja, Hungary
 
 
 
@@ -233891,9 +233889,7 @@ Baja, Hungary
 
 
 
-Zomba, Hungary
 
-Tolna, Hungary
 
 
 
@@ -233902,7 +233898,6 @@ Tolna, Hungary
 
 
 
-Tab, Hungary
 
 
 
@@ -233934,10 +233929,15 @@ Tab, Hungary
 
 
 
-Harta, Hungary
 
 
-Izsák, Hungary
+
+
+
+
+
+
+
 
 
 
@@ -234013,7 +234013,7 @@ Păuliș
 
 
 
-Sarkad, Hungary
+
 
 
 
@@ -235345,7 +235345,7 @@ Arvayheer
 
 
 
-Choir, Mongolia
+
 
 
 
@@ -235524,7 +235524,7 @@ Ulan Hot
 
 
 
-Taikang, Dorbod County
+Taikang
 
 
 
@@ -236911,7 +236911,6 @@ Taikang, Dorbod County
 
 
 
-Miramichi, New Brunswick
 
 
 
@@ -237007,7 +237006,8 @@ Miramichi, New Brunswick
 
 
 
-Dildo, Newfoundland dan Labrador
+
+
 
 
 
@@ -237412,7 +237412,6 @@ Brazey
 
 
 
-Burgdorf, Switzerland
 
 
 
@@ -237440,7 +237439,8 @@ Burgdorf, Switzerland
 
 
 
-Rheinfelden, Jerman
+
+
 
 
 
@@ -237844,7 +237844,6 @@ Guessing
 
 
 
-Aba, Hungary
 
 
 
@@ -237871,7 +237870,6 @@ Aba, Hungary
 
 
 
-Tata, Hungary
 
 
 
@@ -237890,7 +237888,6 @@ Tata, Hungary
 
 
 
-Dabas, Hungary
 
 
 
@@ -237918,7 +237915,6 @@ Dabas, Hungary
 
 
 
-Verőce, Hungary
 
 
 
@@ -237962,13 +237958,17 @@ Verőce, Hungary
 
 
 
-Bucsa, Hungary
 
 
 
 
 
-Kaba, Hungary
+
+
+
+
+
+
 
 
 
@@ -239898,7 +239898,7 @@ Ulan Bator
 
 
 
-Yichun, Heilongjiang
+
 
 
 
@@ -241187,7 +241187,7 @@ Gaspe
 
 
 
-Brest, Perancis
+
 
 
 
@@ -242180,7 +242180,7 @@ Krems
 
 
 
-Senec, Slovakia
+
 Stupava, Daerah Malacky
 
 
@@ -242273,7 +242273,6 @@ Banska Bystrica
 
 
 
-Onga, Hungary
 
 
 
@@ -242289,7 +242288,8 @@ Onga, Hungary
 
 
 
-Plešivec, Slovakia
+
+
 
 
 
@@ -244562,7 +244562,6 @@ Bei'an
 
 
 
-Parksville, British Columbia
 
 
 
@@ -244572,7 +244571,6 @@ Parksville, British Columbia
 
 
 
-Courtenay, British Columbia
 
 
 
@@ -244598,7 +244596,6 @@ Courtenay, British Columbia
 
 
 
-Squamish, British Columbia
 
 
 
@@ -244607,7 +244604,6 @@ Squamish, British Columbia
 
 
 
-Langley, British Columbia
 
 
 
@@ -244699,7 +244695,11 @@ Langley, British Columbia
 
 
 
-Castlegar, British Columbia
+
+
+
+
+
 
 
 
@@ -245693,7 +245693,7 @@ Redange
 Bandar Luxembourg
 
 
-Strassen, Luxembourg
+
 
 
 
@@ -246126,7 +246126,7 @@ Zlin
 
 
 
-Martin, Slovakia
+
 
 
 
@@ -247327,7 +247327,7 @@ Zborov, Daerah Bardejov
 
 
 
-Alga, Kazakhstan
+Alga
 
 
 
@@ -248551,7 +248551,7 @@ Darhan
 
 
 
-Merritt, British Columbia
+
 
 
 
@@ -250019,7 +250019,7 @@ Hradec Kralove
 
 Biała Prudnicka
 
-Nysa, Poland
+
 
 
 
@@ -253731,7 +253731,7 @@ Lapangan Terbang Kamp-Lintfort
 
 
 
-Rees, Jerman
+
 
 
 
@@ -253860,7 +253860,7 @@ Wetter (Ruhr)
 
 
 
-Beckum, Jerman
+
 
 
 
@@ -253954,7 +253954,7 @@ Blankenburg am Harz
 
 
 
-Freyburg, Jerman
+
 
 
 
@@ -254089,7 +254089,7 @@ Gorlitz
 
 
 
-Gubin, Poland
+
 
 
 
@@ -256803,13 +256803,13 @@ Lodz
 
 
 
-Williams Lake, British Columbia
 
 
 
 
 
-Quesnel, British Columbia
+
+
 
 
 
@@ -257802,7 +257802,7 @@ Osnabruck
 
 
 
-Lohne, Jerman
+
 
 
 
@@ -258200,7 +258200,7 @@ Poznan
 
 
 
-Lipno, Poland
+
 
 
 
@@ -261778,7 +261778,7 @@ Athlone, Republik Ireland
 
 
 
-Strasburg, Jerman
+
 
 
 
@@ -261812,7 +261812,7 @@ Schwedt
 
 
 
-Police, Poland
+
 
 
 
@@ -264452,7 +264452,6 @@ Prokopyevsk
 
 
 
-Kitimat, British Columbia
 
 
 
@@ -264676,7 +264675,8 @@ Kitimat, British Columbia
 
 
 
-Postville, Newfoundland and Labrador
+
+
 
 
 
@@ -265178,14 +265178,14 @@ Gdansk
 
 
 
-Hel, Poland
-
-Reda, Poland
 
 
 
 
-Puck, Poland
+
+
+
+
 
 
 
@@ -267564,7 +267564,7 @@ Almetyevsk
 
 
 
-Kitsault, British Columbia
+
 
 
 
@@ -267972,7 +267972,7 @@ Jura, Scotland
 
 
 
-Assens, Denmark
+
 
 
 
@@ -268100,7 +268100,7 @@ Munisipaliti Ballerup
 
 
 
-Stenløse, Denmark
+
 
 
 
@@ -270552,7 +270552,7 @@ Elektrostal
 
 
 
-Nain, Newfoundland and Labrador
+
 
 
 
@@ -275382,7 +275382,7 @@ Aluksne
 
 
 
-Time, Norway
+
 
 
 
@@ -275403,7 +275403,6 @@ Hauge
 
 
 
-Moi, Norway
 
 
 
@@ -275424,7 +275423,8 @@ Moi, Norway
 
 
 
-Vigeland, Norway
+
+
 
 
 
@@ -275468,12 +275468,12 @@ Tingvatne
 
 
 
-Flaten, Norway
 
 
 
 
-Myra, Norway
+
+
 
 
 
@@ -275756,7 +275756,7 @@ Norrkoping
 
 
 
-Sindi, Estonia
+
 
 
 
@@ -277301,7 +277301,7 @@ Veliky Novgorod
 
 
 
-Strand, Norway
+
 
 
 
@@ -277361,7 +277361,7 @@ Uskedal
 
 
 
-Rosendal, Norway
+
 
 
 
@@ -277470,7 +277470,6 @@ Tonsberg
 
 
 Kirkebygden
-Tofte, Norway
 
 
 
@@ -277491,7 +277490,8 @@ Tofte, Norway
 
 
 
-Jar, Norway
+
+
 
 
 
@@ -279264,7 +279264,7 @@ Knarrviki
 
 
 
-Manger, Norway
+
 
 
 
@@ -279383,7 +279383,6 @@ Gardnos
 
 
 
-Roa, Norway
 
 
 
@@ -279393,9 +279392,10 @@ Roa, Norway
 
 
 
-Lena, Norway
 
-Hov, Norway
+
+
+
 
 
 
@@ -281134,7 +281134,6 @@ Vang i Valdres
 
 
 
-Rust, Norway
 
 
 
@@ -281193,7 +281192,8 @@ Rust, Norway
 
 
 
-Rena, Norway
+
+
 
 
 
@@ -282681,7 +282681,7 @@ Store Standal
 
 
 
-Haram, Norway
+
 
 
 
@@ -282691,7 +282691,7 @@ Aukrasanden
 
 
 
-Bud, Norway
+
 
 
 
@@ -285472,12 +285472,12 @@ Reykholt, Iceland Barat
 
 
 
-Borgan, Norway
+
 
 
 
 Vellamelen
-Stod, Norway
+
 
 
 
@@ -285512,7 +285512,7 @@ Lund, Nærøy
 
 
 
-Harran, Norway
+
 
 
 Trones, Namsskogan
@@ -286486,7 +286486,7 @@ Lapangan Terbang Talagi
 
 
 
-Lande, Norway
+
 
 
 
@@ -287289,7 +287289,7 @@ Alvsbyn
 
 
 
-Leland, Norway
+
 
 
 
@@ -287320,7 +287320,7 @@ Husøy
 
 
 
-Tonnes, Norway
+
 Melfjorden
 
 
@@ -289212,7 +289212,7 @@ Skibotn
 
 
 
-Masi, Norway
+
 
 
 Kåfjord, Alta

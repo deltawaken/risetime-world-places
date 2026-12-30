@@ -1,4 +1,4 @@
-#RWP1 cs 2026121201 290058
+#RWP1 cs 2026121202 290058
 Polární stanice Amundsen–Scott
 
 
@@ -6834,7 +6834,7 @@ Hamburg (Východní Kapsko)
 
 
 
-Esperance (Austrálie)
+
 
 
 
@@ -25406,7 +25406,7 @@ Nuku'alofa
 
 
 
-Padilla (Bolívie)
+
 
 
 
@@ -83004,7 +83004,7 @@ Kolombo
 
 
 
-Hatton (Srí Lanka)
+
 
 
 
@@ -116144,7 +116144,7 @@ Jasothon
 
 
 
-My Lai (Vietnam)
+My Lai
 
 
 
@@ -128255,7 +128255,7 @@ Chaj-kchou
 
 
 
-společná základna Pearl Harbor-Hickam
+
 
 
 
@@ -162820,7 +162820,7 @@ Nišinoomote
 
 
 
-Nogales (Sonora)
+
 
 
 
@@ -176246,7 +176246,7 @@ Hačidžó
 
 Edwardsova letecká základna
 
-Hinkley (Kalifornie)
+
 
 
 
@@ -198213,7 +198213,7 @@ Chalkis
 
 Kymi
 
-Skyros (Greece)
+Skyros
 
 
 
@@ -200455,7 +200455,7 @@ Songnim
 
 
 
-okres Hwačchŏn
+
 
 
 
@@ -201017,7 +201017,7 @@ East Carbon
 
 
 
-Parker (Colorado)
+
 
 
 
@@ -204036,7 +204036,7 @@ Artuš
 
 
 
-Kyzylsu (autonomní kraj)
+Kyzylsu
 
 
 
@@ -206248,7 +206248,7 @@ Hačimantai
 
 
 
-lagro
+
 
 
 
@@ -206734,7 +206734,7 @@ New York
 
 
 
-Rutherford (New Jersey, U. S.)
+
 
 
 
@@ -217911,7 +217911,7 @@ Talas (město)
 
 
 
-Kulan, Kazachstán
+
 
 
 
@@ -229496,7 +229496,7 @@ Provincie Mantova
 
 
 
-Avio (Italy)
+
 
 
 
@@ -233516,7 +233516,7 @@ Bagni di Rabbi
 
 
 
-Prato allo Stelvio (Italy)
+Prato allo Stelvio
 
 
 
@@ -234024,7 +234024,7 @@ Segedín
 
 
 
-Săvârşin (Romania)
+
 
 
 
@@ -282618,7 +282618,7 @@ Usť-Omčug
 
 
 
-rankin inlet
+
 
 
 

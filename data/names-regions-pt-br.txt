@@ -1,4 +1,4 @@
-#RWP1 pt-br 2026121201 3784
+#RWP1 pt-br 2026121202 3784
 
 
 
@@ -155,7 +155,7 @@ Terra do Fogo, Antártica e Ilhas do Atlântico Sul
 
 
 
-
+Victoria
 
 
 
@@ -455,7 +455,7 @@ Voblast de Mahilou
 
 
 
-Novo Brunswick
+
 
 
 
@@ -533,7 +533,6 @@ Kwilu
 
 
 
-Cantão do Jura
 
 
 
@@ -548,7 +547,8 @@ Cantão do Jura
 
 
 
-cantão Zurique
+
+
 
 
 
@@ -613,7 +613,6 @@ Fujian
 
 
 
-Região Autônoma do Tibete
 
 
 
@@ -624,12 +623,13 @@ Região Autônoma do Tibete
 
 
 
-Xianxim
+
+
 Tianjin
 
-Cantão
 
 
+Sichuan
 
 
 
@@ -1628,21 +1628,21 @@ Pyongyang
 
 
 
-Jeju
+
 Jeolla do Norte
 
 Gangwon
 
 
 
-Gyeonggi
-Gyeongsang do Norte
-
-Jeolla do Sul
-Chungcheong do Sul
 
 
-Gyeongsang do Sul
+
+
+
+
+
+
 
 
 
@@ -2207,6 +2207,11 @@ Porto Luís
 
 
 
+Baixa Califórnia Sul
+
+
+
+Coahuila
 
 
 
@@ -2214,19 +2219,14 @@ Porto Luís
 
 
 
+Estado do México
+
+
+Nayarit
 
 
 
 
-
-
-
-
-
-
-
-
-Querétaro (estado)
 
 
 
@@ -3566,16 +3566,16 @@ Mississippi
 
 
 Nebraska
-New Hampshire
-Nova Jérsei
+
+Nova Jersey
 
 
-
+Nova York
 
 Oklahoma
-Oregon
 
-Rhode Island
+
+
 
 
 Tennessee

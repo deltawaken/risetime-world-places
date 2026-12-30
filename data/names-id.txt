@@ -1,4 +1,4 @@
-#RWP1 id 2026121201 290058
+#RWP1 id 2026121202 290058
 Stasiun Kutub Selatan Amundsen-Scott
 
 
@@ -482,7 +482,7 @@ Alto Rio Senguer
 
 
 
-Queenstown, Selandia Baru
+
 
 
 
@@ -790,7 +790,7 @@ Waitangi, Kepulauan Chatham
 
 
 
-Esquel, Argentina
+
 
 
 
@@ -1201,7 +1201,7 @@ Norquinco
 
 
 
-Nelson, Selandia Baru
+
 
 
 
@@ -1762,7 +1762,7 @@ Picun Leufu
 
 
 
-Napier, Selandia Baru
+
 
 
 
@@ -2869,7 +2869,6 @@ Edinburgh dari Tujuh Laut
 
 
 
-Ballarat, Victoria
 
 
 
@@ -2932,7 +2931,6 @@ Ballarat, Victoria
 
 
 
-Kinglake, Victoria
 
 
 
@@ -3051,7 +3049,9 @@ Kinglake, Victoria
 
 
 
-Hamilton, Selandia Baru
+
+
+
 
 
 
@@ -3267,7 +3267,7 @@ Algarrobo del Aguila
 
 
 
-Santa Rosa, Argentina
+
 
 
 
@@ -4382,7 +4382,6 @@ Veronica
 
 
 
-Albany, Australia Barat
 
 
 
@@ -4674,7 +4673,8 @@ Albany, Australia Barat
 
 
 
-Gundagai, New South Wales
+
+
 
 
 
@@ -5266,7 +5266,7 @@ Juan Lacaze
 
 
 
-Canelones, Uruguay
+
 
 
 
@@ -5448,7 +5448,6 @@ Teluk Mossel
 
 
 
-Walpole, Australia Barat
 
 
 
@@ -5800,7 +5799,8 @@ Walpole, Australia Barat
 
 
 
-Goulburn, New South Wales
+
+
 
 
 
@@ -6628,7 +6628,7 @@ Ceres, Western Cape
 
 
 
-Port Elizabeth, Afrika Selatan
+Port Elizabeth
 
 
 
@@ -7008,7 +7008,6 @@ Port Elizabeth, Afrika Selatan
 
 
 
-Roto, New South Wales
 
 
 
@@ -7128,7 +7127,6 @@ Roto, New South Wales
 
 
 
-Orange, New South Wales
 
 
 
@@ -7162,7 +7160,9 @@ Orange, New South Wales
 
 
 
-Parramatta, New South Wales
+
+
+
 
 
 
@@ -7818,7 +7818,7 @@ Kolon
 
 
 
-Rio Grande, Rio Grande do Sul
+
 
 
 
@@ -8378,7 +8378,7 @@ Kota Cockburn
 
 
 
-Newcastle, New South Wales
+
 
 
 
@@ -9136,7 +9136,6 @@ Tacuarembo
 
 
 
-Queenstown, Afrika Selatan
 
 
 
@@ -9475,7 +9474,6 @@ Queenstown, Afrika Selatan
 
 
 
-Broken Hill, New South Wales
 
 
 
@@ -9615,7 +9613,9 @@ Broken Hill, New South Wales
 
 
 
-Herons Creek, New South Wales
+
+
+
 
 
 
@@ -11371,7 +11371,7 @@ Curuzu Cuatia
 
 
 
-Bento Gonçalves, Rio Grande do Sul
+
 
 
 
@@ -11732,7 +11732,6 @@ Thaba 'Nchu
 
 
 
-Howick, Afrika Selatan
 
 
 
@@ -11913,7 +11912,6 @@ Howick, Afrika Selatan
 
 
 
-Ashford, New South Wales
 
 
 
@@ -11957,7 +11955,9 @@ Ashford, New South Wales
 
 
 
-Red Rock, New South Wales
+
+
+
 
 
 
@@ -12441,7 +12441,7 @@ Santo Tome
 
 
 
-Cruz Alta, Rio Grande do Sul
+
 
 
 
@@ -12819,7 +12819,7 @@ Esporte Clube Água Santa
 
 
 
-Kimberley, Afrika Selatan
+
 
 
 
@@ -14863,7 +14863,7 @@ General Jose de San Martin
 
 
 
-Formosa, Argentina
+
 
 
 
@@ -19726,7 +19726,6 @@ Kuba
 
 
 
-Maxixe, Mozambik
 
 
 
@@ -20937,7 +20936,8 @@ Maxixe, Mozambik
 
 
 
-Cruzeiro, São Paulo
+
+
 
 
 
@@ -24600,7 +24600,7 @@ Dores Turvo
 
 
 
-Sowa, Botswana
+
 
 
 
@@ -27791,7 +27791,7 @@ We
 
 
 
-Manica, Mozambik
+
 
 
 
@@ -31088,7 +31088,7 @@ Tiwanaku
 
 
 
-Gama, Distrik Federal
+
 
 
 
@@ -33197,7 +33197,7 @@ Matepatepa
 
 
 
-Guará, Distrik Federal
+
 
 
 
@@ -33210,7 +33210,6 @@ Brasilia
 
 
 
-Planaltina, Distrik Federal
 
 
 
@@ -33468,7 +33467,8 @@ Planaltina, Distrik Federal
 
 
 
-Jamestown, Saint Helena
+
+
 
 
 
@@ -43707,7 +43707,7 @@ Oelmasi
 
 
 
-Lata, Kepulauan Solomon
+
 
 
 
@@ -67392,7 +67392,7 @@ Itascatown
 
 
 
-Esmeraldas, Ekuador
+
 
 
 
@@ -70894,7 +70894,7 @@ Kota Batam
 
 
 
-Pelabuhan Tanjung Langsat (Malaysia)
+Pelabuhan Tanjung Langsat
 
 
 
@@ -70959,7 +70959,7 @@ Pelabuhan Tanjung Langsat (Malaysia)
 
 
 
-Bau, Malaysia
+
 
 
 
@@ -72803,7 +72803,7 @@ Pantai Morib
 
 
 
-Kajang, Malaysia
+
 
 
 
@@ -75590,7 +75590,7 @@ Remire-Montjoly
 
 
 
-Harper, Liberia
+
 
 
 
@@ -76225,7 +76225,6 @@ Carnot, Afrika Tengah
 
 
 
-Bimbo, Republik Afrika Tengah
 
 
 
@@ -76257,7 +76256,6 @@ Bimbo, Republik Afrika Tengah
 
 
 
-Damara, Republik Afrika Tengah
 
 
 
@@ -76657,7 +76655,9 @@ Damara, Republik Afrika Tengah
 
 
 
-Juba, Sudan Selatan
+
+
+
 
 
 
@@ -77140,7 +77140,7 @@ Idi
 
 Pulau Pangkor
 
-Lumut, Malaysia
+
 
 
 
@@ -77178,7 +77178,7 @@ Changkat Jering
 
 
 
-Tanah Rata, Malaysia
+
 
 
 
@@ -77902,7 +77902,7 @@ Quibdo
 
 
 
-Batavia, Suriname
+
 
 
 
@@ -78917,7 +78917,7 @@ Ashiaman
 
 
 
-Bali (Kamerun)
+
 
 
 
@@ -81990,7 +81990,6 @@ Kota Benin
 
 
 
-Belo, Kamerun
 
 
 
@@ -82688,7 +82687,8 @@ Belo, Kamerun
 
 
 
-Dila, Ethiopia
+
+Dila
 
 
 
@@ -83004,7 +83004,7 @@ Kolombo
 
 
 
-Hatton, Sri Lanka
+
 
 
 
@@ -83144,7 +83144,7 @@ Sungai Kolok
 
 
 
-Pattani, Thailand
+
 
 
 
@@ -84318,7 +84318,7 @@ Kukuta
 
 
 
-Bo, Sierra Leone
+
 
 
 
@@ -85255,7 +85255,7 @@ Ife
 
 
 
-Owo, Nigeria
+
 
 
 
@@ -87540,7 +87540,7 @@ Monteria
 
 
 
-Ejido, Venezuela
+
 Merida
 
 
@@ -88045,7 +88045,7 @@ Barrancas del Orinoco
 
 
 
-Waterloo, Sierra Leone
+
 
 
 
@@ -88911,7 +88911,7 @@ Sokode
 
 
 
-Offa, Nigeria
+
 
 
 
@@ -89707,7 +89707,6 @@ Ndele
 
 
 
-Aweil, Sudan Selatan
 
 
 
@@ -89792,7 +89791,6 @@ Aweil, Sudan Selatan
 
 
 
-Leer, Sudan Selatan
 
 
 
@@ -89926,7 +89924,9 @@ Leer, Sudan Selatan
 
 
 
-Gambela, Ethiopia
+
+
+Gambela
 
 
 
@@ -90166,7 +90166,7 @@ Meki
 
 
 
-Mojo, Ethiopia
+
 
 
 
@@ -90618,7 +90618,7 @@ Nagercoil
 
 
 
-Mannar, Sri Lanka
+
 
 
 
@@ -91922,7 +91922,7 @@ Maturin
 
 
 
-Kambia, Sierra Leone
+
 
 
 
@@ -94466,7 +94466,7 @@ Mavelikkara
 
 
 
-Kochi, India
+
 
 
 
@@ -95450,7 +95450,7 @@ Ciudad Urdaneta
 
 
 
-Santa Rita, Venezuela
+
 
 
 
@@ -97018,7 +97018,7 @@ Diebougou
 
 
 
-Gombe, Nigeria
+
 
 
 
@@ -101190,7 +101190,7 @@ Kaduqli
 
 
 
-Renk, Sudan Selatan
+
 
 
 
@@ -101639,7 +101639,7 @@ Pulau Chetlat
 
 
 
-Mahé, India
+Mahé
 
 
 
@@ -105206,7 +105206,7 @@ Gondar
 Kotekara
 
 
-Pudu, India
+
 Mangalore
 
 
@@ -106120,7 +106120,7 @@ Usulutan
 
 
 
-San Vicente, El Salvador
+
 
 
 San Francisco Gotera
@@ -106325,7 +106325,7 @@ Alamikamba
 
 
 
-Choiseul, Saint Lucia
+
 Soufriere
 
 
@@ -107130,7 +107130,7 @@ Segou
 
 
 
-Kaya, Burkina Faso
+
 
 
 
@@ -112698,7 +112698,7 @@ Anantapur, Andhra Pradesh
 
 
 
-Kadiri, India
+
 
 
 
@@ -115035,7 +115035,7 @@ Menaka
 
 
 
-Keren, Eritrea
+
 
 
 
@@ -118059,7 +118059,7 @@ Miryalguda
 
 
 
-Guntur, India
+
 
 
 
@@ -119460,7 +119460,7 @@ Bolands
 
 
 
-Porto Novo, Tanjung Verde
+
 
 
 
@@ -122042,7 +122042,7 @@ Catano
 
 
 
-San Juan, Puerto Riko
+
 
 
 
@@ -122085,20 +122085,20 @@ Philipsburg, Sint Maarten
 
 
 
-West End, Anguilla
-Blowing Point, Anguilla
-South Hill, Anguilla
+West End
+Blowing Point
+South Hill
 Sandy Ground
-George Hill, Anguilla
-North Hill, Anguilla
-The Quarter, Anguilla
+
+North Hill
+
 
 Tanah Berbatu
 The Farrington
-Sandy Hill, Anguilla
-North Side, Anguilla
-Island Harbour, Anguilla
-East End, Anguilla
+
+
+
+East End
 
 
 
@@ -125315,7 +125315,7 @@ Konark
 
 
 
-Ann, Myanmar
+
 
 
 
@@ -126836,7 +126836,7 @@ Al Lith
 
 
 
-Diu, India
+
 
 
 
@@ -129146,7 +129146,7 @@ Junagadh
 
 
 
-Gondal, India
+
 
 
 
@@ -129857,7 +129857,7 @@ Kendujhar
 
 
 
-Soro, India
+
 
 
 
@@ -130632,7 +130632,7 @@ Lang Son
 
 
 
-Dongxing, Guangxi
+
 
 
 
@@ -133603,7 +133603,7 @@ Kota praja Humen
 
 
 
-Central, Hong Kong
+
 
 
 
@@ -134827,7 +134827,7 @@ Modasa
 
 
 
-Agar, India
+
 
 
 
@@ -140430,7 +140430,7 @@ Sumur Spanyol
 
 
 
-Armant, Mesir
+
 
 
 El-Tarif
@@ -143379,7 +143379,7 @@ Kota Keelung
 
 
 
-Loreto, Baja California Sur
+
 
 
 
@@ -143880,7 +143880,7 @@ Ciudad Mier
 
 
 
-Hollywood (Florida)
+
 
 
 
@@ -144015,7 +144015,7 @@ Akhmim
 
 
 
-Tahta, Mesir
+Tahta
 
 
 
@@ -144665,7 +144665,7 @@ Pishin
 
 
 
-Bela, Pakistan
+
 
 
 
@@ -146650,7 +146650,7 @@ Tangdongjie
 
 
 
-Xiayang, Yanling
+
 
 
 
@@ -147078,7 +147078,7 @@ Haebaru
 
 
 
-Santa Rosalía, Baja California Sur
+
 
 
 
@@ -148987,7 +148987,7 @@ Aligarh
 
 
 
-खैराबाद
+
 Sitapur
 
 
@@ -149351,7 +149351,7 @@ Kalimpong
 
 
 
-Daga, Bhutan
+
 
 Chhukha
 
@@ -150678,7 +150678,7 @@ Fu'an
 
 
 
-Ogasawara, Tōkyō
+
 
 
 
@@ -151166,7 +151166,7 @@ Delicias
 
 
 
-Los Angeles, La Salle County, Texas
+
 
 
 
@@ -151536,12 +151536,12 @@ In Aménas
 
 
 
-El Tor, Mesir
+El Tor
 
 
 
 
-Santa Katarina, Mesir
+Santa Katarina
 
 
 
@@ -153272,7 +153272,7 @@ Tuiwa
 
 
 
-Along, India
+
 
 
 
@@ -154037,7 +154037,7 @@ Wangcheng
 
 
 
-Guankou, Liuyang
+
 
 
 
@@ -154485,7 +154485,7 @@ Kikai
 
 
 
-Tatsugō, Kagoshima
+
 
 
 
@@ -155577,7 +155577,7 @@ Al Jahra
 
 
 
-Al Ahmadi, Kuwait
+Al Ahmadi
 
 
 
@@ -158916,7 +158916,6 @@ Kota Johnson
 
 
 
-Lexington, Texas
 
 
 
@@ -159040,7 +159039,6 @@ Lexington, Texas
 
 
 
-Woodville, Texas
 
 
 
@@ -159084,7 +159082,6 @@ Woodville, Texas
 
 
 
-Jasper, Texas
 
 
 
@@ -159100,7 +159097,10 @@ Jasper, Texas
 
 
 
-Branch, Louisiana
+
+
+
+
 
 
 
@@ -160100,7 +160100,7 @@ Behbahan
 
 
 
-Charam, Iran
+Charam
 
 
 
@@ -160710,7 +160710,7 @@ Amanzi
 
 
 
-Okara, Pakistan
+
 
 
 
@@ -161502,7 +161502,7 @@ Dzito
 
 
 
-Bolo, Gonjo County
+
 
 
 
@@ -162405,7 +162405,7 @@ Distrik Huangpi
 
 
 
-Anqing, Tiongkok
+
 
 
 
@@ -163623,7 +163623,7 @@ Palestina
 
 
 
-Columbia (Alabama)
+
 
 
 
@@ -164182,7 +164182,7 @@ Rasyid
 
 
 
-Mansoura, Mesir
+Mansoura
 
 
 
@@ -164300,7 +164300,7 @@ Es Samu
 
 
 
-Dhiban, Yordania
+Dhiban
 Adoraim
 Umm ar-Rasas
 
@@ -166220,7 +166220,7 @@ Kota Garzê
 
 
 
-Weizhou, Wenchuan County
+
 
 
 
@@ -167137,7 +167137,7 @@ Distrik Baoshan
 
 
 
-Liuhe, Taicang
+
 
 
 
@@ -167816,7 +167816,6 @@ Kunitomi
 
 
 
-Carrollton, Texas
 
 
 
@@ -168011,7 +168010,6 @@ Carrollton, Texas
 
 
 
-Jackson (Mississippi)
 
 
 
@@ -168176,7 +168174,9 @@ Jackson (Mississippi)
 
 
 
-Montgomery, Alabama
+
+
+
 
 
 
@@ -168275,7 +168275,7 @@ La Fayette
 
 
 
-Reynolds, Georgia
+
 
 
 
@@ -168459,7 +168459,7 @@ Hilton Head Island
 
 
 
-Charleston, Carolina Selatan
+
 
 
 
@@ -170364,7 +170364,7 @@ Dharamsala
 
 
 
-Pana, Tibet
+Pana
 
 
 
@@ -171701,7 +171701,7 @@ Koshi
 
 Nishimera
 
-Tsuno, Miyazaki
+Tsuno
 
 
 
@@ -171956,7 +171956,6 @@ Pantai Laguna
 
 
 
-Glendale, Arizona
 
 
 
@@ -172380,7 +172379,8 @@ Glendale, Arizona
 
 
 
-Paris, Texas
+
+
 
 
 
@@ -173521,7 +173521,7 @@ Ma`loula
 
 
 
-Hit, Irak
+Hit
 
 
 
@@ -175569,7 +175569,7 @@ Chengguan
 
 
 
-Suzhou, Anhui
+
 
 
 
@@ -175848,7 +175848,7 @@ Omuta
 
 
 Ureshino
-Kashima, Saga
+
 
 
 
@@ -175857,7 +175857,7 @@ Kashima, Saga
 
 Okawa
 
-Saga, Saga
+
 
 
 
@@ -175873,7 +175873,7 @@ Miyaki
 
 
 Ogori
-Tachiarai, Fukuoka
+
 
 Kiyama
 
@@ -175902,7 +175902,7 @@ Onojo
 
 
 Fukuchi
-Miyako, Fukuoka
+
 Shingu
 
 
@@ -176022,7 +176022,7 @@ Suo-Oshima
 
 
 Konan
-Kōnan, Kochi
+
 
 Kami
 
@@ -176094,7 +176094,7 @@ Mihama
 
 
 
-Hachijō, Tōkyō
+
 Mikurajima
 
 
@@ -176117,7 +176117,6 @@ Mikurajima
 
 
 
-Isla Vista, California
 
 
 
@@ -177033,7 +177032,6 @@ Isla Vista, California
 
 
 
-Fulton, Mississippi
 
 
 
@@ -177157,7 +177155,6 @@ Fulton, Mississippi
 
 
 
-Rome, Georgia
 
 
 
@@ -177286,7 +177283,6 @@ Rome, Georgia
 
 
 
-Abbeville, Carolina Selatan
 
 
 
@@ -177331,7 +177327,6 @@ Abbeville, Carolina Selatan
 
 
 
-Columbia, Carolina Selatan
 
 
 
@@ -177524,7 +177519,6 @@ Columbia, Carolina Selatan
 
 
 
-Wilmington, Carolina Utara
 
 
 
@@ -177552,7 +177546,13 @@ Wilmington, Carolina Utara
 
 
 
-Kota Morehead, Carolina Utara
+
+
+
+
+
+
+Kota Morehead
 
 
 
@@ -180233,7 +180233,7 @@ County Shuyang
 
 
 
-Haizhou, Lianyungang
+
 
 
 
@@ -180477,7 +180477,7 @@ Kitahiroshima
 
 
 
-Kawamoto, Shimane
+
 
 Miyoshi
 Higashimiyoshi
@@ -180493,7 +180493,7 @@ Ayagawa
 
 
 
-Utazu, Kagawa
+
 
 
 
@@ -180559,7 +180559,7 @@ Sanuki
 
 Naoshima
 Shodoshima
-Tonoshō, Kagawa
+
 
 
 
@@ -180568,7 +180568,7 @@ Tonoshō, Kagawa
 
 
 Harima
-Ako, Hyogo
+Ako
 
 
 
@@ -180584,7 +180584,7 @@ Ako, Hyogo
 Taishi
 
 Tatsuno
-Kamigōri, Hyōgo
+
 
 
 
@@ -180738,7 +180738,7 @@ Meiwa
 
 
 
-Taketoyo, Aichi
+
 
 
 
@@ -180757,7 +180757,7 @@ Koka
 
 
 
-Minamichita, Aichi
+
 
 
 
@@ -180769,7 +180769,7 @@ Minamichita, Aichi
 
 
 Gamagori
-Mori, Shizuoka
+
 
 Kota
 
@@ -180803,8 +180803,8 @@ Nishiizu
 
 
 
-Miyake, Tōkyō
-Kōzushima, Tōkyō
+
+
 
 
 
@@ -180957,7 +180957,6 @@ Sunosaki
 
 
 
-Kingman, Arizona
 
 
 
@@ -180984,7 +180983,6 @@ Kingman, Arizona
 
 
 
-Williams, Arizona
 
 
 
@@ -181212,7 +181210,9 @@ Williams, Arizona
 
 
 
-Adrian (Texas)
+
+
+
 
 
 
@@ -181508,7 +181508,6 @@ Kota Oklahoma
 
 
 
-Paris, Arkansas
 
 
 
@@ -181756,7 +181755,6 @@ Paris, Arkansas
 
 
 
-Columbia, Tennessee
 
 
 
@@ -181927,7 +181925,6 @@ Columbia, Tennessee
 
 
 
-Gatlinburg, Tennessee
 
 
 
@@ -182041,7 +182038,6 @@ Gatlinburg, Tennessee
 
 
 
-Concord, Carolina Utara
 
 
 
@@ -182055,7 +182051,11 @@ Concord, Carolina Utara
 
 
 
-Salisbury, Carolina Utara
+
+
+
+
+
 
 
 
@@ -182121,7 +182121,7 @@ Fort Liberty
 
 
 
-Fayetteville, Carolina Utara
+
 
 
 
@@ -183536,7 +183536,7 @@ Garmsar
 
 
 
-Damavand, Iran
+Damavand
 
 Firuzkuh
 
@@ -185456,7 +185456,7 @@ Misato
 
 
 Nichinan
-Shinjō, Okayama
+
 
 Okuizumo
 
@@ -185481,13 +185481,13 @@ Daisen
 
 
 
-Sayō, Hyōgo
+
 
 
 
 
 Taka
-Kamikawa, Hyōgo
+
 
 
 
@@ -185515,7 +185515,7 @@ Kami
 
 
 Otsu
-arashiyama
+
 
 
 
@@ -185540,7 +185540,7 @@ Tamba
 
 
 
-Takahama, Fukui
+
 
 
 
@@ -185553,13 +185553,13 @@ Kyotango
 
 
 
-Hino, Shiga
+
 
 
 
 Kawagoe
 Tokai
-Ōbu, Aichi
+
 Ritto
 
 Toin
@@ -185569,7 +185569,7 @@ Toin
 
 Higashiomi
 Omihachiman
-Kanie, Aichi
+
 
 
 
@@ -185599,7 +185599,7 @@ Ogaki
 Fuso
 
 
-Kasamatsu, Gifu
+
 
 
 Gunung Ibuki
@@ -185646,13 +185646,13 @@ Chiryu
 
 
 
-Miyoshi, Aichi
 
 
 
 
 
-Toyone, Aichi
+
+
 
 
 
@@ -185720,7 +185720,7 @@ Gotenba
 
 
 
-Fujikawaguchiko, Yamanashi
+
 
 
 
@@ -185743,7 +185743,7 @@ Kōfu
 
 
 
-Hokuto, Yamanashi
+
 
 
 Midogaito
@@ -185755,7 +185755,6 @@ Midogaito
 
 
 
-Yugawara, Kanagawa
 
 
 
@@ -185763,18 +185762,19 @@ Yugawara, Kanagawa
 
 
 
-Ninomiya, Kanagawa
 
 
 
-Ōiso, Kanagawa
+
+
+
 
 
 Kaisei
 
 
 
-Oyama, Shizuoka
+
 
 Samukawa
 
@@ -185783,9 +185783,9 @@ Samukawa
 
 
 
-Yokohama, Kanagawa
 
-Atsugi, Kanagawa
+
+
 
 
 
@@ -185889,10 +185889,10 @@ Hanno
 
 Kota Saitama
 
-Matsubushi, Saitama
+
 Moroyama
 
-Ogose, Saitama
+
 
 
 
@@ -185907,9 +185907,9 @@ Katsura
 
 
 
-Ōtaki, Chiba
-Ichinomiya, Chiba
-Chōnan, Chiba
+
+
+
 
 
 
@@ -185929,7 +185929,7 @@ Yokoshibahikari
 
 
 
-Shisui, Chiba
+
 Tomisato
 Sosa
 
@@ -186022,7 +186022,6 @@ Ryugasaki
 
 
 
-Porterville, California
 
 
 
@@ -186043,7 +186042,6 @@ Porterville, California
 
 
 
-Selma (California)
 
 
 
@@ -186061,9 +186059,9 @@ Selma (California)
 
 
 
-Kamp Nelson, California
 
 
+Kamp Nelson
 
 
 
@@ -186109,7 +186107,9 @@ Kamp Nelson, California
 
 
 
-Enterprise, Nevada
+
+
+
 
 
 
@@ -186265,7 +186265,6 @@ Desa Grand Canyon
 
 
 
-Angel Fire, New Mexico
 
 
 
@@ -186799,7 +186798,6 @@ Angel Fire, New Mexico
 
 
 
-Paris, Tennessee
 
 
 
@@ -186909,7 +186907,6 @@ Paris, Tennessee
 
 
 
-Monterey, Tennessee
 
 
 
@@ -187162,7 +187159,10 @@ Monterey, Tennessee
 
 
 
-Greensboro, North Carolina
+
+
+
+
 
 
 
@@ -187926,7 +187926,7 @@ Gytheio
 
 
 
-Oia, Yunani
+Oia
 
 
 
@@ -188728,7 +188728,7 @@ Soltaniyeh
 
 
 
-Ramsar, Iran
+Ramsar
 
 
 
@@ -189679,7 +189679,7 @@ Chahanwusu
 
 
 
-Weiyuan, Huzhu
+
 
 
 
@@ -190874,7 +190874,6 @@ Okinoshima
 
 
 
-Sakai, Fukui
 
 
 
@@ -190882,7 +190881,8 @@ Sakai, Fukui
 
 
 
-Kaga, Ishikawa
+
+
 
 
 
@@ -190988,15 +190988,15 @@ Chikuhoku
 
 Tsumagoi
 
-Nakanojō, Gunma
-Kusatsu, Gunma
+
+
 
 
 
 
 
 Iizuna
-Nakano, Nagano
+
 
 
 
@@ -191013,9 +191013,9 @@ Yoshimi
 Jōsō
 Higashimatsuyama
 
-Sugito, Saitama
 
-Ogawa, Saitama
+
+
 
 
 Konosu
@@ -191064,10 +191064,10 @@ Yuki
 
 Kiryu
 
-Shimotsuke, Tochigi
-Mibu, Tochigi
 
-Kaminokawa, Tochigi
+
+
+
 
 
 Yoshioka
@@ -191082,12 +191082,12 @@ Takanezawa
 Kawaba
 
 
-Sakura, Tochigi
 
 
 
 
-Katashina, Gunma
+
+
 
 
 
@@ -191115,10 +191115,10 @@ Sakuragawa
 Hitachinaka
 Moka
 
-Mashiko, Tochigi
+
 
 Shirosato
-Motegi, Tochigi
+
 
 Hitachiōmiya
 Hitachiota
@@ -191784,7 +191784,6 @@ San José
 
 
 
-Springfield, Missouri
 
 
 
@@ -192171,7 +192170,6 @@ Springfield, Missouri
 
 
 
-Lexington, Kentucky
 
 
 
@@ -192353,7 +192351,9 @@ Lexington, Kentucky
 
 
 
-Bedford, Virginia
+
+
+
 
 
 
@@ -196006,7 +196006,7 @@ Aga
 
 
 
-Nasu, Tochigi
+
 
 Furudono
 
@@ -196955,7 +196955,6 @@ East St. Louis
 
 
 
-Salem, Illinois
 
 
 
@@ -197035,7 +197034,6 @@ Salem, Illinois
 
 
 
-Salem, Indiana
 
 
 
@@ -197064,7 +197062,6 @@ Salem, Indiana
 
 
 
-Louisville (Kentucky)
 
 
 
@@ -197102,13 +197099,12 @@ Louisville (Kentucky)
 
 
 
-Lexington, Kentucky
 
 
 
+Lexington
 
 
-Paris, Kentucky
 
 
 
@@ -197133,7 +197129,11 @@ Paris, Kentucky
 
 
 
-Mentor, Kentucky
+
+
+
+
+
 
 
 
@@ -198777,7 +198777,7 @@ Elâzığ
 
 
 
-Şirvan, Turki
+
 
 
 
@@ -199465,7 +199465,7 @@ Maymay
 
 
 
-Kabupaten Poskam, Xinjiang
+Kabupaten Poskam
 
 
 
@@ -200537,7 +200537,7 @@ Kabupaten Hwacheon
 
 
 
-Oguni, Yamagata
+
 Sekikawa
 
 
@@ -200555,21 +200555,21 @@ Awashimaura
 
 
 
-Shōnai, Yamagata
-Sakata, Yamagata
+Shōnai
+
 Kawanishi
-Takahata, Yamagata
 
 
 
-Ōgawara, Miyagi
 
-Iwanuma, Miyagi
-Murata, Miyagi
+Ōgawara
 
 
 
-Kawasaki, Miyagi
+
+
+
+
 
 
 
@@ -200587,12 +200587,12 @@ Kahoku
 Taiwa
 
 
-Ōhira, Miyagi
+
 
 Kami
 
 Osaki
-Ōishida, Yamagata
+
 
 
 
@@ -200603,7 +200603,7 @@ Shinjo
 
 
 
-Kaneyama, Yamagata
+
 
 
 
@@ -200613,16 +200613,16 @@ Shichigahama
 Tagajō
 
 
-Matsushima, Miyagi
 
 
 
 
 
-Onagawa, Miyagi
+
+
 
 Misato
-Wakuya, Miyagi
+
 
 
 Minami-Sanriku
@@ -201349,7 +201349,6 @@ Kota Kansas
 
 
 
-Arrow Rock, Missouri
 
 
 
@@ -201559,7 +201558,6 @@ Arrow Rock, Missouri
 
 
 
-Paris, Illinois
 
 
 
@@ -201791,7 +201789,6 @@ Paris, Illinois
 
 
 
-Columbus, Ohio
 
 
 
@@ -202028,7 +202025,10 @@ Columbus, Ohio
 
 
 
-Woodlawn, Baltimore County, Maryland
+
+
+
+
 
 
 
@@ -203202,7 +203202,7 @@ Karamehmetoğlu
 
 
 Demiryurt
-Zara, Turki
+
 
 
 
@@ -205130,7 +205130,7 @@ Hamhung
 
 
 
-Yuza, Yamagata
+
 
 
 
@@ -205998,7 +205998,7 @@ Kota Salt Lake
 
 
 
-Aleksandria, Missouri
+Aleksandria
 
 
 
@@ -206135,7 +206135,7 @@ Aleksandria, Missouri
 
 
 
-Pontiac, Illinois
+
 
 
 
@@ -206484,7 +206484,7 @@ Kota Ellwood
 
 
 
-Butler, Pennsylvania
+
 
 
 
@@ -206717,7 +206717,7 @@ Kota New York
 
 
 
-Madison, New Jersey
+
 
 
 
@@ -208488,7 +208488,7 @@ Zardob
 
 
 
-Agdash, Azerbaijan
+Agdash
 Goeycay
 
 
@@ -208903,7 +208903,7 @@ Asht
 
 
 
-Asaka, Uzbekistan
+
 
 
 
@@ -209097,7 +209097,7 @@ Jalal-Abad
 
 
 
-Aral, Xinjiang
+
 
 
 
@@ -211115,7 +211115,6 @@ Kunohe
 
 
 
-Aurora, Illinois
 
 
 
@@ -211387,7 +211386,6 @@ Aurora, Illinois
 
 
 
-Akron, Ohio
 
 
 
@@ -211437,7 +211435,6 @@ Akron, Ohio
 
 
 
-Mentor, Ohio
 
 
 
@@ -211632,7 +211629,6 @@ Mentor, Ohio
 
 
 
-wilkes-barre
 
 
 
@@ -211714,7 +211710,6 @@ wilkes-barre
 
 
 
-Bridgeport, Connecticut
 
 
 
@@ -211790,7 +211785,6 @@ Bridgeport, Connecticut
 
 
 
-Hartford (Connecticut)
 
 
 
@@ -211803,7 +211797,13 @@ Hartford (Connecticut)
 
 
 
-Montauk, New York
+
+
+
+
+
+
+
 
 
 
@@ -211814,14 +211814,14 @@ Kingstown Selatan
 
 
 
-Newport, Rhode Island
 
 
 
 
 
 
-Bristol, Rhode Island
+
+
 
 
 
@@ -212768,7 +212768,7 @@ Drama
 
 
 
-Batak, Bulgaria
+
 
 
 
@@ -215007,7 +215007,7 @@ Otayama
 
 
 
-Fukushima, Hokkaido
+
 
 
 
@@ -215022,7 +215022,7 @@ Oma
 
 
 
-Esashi, Hokkaido (Hiyama)
+
 Nanae
 
 
@@ -215041,7 +215041,6 @@ Nanae
 
 
 
-Port Orford, Oregon
 
 
 
@@ -215053,7 +215052,6 @@ Port Orford, Oregon
 
 
 
-Selma, Oregon
 
 
 
@@ -215237,7 +215235,9 @@ Selma, Oregon
 
 
 
-Paris, Idaho
+
+
+
 
 
 
@@ -215641,7 +215641,6 @@ Kota Sioux
 
 
 
-Denver, Iowa
 
 
 
@@ -215739,7 +215738,6 @@ Denver, Iowa
 
 
 
-Rockford, Illinois
 
 
 
@@ -216305,7 +216303,6 @@ Rockford, Illinois
 
 
 
-Albany, New York
 
 
 
@@ -216327,7 +216324,6 @@ Albany, New York
 
 
 
-Springfield (Massachusetts)
 
 
 
@@ -216385,9 +216381,7 @@ Springfield (Massachusetts)
 
 
 
-Framingham, Massachusetts
 
-Needham, Massachusetts
 
 
 
@@ -216399,7 +216393,13 @@ Needham, Massachusetts
 
 
 
-Newton, Massachusetts
+
+
+
+
+
+
+
 
 
 
@@ -217455,7 +217455,7 @@ Nessebar
 
 
 
-Sinop, Turki
+
 
 
 
@@ -217904,7 +217904,7 @@ Kunya-Urgench
 
 
 
-Talas, Kirgizstan
+
 
 
 
@@ -219176,7 +219176,6 @@ Urahoro
 
 
 
-Florence, Oregon
 
 
 
@@ -219623,7 +219622,6 @@ Florence, Oregon
 
 
 
-Sioux Falls, Dakota Selatan
 
 
 
@@ -219686,7 +219684,6 @@ Sioux Falls, Dakota Selatan
 
 
 
-Elmore, Minnesota
 
 
 
@@ -219886,7 +219883,10 @@ Elmore, Minnesota
 
 
 
-Wauwatosa, Wisconsin
+
+
+
+
 
 
 
@@ -220205,7 +220205,6 @@ Kota Bay
 
 
 
-Rochester, New York
 
 
 
@@ -220378,10 +220377,11 @@ Rochester, New York
 
 
 
-Hillsborough, New Hampshire
 
 
-Concord, New Hampshire
+
+
+
 
 
 
@@ -221987,7 +221987,7 @@ Turkestan
 
 
 
-Karatau, Kazakhstan
+
 
 
 
@@ -223302,7 +223302,7 @@ Kunneppu
 
 
 
-Tsubetsu, Abashiri, Hokkaido
+
 
 
 
@@ -223357,7 +223357,6 @@ Hamanaka
 
 
 
-Springfield, Oregon
 
 
 
@@ -223700,7 +223699,6 @@ Springfield, Oregon
 
 
 
-Spearfish, Dakota Selatan
 
 
 
@@ -223755,7 +223753,6 @@ Spearfish, Dakota Selatan
 
 
 
-Pierre, Dakota Selatan
 
 
 
@@ -224317,7 +224314,10 @@ Pierre, Dakota Selatan
 
 
 
-Whitchurch-Stouffville, Ontario
+
+
+
+
 
 
 
@@ -224586,7 +224586,6 @@ Petersburg
 
 
 
-Lancaster, New Hampshire
 
 
 
@@ -224611,7 +224610,6 @@ Lancaster, New Hampshire
 
 
 
-Paris, Maine
 
 
 
@@ -224647,7 +224645,6 @@ Paris, Maine
 
 
 
-Augusta, Maine
 
 
 
@@ -224751,7 +224748,10 @@ Augusta, Maine
 
 
 
-Lunenburg, Nova Scotia
+
+
+
+
 
 
 
@@ -225634,7 +225634,7 @@ Băilești
 
 
 
-Caracal, Rumania
+
 
 
 
@@ -227368,7 +227368,7 @@ Oumu
 
 
 
-Esashi, Hokkaido (Sōya)
+
 
 
 
@@ -227586,7 +227586,6 @@ Yubetsu
 
 
 
-Enterprise, Oregon
 
 
 
@@ -227731,7 +227730,6 @@ Enterprise, Oregon
 
 
 
-Red Lodge, Montana
 
 
 
@@ -227753,7 +227751,6 @@ Red Lodge, Montana
 
 
 
-Bridger, Montana
 
 
 
@@ -227831,7 +227828,6 @@ Bridger, Montana
 
 
 
-Faith, Dakota Selatan
 
 
 
@@ -227939,7 +227935,11 @@ Faith, Dakota Selatan
 
 
 
-Wallace, Dakota Selatan
+
+
+
+
+
 
 
 
@@ -228611,7 +228611,6 @@ Montreal
 
 
 
-Sainte-Thérèse, Québec
 
 
 
@@ -228919,7 +228918,8 @@ Sainte-Thérèse, Québec
 
 
 
-New Glasgow, Nova Scotia
+
+
 
 
 
@@ -229591,7 +229591,7 @@ Venesia
 
 
 
-Piran, Slovenia
+
 
 
 
@@ -231746,7 +231746,6 @@ Kurilsk
 
 
 
-Aberdeen, Washington
 
 
 
@@ -231995,7 +231994,8 @@ Aberdeen, Washington
 
 
 
-Helena (Montana)
+
+
 
 
 
@@ -235345,7 +235345,6 @@ Arvayheer
 
 
 
-Choir, Mongolia
 
 
 
@@ -235524,7 +235523,8 @@ Choir, Mongolia
 
 
 
-Taikang, Dorbod County
+
+Taikang
 
 
 
@@ -236032,7 +236032,6 @@ Nevelsk
 
 
 
-Kent, Washington
 
 
 
@@ -236577,7 +236576,6 @@ Kent, Washington
 
 
 
-Mentor, Minnesota
 
 
 
@@ -236911,7 +236909,9 @@ Mentor, Minnesota
 
 
 
-Miramichi, New Brunswick
+
+
+
 
 
 
@@ -237027,7 +237027,7 @@ François
 
 
 
-St. John's, Newfoundland dan Labrador
+
 
 
 
@@ -239898,7 +239898,7 @@ Ulan Bator
 
 
 
-Yichun, Heilongjiang
+
 
 
 
@@ -244562,7 +244562,6 @@ Bei'an
 
 
 
-Parksville, British Columbia
 
 
 
@@ -244572,7 +244571,6 @@ Parksville, British Columbia
 
 
 
-Courtenay, British Columbia
 
 
 
@@ -244580,14 +244578,16 @@ Courtenay, British Columbia
 
 
 
-Delta, British Columbia
-
-
-Richmond, British Columbia
 
 
 
-Vancouver Utara, British Columbia
+
+
+
+
+
+
+Vancouver Utara
 Vancouver Barat
 
 
@@ -244598,17 +244598,13 @@ Vancouver Barat
 
 
 
-Squamish, British Columbia
 
 
 
 
 
 
-Abbotsford, British Columbia
 
-Langley, British Columbia
-Surrey, British Columbia
 
 
 
@@ -244674,7 +244670,6 @@ Surrey, British Columbia
 
 
 
-Kelowna, British Columbia
 
 
 
@@ -244699,7 +244694,6 @@ Kelowna, British Columbia
 
 
 
-Castlegar, British Columbia
 
 
 
@@ -245116,7 +245110,13 @@ Castlegar, British Columbia
 
 
 
-Elie, Manitoba
+
+
+
+
+
+
+
 
 
 
@@ -247327,7 +247327,7 @@ Elton
 
 
 
-Alga, Kazakhstan
+Alga
 
 
 
@@ -248551,7 +248551,7 @@ Obluchye
 
 
 
-Merritt, British Columbia
+
 
 
 
@@ -250282,7 +250282,7 @@ Krakow
 
 
 
-Volodymyr, Ukraina
+
 
 
 
@@ -253633,7 +253633,7 @@ Sirkuit Zolder
 
 
 
-Best, Belanda
+
 
 
 
@@ -256803,13 +256803,13 @@ Slavutich
 
 
 
-Williams Lake, British Columbia
 
 
 
 
 
-Quesnel, British Columbia
+
+
 
 
 
@@ -258145,7 +258145,7 @@ Poznan
 
 
 
-Konin, Polandia
+
 
 
 
@@ -264452,7 +264452,6 @@ Petropavlovsk Kamchatsky
 
 
 
-Kitimat, British Columbia
 
 
 
@@ -264676,7 +264675,8 @@ Kitimat, British Columbia
 
 
 
-Postville, Newfoundland dan Labrador
+
+
 
 
 
@@ -265173,7 +265173,7 @@ Greifswald
 
 
 
-Sopot, Polandia
+
 
 
 
@@ -267564,7 +267564,7 @@ Almetyevsk
 
 
 
-Kitsault, British Columbia
+
 
 
 
@@ -268194,7 +268194,7 @@ Klaipeda
 
 
 Plungė
-Palanga, Lituania
+
 
 
 
@@ -270552,7 +270552,7 @@ Aqtanış
 
 
 
-Nain, Newfoundland dan Labrador
+
 
 
 
@@ -270799,7 +270799,7 @@ Aarhus
 
 
 
-Falkenberg, Swedia
+
 
 
 
@@ -277234,7 +277234,7 @@ Kotelnich
 
 
 
-Nikolaevsk, Alaska
+
 
 
 
@@ -279110,7 +279110,7 @@ Sankt-Peterburg
 
 
 
-Kenai, Alaska
+
 
 
 
