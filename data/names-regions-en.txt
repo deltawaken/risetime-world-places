@@ -14,38 +14,38 @@ Ajman Emirate
 
 Umm Al Quwain
 Badakhshan
-Badghis Province
+Badghis
 Baghlan
 Bamyan
 Farah
-
+Faryab
 Ghazni
-Ghowr
-Helmand Province
-Herat Province
+Ghor
+
+Herat
 Kabul
 Kapisa
 Logar
 Nangarhar
-Nimroz
+Nimruz
 Kandahar
-Kunduz Province
+
 Takhar
 Maidan Wardak Province
-Zabul Province
+Zabul
 Paktika
 
 Jowzjan
 Samangan
-Sar-e Pol Province
+Sar-e Pol
 Kunar
 Laghman
-Paktia Province
-Khowst
+Paktia
+Khost
 Nuristan
-Oruzgan
+Uruzgan
 Parwan
-
+Daykundi
 Panjshir Province
 
 Saint George Parish
@@ -84,57 +84,57 @@ Aragatsotn Province
 Ararat Province
 Armavir Province
 Gegharkunik Province
-Kotayk Province
+
 
 Shirak Province
-Syunik Province
+
 Tavush Province
 Vayots Dzor Province
 
-Benguela Province
-Bíe Province
-Cabinda Province
 
-Kwanza Sul Province
+Bié
 
-Huambo Province
-Huíla Province
+Cuanza Norte
+Cuanza Sul
+Cunene
 
+Huíla
+Malanje
+Namibe
 
-Moxico Province
-Uíge Province
-Zaire Province
-Luanda Norte Province
-Lunda Sul Province
+Uíge
 
-
+Lunda Norte
+Lunda Sul
+Bengo
+Luanda
 Cubango
+Cuando
 
-
-
-
-
-
-Cordoba Province
-
-Buenos Aires F.D.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Buenos Aires Province
+Catamarca
+Chaco
+Chubut
+Córdoba
+Corrientes
+Buenos Aires City
+Entre Ríos
+Formosa
+Jujuy
+La Pampa
+La Rioja
+Mendoza
+Misiones
+Neuquén
+Río Negro
+Salta
+San Juan
+San Luis
+Santa Cruz
+Santa Fe
+Santiago del Estero
+Tierra del Fuego
+Tucumán
 
 
 Rose Island
@@ -199,7 +199,7 @@ Oghuz District
 Qabala District
 Qakh District
 Gazakh District
-Gobustan District
+Gobustan
 Guba District
 Gubadly District
 Qusar District
@@ -241,29 +241,29 @@ Zardab
 
 
 
-
-
-Rajshahi Division
-
-
+Dhaka
+Khulna
 
 
 
+Sylhet
+
+Mymensingh
 Brussels Capital
 Flemish Region
 
 Boucle du Mouhoun
-
+Cascades
 Centre Region
 Centre-Est Region
 Centre-Nord Region
 Centre-Ouest Region
 Centre-Sud Region
 Est Region
-Hauts-Bassins Region
+Hauts-Bassins
 Nord Region
 Plateau-Central Region
-Sahel Region
+
 Sud-Ouest Region
 
 
@@ -303,6 +303,7 @@ Manama
 
 
 
+Kirundo
 
 
 
@@ -310,17 +311,16 @@ Manama
 
 
 
+Rumonge
 
-
-Alibori Department
-
-
-
+Atakora
+Atlantique
+Borgou
 
 
 
 Littoral Department
-Mono Department
+
 Ouémé Department
 
 
@@ -332,15 +332,15 @@ Hamilton city
 Brunei-Muara District
 
 
-Chuquisaca Department
+Chuquisaca
 Cochabamba
-Beni Department
-La Paz Department
+Beni
+La Paz
 Oruro
 Pando
-Potosí Department
-Santa Cruz Department
-Tarija Department
+Potosí
+Santa Cruz
+Tarija
 
 
 
@@ -371,7 +371,7 @@ Tarija Department
 
 
 
-
+Bimini
 
 Exuma
 
@@ -430,7 +430,7 @@ Trashiyangtse District
 
 North-East District
 South-East District
-Ngwaketsi District
+
 North-West District
 
 
@@ -439,19 +439,19 @@ North-West District
 
 
 
-
-
-Grodnenskaya
+Brest
+Gomel
+Grodno
 Minsk City
 Minsk Region
-Mogilev Region
+Mogilev
 Vitebsk
 
 
 
-
+Orange Walk
 Stann Creek
-
+Toledo
 
 
 
@@ -465,24 +465,24 @@ Quebec
 
 
 
-Équateur Province
-
-
-Bas-Congo Province
-Maniema Province
+Équateur
+Kasaï-Oriental
+Kinshasa
+Kongo Central
+Maniema
 North Kivu
 South Kivu
-Bas-Uele
+Bas-Uélé
 Haut-Katanga
 Haut-Lomami
-Haut-Uele
+Haut-Uélé
 
-Kasaï Province
-
-
+Kasaï
 
 
-Kasai-Central
+
+
+
 Mai-Ndombe
 
 Nord-Ubangi
@@ -491,37 +491,37 @@ Sud-Ubangi
 Tanganyika
 
 
-Bamingui-Bangoran Prefecture
-Basse-Kotto Prefecture
-Haute-Kotto Prefecture
-Mambéré-Kadéï Prefecture
-Haut-Mbomou Prefecture
-Kémo Prefecture
-Lobaye Prefecture
-Mbomou Prefecture
-Nana-Mambéré Prefecture
-Ouaka Prefecture
-Ouham Prefecture
-Ouham-Pendé Prefecture
-Vakaga Prefecture
+
+
+
+
+
+Kémo
+
+
+Nana-Mambéré
+
+
+Ouham-Pendé
+
 Nana-Grébizi Prefecture
-Sangha-Mbaéré Prefecture
-Ombella-M'Poko Prefecture
+Sangha-Mbaéré
+Ombella-M'Poko
 Bangui Prefecture
 
 
 
-Bouenza Department
-Kouilou Department
-Lékoumou Department
+Bouenza
+Kouilou
 
-Niari Region
-Plateaux Department
-Sangha Department
-Pool Department
-Brazzavile Department
-Cuvette Department
-Cuvette-Ouest Department
+
+Niari
+
+
+
+Brazzaville
+
+
 Pointe-Noire Department
 Aargau
 Appenzell Innerrhoden
@@ -549,18 +549,6 @@ Vaud
 Valais
 Zug
 Zurich
-Bas-Sassandra District
-Denguélé District
-
-Lacs District
-Lagunes District
-Savanes District
-Vallée du Bandama District
-Zanzan District
-Abidjan Autonomous District
-Comoé District
-Goh-Djiboua
-Sassandra-Marahoue
 
 
 
@@ -574,32 +562,44 @@ Sassandra-Marahoue
 
 
 
-Valparaiso
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaíso
 Aysén
 Antofagasta
-Araucania
+Araucanía
 Atacama
-Biobio
-Coquimbo Region
-O'Higgins Region
-Region of Magallanes
-Maule Region
-Santiago Metropolitan
-Los Lagos Region
+Biobío
+Coquimbo
+O'Higgins
+Magallanes
+Maule
+Santiago Metropolitan Region
+Los Lagos
 Tarapacá
-Arica y Parinacota Region
-Los Ríos Region
-Ñuble Region
-East Province
+Arica y Parinacota
+Los Ríos
+Ñuble
+
 Littoral
+Northwest Region
 
+Southwest Region
+Adamawa
 
-
-
-Centre
 Far North
 
-South Province
+
 
 
 
@@ -631,61 +631,61 @@ Tianjin
 
 
 Chongqing
-Amazonas Department
+
 Antioquia
-Arauca Department
+Arauca
 Atlántico
-Caquetá Department
-Cauca Department
-Cesar Department
-Chocó Department
-Córdoba Department
-Guaviare Department
-Guainía Department
-Huila Department
-La Guajira Department
-Meta Department
-Nariño Department
-Norte de Santander Department
-Putumayo Department
-
-Risaralda Department
-San Andres y Providencia
-Santander Department
-Sucre Department
-Tolima Department
-Valle del Cauca Department
-Vaupés Department
-Vichada Department
-Casanare Department
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba
+Guaviare
+Guainía
+Huila
+La Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andrés and Providencia
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
 Cundinamarca
-Bogota D.C.
-Bolívar Department
-Boyacá Department
-Caldas Department
-Magdalena Department
-Alajuela Province
-Cartago Province
-Guanacaste Province
-Heredia Province
-Limón Province
-Puntarenas Province
-San José Province
-Pinar del Río Province
+Bogotá
+Bolívar
+Boyacá
+Caldas
+Magdalena
+Alajuela
+Cartago
+Guanacaste
+Heredia
+Limón
+Puntarenas
+San José
+Pinar del Río
 Havana
-Matanzas Province
+Matanzas
+Isla de la Juventud
+Camagüey
+Ciego de Ávila
+Cienfuegos
+Granma
+Guantánamo
+Holguín
 
-Camagüey Province
-Ciego de Ávila Province
-Cienfuegos Province
-Granma Province
-Guantánamo Province
-Holguín Province
-Las Tunas Province
-Sancti Spíritus Province
-Santiago de Cuba Province
-Villa Clara Province
-Artemisa Province
+Sancti Spíritus
+Santiago de Cuba
+Villa Clara
+
 Mayabeque
 Boa Vista Municipality
 Brava Municipality
@@ -717,11 +717,11 @@ Nicosia
 Pafos
 Prague
 South Moravian
-South Bohemian Region
+South Bohemia
 Vysocina
-Carlsbad Region
+Karlovy Vary
 Hradec Králové Region
-Liberec Region
+Liberec
 Olomouc Region
 Moravian-Silesian Region
 Pardubice Region
@@ -729,7 +729,7 @@ Plzeň Region
 Central Bohemia
 Ústí nad Labem Region
 Zlín
-Baden-Wurttemberg
+
 
 Free Hanseatic City of Bremen
 
@@ -752,9 +752,9 @@ Dikhil Region
 Djibouti City
 
 Capital Region
-Central Jutland
+Central Denmark
 North Denmark
-Region Zealand
+Zealand
 Region South Denmark
 Saint Andrew Parish
 Saint David Parish
@@ -766,17 +766,17 @@ Saint Mark Parish
 Saint Patrick Parish
 Saint Paul Parish
 Saint Peter Parish
-Azua Province
+
 Baoruco Province
-Barahona Province
+
 Dajabón Province
 Duarte Province
 Espaillat Province
 
-La Altagracia Province
+La Altagracia
 Elías Piña Province
 
-María Trinidad Sánchez Province
+María Trinidad Sánchez
 Monte Cristi Province
 Pedernales Province
 
@@ -786,29 +786,29 @@ Sánchez Ramírez Province
 San Juan Province
 
 Santiago Province
-Santiago Rodríguez Province
+
 Valverde Province
-El Seibo Province
+
 Hato Mayor Province
 La Vega Province
 Monseñor Nouel Province
-Monte Plata Province
+
 San Cristóbal Province
 Nacional
 Peravia Province
 San José de Ocoa Province
-Santo Domingo Province
+Santo Domingo
 Algiers Province
 Batna
 Constantine Province
-Medea Province
+Médéa
 Mostaganem Province
 Oran Province
 Saida Province
-Sétif Province
+Sétif
 Tiaret Province
 Tizi Ouzou Province
-Tlemcen Province
+Tlemcen
 Béjaia Province
 Biskra Province
 Blida Province
@@ -816,15 +816,15 @@ Bouira Province
 Djelfa Province
 Guelma Province
 Jijel Province
-Laghouat Province
-Mascara Province
-M'Sila Province
+Laghouat
+Mascara
+M'Sila
 Oum el Bouaghi Province
-Sidi Bel Abbès Province
-Skikda Province
+Sidi Bel Abbès
+Skikda
 Tébessa Province
 
-Aïn Defla Province
+Aïn Defla
 Aïn Témouchent Province
 
 Béchar Province
@@ -842,7 +842,7 @@ Naama Province
 Ouargla Province
 Relizane Province
 Souk Ahras Province
-Tamanrasset Province
+Tamanrasset
 Tindouf Province
 Tipaza Province
 Tissemsilt Province
@@ -859,9 +859,9 @@ Tissemsilt Province
 Galápagos
 Azuay
 Bolívar
-Canar
+
 Carchi
-Chimborazo Province
+
 Cotopaxi
 El Oro
 Esmeraldas
@@ -870,42 +870,42 @@ Imbabura
 Loja
 Los Ríos
 Manabí
-Morona-Santiago Province
-Pastaza Province
+
+
 Pichincha
 Tungurahua Province
 
 Sucumbíos
 Napo
-Orellana Province
+
 Santa Elena
 Santo Domingo de los Tsáchilas
 Harju
-
+Hiiu
 
 
 
 Lääne
-
-
+Lääne-Viru
+Pärnu
 
 
 Saare
 Tartu
 
 
-
+Võru
 Dakahlia Governorate
 Red Sea
 Beheira
-Faiyum Governorate
+Faiyum
 Gharbia Governorate
 Alexandria Governorate
 
 Giza Governorate
 Monufia Governorate
-Minya Governorate
-
+Minya
+Cairo
 Qalyubia Governorate
 New Valley Governorate
 Sharqia Province
@@ -917,14 +917,14 @@ Port Said Governorate
 
 Kafr el-Sheikh Governorate
 Matruh Governorate
-Qena Governorate
-Sohag Governorate
+Qena
+Sohag
 South Sinai
 North Sinai Governorate
 Luxor Governorate
-
-
-
+Anseba
+Debub
+Southern Red Sea
 
 
 
@@ -938,52 +938,52 @@ Asturias
 
 
 
-Castille-La Mancha
-Castille and León
+
+Castile and León
 Catalonia
 
 
 Basque Country
-Valencia
+Valencian Community
 
 
 
-
+Afar
 Amhara
-Bīnshangul Gumuz
+Benishangul-Gumuz
 Dire Dawa
-Gambella Region
+Gambela
 
-Oromiya
-Somali
+Oromia
+
 Tigray
-
-
-
-
+Central Ethiopia
+South Ethiopia
+Sidama
+South West Ethiopia
 
 Southwest Finland
-Satakunta Region
 
 
-Paijat-Hame
+
+Päijät-Häme
 
 South Karelia
 South Savo
-Northern Savonia
+North Savo
 North Karelia
-Central Finland Region
+
 
 Ostrobothnia
 Central Ostrobothnia
 North Ostrobothnia
 
-Lapland Region
-Central
-Eastern
-Northern
 
-Western
+
+
+
+
+
 Kosrae
 Pohnpei State
 Chuuk
@@ -1002,20 +1002,20 @@ Normandy
 
 Pays de la Loire Region
 Brittany Region
-New Aquitaine
 
 
-Provence-Alpes-Côte d'Azur Region
+
+
 Corsica
 
-Haut-Ogooué Province
-Moyen-Ogooué Province
-Ngouni Province
-Nyanga Province
-Ogooué-Ivindo Province
-Ogooué-Lol Province
-Ogooué-Maritime Province
-Woleu-Ntem Province
+Haut-Ogooué
+Moyen-Ogooué
+Ngounié
+Nyanga
+Ogooué-Ivindo
+Ogooué-Lolo
+Ogooué-Maritime
+Woleu-Ntem
 
 
 
@@ -1039,7 +1039,7 @@ Tbilisi
 Samegrelo and Zemo Svaneti
 
 
-
+French Guiana
 St Pierre du Bois
 
 
@@ -1050,20 +1050,20 @@ St Peter Port
 
 St Sampson
 
+Greater Accra
+Ashanti
+
+
+
+Volta
 
 
 
 
 
-
-
-
-
-Ahafo Region
-Bono Region
 Bono East Region
 North East Region
-Oti Region
+
 Savannah Region
 Western North Region
 
@@ -1078,13 +1078,13 @@ Upper River Division
 West Coast Division
 North Bank Division
 
-Boké Region
+Boké
 Kindia
 Faranah
-
-
-
-Nzérékoré Region
+Kankan
+Labé
+Mamou
+Nzérékoré
 
 Annobón Province
 Bioko Norte Province
@@ -1097,39 +1097,39 @@ Wele-Nzas Province
 Autonomous Monastic State of the Holy Mountain
 East Macedonia and Thrace
 
-West Macedonia
-
-
-
-West Greece
 
 
 
 
 
 
-Alta Verapaz Department
+
+
+
+
+
+Alta Verapaz
 Baja Verapaz Department
 Chimaltenango Department
 Chiquimula Department
 El Progreso Department
-Escuintla Department
+Escuintla
 Guatemala Department
-Huehuetenango Department
-Izabal Department
+Huehuetenango
+Izabal
 Jalapa
-Jutiapa Department
-Petén Department
+Jutiapa
+Petén
 Quetzaltenango Department
 Quiché Department
-Retalhuleu Department
+Retalhuleu
 Sacatepéquez Department
-San Marcos Department
-Santa Rosa Department
+San Marcos
+Santa Rosa
 Sololá Department
-Suchitepeque
+Suchitepéquez
 Totonicapán Department
-Zacapa Department
+Zacapa
 Agana Heights
 Hagatna
 Asan
@@ -1153,7 +1153,7 @@ Yona
 
 Oio
 Bolama and Bijagos
-
+Cacheu
 
 Gabú Region
 Bissau Autonomous Region
@@ -1185,44 +1185,44 @@ North District
 
 
 
-
-Atlántida Department
-Choluteca Department
-Colón Department
-Comayagua Department
-Copán Department
-Cortés Department
-El Paraíso Department
-Francisco Morazán Department
-Gracias a Dios Department
-Intibucá Department
+Yuen Long
+Atlántida
+Choluteca
+Colón
+Comayagua
+Copán
+Cortés
+El Paraíso
+Francisco Morazán
+Gracias a Dios
+Intibucá
 Bay Islands
-La Paz Department
-Lempira Department
+La Paz
+Lempira
 Ocotepeque Department
-Olancho Department
-Santa Bárbara Department
-Valle Department
-Yoro Department
+Olancho
+Santa Bárbara
+Valle
+Yoro
 
 
+Dubrovnik-Neretva
 
 
-
-
+Koprivnica-Križevci
 
 
 
 County of Osijek-Baranja
 
 
+Šibenik-Knin
 
 
 
 
 
-
-
+Zadar
 
 
 
@@ -1255,14 +1255,14 @@ Tolna County
 Vas County
 Veszprém County
 Zala County
-Special Region of Aceh
+Aceh
 Bali
 Bengkulu
-Jakarta Special Capital Region
+Jakarta
 Jambi
 Central Java
 East Java
-Special Region of Yogyakarta
+Yogyakarta
 West Kalimantan
 South Kalimantan
 Central Kalimantan
@@ -1281,8 +1281,8 @@ North Sulawesi
 South Sumatra
 
 Gorontalo
-Bangka–Belitung Islands
-Special Region of Papua
+Bangka Belitung Islands
+Papua
 Riau
 South Sulawesi
 West Papua
@@ -1300,7 +1300,7 @@ West Sulawesi
 
 
 
-Haifa District
+
 Tel Aviv
 Jerusalem District
 
@@ -1329,7 +1329,7 @@ Andaman and Nicobar Islands
 Andhra Pradesh
 
 Chandigarh
-
+Delhi
 Gujarat
 Haryana
 Himachal Pradesh
@@ -1337,8 +1337,8 @@ Jammu and Kashmir
 Kerala
 Lakshadweep
 Maharashtra
-State of Manipur
-State of Meghālaya
+
+Meghalaya
 Karnataka
 Nagaland
 Odisha
@@ -1346,11 +1346,11 @@ Puducherry
 Punjab
 Rajasthan
 Tamil Nadu
-State of Tripura
+
 
 State of Sikkim
 Arunachal Pradesh
-State of Mizoram
+
 
 Bihar
 
@@ -1361,10 +1361,10 @@ Uttarakhand
 Telangana
 
 
+Anbar
+Basra
 
-
-
-
+Al-Qadisiyah
 
 
 
@@ -1374,43 +1374,43 @@ Dhi Qar
 
 
 
-
+Maysan
 
 
 Najaf
 Salah ad Din Governorate
 
-
+West Azerbaijan
 
 Sistan and Baluchestan
 Kohgiluyeh and Boyer-Ahmad
 Fars
-
-
-
+Gilan
+Hamadan
+Ilam
 Hormozgan
-
+Kermanshah
 Khuzestan
-
+Kurdistan
 Bushehr
-
-
-
+Lorestan
+Semnan
+Tehran
 Isfahan
 Kerman
-
-
-
+Ardabil
+East Azerbaijan
+Markazi
 Mazandaran
-
-
-
-
-
-
-
+Zanjan
+Golestan
+Qazvin
+Qom
+Yazd
+South Khorasan
+Razavi Khorasan
 North Khorasan
-
+Alborz
 East
 Capital Region
 Northeast
@@ -1459,7 +1459,7 @@ Trelawny Parish
 Balqa Governorate
 Karak
 Tafilah Governorate
-Mafraq Governorate
+Mafraq
 
 Zarqa Governorate
 Irbid Governorate
@@ -1518,56 +1518,56 @@ Yamagata
 Nairobi County
 
 Bomet County
-Bungoma County
-Busia County
+
+
 Marakwet District
 Embu County
 Garissa County
-Homa Bay County
+
 Isiolo County
-Kajiado County
+
 Kakamega County
 Kericho County
-Kiambu County
-Kilifi County
+
+
 Kirinyaga County
 Kisii County
 Kisumu County
-Kitui County
-Kwale County
 
 
-Machakos County
+
+
+
 Makueni County
 Mandera County
-Marsabit County
-Meru County
-Migori County
-Mombasa County
-Muranga County
+
+
+
+
+Murang'a
 Nakuru County
 
-Narok County
+
 Nyamira county
 Nyandarua County
 Nyeri County
-Samburu County
-Siaya County
+
+
 Taita–Taveta County
 Tana River County
 Tharaka Nithi County
 Trans-Nzoia county
 Turkana County
 Uasin Gishu County
-Vihiga County
-Wajir County
-West Pokot County
-Bishkek
-Chuy Region
-Jalal-Abad Region
-Naryn Region
-Talas Region
 
+Wajir County
+
+Bishkek
+Chuy
+Jalal-Abad
+Naryn
+
+Issyk-Kul
 Osh Region
 
 
@@ -1590,7 +1590,7 @@ Kampong Speu Province
 
 
 
-Oddar Meanchey Province
+Oddar Meanchey
 
 
 
@@ -1619,12 +1619,12 @@ Chagang
 
 South Hwanghae
 North Hwanghae
+Kangwon
 
-North Pyongan Province
 
-Ryanggang Province
 
-South P’yŏngan Province
+
+
 North Hamgyong
 
 
@@ -1659,39 +1659,39 @@ Mubārak al Kabīr
 
 Almaty Region
 
-Aqmola
+Akmola
 Aktobe
 
-Atyrau Oblisi
+Atyrau
 
 
 Mangystau
-Turkistan Oblast
 
-Karaganda Region
-
-Zhetysu Region
-
+Pavlodar
+Karaganda
+Abai
+Jetisu
+Ulytau
 Kostanay
 Kyzylorda
 
 
 
 Zhambyl
-Attapeu Province
-Champasak Province
-Hūaphan
-Udomsai
-Sainyabūlī
-Xiangkhouang Province
-Khammouane Province
-Lūang Namthā
+Attapeu
 
+Houaphanh
+Udomsai
+Sainyabuli
+
+Khammouane
+Luang Namtha
+Luang Prabang
 Phongsaly Province
-Salavan Province
-Savannakhet Province
-Bokeo Province
-Bolikhamsai Province
+
+Savannakhet
+Bokeo
+Bolikhamsai
 
 Sekong
 
@@ -1733,8 +1733,12 @@ Uva Province
 
 
 
-
+Bong
 Nimba
+Sinoe
+
+Grand Cape Mount
+Maryland
 
 
 
@@ -1742,12 +1746,8 @@ Nimba
 
 
 
-
-
-
-
-
-
+Gbarpolu
+River Gee
 Berea District
 Butha-Buthe District
 
@@ -1759,25 +1759,25 @@ Qacha's Nek District
 Quthing District
 Thaba-Tseka District
 
+Kaunas
+Klaipėda
+Marijampolė
+
+Šiauliai
+
+Telšiai
+Utena
 
 
 
 
 
 
-Telšiai County
 
 
 
 
-
-
-
-
-
-
-
-Aizkraukle Municipality
+Aizkraukle
 Alūksne Municipality
 Balvi Municipality
 Bauska Municipality
@@ -1794,7 +1794,7 @@ Kuldīga Municipality
 Liepaja
 Limbaži Municipality
 Ludza Municipality
-Madona Municipality
+Madona
 Ogre
 Preiļi Municipality
 
@@ -1812,41 +1812,41 @@ Ventspils Municipality
 Līvāni
 Mārupe
 Olaine
-Augšdaugava Municipality
+Augšdaugava
 Ropaži Municipality
 Salaspils Municipality
 Saulkrasti Municipality
 Sigulda Municipality
 Smiltene Municipality
-South Kurzeme Municipality
+South Kurzeme
 Varakļāni Municipality
 Al Jabal al Akhdar
 
 
 
 An Nuqat al Khams
-Az Zawiyah
+Zawiya
 Banghazi
 
 Ghat
-Misratah
+Misrata
 Murzuq District
 Nalut
 Sabha District
 
 
 Wadi ash Shati'
-Al Butnan
+Butnan
 
 Al Jafarah
-
+Murqub
 Al Wahat
 Wadi al Hayat
+Tangier-Tetouan-Al Hoceima
+
+Fez-Meknes
 
 
-Fes-Meknes
-
-Beni Mellal-Khenifra
 
 
 
@@ -1857,8 +1857,8 @@ Laayoune-Sakia El Hamra
 Municipality of Monaco
 
 Chișinău Municipality
+Transnistria
 
-Anenii Noi District
 Bălți
 Basarabeasca District
 Bender Municipality
@@ -1866,7 +1866,7 @@ Briceni District
 Cahul
 Cantemir District
 Călărași District
-Căușeni District
+Căușeni
 Cimișlia District
 Criuleni District
 Dondușeni District
@@ -1874,7 +1874,7 @@ Drochia
 Dubăsari District
 
 Fălești
-
+Florești
 
 Hîncești District
 Ialoveni District
@@ -1907,7 +1907,7 @@ Nikšić Municipality
 Plav Municipality
 Pljevlja Municipality
 Plužine Municipality
-Podgorica Capital City
+
 Rožaje Municipality
 Šavnik Municipality
 Tivat Municipality
@@ -1921,12 +1921,12 @@ Analamanga
 Vakinankaratra
 Itasy
 Bongolava
-Upper Matsiatra
+Haute Matsiatra
 Amoron'i Mania
 Ihorombe
 Atsimo-Atsinanana
-
-
+Fitovinany
+Vatovavy
 Atsinanana
 Analanjirofo
 Alaotra-Mangoro
@@ -1936,8 +1936,11 @@ Betsiboka
 Melaky
 Atsimo-Andrefana
 Androy
-Anôsy
+Anosy
 Menabe
+Diana
+Sava
+Ailinglaplap
 
 
 
@@ -1951,16 +1954,13 @@ Menabe
 
 
 
+Maloelap
 
 
 
 
 
-
-
-
-
-
+Ujae
 
 
 
@@ -2009,7 +2009,7 @@ Sveti Nikole Municipality
 
 Vevchani
 
-Vrapchishte
+Vrapčište
 
 Zhelino
 
@@ -2041,7 +2041,7 @@ Mopti
 Ségou
 Sikasso
 Koulikoro
-Tombouctou
+Timbuktu
 Gao
 Kidal
 Taoudénit
@@ -2049,40 +2049,40 @@ Taoudénit
 Rakhine
 
 Ayeyarwady
-
-
-
-
-
-
-
+Kachin
+Kayin
+Kayah
+Mandalay
+Sagaing
+Shan
+Tanintharyi
 Mon
 Magway
-
+Bago
 Yangon
 
-Arkhangai Province
+Arkhangai
 Bayankhongor
-
-East Aimak
-
-Middle Govĭ
-Zavkhan Province
-Govi-Altai Province
-Khentii Province
-Khovd Province
-Khövsgöl Province
-Ömnögovĭ
-Övörhangay
-Selenge Province
-Sükhbaatar Province
-Central Aimak
-Uvs Province
+Bayan-Ölgii
+Dornod
+Dornogovi
+Dundgovi
+Zavkhan
+Govi-Altai
+Khentii
+Khovd
+Khövsgöl
+Ömnögovi
+Övörkhangai
+Selenge
+Sükhbaatar
+Töv
+Uvs
 Ulaanbaatar
 
-Darkhan-Uul Province
+Darkhan-Uul
 Govisümber Province
-Orkhon Province
+Orkhon
 Our Lady of Carmo
 Saint Francis Xavier
 Northern Islands
@@ -2090,7 +2090,7 @@ Rota
 Saipan
 Tinian
 
-Hodh Ech Chargi
+Hodh Ech Chargui
 Hodh El Gharbi
 
 
@@ -2182,25 +2182,25 @@ Rivière Noire District
 
 
 
-
-Laamu Atoll
+Addu
+Laamu
 Alif Dhaal Atoll
 Northern Ari Atoll
 Baa Atoll
 Dhaalu Atoll
-Faafu Atoll
-Gaafu Alif Atoll
+Faafu
+Gaafu Alif
 Gaafu Dhaalu Atoll
 Haa Alif Atoll
 Haa Dhaalu Atoll
-
+Kaafu
 Faadhippolhu Atoll
 Meemu Atoll
 Gnyaviyani Atoll
 
 Raa Atoll
 Shaviyani Atoll
-Thaa Atoll
+Thaa
 Vaavu Atoll
 
 
@@ -2253,29 +2253,29 @@ Penang
 Federal Territory of Labuan
 
 
-
-
-
+Cabo Delgado
+Gaza
+Inhambane
 
 Sofala
 
+Niassa
 
-
-Zambezia Province
-
+Zambezia
+Manica
 Maputo
 Khomas Region
 
 Erongo Region
-Hardap Region
-Karas Region
-Kunene Region
+
+
+
 Ohangwena Region
-Omaheke Region
+
 Omusati Region
 Oshana Region
-Oshikoto Region
-Otjozondjupa Region
+
+
 Kavango East
 Kavango West
 North Province
@@ -2283,66 +2283,66 @@ South Province
 Loyalty Islands
 
 
+Dosso
 
-Maradi Region
-Tahoua Region
-Zinder Region
-Niamey Region
-Tillabéri Region
+
+
+
+Tillabéri
 Lagos
-FCT
 
+Ogun
+Akwa Ibom
 
-
-
-
+Kaduna
+Katsina
 Anambra
-
-
-
-
-
-
-
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
 Adamawa
 Delta
-Edo State
 
+Jigawa
 Kebbi
-
-
-
-
-
+Kogi
+Osun
+Taraba
+Yobe
+Abia
 Bauchi
 
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
 
-
-
-
-
-
-
-
-
-
-Boaco Department
-Carazo Department
-Chinandega Department
-Chontales Department
-Estelí Department
-Granada Department
+Ekiti
+Gombe
+Nasarawa
+Zamfara
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelí
+Granada
 Jinotega Department
-León Department
+León
 Madriz Department
 Managua Department
 Masaya Department
 Matagalpa Department
-Nueva Segovia Department
-Río San Juan Department
-Rivas Department
-North Caribbean Coast Autonomous Region
-South Caribbean Coast Autonomous Region
+Nueva Segovia
+Río San Juan
+Rivas
+
+
 Drenthe
 Friesland
 Gelderland
@@ -2370,13 +2370,13 @@ Vestfold
 
 
 
-Koshi Province
-Madhesh Province
 
 
-
-Karnali Pradesh
-
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 
 
 
@@ -2396,57 +2396,57 @@ Nelson Region
 Northland Region
 
 
-Taranaki Region
+
 Waikato Region
-Wellington Region
+
 
 Tasman District
 Ad Dakhiliyah
-
-Al Wusta Governorate
-Ash Sharqiyah South Governorate
-Muscat Governorate
+South Al Batinah
+Al Wusta
+South Ash Sharqiyah
+Muscat
 Musandam Governorate
 Dhofar
-Ad Dhahirah Governorate
+Ad Dhahirah
 Al Buraimi
-
-
+North Al Batinah
+North Ash Sharqiyah
 Bocas del Toro Province
-Chiriquí Province
-Coclé Province
-Colón Province
-Darién Province
+Chiriquí
+Coclé
+Colón
+Darién
 Herrera Province
-Los Santos Province
-Panamá Province
+Los Santos
+Panamá
 
-Veraguas Province
+Veraguas
 Embera
-Ngöbe-Buglé Comarca
-Panamá Oeste Province
+
+
 Amazonas
 Ancash
-Apurímac Department
+Apurímac
 Arequipa
 Ayacucho
-Cajamarca Department
+Cajamarca
 Callao Region
-Cuzco Department
+Cusco
 Huancavelica
-Huánuco Department
+Huánuco
 Ica
-Junín Region
+Junín
 La Libertad
 Lambayeque
-Lima region
+Lima Region
 Loreto
 Madre de Dios
-Moquegua Department
-Pasco Region
+Moquegua
+Pasco
 Piura
 Puno
-San Martín Department
+San Martín
 Tacna
 Tumbes
 Ucayali
@@ -2458,22 +2458,22 @@ Marquesas Islands
 Austral Islands
 
 
-
-Oro Province
-
+Milne Bay
+Oro
+Southern Highlands
 
 Autonomous Region of Bougainville
+Chimbu
+Eastern Highlands
+
+East Sepik
+Madang
+
+Morobe
 
 
-
-
-
-
-
-
-
-
-Sandaun Province
+West New Britain
+Sandaun
 
 National Capital
 Hela Province
@@ -2481,43 +2481,43 @@ Jiwaka Province
 
 
 
-Bicol Region
-
-
-Region VIII
-
-
-Davao Region
 
 
 
+
+
+
+
+
+
+Bangsamoro
 Cordillera
 
 
+Metro Manila
 
-Balochistan Province
 Khyber Pakhtunkhwa
+Punjab
 
-Sindh Province
 Azad Kashmir
 
 
+Lower Silesia
+Kuyavia-Pomerania
+Łódź
+Lublin
+Lubusz
+Lesser Poland
+Mazovia
 
-Kujawsko-Pomorskie Voivodship
-
-
-Lubusz Voivodship
-
-
-
-Subcarpathian Voivodeship
-Podlasie Voivodship
-
-
-Świętokrzyskie Voivodship
-
-
-
+Subcarpathia
+Podlaskie
+Pomerania
+Silesia
+Świętokrzyskie
+Warmia-Masuria
+Greater Poland
+West Pomerania
 
 
 
@@ -2601,23 +2601,23 @@ Yauco
 
 
 Aveiro District
-Beja District
+Beja
 Braga District
-Braganza District
-Castelo Branco District
+Bragança
+Castelo Branco
 Coimbra District
-Évora District
-Faro District
+Évora
+Faro
 
 Guarda District
-Leiria District
-Lisbon District
-Portalegre District
-Porto District
-Santarém District
-Setúbal District
+Leiria
+Lisbon
+Portalegre
+Porto
+Santarém
+Setúbal
 Viana do Castelo District
-Vila Real District
+Vila Real
 Viseu District
 
 Aimeliik
@@ -2636,24 +2636,24 @@ Ngeremlengui
 Ngiwal
 Peleliu
 Sonsorol
-Alto Paraná Department
-Amambay Department
-Caaguazú Department
+Alto Paraná
+Amambay
+Caaguazú
 Caazapá
 Central Department
-Concepción Department
-Cordillera Department
-Guairá Department
+Concepción
+Cordillera
+Guairá
 Itapúa
-Misiones Department
-Ñeembucú Department
-Paraguarí Department
+Misiones
+Ñeembucú
+Paraguarí
 Presidente Hayes
-San Pedro Department
+San Pedro
 Canindeyú
 Asuncion
 Alto Paraguay
-Boquerón Department
+Boquerón
 Baladiyat ad Dawhah
 Al Khor
 Baladiyat ar Rayyan
@@ -2663,153 +2663,153 @@ Umm Salal
 Al Daayen
 
 Reunion
-Alba County
-Arad County
-Arges
-Bacău County
-Bihor County
+
+
+Argeș
+
+
 Bistrița-Năsăud County
-Botoșani County
-Brăila County
-Brașov County
+Botoșani
+
+Brașov
 Bucharest
-Buzău County
-Caraș-Severin County
-Cluj County
-Constanța County
-Covasna County
-Dâmbovița County
-Dolj County
-Galați County
-Gorj County
+
+Caraș-Severin
+
+
+
+Dâmbovița
+
+Galați
+
 Harghita County
-Hunedoara County
-Ialomița County
-Iași County
-Maramureş County
+
+Ialomița
+Iași
+Maramureș
 Mehedinți County
-Mureș County
-Neamț County
-Olt County
+Mureș
+Neamț
 
-Sălaj County
+
+
 Satu Mare County
-Sibiu County
 
-Teleorman County
-Timiș County
-Tulcea County
-Vaslui County
-Vâlcea County
 
-Călărași County
-Giurgiu County
+
+Timiș
+
+
+
+
+Călărași
+
 
 
 Vojvodina
-Adygeya Republic
+Adygea
 Altai Republic
 Altai Krai
+Amur
+Arkhangelsk
+Astrakhan
 
-Arkhangelskaya oblast
-
-Bashkortostan Republic
-
-
-Buryatiya Republic
+Belgorod
+Bryansk
+Buryatia
 Chechnya
-
+Chelyabinsk
 Chukotka
-Chuvash Republic
+Chuvashia
 
-Ingushetiya Republic
+Ingushetia
+Irkutsk
+Ivanovo
+Kabardino-Balkaria
+Kaliningrad
+Kalmykia
+Kaluga
+Karachay-Cherkessia
+Karelia
+Kemerovo
+Khabarovsk
+Khakassia
+Khanty-Mansi
+Kirov
 
-
-Kabardino-Balkariya Republic
-
-Kalmykiya Republic
-
-Karachayevo-Cherkesiya Republic
-Republic of Karelia
-
-Khabarovsk Krai
-Khakasiya Republic
-Khanty-Mansia
-
-Komi Republic
-
-Krasnodar Krai
-
-
-Leningradskaya Oblast'
-
-
-Mariy-El Republic
-Mordoviya Republic
+Kostroma
+Krasnodar
+Kurgan
+Kursk
+Leningrad
+Lipetsk
+Magadan
+Mari El
+Mordovia
 
 Moscow
-
-Nenets Autonomous Okrug
-
-
-
-
-
-Oryol oblast
-
-Primorskiy (Maritime) Kray
-
-
-
+Murmansk
+Nenets
+Nizhny Novgorod
+Novgorod
+Novosibirsk
+Omsk
+Orenburg
+Oryol
+Penza
+Primorsky Krai
+Pskov
+Rostov
+Ryazan
 Sakha
-
-
+Sakhalin
+Samara
 St. Petersburg
-Saratov Oblast
+Saratov
 North Ossetia–Alania
+Smolensk
+Stavropol
+Sverdlovsk
+Tambov
 
-
-
-
-Tatarstan Republic
-
-
-
-
-Republic of Tyva
-Udmurtiya Republic
-
-Vladimir Oblast
-
-
-
+Tomsk
+Tula
+Tver
+Tyumen
+Tuva
+Udmurtia
+Ulyanovsk
+Vladimir
+Volgograd
+Vologda
+Voronezh
 Yamalo-Nenets
-
+Yaroslavl
 Jewish Autonomous Oblast
-
-Krasnoyarsk Krai
+Perm
+Krasnoyarsk
 Kamchatka
-Zabaykalskiy (Transbaikal) Kray
+Zabaykalsky Krai
 
 Kigali
 
 
 
+Al Bahah
+Medina
 
+Al-Qassim
+Riyadh
+Asir
+Hail
+Mecca
+Northern Borders
+Najran
+Jazan
+Tabuk
+Al Jawf
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+Guadalcanal
 
 
 
@@ -2832,45 +2832,45 @@ La Digue and Inner Islands
 La Rivière Anglaise
 
 
-Khartoum State
 
-Al Jazirah
-Al Qaḑārif
+
+Gezira
+Gedaref
 
 
 Northern State
-Western Darfur
-Southern Darfur
-Southern Kordofan
+
+
+
 Kassala
 
-Northern Darfur
 
 
-Eastern Darfur
+
+
 Central Darfur
 West Kordofan
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Blekinge
+Gävleborg
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanland
+Uppsala
+Värmland
+Västerbotten
+Västernorrland
+Västmanland
+Stockholm
+Skåne
+Västra Götaland
 
 
 
@@ -3091,7 +3091,7 @@ Municipality of Ankaran
 Banská Bystrica Region
 Bratislava Region
 Košice Region
-Nitra Region
+
 Prešov Region
 Trenčín Region
 Trnava Region
@@ -3111,18 +3111,18 @@ San Marino
 Montegiardino
 
 
-Diourbel Region
+
 
 Thies
 
 
-Kolda Region
+
 
 
 
 
 Kaffrine
-Kedougou
+Kédougou
 Sédhiou
 Bakool
 Banaadir
@@ -3130,13 +3130,13 @@ Bari
 Bay
 Galguduud
 Gedo
-Hiiraan
+Hiran
 Middle Juba
 Lower Juba
 Mudug
 Sanaag
-Middle Shabele
-Lower Shabeelle
+Middle Shabelle
+Lower Shabelle
 Nugaal
 Togdheer
 Woqooyi Galbeed
@@ -3156,67 +3156,67 @@ Central Equatoria
 
 
 
-Northern Bahr al Ghazal
+
 
 
 Warrap
-Western Bahr al Ghazal
+Western Bahr el Ghazal
 
 
 São Tomé Island
 Ahuachapan
-Cabanas
+Cabañas
 Chalatenango Department
-Cuscatlan
+Cuscatlán
 La Libertad Department
 La Paz Department
 La Union
 Morazan
 San Miguel Department
 San Salvador Department
-Santa Ana Department
-San Vicente Department
+Santa Ana
+San Vicente
 Sonsonate Department
 Usulutan
+Al-Hasakah
 
 
-
-Raqqa Governorate
+Raqqa
 Suwayda Governorate
-
-
+Daraa
+Deir ez-Zor
 Rif-dimashq Governorate
-
-
-
-
+Aleppo
+Hama
+Homs
+Idlib
 
 
 Hhohho Region
 Lubombo Region
 Manzini Region
 Shiselweni
+Batha
+Wadi Fira
+Guéra
+Kanem
+
+Logone Occidental
+Logone Oriental
+Ouaddaï
+Salamat
+Tandjilé
+Chari-Baguirmi
+Mayo-Kebbi Est
+Moyen-Chari
 
 
-Guéra Region
-
-
-
-
-Ouadaï Region
-
-Tandjilé Region
-
-Mayo-Kebbi Est Region
-
-Hadjer-Lamis Region
-Mandoul Region
-Mayo-Kebbi Ouest Region
+Mayo-Kebbi Ouest
 N’Djaména Region
-Barh el Gazel Region
+Barh El Gazel
 
-Sila Region
 
+Tibesti
 Ennedi-Est Region
 Ennedi-Ouest Region
 Saint Paul and Amsterdam
@@ -3251,7 +3251,7 @@ Maha Sarakham
 Roi Et
 Chaiyaphum
 Nakhon Ratchasima
-Buriram Province
+Buriram
 Surin
 Si Sa Ket
 Narathiwat
@@ -3268,7 +3268,7 @@ Phayao
 Samut Prakan
 Nakhon Nayok
 Chachoengsao
-Chon Buri
+Chonburi
 Rayong
 Chanthaburi
 Trat
@@ -3281,7 +3281,7 @@ Samut Sakhon
 Phetchaburi
 Prachuap Khiri Khan
 Chumphon
-Ranong province
+Ranong
 Surat Thani
 Phang Nga
 Phuket
@@ -3304,10 +3304,10 @@ Nong Bua Lamphu
 Sa Kaeo
 Bueng Kan
 
-Khatlon Province
+Khatlon
 Sughd
 
-Region of Republican Subordination
+
 
 
 
@@ -3326,20 +3326,20 @@ Lautém
 
 
 
-Dasoguz
+Dashoguz
 
 
 
 Kasserine Governorate
 Kairouan
 Jendouba Governorate
-Kef Governorate
+Kef
 Mahdia Governorate
 Monastir Governorate
 Béja Governorate
 Bizerte Governorate
 Nabeul Governorate
-Siliana Governorate
+Siliana
 Sousse Governorate
 Ben Arous Governorate
 Medenine Governorate
@@ -3359,87 +3359,87 @@ Haapai
 Vavau
 ʻEua
 
-Adıyaman Province
-Afyonkarahisar Province
-Ağrı Province
-Amasya Province
-Antalya Province
-Artvin Province
-Aydın Province
-Balıkesir Province
-Bilecik Province
-Bingöl Province
-Bitlis Province
-Bolu Province
-Burdur Province
-Bursa Province
-Çanakkale Province
-Çorum Province
-Denizli Province
-Diyarbakır Province
-Edirne Province
-Elazığ
-Erzincan Province
-Erzurum Province
-Eskişehir Province
-Giresun Province
-Hatay Province
-Mersin Province
-Isparta Province
-Istanbul
-İzmir Province
-Kastamonu Province
-Kayseri Province
-Kırklareli Province
-Kırşehir Province
-Kocaeli Province
-Kütahya Province
-Malatya Province
-Manisa Province
-Kahramanmaraş Province
-Muğla Province
-Muş Province
-Nevşehir Province
 
-Rize Province
-Sakarya Province
-Samsun Province
-Sinop Province
-Sivas Province
-Tekirdağ Province
-Tokat Province
-Trabzon Province
-Tunceli Province
-Şanlıurfa Province
-Uşak Province
-Van Province
-Yozgat Province
-Ankara Province
-Gümüşhane Province
-Hakkâri Province
-Konya Province
-Mardin Province
-Niğde Province
-Siirt Province
-Aksaray Province
-Batman Province
-Bayburt Province
-Karaman Province
-Kırıkkale Province
-Şırnak Province
-Adana Province
-Çankırı Province
-Gaziantep Province
-Kars Province
-Zonguldak Province
-Ardahan Province
-Bartın Province
-Iğdır Province
-Karabük Province
-Kilis Province
-Osmaniye Province
-Yalova Province
-Düzce Province
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Elazığ
+
+
+
+
+
+
+
+Istanbul
+Izmir
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hakkâri
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Borough of Arima
 
 
@@ -3467,7 +3467,7 @@ Fujian
 
 
 
-
+Pwani
 Dodoma
 Iringa
 Kigoma
@@ -3497,34 +3497,34 @@ Geita
 Katavi
 Njombe
 Simiyu
-Songwe Region
 
-
-
-
-Donetsk Oblast
-
-
-
-
-
-
+Cherkasy
+Chernihiv
+Chernivtsi
+Dnipropetrovsk
+Donetsk
+Ivano-Frankivsk
+Kharkiv
+Kherson
+Khmelnytskyi
+Kirovohrad
+Crimea
 Kyiv City
 
-Luhansk Oblast
-Lviv Oblast
-Mykolaiv Oblast
-Odesa Oblast
-
-
+Luhansk
+Lviv
+Mykolaiv
+Odesa
+Poltava
+Rivne
 Sevastopol City
 Sumy
-
-Vinnytsia Oblast
-Volyn Oblast
-
-Zaporizhzhia Oblast
-
+Ternopil
+Vinnytsia
+Volyn
+Zakarpattia
+Zaporizhzhia
+Zhytomyr
 
 
 
@@ -3587,39 +3587,39 @@ Wake Island
 
 
 
-Artigas Department
-Canelones Department
-Cerro Largo Department
-Colonia Department
-Durazno Department
-Flores Department
-Florida Department
-Lavalleja Department
-Maldonado Department
+Artigas
+Canelones
+Cerro Largo
+Colonia
+Durazno
+Flores
+Florida
+Lavalleja
+Maldonado
 Montevideo Department
-Paysandú Department
-Río Negro Department
-Rivera Department
-Rocha Department
-Salto Department
-San José Department
-Soriano Department
-Tacuarembó Department
-Treinta y Tres Department
-
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
+San José
+Soriano
+Tacuarembó
+Treinta y Tres
+Andijan
 Bukhara
 Fergana
 
 Namangan
+Navoi
+Kashkadarya
 
-Qashqadaryo
-
-
-
-
-
+Samarkand
+Surkhandarya
 
 
+Jizzakh
+Syrdarya
 Charlotte Parish
 Saint Andrew Parish
 Saint David Parish
@@ -3645,12 +3645,12 @@ Nueva Esparta
 Portuguesa
 Sucre
 Táchira
-
+Trujillo
 Yaracuy
 Zulia
 Federal Dependencies
 Distrito Federal
-La Guaira state
+La Guaira
 Saint Croix District
 Saint John
 
@@ -3659,34 +3659,34 @@ Cao Bằng Province
 
 Điện Biên Province
 Lai Châu Province
-Sơn La Province
+Son La
 
 
-Lạng Sơn Province
-Quảng Ninh
+Lang Son
+Quang Ninh
 
 
+Haiphong
 
-Hưng Yên Province
 
-Thanh Hóa Province
-Nghệ An Province
+Thanh Hoa
+Nghe An
 Hà Tĩnh Province
 
-Thừa Thiên Huế Province
+Hue
+Da Nang
 
 
 
 
 
 
+Ho Chi Minh City
 
 
 
 
-
-
-
+Can Tho
 
 
 Sanma
@@ -3715,26 +3715,26 @@ Satupa'itea
 Pec
 Pristina Districte
 
-Abyan Governorate
+Abyan
 Aden
-Al Mahrah Governorate
-Muhafazat Hadramaout
+
+Hadhramaut
 
 Al Hudaydah Governorate
-Al Mahwit Governorate
-Dhamār
-Ma’rib
-Şa‘dah
+Al Mahwit
+Dhamar
+Marib
+Saada
 Sanaa Governorate
 Aḑ Ḑāli‘
 Omran
-
+Al Bayda
 Al Jawf
 Ḩajjah
-Ibb Governorate
+
 Laḩij
 Ta‘izz
-Amanat Alasimah
+Sanaa City
 Raymah
 Soqatra Governorate
 
@@ -3766,20 +3766,20 @@ Soqatra Governorate
 
 
 
+Luapula
 
 
-Northwestern Province
 
 Copperbelt
-
+Lusaka
 Muchinga
 Manicaland
 
 Mashonaland Central
-
+Mashonaland East
 Mashonaland West
 Matabeleland North
-
+Matabeleland South
 
 Bulawayo
 Harare

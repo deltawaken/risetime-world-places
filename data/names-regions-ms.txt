@@ -15,37 +15,37 @@ Sharjah
 Umm Al Quwain
 Badakhshan
 Badghis
-Wilayah Baghlan
-Wilayah Bamiyan
-Wilayah Farah
-Wilayah Faryab
+Baghlan
+Bamiyan
+Farah
+Faryab
 Ghazni
 Ghor
 
 Herat
-Wilayah Kabul
-Wilayah Kapisa
-Wilayah Logar
+Kabul
+Kapisa
+Logar
 Wilayah Nangarhar
-Nimroz
-Wilayah Kandahar
-Kunduz Province
-Wilayah Takhar
+Nimruz
+Kandahar
+
+Takhar
 Wilayah Maidan Wardak
-Wilayah Zabul
+Zabul
 Paktika
-Wilayah Balkh
-Wilayah Jowzjan
-Wilayah Samangan
-Wilayah Sar-e Pol
+
+Jowzjan
+Samangan
+Sar-e Pol
 Wilayah Kunar
 Wilayah Laghman
 Paktia
 Khost
-Nurestan
-Urozgan
+Nuristan
+Uruzgan
 Parwan
-Wilayah Daykundi
+Daykundi
 Wilayah Panjshir
 
 Paroki Saint George
@@ -87,61 +87,61 @@ Wilayah Armavir
 
 
 
-Wilayah Syunik
+
 Wilayah Tavush
 
 
-Benguela Province
-Bie
 
+Bié
 
+Cuanza Norte
 Cuanza Sul
+Cunene
 
-Huambo Province
-Huila
+Huíla
+Malanje
+Namibe
 
+Uíge
 
-Moxico Province
-Uíge Province
-Zaire Province
-Daerah Lunda Norte
-Daerah Lunda Sul
+Lunda Norte
+Lunda Sul
+Bengo
+Luanda
+Cubango
+Cuando
 
-Wilayah Luanda
-
-
-
-Provinsi Buenos Aires
-Wilayah Catamarca
-Wilayah Chaco
-Wilayah Chubut
-Wilayah Córdoba
-Wilayah Corrientes
-Buenos Aires F.D.
-Wilayah Entre Ríos
-Wilayah Formosa
-Wilayah Jujuy
-Wilayah La Pampa
-
-Wilayah Mendoza
-Wilayah Misiones
-Wilayah Neuquén
-Wilayah Río Negro
-Wilayah Salta
-Wilayah San Juan
+Wilayah Buenos Aires
+Catamarca
+Chaco
+Chubut
+Córdoba
+Corrientes
+Bandar Raya Buenos Aires
+Entre Ríos
+Formosa
+Jujuy
+La Pampa
+La Rioja
+Mendoza
+Misiones
+Neuquén
+Río Negro
+Salta
+San Juan
 San Luis
-Wilayah Santa Cruz
-Wilayah Santa Fe
-Wilayah Santiago del Estero
-Wilayah Tierra del Fuego
-Wilayah Tucumán
+Santa Cruz
+Santa Fe
+Santiago del Estero
+Tierra del Fuego
+Tucumán
 
 
 Pulau Bunga Mawar
 
 
 
-
+Carinthia
 
 
 
@@ -241,30 +241,30 @@ Kariah Christ Church
 
 
 
+Dhaka
+Khulna
 
 
-Bahagian Rajshahi
-Daerah Chittagong
 Bahagian Barisal
-Bahagian Sylhet
+Sylhet
 Bahagian Rangpur
-
+Mymensingh
 Brussels
 
 Walonia
 Boucle du Mouhoun
-Rantau Cascades
+Cascades
 Pusat
-Pusat-Timur
-Pusat-Utara
-Pusat-Barat
-Pusat-Selatan
-Timur
+Wilayah Tengah-Timur
+Wilayah Tengah-Utara
+Wilayah Tengah-Barat
+Wilayah Tengah-Selatan
+Wilayah Timur
 Hauts-Bassins
-Utara
+Wilayah Utara
 
 
-Selatan-Barat
+Wilayah Barat Daya
 
 
 Dobrich
@@ -303,7 +303,7 @@ Utara
 
 
 
-
+Kirundo
 
 
 
@@ -312,15 +312,15 @@ Wilayah Rutana
 
 
 Rumonge
-Alibori Department
+
+Atakora
+Atlantique
+Borgou
 
 
 
-
-
-Donga Department
 Littoral Department
-Mono Department
+
 Oueme Department
 Jabatan Plateau
 
@@ -335,11 +335,11 @@ Daerah Tutong
 Chuquisaca
 Cochabamba
 Beni
-La Paz Department
+La Paz
 Oruro
 Pando
-Potosi
-Santa Cruz Department
+Potosí
+Santa Cruz
 Tarija
 
 
@@ -396,7 +396,7 @@ Hope Town
 
 North Abaco
 North Andros
-North Eleuthera
+Eleuthera Utara
 
 South Abaco
 
@@ -423,14 +423,14 @@ Trongsa District
 Wangdue Phodrang District
 
 Trashiyangtse District
-
+Daerah Tengah
 
 
 
 
 Timur Laut
 Tenggara
-
+Daerah Selatan
 North-West District
 
 
@@ -438,20 +438,20 @@ North-West District
 
 
 
-
+Sowa
 Brest
-Wilayah Gomel
-Grodnenskaya
+Gomel
+Grodno
 Minsk
-Minsk Region
+Wilayah Minsk
 Mogilev
-Daerah Vitebsk
+Vitebsk
 Daerah Belize
 
 
+Orange Walk
 
-
-
+Toledo
 
 
 
@@ -465,17 +465,17 @@ Quebec
 
 Wilayah Barat Laut
 
-Equateur
+Équateur
 Kasai Timur
 Kinshasa
-Bas-Congo
+Kongo Tengah
 Maniema
-Nord-Kivu
-Sud-Kivu
-Bas-Uele
+Kivu Utara
+Kivu Selatan
+Bas-Uélé
 Haut-Katanga
 Haut-Lomami
-Haut-Uele
+Haut-Uélé
 
 Kasai
 
@@ -491,37 +491,37 @@ Sud-Ubangi
 Tanganyika
 
 
-Bamingui-Bangoran Prefecture
-Basse-Kotto Prefecture
-Haute-Kotto Prefecture
-Mambere-Kadei
-Wilayah Haut-Mbomou
-Kemo Prefecture
-Wilayah Lobaye
-Mbomou Prefecture
-Nana-Mambere Prefecture
-Ouaka Prefecture
-Ouham Prefecture
-Ouham-Pende Prefecture
-Wilayah Vakaga
+
+
+
+
+
+Kémo
+
+
+Nana-Mambéré
+
+
+Ouham-Pendé
+
 Nana-Grebizi
-Sangha-Mbaere Economic Prefecture
-Ombella-M'Poko Prefecture
+Sangha-Mbaéré
+Ombella-M'Poko
 Bangui
 
 
 
 Bouenza
-Kouilou Department
-Jabatan Lekoumou
-Likouala Department
-Niari Department
-Plateaux Department
-Sangha Department
-Pool Department
+Kouilou
+
+
+Niari
+
+
+
 Brazzaville
-Wilayah Cuvette
-Cuvette-Ouest Department
+
+
 
 Aargau
 Appenzell Innerrhoden
@@ -549,18 +549,6 @@ Vaud
 Valais
 Zug
 Zurich
-Bas-Sassandra District
-Denguele District
-Pergunungan
-Daerah Lacs
-Daerah Lagunes
-Savanes District
-Vallee du Bandama District
-Daerah Zanzan
-Daerah Otonom Abidjan
-Daerah Komoe
-Goh-Djiboua
-Sassandra-Marahoue
 
 
 
@@ -574,32 +562,44 @@ Sassandra-Marahoue
 
 
 
-Valparaiso
-Aysen
+
+
+
+
+
+
+
+
+
+
+
+
+Valparaíso
+Aysén
 Antofagasta
-Araucania
+Araucanía
 Atacama
-Biobio
-Coquimbo Region
-Libertador General Bernardo O'Higgins Region
-Region of Magallanes
-Wilayah Maule
-Santiago Metropolitan Region
-Los Lagos Region
-Tarapaca Region
-Region Arica y Parinacota
-Los Rios Region
-Nuble
-East
+Biobío
+Coquimbo
+O'Higgins
+Magallanes
+Maule
+Metropolitan Santiago
+Los Lagos
+Tarapacá
+Arica y Parinacota
+Los Ríos
+Ñuble
+Wilayah Timur
 Littoral
-Barat Laut
-
-Barat Daya
+Wilayah Barat Laut
+Wilayah Barat
+Wilayah Barat Daya
 Adamawa
-Centre
+Wilayah Tengah
 Far North
-North
-
+Wilayah Utara
+Wilayah Selatan
 
 
 
@@ -631,62 +631,62 @@ Tianjin
 
 
 Chongqing
-Pentadbiran Amazonas
-Pentadbiran Antioquia
-Pentadbiran Arauca
-Atlantiko
-Pentadbiran Caquetá
-Pentadbiran Cauca
-Pentadbiran Cesar
-Jabatan Chocó
-Pentadbiran Córdoba
-Pentadbiran Guaviare
-Pentadbiran Guainía
-Pentadbiran Huila
-Pentadbiran Guajira
-Pentadbiran Meta
-Narino
-Pentadbiran Norte de Santander
-Pentadbiran Putumayo
-Pentadbiran Quindío
-Pentadbiran Risaralda
-San Andres dan Providencia
-Pentadbiran Santander
-Pentadbiran Sucre
-Pentadbiran Tolima
-Pentadbiran Valle del Cauca
-Pentadbiran Vaupés
-Pentadbiran Vichada
-Pentadbiran Casanare
-Pentadbiran Kundinamarka
-Bogota D.C.
-Pentadbiran Bolívar
-Pentadbiran Boyacá
-Pentadbiran Caldas
-Pentadbiran Magdalena
-Alajuela Province
-Wilayah Cartago
-Guanacaste Province
-Wilayah Heredia
-Wilayah Limon
-Puntarenas Province
-San Jose Province
-Pinar del Río Province
-Havana
-Matanzas Province
 
-Camaguey Province
-Ciego de Avila Province
-Cienfuegos Province
-Granma Province
-Wilayah Guantanamo
-Daerah Holguín
-Daerah Las Tunas
-Sancti Spiritus Province
-Santiago de Cuba Province
-Villa Clara Province
-Artemisa Province
-Mayabeque Province
+Antioquia
+Arauca
+Atlántico
+Caquetá
+Cauca
+Cesar
+Chocó
+Córdoba
+Guaviare
+Guainía
+Huila
+La Guajira
+Meta
+Nariño
+Norte de Santander
+Putumayo
+Quindío
+Risaralda
+San Andrés dan Providencia
+Santander
+Sucre
+Tolima
+Valle del Cauca
+Vaupés
+Vichada
+Casanare
+Cundinamarca
+Bogotá D.C.
+Bolívar
+Boyacá
+Caldas
+Magdalena
+Alajuela
+Cartago
+Guanacaste
+Heredia
+Limón
+Puntarenas
+San José
+Pinar del Río
+Havana
+Matanzas
+Isla de la Juventud
+Camagüey
+Ciego de Ávila
+Cienfuegos
+Granma
+Guantánamo
+Holguín
+
+Sancti Spíritus
+Santiago de Cuba
+Villa Clara
+
+Mayabeque
 Boa Vista
 Brava
 Maio
@@ -717,11 +717,11 @@ Daerah Limassol
 Daerah Paphos
 Prague
 Wilayah Moravia Selatan
-Wilayah Bohemia Selatan
+Bohemia Selatan
 Vysocina
-Carlsbad Region
+Karlovy Vary
 Hradec Králové Region
-Liberec Region
+Liberec
 Olomouc Region
 Moravian-Silesian Region
 Pardubice Region
@@ -735,8 +735,8 @@ Zlin
 Hamburg
 Hesse
 Sachsen Hilir
-
-
+Rhine Utara-Westphalia
+Rhineland-Palatinate
 
 
 
@@ -752,9 +752,9 @@ Dikhil Region
 Djibouti
 
 Wilayah Ibu Kota
-
+Denmark Tengah
 Region Nordjylland
-
+Zealand
 Wilayah Syddanmark
 Saint Andrew Parish
 Saint David Parish
@@ -766,17 +766,17 @@ Saint Mark Parish
 Saint Patrick Parish
 Saint Paul Parish
 Saint Peter Parish
-Azua Province
+
 Baoruco Province
-Wilayah Barahona
+
 
 Duarte Province
 Espaillat Province
-Independencia Province
-La Altagracia Province
+
+La Altagracia
 Elias Piña Province
-La Romana Province
-Maria Trinidad Sanchez Province
+
+María Trinidad Sánchez
 Monte Cristi Province
 Pedernales Province
 Puerto Plata Province
@@ -786,29 +786,29 @@ Sanchez Ramirez Province
 San Juan Province
 San Pedro de Macoris
 Wilayah Santiago
-Wilayah Santiago Rodriguez
+
 Valverde Province
-El Seibo Province
+
 Wilayah Hato Mayor
 La Vega Province
 Monseñor Nouel Province
-Monte Plata Province
+
 San Cristobal Province
 Daerah Negara
 Peravia Province
 San Jose de Ocoa Province
 Santo Domingo
 Wilayah Algiers
-Wilayah Batna
+Batna
 Wilayah Constantine
-Medea
+Médéa
 Wilayah Mostaganem
 Wilayah Oran
 Saida
-Wilayah Sétif
+Sétif
 Wilayah Tiaret
 Wilayah Tizi Ouzou
-Wilayah Tlemcen
+Tlemcen
 Bejaia
 Wilayah Biskra
 Wilayah Blida
@@ -816,19 +816,19 @@ Bouira Province
 Wilayah Djelfa
 Wilayah Guelma
 Wilayah Jijel
-Wilayah Laghouat
-Wilayah Mascara
-Wilayah M'Sila
+Laghouat
+Mascara
+M'Sila
 Wilayah Oum El Bouaghi
-Wilayah Sidi Bel Abbès
-Wilayah Skikda
+Sidi Bel Abbès
+Skikda
 Wilayah Tébessa
-Wilayah Adrar
-Wilayah Aïn Defla
+
+Aïn Defla
 Wilayah Aïn Témouchent
 Wilayah Annaba
 Wilayah Béchar
-Wilayah Bordj Bou Arréridj
+Bordj Bou Arréridj
 Boumerdes
 Wilayah Chlef
 Wilayah El Bayadh
@@ -842,7 +842,7 @@ Wilayah Naama
 Wilayah Ouargla
 Relizane Province
 Wilayah Souk Ahras
-Tamanghasset
+Tamanrasset
 Tindouf
 Tipaza
 Wilayah Tissemsilt
@@ -856,56 +856,56 @@ Wilayah Tissemsilt
 
 
 
-Galapagos
-Pentadbiran Azuay
-Bolivar
-Canar
-Pentadbiran Carchi
-Pentadbiran Chimborazo
+Galápagos
+Azuay
+Bolívar
+
+Carchi
+
 Cotopaxi
-Pentadbiran El Oro
-Pentadbiran Esmeraldas
-Pentadbiran Guayas
-Pentadbiran Imbabura
-Pentadbiran Loja
-Los Rios
-Manabi
-Morona-Santiago Province
-Pentadbiran Pastaza
-Pichincha Province
+El Oro
+Esmeraldas
+Guayas
+Imbabura
+Loja
+Los Ríos
+Manabí
+Morona-Santiago
+
+Pichincha
 Pentadbiran Tungurahua
-Zamora-Chinchipe Province
-Sucumbios
-Pentadbiran Napo
-Pentadbiran Orellana
-Santa Elena Province
-Daerah Santo Domingo de los Tsáchilas
-County Harju
-County Hiiu
+Zamora-Chinchipe
+Sucumbíos
+Napo
+
+Santa Elena
+Santo Domingo de los Tsáchilas
+Harju
+Hiiu
 County Ida-Viru
 County Järva
 County Jõgeva
-County Lääne
-County Lääne-Viru
-County Pärnu
+Lääne
+Lääne-Viru
+Pärnu
 County Põlva
 County Rapla
-County Saare
+Saare
 County Tartu
 County Valga
 County Viljandi
 Võru
 Dakahlia Governorate
 Kegabenoran Laut Merah
-
-Fayyum
+Beheira
+Faiyum
 Gharbia Governorate
 Kegabenoran Iskandariah
 
 Kegabenoran Giza
 Monufia Governorate
-Al Minya
-Kegabenoran Kaherah
+Minya
+Kaherah
 Qalyubia Governorate
 Kegabenoran Lembah Baru
 Sharqia
@@ -917,21 +917,21 @@ Port Said Governorate
 
 Kafr el-Sheikh Governorate
 Kegabenoran Matrouh
-Kegabenoran Qena
-Kegabenoran Sohag
+Qena
+Sohag
 Sinai Selatan
 North Sinai Governorate
 
-
-
-
+Anseba
+Debub
+Laut Merah Selatan
 
 
 
 Kepulauan Balear
 
 Madrid
-Wilayah Murcia
+Murcia
 Navarre
 Asturias
 
@@ -939,54 +939,54 @@ Asturias
 
 Kepulauan Canary
 Castile-La Mancha
-Castile-León
+Castile dan León
 Catalonia
 
 
 Negara Basque
-Komuniti Valencia
+Valencia
 
 
 
-
-
-
+Afar
+Amhara
+Benishangul-Gumuz
 Dire Dawa
+Gambela
+
+Oromia
+Somali
+Tigray
+Ethiopia Tengah
+Ethiopia Selatan
+Sidama
+Ethiopia Barat Daya
+
+Finland Barat Daya
 
 
-Oromia Region
 
-
-
-
-
-
-
-Finland Proper
-
-Tavastia Proper
-
-Paijat-Hame
+Päijät-Häme
 
 Karelia Selatan
 Savonia Selatan
-Northern Savonia
-North Karelia
+Savonia Utara
+Karelia Utara
 Finland Tengah
-Southern Ostrobothnia
+Ostrobothnia Selatan
 Ostrobothnia
 Central Ostrobothnia
 Ostrobothnia Utara
 
 
+Bahagian Tengah
+Bahagian Timur
+Bahagian Utara
 
-
-
-
-
+Bahagian Barat
 Kosrae
 Pohnpei State
-Chuuk State
+Chuuk
 Negeri Yap
 Nordoyar
 Eysturoy
@@ -995,27 +995,27 @@ Streymoy
 Suduroy
 Vagar
 
-Centre
-Bourgogne-Franche-Comte
+
+
 Normandia
 
 
 
 
-Aquitaine Baharu
 
-Auvergne-Rhone-Alpes
+
+
 
 Corsica
-Estuaire Province
-Haut-Ogooue Province
-Moyen-Ogooue Province
-Ngouni
-Nyanga Province
-Ogooue-Ivindo Province
-Ogooue-Lolo
-Ogooue-Maritime Province
-Woleu-Ntem Province
+
+Haut-Ogooué
+Moyen-Ogooué
+Ngounié
+Nyanga
+Ogooué-Ivindo
+Ogooué-Lolo
+Ogooué-Maritime
+Woleu-Ntem
 
 Ireland Utara
 
@@ -1039,7 +1039,7 @@ Racha-Lechkhumi dan Kvemo Svaneti
 Samegrelo-Zemo Svaneti
 
 
-Guiana
+Guiana Perancis
 St Pierre du Bois
 
 
@@ -1050,22 +1050,22 @@ St Peter Port
 
 St Sampson
 
+Accra Raya
+Ashanti
+Wilayah Tengah
+Wilayah Timur
+
+Volta
+Wilayah Barat
+Wilayah Timur Atas
 
 
 
 
+Wilayah Timur Laut
 
 
-
-
-
-
-
-
-
-
-
-
+Wilayah Barat Utara
 
 
 
@@ -1078,13 +1078,13 @@ Upper River Division
 West Coast Division
 North Bank Division
 
-
-
+Boké
+Kindia
 Faranah
-
-Wilayah Labe
-Daerah Mamou
-
+Kankan
+Labé
+Mamou
+Nzérékoré
 
 Annobon
 Bioko Utara
@@ -1097,39 +1097,39 @@ Wele-Nzas
 Gunung Athos
 East Macedonia and Thrace
 Macedonia Tengah
-West Macedonia Region
+Macedonia Barat
 
 
 Kepulauan Ionia
 Yunani Barat
 Yunani Tengah
 
-Attika
+
 Laut Aegea Utara
 Laut Aegea Selatan
 Kreta
-Alta Verapaz Department
+Alta Verapaz
 Baja Verapaz Department
 Chimaltenango Department
 Chiquimula Department
 El Progreso Department
-Escuintla Department
-Guatemala Department
-Huehuetenango Department
-Izabal Department
+Escuintla
+Guatemala
+Huehuetenango
+Izabal
 Halapa
-Jutiapa Department
-Peten Department
+Jutiapa
+Petén
 Quetzaltenango Department
 Quiche Department
-Retalhuleu Department
+Retalhuleu
 Sacatepequez Department
-San Marcos Department
-Santa Rosa Department
+San Marcos
+Santa Rosa
 Solola Department
-Suchitepeque
+Suchitepéquez
 Totonikpan
-Zacapa Department
+Zacapa
 Agana Heights
 Hagatna
 Asan
@@ -1153,7 +1153,7 @@ Bafata Region
 
 Oio
 
-
+Cacheu
 
 Gabu Region
 Bissau
@@ -1185,38 +1185,38 @@ Utara
 
 
 
-
-Atlantida Department
-Choluteca Department
-Colon Department
+Yuen Long
+Atlántida
+Choluteca
+Colón
 Comayagua
-Copan Department
-Cortes Department
-El Paraiso Department
-Francisco Morazan Department
-Gracias a Dios Department
-Intibuca Department
+Copán
+Cortés
+El Paraíso
+Francisco Morazán
+Gracias a Dios
+Intibucá
 Bay Islands
-La Paz Department
-Jabatan Lempira
+La Paz
+Lempira
 Ocotepeque Department
-Olancho Department
-Santa Barbara
-Valle Department
-Yoro Department
+Olancho
+Santa Bárbara
+Valle
+Yoro
 Bjelovar-Bilogora
 Brod-Posavina
 Dubrovnik-Neretva
 Istria
 Karlovac
-Koprivnica-Krizevci
+Koprivnica-Križevci
 Krapina-Zagorje
 Lika-Senj
 Medimurje
 Osijek-Baranja
 Pozega-Slavonia
 Primorje-Gorski Kotar
-Sibenik-Knin
+Šibenik-Knin
 Sisak-Moslavina
 Split-Dalmatia
 Varazdin
@@ -1225,15 +1225,15 @@ Vukovar-Srijem
 Zadar
 Zagreb
 Zagreb
-
+Wilayah Barat Laut
 Artibonite
 
 
 Nord-Est
-Ouest
+Wilayah Barat
 
-
-
+Wilayah Tenggara
+Grand’Anse
 Nippes
 Bács-Kiskun
 Baranya
@@ -1272,8 +1272,8 @@ Nusa Tenggara Barat
 Nusa Tenggara Timur
 
 
-Sumatra Barat
-Sumatra Utara
+Sumatera Barat
+Sumatera Utara
 Maluku
 Maluku Utara
 
@@ -1281,7 +1281,7 @@ Maluku Utara
 
 
 Gorontalo
-Kepulauan Bangka-Belitung
+
 Papua
 Riau
 Sulawesi Selatan
@@ -1300,8 +1300,8 @@ Papua Tengah
 Daerah Selatan
 Daerah Tengah
 Daerah Utara
-Daerah Haifa
-Daerah Tel Aviv
+
+Tel Aviv
 Daerah Jerusalem
 Kawasan Yehuda dan Samaria
 
@@ -1353,18 +1353,18 @@ Arunachal Pradesh
 
 
 Bihar
-Pradesh Tengah
-Pradés Utara
+
+
 Chhattisgarh
 Jharkhand
 Uttarakhand
 Telangana
 
 
-Pentadbiran Al Anbar
+Al Anbar
 Basra
 Pentadbiran Al Muthanna
-Qadisiyyah
+Al-Qadisiyah
 Sulaimaniyah
 Babil
 Pentadbiran Baghdad
@@ -1374,19 +1374,19 @@ Pentadbiran Dhi Qar
 Erbil
 Karbala
 Kirkuk
-Pentadbiran Maysan
+Maysan
 Ninewa
 Wasit
 Najaf
 Pentadbiran Salah ad Din
 
-Azarbaijan Barat
+Azerbaijan Barat
 Chaharmahal dan Bakhtiari
 Sistan dan Baluchestan
-Kohkiluyeh dan Buyer Ahmad
+Kohgiluyeh dan Boyer-Ahmad
 Fars
 Gilan
-Hamedan
+Hamadan
 Ilam
 Hormozgan
 Kermanshah
@@ -1394,12 +1394,12 @@ Khuzestan
 Kurdistan
 Bushehr
 Lorestan
-Wilayah Semnan
-Teheran
+Semnan
+Tehran
 Isfahan
 Kerman
 Ardabil
-Azarbaijan Timur
+Azerbaijan Timur
 Markazi
 Mazandaran
 Zanjan
@@ -1408,9 +1408,9 @@ Qazvin
 Qom
 Yazd
 Khorasan Selatan
-Razavi Khorasan
+Khorasan Razavi
 Khorasan Utara
-
+Alborz
 Timur
 Capital Region
 Timur Laut
@@ -1424,7 +1424,7 @@ Basilicate
 
 
 
-
+Friuli-Venezia Giulia
 Latium
 
 Lombardy
@@ -1459,7 +1459,7 @@ Kingston Parish
 Balqa Governorate
 Karak
 Tafilah Governorate
-Mafraq Governorate
+Mafraq
 
 Zarqa
 Irbid Governorate
@@ -1518,81 +1518,81 @@ Yamagata
 Nairobi County
 
 Daerah Bomet
-Daerah Bungoma
-Daerah Busia
+
+
 
 Daerah Embu
 Daerah Garissa
-Daerah Homa Bay
+
 Daerah Isiolo
-Daerah Kajiado
+
 Daerah Kakamega
 Daerah Kericho
-Daerah Kiambu
-Daerah Kilifi
+
+
 Daerah Kirinyaga
 Daerah Kisii
 Daerah Kisumu
-Daerah Kitui
-Daerah Kwale
-Daerah Laikipia
 
-Daerah Machakos
+
+
+
+
 Daerah Makueni
 Daerah Mandera
-Daerah Marsabit
-Daerah Meru
-Daerah Migori
-Daerah Mombasa
 
+
+
+
+Murang’a
 Daerah Nakuru
 
-Daerah Narok
+
 Daerah Nyamira
 Daerah Nyandarua
 Daerah Nyeri
-Daerah Samburu
-Daerah Siaya
+
+
 
 Daerah Sungai Tana
 
 
 Daerah Turkana
 Daerah Uasin Gishu
-Daerah Vihiga
-Daerah Wajir
-Daerah Pokot Barat
-Bishkek
-Wilayah Chui
-Jalal-Abad Region
-Wilayah Naryn
-Wilayah Talas
 
+Daerah Wajir
+Pokot Barat
+Bishkek
+Chuy
+Jalal-Abad
+Naryn
+
+Issyk-Kul
 Wilayah Osh
-Wilayah Batken
+
 Kampong Cham Province
 Kampong Chhnang Province
 Kampong Speu Province
-Kampong Thom Province
-Wilayah Kandal
 
 
 
-Pursat Province
-Wilayah Preah Vihear
-Prey Veng Province
-Stung Treng Province
-Wilayah Svay Rieng
 
-Kampot Province
 
-Ratanakiri Province
 
-Banteay Meanchey Province
 
-Oddar Meanchey Province
 
-Battambang Province
+
+
+
+
+
+
+
+
+
+Oddar Meanchey
+
+
 
 
 Kepulauan Gilbert
@@ -1619,10 +1619,10 @@ Chagang
 Hamgyong Selatan
 Hwanghae Selatan
 Hwanghae Utara
-Kangwon-do
-Wilayah Pyongan Utara
+Kangwon
+Pyongan Utara
 
-Wilayah Ryanggang
+
 
 Pyongan Selatan
 Hamgyong Utara
@@ -1646,7 +1646,7 @@ Gyeongsang Selatan
 
 Sejong
 Al Asimah
-Al Ahmadi Governorate
+Al Ahmadi
 Kegabenoran Jahra
 Al Farwaniyah Governorate
 Hawalli
@@ -1657,43 +1657,43 @@ Mubarak al Kabir
 
 
 
-
+Wilayah Almaty
 
 Akmola
 Aktobe
 
-Atyrau Oblisi
-Kazakstan Barat
+Atyrau
+Kazakhstan Barat
 
 Mangystau
 
-Wilayah Pavlodar
-Wilayah Karagandy
-
-
-
+Pavlodar
+Karaganda
+Abai
+Jetisu
+Ulytau
 Kostanay
 Kyzylorda
 Kazakhstan Timur
 
 Kazakhstan Utara
 Zhambyl
-Wilayah Attapeu
-Wilayah Champasak
-Wilayah Houaphanh
+Attapeu
+
+Houaphanh
 Wilayah Oudomxay
-Wilayah Sainyabuli
-Sīang Khwāng
-Wilayah Khammouane
-Wilayah Louang Namtha
-Wilayah Luang Prabang
+Sainyabuli
+
+Khammouane
+Luang Namtha
+Luang Prabang
 Wilayah Phongsaly
-Wilayah Salavan
-Wilayah Savannakhet
-Wilayah Bokeo
-Wilayah Bolikhamsai
+
+Savannakhet
+Bokeo
+Bolikhamsai
 Prefektur Vientiane
-Wilayah Sekong
+Sekong
 Wilayah Vientiane
 Xaisomboun
 Beirut
@@ -1733,12 +1733,12 @@ Wilayah Uva
 Wilayah Barat
 Wilayah Timur
 Wilayah Utara
-
+Bong
 Nimba
+Sinoe
 
-
-
-
+Grand Cape Mount
+Maryland
 
 
 
@@ -1746,8 +1746,8 @@ Nimba
 Rivercess County
 DaerahGrand Gedeh
 
-
-
+Gbarpolu
+River Gee
 Daerah Berea
 Daerah Butha-Buthe
 Daerah Leribe
@@ -1759,13 +1759,14 @@ Daerah Qacha's Nek
 Daerah Quthing
 Daerah Thaba-Tseka
 
+Kaunas
+Klaipėda
+Marijampolė
 
-Daerah Klaipeda
-Marijampole County
-Panevezys County
-Siauliai County
+Šiauliai
 Taurage County
-Telsiai County
+Telšiai
+Utena
 
 
 
@@ -1776,8 +1777,7 @@ Telsiai County
 
 
 
-
-Aizkraukle Municipality
+Aizkraukle
 Aluksne municipality
 Balvi Municipality
 Bauska Municipality
@@ -1794,7 +1794,7 @@ Kuldiga Municipality
 Liepaja
 Limbazi Municipality
 Ludza Municipality
-Madona municipality
+Madona
 Ogre
 Perbandaran Preiļi
 Rezekne
@@ -1809,44 +1809,44 @@ Valka municipality
 Ventspils municipality
 Adazi
 Kekava
-Livani municipality
+Līvāni
 Marupe
 Olaine municipality
-Perbandaran Augsdaugava
+Augšdaugava
 Ropazi municipality
 Salaspils municipality
 Perbandaran Saulkrasti
 Perbandaran Sigulda
 Perbandaran Smiltene
-Perbandaran Kurzeme Selatan
+Dienvidkurzeme
 Varaklani municipality
 Al Jabal al Akhdar
 
 
 
 An Nuqat al Khams
-Az Zawiyah
+Zawiya
 Banghazi
 
 Ghat
-Misratah
+Misrata
 Murzuq District
 Nalut
 Sabha District
 
 
 Wadi ash Shati'
-Al Butnan
+Butnan
 Jabal al Gharbi
 Al Jafarah
-
+Murqub
 Al Wahat
 Wadi al Hayat
 
 
-Fes-Meknes
 
-Beni Mellal-Khenifra
+
+
 
 
 
@@ -1858,7 +1858,7 @@ Perbandaran Monaco
 
 Perbandaran Chisinau
 Transnistria
-Anenii Noi District
+
 Bălţi
 Basarabeasca District
 Municipaliti Bender
@@ -1866,7 +1866,7 @@ Briceni District
 Cahul District
 Cantemir District
 Calarasi District
-Causeni District
+Căușeni
 Mukim Cimislia
 Criuleni District
 Donduseni District
@@ -1874,7 +1874,7 @@ Drochia
 Daerah Dubasari
 Daerah Edinet
 Falesti District
-Floresti District
+Florești
 Glodeni District
 Hincesti District
 Ialoveni District
@@ -1921,26 +1921,26 @@ Analamanga
 Vakinankaratra
 Itasy
 Bongolava
-Matsiatra Atas
+Haute Matsiatra
 Amoron'i Mania
 Ihorombe
 Atsimo-Atsinanana
-
-
+Fitovinany
+Vatovavy
 Atsinanana
 Analanjirofo
 Alaotra-Mangoro
 Boeny
-
+Sofia
 Betsiboka
 Melaky
 Atsimo-Andrefana
 Androy
 Anosy
 Menabe
-
-
-
+Diana
+Sava
+Ailinglaplap
 
 
 
@@ -1954,13 +1954,13 @@ Kwajalein
 
 
 
+Maloelap
 
 
 
 
 
-
-
+Ujae
 
 
 
@@ -2009,7 +2009,7 @@ Tearce Municipality
 
 Vevchani
 
-Vrapchishte
+Vrapčište
 
 Zhelino
 Zrnovci Municipality
@@ -2036,53 +2036,53 @@ Dojran
 Debarca Municipality
 
 Bamako
-
-
-Segou Region
-
-
+Kayes
+Mopti
+Ségou
+Sikasso
+Koulikoro
 Timbuktu
-
+Gao
 Daerah Kidal
 Taoudenit
 Menaka
 Rakhine
 
 Ayeyarwady
-
+Kachin
 Kayin
-
-
-
-
-Wilayah Tanintharyi
+Kayah
+Mandalay
+Sagaing
+Shan
+Tanintharyi
 Mon
 Magway
 Bago
+Yangon
 
-
-Arkhangai Province
-Bayanhongor
-Aymag Bayan-Ölgii
-Dornod Province
-Wilayah Dornogovi
-Aymag Govi Tengah
-Zavkhan Province
-Govi-Altai Province
-Khentii Province
-
-Propinsi Khövsgöl
-Omnogovi Province
-Aymag Övorkhangay
-Selenge Province
-Sukhbaatar Province
-Aymak Pusat
-Uvs Province
+Arkhangai
+Bayankhongor
+Bayan-Ölgii
+Dornod
+Dornogovi
+Dundgovi
+Zavkhan
+Govi-Altai
+Khentii
+Khovd
+Khövsgöl
+Ömnögovi
+Övörkhangai
+Selenge
+Sükhbaatar
+Töv
+Uvs
 Ulaanbaatar
-Bulgan Province
-Darkhan-Uul Province
+
+Darkhan-Uul
 Govisumber Province
-Wilayah Orkhon
+Orkhon
 Nyonya Carmo
 Santo Franciscus Xavier
 Pulau-pulau Utara
@@ -2182,29 +2182,29 @@ Riviere du Rempart District
 Kepulauan Agalega
 
 
-
-Laamu Atoll
+Addu
+Laamu
 Atol Ari Selatan
 Atol Ari Utara
 Kepulauan Baa
 Dhaalu Atoll
-Kepulauan Faafu
-Atol Gaafu Alif
+Faafu
+Gaafu Alif
 Atol Gaafu Dhaalu
 Haa Alif Atoll
 Haa Dhaalu Atoll
-
+Kaafu
 Atol Faadhippolhu
 Meemu Atoll
 Atol Gnyaviyani
 Atol Noonu
 Atol Raa
 Shaviyani Atoll
-
+Thaa
 Vaavu Atoll
-Rantau Pusat
-Rantau Utara
-Rantau Selatan
+Wilayah Tengah
+Wilayah Utara
+Wilayah Selatan
 Aguascalientes
 Baja California
 Baja California Sur
@@ -2254,30 +2254,30 @@ Zacatecas
 
 Wilayah Persekutuan Putrajaya
 Cabo Delgado
-Wilayah Gaza
-
+Gaza
+Inhambane
 Wilayah Maputo
+Sofala
 
-Nampula Province
+Niassa
 
-Tete Province
-Daerah Zambezia
-
+Zambezia
+Manica
 Maputo
 Khomas Region
 Caprivi
 Erongo Region
-Hardap Region
-Karas Region
-Kunene Region
+
+
+
 Ohangwena Region
 
 Omusati Region
 Oshana Region
-Daerah Oshikoto
-Otjozondjupa Region
 
 
+
+Kavango Barat
 Provinsi Utara
 Provinsi Selatan
 Kepulauan Loyalitas
@@ -2285,64 +2285,64 @@ Kepulauan Loyalitas
 
 Dosso
 
-Daeah Tahoua
+
 
 
 Tillabéri
 Lagos
-
+Wilayah Ibu Kota Persekutuan
 Ogun
-Negeri Akwa Ibom
+Akwa Ibom
 
+Kaduna
+Katsina
+Anambra
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
+Adamawa
+Delta
 
+Jigawa
+Kebbi
+Kogi
+Osun
+Taraba
+Yobe
+Abia
+Bauchi
 
-
-
-
-
-Negeri Kano
-
-
-Negeri Oyo
-
-
-Edo State
-
-
-
-
-
-
-
-
-
-
-
-Negeri Rivers
-
-
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
 Negeri Ebonyi
-Negeri Ekiti
-
-
-
-Pentadbiran Boaco
-Pentadbiran Carazo
-Pentadbiran Chinandega
-Pentadbiran Chontales
-Pentadbiran Estelí
-Pentadbiran Granada
+Ekiti
+Gombe
+Nasarawa
+Zamfara
+Boaco
+Carazo
+Chinandega
+Chontales
+Estelí
+Granada
 Pentadbiran Jinotega
-Pentadbiran León
+León
 Pentadbiran Madriz
 Jabatan Managua
 Pentadbiran Masaya
 Pentadbiran Matagalpa
-Pentadbiran Nueva Segovia
-Pentadbiran Río San Juan
-Pentadbiran Rivas
-Región Autónoma del Atlántico Norte
-Región Autónoma del Atlántico Sur
+Nueva Segovia
+Río San Juan
+Rivas
+Pantai Caribbean Utara
+Pantai Caribbean Selatan
 Drenthe
 Fryslân
 Gelderland
@@ -2358,25 +2358,25 @@ Flevoland
 Akershus
 Buskerud
 Finnmark
-More og Romsdal
+Møre og Romsdal
 Nordland
 Oslo
-Ostfold
+Østfold
 Rogaland
 Telemark
 Troms
 Vestfold
-Trondelag
 
 
 
 
 
 
-Province 4
-
-Karnali Pradesh
-
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 Aiwo
 Anabar
 Anibare
@@ -2385,70 +2385,70 @@ Ijuw
 Uaboe
 
 Kepulauan Chatham
-Wilayah Auckland
+
 Wilayah Bay of Plenty
 Wilayah Canterbury
 Wilayah Gisborne
 Wilayah Hawke's Bay
 
-Wilayah Marlborough
+
 Wilayah Nelson
 Wilayah Northland
 Wilayah Otago
-Wilayah Southland
-Wilayah Taranaki
+
+
 Wilayah Waikato
-Wilayah Wellington
+
 Wilayah Pantai Barat
 Wilayah Tasman
-Wilayah Ad Dakhiliyah
+Ad Dakhiliyah
+Al Batinah Selatan
+Al Wusta
+Ash Sharqiyah Selatan
+Muscat
 
-Wilayah Al Wusta
-Gabenor Tenggara
-Muscat Governorate
-
-
-Ad Dhahirah Governorate
-Al Buraimi Governorate
+Dhofar
+Ad Dhahirah
+Al Buraimi
 Al Batinah Utara
-Pentadbiran Ash Sharqiyah Utara
+Ash Sharqiyah Utara
 Bocas del Toro Province
-Chiriqui Province
-Cocle Province
-Colon Province
-Darien Province
+Chiriquí
+Coclé
+Colón
+Darién
 Herrera Province
-Los Santos Province
+Los Santos
+Panamá
 
-
-Veraguas Province
+Veraguas
 Embera
-Ngobe-Bugle Comarca
-Wilayah Panama Oeste
-Wilayah Amazonas
-Wilayah Ancash
-Wilayah Apurímac
-Wilayah Arequipa
-Wilayah Ayacucho
-Wilayah Cajamarca
+
+
+Amazonas
+Ancash
+Apurímac
+Arequipa
+Ayacucho
+Cajamarca
 Wilayah Callao
-Wilayah Cusco
-Wilayah Huancavelica
-Wilayah Huánuco
-Wilayah Ica
-Wilayah Junín
-Wilayah La Libertad
-Wilayah Lambayeque
+Cusco
+Huancavelica
+Huánuco
+Ica
+Junín
+La Libertad
+Lambayeque
 Wilayah Lima
-Wilayah Loreto
-Wilayah Madre de Dios
-Wilayah Moquegua
-Negeri Pasco
-Wilayah Piura
-Wilayah Puno
-Wilayah San Martín
-Wilayah Tacna
-Wilayah Tumbes
+Loreto
+Madre de Dios
+Moquegua
+Pasco
+Piura
+Puno
+San Martín
+Tacna
+Tumbes
 Ucayali
 Lima Province
 Windward Islands
@@ -2456,42 +2456,42 @@ Kepulauan Leeward
 Kepulauan Tuamotu-Gambier
 Kepulauan Marquesas
 Kepulauan Austral
-
+Wilayah Tengah
 Gulf
-
-Oro Province
-
+Teluk Milne
+Oro
+Tanah Tinggi Selatan
 Wilayah Barat
 
 Simbu
-
+Tanah Tinggi Timur
 East New Britain
+Sepik Timur
+Madang
+
+Morobe
 
 
-
-
-
-
-
-Sandaun Province
+New Britain Barat
+Sandaun
 
 Ibu Negara Nasional
 Wilayah Hela
 Wilayah Jiwaka
-Daerah Ilocos
+
 Lembah Cagayan
 Luzon Tengah
-Daerah Bicol
-Bisayak Barat
-Bisayak Tengah
-Bisayak Timur
-semenanjung Sembuangan
+
+Visayas Barat
+Visayas Tengah
+Visayas Timur
+Semenanjung Zamboanga
 Mindanao Utara
-Daerah Davao
 
 
-Wilayah Autonomi Islam Mindanao
-Daerah Pentadbiran Cordillera
+
+Bangsamoro
+Cordillera
 
 
 Metro Manila
@@ -2502,22 +2502,22 @@ Punjab
 Azad Kashmir
 
 
-Wilayah Lower Silesian
-Kujawsko-Pomorskie
-Wilayah Lodzkie
-Wilayah Lublin
-Wilayah Lubusz
-Wilayah Malopolskie
+Dolnośląskie
+Kuyavia-Pomerania
+Łódź
+Lublin
+Lubusz
+Małopolskie
 Mazovia
 
-Wilayah Podkarpacie
+Podkarpackie
 Podlasie
 Pomerania
 Silesia
-Swietokrzyskie
-Wilayah Warminsko-Mazurskie
-Wilayah Wielkopolskie
-Wilayah Barat Pomerania
+Świętokrzyskie
+Warmia-Masuria
+Wielkopolskie
+Pomerania Barat
 
 
 
@@ -2601,23 +2601,23 @@ Yauko
 Genting Gaza
 Tebing Barat
 Aveiro
-Daerah Beja
+Beja
 Daerah Braga
-Daerah Bragança
-Daerah Castelo Branco
+Bragança
+Castelo Branco
 Daerah Coimbra
-Daerah Évora
-Daerah Faro
+Évora
+Faro
 
 Daerah Guarda
-Daerah Leiria
-Daerah Lisboa
-Daerah Portalegre
-Daerah Porto
-Daerah Santarém
-Daerah Setúbal
+Leiria
+Lisbon
+Portalegre
+Porto
+Santarém
+Setúbal
 Daerah Viana do Castelo
-Daerah Vila Real
+Vila Real
 Daerah Viseu
 
 Aimeliik
@@ -2636,24 +2636,24 @@ Ngeremlengui
 Ngiwal
 Peleliu
 Sonsorol
-Alto Parana
+Alto Paraná
 Amambay
-Caaguazu
-Caazapa
-Central Department
-Jabatan Concepción, Paraguay
+Caaguazú
+Caazapá
+Wilayah Tengah
+Concepción
 Cordillera
-Guaira
-Itapua
+Guairá
+Itapúa
 Misiones
-Neembucu
-Jabatan Paraguarí
+Ñeembucú
+Paraguarí
 Presidente Hayes
 San Pedro
-Canindeyu
+Canindeyú
 Asuncion
-Alto Paraguai
-XVI Boqueron
+Alto Paraguay
+Boquerón
 Baladiyat ad Dawhah
 Al Khor
 Baladiyat ar Rayyan
@@ -2663,153 +2663,153 @@ Umm Salal Municipality
 Al Daayen
 
 Reunion
-Daerah Alba
-Daerah Arad
-Daerah Argeș
-Daerah Bacău
-Wilayah Bihor
+
+
+Argeș
+
+
 Wilayah Bistrița-Năsăud
-Wilayah Botoșani
-Wilayah Brăila
-Wilayah Brașov
+Botoșani
+
+Brașov
 Bucharest
-Wilayah Buzău
-Wilayah Caraș-Severin
-Wilayah Cluj
-Wilayah Constanța
-Wilayah Covasna
-Wilayah Dâmbovița
-Wilayah Dolj
-Wilayah Galați
-Wilayah Gorj
+
+Caraș-Severin
+
+
+
+Dâmbovița
+
+Galați
+
 Daerah Harghita
-Wilayah Hunedoara
-Wilayah Ialomița
-Wilayah Iași
-Wilayah Maramureș
+
+Ialomița
+Iași
+Maramureș
 Wilayah Mehedinți
-Wilayah Mureș
-Wilayah Neamț
-Wilayah Olt
-Wilayah Prahova
-Wilayah Sălaj
+Mureș
+Neamț
+
+
+
 Wilayah Satu Mare
-Wilayah Sibiu
-Wilayah Suceava
-Wilayah Teleorman
-Wilayah Timiș
-Wilayah Tulcea
-Daerah Vaslui
-Wilayah Vâlcea
-Wilayah Vrancea
-Wilayah Călărași
-Wilayah Giurgiu
-Wilayah Ilfov
+
+
+
+Timiș
+
+
+
+
+Călărași
+
+
 Serbia Tengah
 Vojvodina
 Adygea
 Republik Altai
-Jajahan Altai
-Wilayah Amur
-Wilayah Arkhangelsk
-Wilayah Astrakhan
+Krai Altai
+Amur
+Arkhangelsk
+Astrakhan
 
-Wilayah Belgorod
-Wilayah Bryansk
-Republik Buryatiya
+Belgorod
+Bryansk
+Buryatia
 Chechnya
-Wilayah Chelyabinsk
-Negeri autonomi Chukotka
+Chelyabinsk
+Chukotka
 Chuvashia
 
-Republik Ingushetia
-Oblast Irkutsk
-Wilayah Ivanovo
+Ingushetia
+Irkutsk
+Ivanovo
 Kabardino-Balkaria
-Wilayah Kaliningrad
+Kaliningrad
 Kalmykia
-Wilayah Kaluga
+Kaluga
 Karachay-Cherkessia
-Republik Karelia
-Kuzbass
-Jajahan Khabarovsk
+Karelia
+Kemerovo
+Khabarovsk
 Khakassia
-Khanty-Mansia
-Wilayah Kirov
-Republik Komi
-Wilayah Kostroma
-Jajahan Krasnodar
-Wilayah Kurgan
-Wilayah Kursk
-Wilayah Leningrad
-Wilayah Lipetsk
-Wilayah Magadan
+Khanty-Mansi
+Kirov
+
+Kostroma
+Krasnodar
+Kurgan
+Kursk
+Leningrad
+Lipetsk
+Magadan
 Mari El
 Mordovia
 Wilayah Moscow
 Moscow
-Wilayah Murmansk
-Negeri autonomi Nenets
-Wilayah Nizhny Novgorod
-Wilayah Novgorod
-Wilayah Novosibirsk
-Wilayah Omsk
-Oblast Orenburg
-Wilayah Oryol
-Wilayah Penza
-Jajahan Primorsky
-Wilayah Pskov
-Wilayah Rostov
-Wilayah Ryazan
+Murmansk
+Nenets
+Nizhny Novgorod
+Novgorod
+Novosibirsk
+Omsk
+Orenburg
+Oryol
+Penza
+Primorye
+Pskov
+Rostov
+Ryazan
 Sakha
-Wilayah Sakhalin
-Wilayah Samara
-Sankt Petersburg
-Wilayah Saratov
+Sakhalin
+Samara
+Saint Petersburg
+Saratov
 Ossetia Utara-Alania
-Wilayah Smolensk
-Jajahan Stavropol
-Wilayah Sverdlovsk
-Wilayah Tambov
-Republik Tatarstan
-Oblast Tomsk
-Wilayah Tula
-Wilayah Tver
-Wilayah Tyumen
+Smolensk
+Stavropol
+Sverdlovsk
+Tambov
+
+Tomsk
+Tula
+Tver
+Tyumen
 Tuva
-Republik Udmurtia
-Wilayah Ulyanovsk
-Wilayah Vladimir
-Wilayah Volgograd
-Wilayah Vologda
-Wilayah Voronezh
-Negeri autonomi Yamalo-Nenets
-Wilayah Yaroslavl
-Wilayah autonomi Yahudi
-Jajahan Perm
-Krai Krasnoyarsk
+Udmurtia
+Ulyanovsk
+Vladimir
+Volgograd
+Vologda
+Voronezh
+Yamalo-Nenets
+Yaroslavl
+Wilayah Autonomi Yahudi
+Perm
+Krasnoyarsk
 Kamchatka
-Zabaykalskiy (Transbaikal) Kray
+Krai Zabaykalsky
 
 Kigali
 
 
 
-Wilayah Al Bahah
-Wilayah Madinah
-Ash Syarqiyah
-Wilayah Al-Qassim
-Wilayah Riyadh
-'Asir
-Wilayah Hail
-Wilayah Mekah
-Wilayah Perbatasan Utara
+Al Bahah
+Madinah
+Wilayah Timur
+Al-Qassim
+Riyadh
+Asir
+Hail
+Mekah
+Sempadan Utara
 Najran
-Wilayah Jizan
+Jizan
 Tabuk
-Wilayah Al Jawf
+Al Jawf
 Wilayah Malaita
-Daerah Guadalcanal
+Guadalcanal
 Wilayah Isabel
 Wilayah Makira-Ulawa
 Daerah Temotu
@@ -2836,41 +2836,41 @@ Pelabuhan Glaud
 Laut Merah
 Al Jazirah
 Al Qadarif
-
-
+Nil Putih
+Nil Biru
 Wilayah Utara
-
-
-
+Darfur Barat
+Darfur Selatan
+Kordofan Selatan
 Kassala
+Sungai Nil
+Darfur Utara
+Kordofan Utara
 
-
-North Kurdufan
-
-
+Darfur Timur
 Central Darfur
-Negeri Kordofan Barat
-Daerah Blekinge
-Daerah Gävleborg
-Daerah Gotland
-Daerah Halland
-Daerah Jämtland
-Daerah Jönköping
-Daerah Kalmar
-Daerah Dalarna
-Daerah Kronoberg
-Daerah Norrbotten
-Daerah Örebro
-Daerah Östergötland
-Daerah Södermanland
-Daerah Uppsala
-Daerah Värmland
-Daerah Västerbotten
-Daerah Västernorrland
-Daerah Västmanland
+Kordofan Barat
+Blekinge
+Gävleborg
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanland
+Uppsala
+Värmland
+Västerbotten
+Västernorrland
+Västmanland
 Stockholm
-Daerah Skåne
-Daerah Västra Götaland
+Skåne
+Västra Götaland
 
 
 
@@ -3091,14 +3091,14 @@ Ankaran Municipality
 Daerah Banská Bystrica
 Daerah Bratislava
 Daerah Košice
-Daerah Nitra
+
 Wilayah Prešov
 Wilayah Trencin
 Daerah Trnava
 Daerah Žilina
-
-
-
+Wilayah Timur
+Wilayah Utara
+Wilayah Selatan
 
 Barat Laut
 Acquaviva
@@ -3111,8 +3111,8 @@ San Marino
 Montegiardino
 
 
-Diourbel Region
-Tambacounda Region
+
+
 Thies
 
 
@@ -3122,7 +3122,7 @@ Thies
 
 
 Kaffrine
-Kedougou
+Kédougou
 Sedhiou
 Bakool
 Banaadir
@@ -3139,7 +3139,7 @@ Shabeelle Tengah
 Shabeelle Bawah
 Nugaal
 Togdheer
-
+Woqooyi Galbeed
 Awdal
 Sool
 Daerah Brokopondo
@@ -3152,71 +3152,71 @@ Daerah Paramaribo
 Saramacca District
 Sipaliwini District
 Wanica District
-Central Equatoria
+Equatoria Tengah
+Equatoria Timur
 
-
-
+Tasik-Tasik
 Bahrul Ghazal Utara
 
-
+Nil Hulu
 Warrap
 Bahrul Ghazal Barat
-
+Equatoria Barat
 
 Pulau São Tomé
 Ahuachapan
-Cabanas
+Cabañas
 Departemen Chalatenango
-Cuscatlan
+Cuscatlán
 La Libertad Department
 La Paz Department
 La Union
 Morazan
 San Miguel Department
 San Salvador Department
-Santa Ana Department
-San Vicente Department
+Santa Ana
+San Vicente
 Sonsonate Department
 Usulutan
-
+Al-Hasakah
 Latakia
 
 Ar-Raqqah
 
 Daraa
-
+Deir ez-Zor
 Rif Dimashq Governorate
 Aleppo
-
-Pentadbiran Homs
-
+Hama
+Homs
+Idlib
 Damashq
 
 Hhohho District
 
 Manzini District
 Shiselweni
+Batha
+Wadi Fira
+Guéra
+Kanem
+
+Logone Occidental
+Logone Oriental
+Ouaddaï
+Salamat
+Tandjilé
+Chari-Baguirmi
+Mayo-Kebbi Timur
+Moyen-Chari
 
 
-Negeri Guéra
-
-
-
-
-
-
-
-
-Mayo-Kebbi Est Region
-
-Hadjer-Lamis Region
-Mandoul Region
-Mayo-Kebbi Ouest Region
+Mayo-Kebbi Barat
 N'Djamena
-Barh el Gazel
+Bahr el Gazel
 
-Sila Region
 
+Tibesti
 
 
 
@@ -3244,7 +3244,7 @@ Uthai Thani
 Nakhon Sawan
 Nong Khai
 Loei
-Sakhon Nakhon
+Sakon Nakhon
 Khon Kaen
 Kalasin
 Maha Sarakham
@@ -3286,7 +3286,7 @@ Surat Thani
 Phang Nga
 Phuket
 Krabi
-Wilayah Nakhon Si Thammarat
+Nakhon Si Thammarat
 Trang
 Phattalung
 Satun
@@ -3300,14 +3300,14 @@ Ubon Ratchathani
 Udon Thani
 Amnat Charoen
 Mukdahan
-Nongbua Lamphu
+Nong Bua Lamphu
 Sa Kaeo
 Bueng Kan
 
-Khatlon Province
+Khatlon
 Sughd
 
-Republican Subordination
+Daerah Bawahan Republik
 
 
 
@@ -3324,22 +3324,22 @@ Manufahi Municipality
 Manatuto District
 
 Viqueque Municipality
-Provinsi Ahal
-Provinsi Balkan
-Dasoguz
-Provinsi Lebap
-Provinsi Mary
+
+
+Daşoguz
+
+
 
 Kawasan kegabenoran Kasserine
 Kawasan kegabenoran Kairouan
 Kawasan kegabenoran Jendouba
-Kawasan kegabenoran Kef
+Kef
 Kawasan kegabenoran Mahdia
 Kawasan kegabenoran Monastir
 Gabenor Beja
 Kawasan kegabenoran Bizerte
 Kawasan kegabenoran Nabeul
-Kawasan kegabenoran Siliana
+Siliana
 Kawasan kegabenoran Sousse
 Ben Arous Governorate
 Kawasan kegabenoran Medenine
@@ -3359,87 +3359,87 @@ Haapai
 Vavau
 
 
-Wilayah Adıyaman
-Wilayah Afyonkarahisar
-Provinsi Ağrı
-Wilayah Amasya
-Wilayah Antalya
-Wilayah Artvin
-Wilayah Aydın
-Wilayah Balıkesir
-Wilayah Bilecik
-Wilayah Bingöl
-Wilayah Bitlis
-Wilayah Bolu
-Wilayah Burdur
-Wilayah Bursa
-Wilayah Çanakkale
-Wilayah Çorum
-Wilayah Denizli
-Wilayah Diyarbakır
-Wilayah Edirne
-Wilayah Elâzığ
-Wilayah Erzincan
-Wilayah Erzurum
-Wilayah Eskişehir
-Wilayah Giresun
-Wilayah Hatay
-Wilayah Mersin
-Wilayah Isparta
-Wilayah Istanbul
-Wilayah İzmir
-Wilayah Kastamonu
-Wilayah Kayseri
-Wilayah Kırklareli
-Wilayah Kırşehir
-Wilayah Kocaeli
-Wilayah Kütahya
-Wilayah Malatya
-Wilayah Manisa
-Wilayah Kahramanmaraş
-Wilayah Muğla
-Wilayah Muş
-Wilayah Nevşehir
-Wilayah Ordu
-Wilayah Rize
-Wilayah Sakarya
-Wilayah Samsun
-Wilayah Sinop
-Wilayah Sivas
-Wilayah Tekirdağ
-Wilayah Tokat
-Wilayah Trabzon
-Wilayah Tunceli
-Wilayah Şanlıurfa
-Wilayah Uşak
-Wilayah Van
-Wilayah Yozgat
-Wilayah Ankara
-Wilayah Gümüşhane
-Wilayah Hakkâri
-Wilayah Konya
-Wilayah Mardin
-Wilayah Niğde
-Wilayah Siirt
-Wilayah Aksaray
-Wilayah Batman
-Wilayah Bayburt
-Wilayah Karaman
-Wilayah Kırıkkale
-Wilayah Şırnak
-Wilayah Adana
-Wilayah Çankırı
-Wilayah Gaziantep
-Wilayah Kars
-Wilayah Zonguldak
-Wilayah Ardahan
-Wilayah Bartın
-Wilayah Iğdır
-Wilayah Karabük
-Wilayah Kilis
-Wilayah Osmaniye
-Wilayah Yalova
-Wilayah Düzce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Elazığ
+
+
+
+
+
+
+
+Istanbul
+Izmir
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hakkâri
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 Port of Spain
@@ -3467,68 +3467,68 @@ Siparia Regional Corporation
 Takao
 
 
-
+Pwani
 Dodoma
-
-
-Daerah Kilimanjaro
-
-
-
-
-
-
+Iringa
+Kigoma
+Kilimanjaro
+Lindi
+Mara
+Mbeya
+Morogoro
+Mtwara
+Mwanza
 Pemba Utara
-
-
-
-
-
-
+Ruvuma
+Shinyanga
+Singida
+Tabora
+Tanga
+Kagera
 Pemba Selatan
 Zanzibar Tengah/Selatan
 Zanzibar Utara
 
-
+Rukwa
 Zanzibar Bandar/Barat
+Arusha
+Manyara
+Geita
+Katavi
+Njombe
+Simiyu
 
-
-
-
-Daerah Njombe
-
-
-Oblast Cherkasy
-Oblast Chernihiv
+Cherkasy
+Chernihiv
 Chernivtsi
 Dnipropetrovsk
-Donetsk Oblast
-
-
+Donetsk
+Ivano-Frankivsk
+Kharkiv
 Kherson
-Khmelnytsky Oblast
-
-Republik Autonomi Krimea
+Khmelnytskyi
+Kirovohrad
+Krimea
 Bandar Kyiv
-Kiev
-Luhansk Oblast
-Oblast Lviv
-Mykolaiv Oblast
-Odessa Oblast
-
+Wilayah Kyiv
+Luhansk
+Lviv
+Mykolaiv
+Odesa
+Poltava
 Rivne
 Bandar Sevastopol
-Sumy Oblast
-
-Vinnytsia Oblast
-Oblast Volyn
-
-
+Sumy
+Ternopil
+Vinnytsia
+Volyn
+Zakarpattia
+Zaporizhzhia
 Zhytomyr
-Kawasan Pusat
-Kawasan Timur
-Kawasan Utara
-Kawasan Barat
+Wilayah Tengah
+Wilayah Timur
+Wilayah Utara
+Wilayah Barat
 Pulau Howland
 Atol Johnston
 
@@ -3587,39 +3587,39 @@ Dakota Selatan
 
 Virginia Barat
 
-Artigas Department
-Canelones Department
-Cerro Largo Department
-Colonia Department
-Jabatan Durazno
-Jabatan Flores
-Florida Department
-Lavalleja Department
-Maldonado Department
+Artigas
+Canelones
+Cerro Largo
+Colonia
+Durazno
+Flores
+Florida
+Lavalleja
+Maldonado
 Montevideo Department
-Paysandu Department
-Rio Negro Department
-Rivera Department
-Rocha Department
-Jabatan Salto
-San Jose Department
-Soriano Department
-Tacuarembo Department
-Treinta y Tres Department
-Wilayah Andijan
-Wilayah Buxoro
-Wilayah Fergana
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
+San José
+Soriano
+Tacuarembó
+Treinta y Tres
+Andijan
+Bukhara
+Fergana
 Wilayah Xorazm
-Wilayah Namangan
-Wilayah Navoiy
-Wilayah Qashqadaryo
-Karakalpakistan
-Wilayah Samarqand
-Wilayah Surxondaryo
+Namangan
+Navoiy
+Qashqadaryo
 
-Wilayah Toshkent
-Daerah Jizzakh
-Wilayah Sirdaryo
+Samarkand
+Surxondaryo
+
+Wilayah Tashkent
+Jizzakh
+Sirdaryo
 Charlotte Parish
 Saint Andrew Parish
 Saint David Parish
@@ -3627,30 +3627,30 @@ Saint George Parish
 Saint Patrick Parish
 Grenadines Parish
 Amazonas
-Anzoategui
+Anzoátegui
 Apure
 Aragua
 Barinas
-Bolivar
+Bolívar
 Carabobo
 Cojedes
 
-Falcon
-Guarico
+Falcón
+Guárico
 Lara
-Merida
+Mérida
 
 Monagas
 Nueva Esparta
 Portuguesa
 Sucre
-Tachira
+Táchira
 Trujillo
 Yaracuy
 Zulia
 Federal Dependencies
 Distrik Federal
-Vargas
+La Guaira
 
 
 Pulau Saint Thomas
@@ -3670,23 +3670,23 @@ Quang Ninh
 
 
 Thanh Hoa
-Provinsi Nghe An
+Nghe An
 Ha Tinh
 
-Provinsi Thua Thien Hue
+Hue
+Da Nang
 
 
 
 
 
 
+Bandar Raya Ho Chi Minh
 
 
 
 
-
-
-
+Can Tho
 
 
 
@@ -3715,26 +3715,26 @@ Mitrovica
 Pec
 Pristina
 Prizren
-Abyan Governorate
+Abyan
 Aden
-Al Mahrah Governorate
-Muhafazah Hadramaut
-Shabwah Governorate
+
+Hadramaut
+
 Al Hudaydah Governorate
-Al Mahwit Governorate
-Dhamar Governorate
-Ma'rib Governorate
-Kegabenoran Saada
-Sanaa Governorate
+Al Mahwit
+Dhamar
+Ma'rib
+Saada
+Kegabenoran Sanaa
 Ad Dali' Governorate
 Pentadbiran Amran
-Al Bayda' Governorate
-Al Jawf Governorate
+Al Bayda
+Al Jawf
 Hajjah Governorate
-Ibb Governorate
+
 Lahij
 Ta'izz Governorate
-Amanat Alasimah
+Bandar Raya Sanaa
 Raymah Governorate
 
 
@@ -3759,27 +3759,27 @@ Raymah Governorate
 Cape Timur
 
 
+Cape Utara
 
-
-
+Wilayah Barat Laut
 Cape Barat
-
-
-
-
-
-Northwestern Province
-
-
-
-
+Wilayah Barat
+Wilayah Tengah
+Wilayah Timur
+Luapula
+Wilayah Utara
+Wilayah Barat Laut
+Wilayah Selatan
+Copperbelt
+Lusaka
+Muchinga
 Manicaland
 
-
+Mashonaland Tengah
 Mashonaland Timur
 Mashonaland Barat
 
-Daerah Selatan Matabeleland
+Matabeleland Selatan
 Wilayah Masvingo
 Bulawayo
 Harare

@@ -20,7 +20,7 @@ Bamyan
 Farah
 Faryab
 Ghazni
-Ghowr
+Ghor
 
 Herat
 Kabul
@@ -30,11 +30,11 @@ Nangarhar
 Nimruz
 Kandahar
 
-Tachar
+Takhar
 
 Zabul
 Paktika
-Balch
+
 Jowzjan
 Samangan
 Sar-e Pol
@@ -42,10 +42,10 @@ Kunar
 Laghman
 Paktia
 Khost
-Nooristan
+Nuristan
 Uruzgan
-Parvan
-Daikondi
+Parwan
+Daykundi
 
 
 Saint George
@@ -84,7 +84,7 @@ Vlorë
 
 
 Gegharkoenik
-
+Kotajk
 
 Sjirak
 Sjoenik
@@ -108,16 +108,16 @@ Lunda Norte
 Lunda Sul
 Bengo
 Luanda
+Cubango
+Cuando
 
-
-
-
+Provincie Buenos Aires
 Catamarca
 Chaco
 Chubut
 Córdoba
 Corrientes
-
+Stad Buenos Aires
 Entre Ríos
 Formosa
 Jujuy
@@ -396,7 +396,7 @@ Hope Town
 
 North Abaco
 North Andros
-North Eleuthera
+Noord-Eleuthera
 
 South Abaco
 
@@ -423,14 +423,14 @@ Trongsa
 Wangdue Phodrang
 
 Trashiyangste
-Central
+Centraal District
 Ghanzi
 Kgalagadi
 Kgatleng
 Kweneng
 North-East
 South-East
-Southern
+Zuidelijk District
 North-West
 
 
@@ -438,14 +438,14 @@ North-West
 
 
 
-
-Oblast Brest
-Oblast Homel
-Oblast Hrodna
+Sowa
+Brest
+Gomel
+Grodno
 Minsk
 Oblast Minsk
-Voblasc Mahilioŭ
-Voblasc Viciebsk
+Mogiljov
+Vitebsk
 Belize
 Cayo
 Corozal
@@ -466,7 +466,7 @@ Quebec
 
 
 Équateur
-
+Oost-Kasaï
 Kinshasa
 Kongo-Central
 Maniema
@@ -474,7 +474,7 @@ Noord-Kivu
 Zuid-Kivu
 Bas-Uele
 Haut-Katanga
-
+Haut-Lomami
 Haut-Uele
 
 Kasaï
@@ -482,12 +482,12 @@ Kasaï
 
 
 
-Lulua
+Centraal-Kasaï
 Mai-Ndombe
 
 Noord-Ubangi
 
-
+Zuid-Ubangi
 Tanganyika
 
 
@@ -575,16 +575,16 @@ Zürich
 
 
 Valparaíso
-Aysén del General Carlos Ibáñez del Campo
+Aysén
 Antofagasta
 Araucanía
 Atacama
 Biobío
 Coquimbo
-Libertador General Bernardo O'Higgins
-Magallanes y la Antártica Chilena
+O'Higgins
+Magallanes
 Maule
-Región Metropolitana de Santiago
+Metropoolregio Santiago
 Los Lagos
 Tarapacá
 Arica y Parinacota
@@ -674,7 +674,7 @@ San José
 Pinar del Río
 Ciudad de La Habana
 Matanzas
-
+Isla de la Juventud
 Camagüey
 Ciego de Ávila
 Cienfuegos
@@ -751,7 +751,7 @@ Ali Sabieh
 
 
 Arta
-Hoofdstad
+Hoofdstadregio
 Midden-Jutland
 Noord-Jutland
 Seeland
@@ -897,7 +897,7 @@ Santo Domingo de los Tsáchilas
 
 Ad Daqahliyah
 Rode Zee
-Al Buhayrah
+Beheira
 Fajoem
 Al Gharbiyah
 Alexandrië
@@ -905,7 +905,7 @@ Ismaïlia
 Gizeh
 Al Minufiyah
 Minya
-Gouvernement Caïro
+Caïro
 Al Qalyubiyah
 Nieuwe Vallei
 Ash Sharqiyah
@@ -917,21 +917,21 @@ Beni Suef
 Damietta
 Kafr el Sheikh
 Matruh
-Qina
-Suhaj
+Qena
+Sohag
 Zuid-Sinaï
 Noord-Sinaï
 
 Anseba
 Debub
-Debubawi Keyih Bahri
+Zuidelijke Rode Zee
 Gash-Barka
 Maekel
 Semenawi Keyih Bahri
 Balearen
 
 Madrid
-Provincie Murcia
+Murcia
 
 Prinsdom Asturië
 Cantabrië
@@ -957,10 +957,10 @@ Harari
 Oromiya
 Somali
 Tigray
-
-
-
-
+Centraal-Ethiopië
+Zuid-Ethiopië
+Sidama
+Zuidwest-Ethiopië
 
 Zuidwest-Finland
 
@@ -969,21 +969,21 @@ Zuidwest-Finland
 Päijät-Häme
 
 Etelä-Karjala
-Etelä-Savo
-
+Zuid-Savo
+Noord-Savo
 Noord-Karelië
 Midden-Finland
-Etelä-Pohjanmaa
+Zuid-Ostrobothnië
 Österbotten
 
+Noord-Ostrobothnië
 
 
+Centrale Divisie
+Oostelijke Divisie
+Noordelijke Divisie
 
-Central
-Eastern
-Northern
-
-Western
+Westelijke Divisie
 
 Pohnpei
 Chuuk
@@ -1017,7 +1017,7 @@ Ogooué-Lolo
 Ogooué-Maritime
 Woleu-Ntem
 Engeland
-Noord Ierland
+Noord-Ierland
 Schotland
 
 
@@ -1039,6 +1039,7 @@ Ratsja-Letsjchoemi en Kvemo Svaneti
 Samegrelo-Zemo Svaneti
 Samtsche-Dzjavacheti
 Sjida Kartli
+Frans-Guyana
 
 
 
@@ -1049,20 +1050,19 @@ Sjida Kartli
 
 
 
-
-Greater Accra
+Groot-Accra
 Ashanti
-Central
-Eastern
+Centrale Regio
+Oostelijke Regio
 Northern
 Volta
-Western
+Westelijke Regio
 Upper East
 Upper West
 
 
 
-
+Noordoostelijke Regio
 
 
 
@@ -1100,7 +1100,7 @@ Centraal-Macedonië
 West-Macedonië
 Thessalië
 
-Ionische eilanden
+Ionische Eilanden
 West-Griekenland
 Centraal-Griekenland
 Peloponnesos
@@ -1181,11 +1181,11 @@ Yau Tsim Mong District
 
 North District
 
-Sha Tin District
+
 Tuen Mun District
 
 
-
+Yuen Long
 Atlántida
 Choluteca
 Colón
@@ -1268,37 +1268,37 @@ Zuid-Kalimantan
 Midden-Kalimantan
 Oost-Kalimantan
 Lampung
-Westelijke Kleine Sunda-eilanden
+West-Nusa Tenggara
 Oost-Nusa Tenggara
-Midden-Celebes
+Midden-Sulawesi
 Zuidoost-Sulawesi
 West-Sumatra
 Noord-Sumatra
 Molukken
 Noord-Molukken
 West-Java
-Noord-Celebes
+Noord-Sulawesi
 Zuid-Sumatra
-Bantam
+
 Gorontalo
 Banka-Billiton
 Papoea
 Riau
-Zuid-Celebes
+Zuid-Sulawesi
 West-Papoea
 Riau-archipel
 West-Sulawesi
 Noord-Kalimantan
 Zuidwest-Papoea
 
-
-
+Zuid-Papoea
+Midden-Papoea
 
 
 
 
 Zuidelijk district
-Centraal district
+Centraal District
 Noord
 
 Tel Aviv
@@ -1383,15 +1383,15 @@ Salah ad Din
 West-Azerbeidzjan
 Chahar Mahaal en Bakhtiari
 Sistan en Beloetsjistan
-Kohgiluyeh en Boyer Ahmad
+Kohgiluyeh en Boyer-Ahmad
 Fars
 Gilan
 Hamadan
 Ilam
 Hormozgan
-Kermaansjaah
+Kermanshah
 Khuzestan
-Kordestan
+Koerdistan
 Bushehr
 Lorestan
 Semnan
@@ -1459,7 +1459,7 @@ Saint Ann
 Balka
 Kerak
 Tafilah
-Mafrak
+Mafraq
 Amman
 Zarka
 
@@ -1518,7 +1518,7 @@ Yamagata
 Nairobi County
 
 
-Bungoma County
+
 
 Marakwet
 
@@ -1541,10 +1541,10 @@ Marakwet
 
 
 
-Meru County
 
-Mombasa District
-Muranga
+
+
+Murang'a
 
 
 
@@ -1567,30 +1567,30 @@ Tsjoej
 Dzjalal-Abad
 Naryn
 
-Ysykköl
-Osj
+Issyk-Koel
+Oblast Osj
 
 
 
 Kampong Spoe
-Kampong Thum
 
 
-Khett Kracheh
+
+
 Mondol Kiri
-Pouthisat
 
 
-Stoeng Treng
+
+
 
 Takev
 
-Phnom-Penh
 
 
-Banteay Mean Cheay
+
+
 Keb
-Oddar Meancheay
+Oddar Meanchey
 Sihanoukville
 
 
@@ -1615,17 +1615,17 @@ Saint Paul Capisterre
 
 
 
+Chagang
+Zuid-Hamgyong
+Zuid-Hwanghae
+Noord-Hwanghae
+Kangwon
+Noord-Pyongan
 
-Hamgyŏng-namdo
 
-Hwanghae-pukto
 
-P'yŏngan-pukto
-
-Ryanggang-do
-
-P'yŏngan-namdo
-Hamgyŏng-pukto
+Zuid-Pyongan
+Noord-Hamgyong
 Rasŏn
 
 Jeju
@@ -1646,7 +1646,7 @@ Zuid-Gyeongsang
 
 Sejong
 Al-Asimah
-Ahmadi
+Al-Ahmadi
 Jahra
 Farwaniya
 Hawalli
@@ -1659,25 +1659,25 @@ Mubarak Al-Kabier
 
 Oblast Almaty
 
-Oblast Aqmola
-Oblast Aqtöbe
+Akmola
+Aktobe
 
-Oblast Atıraw
-Oblast Batıs Qazaqstan
+Atyrau
+West-Kazachstan
 Bajkonoer
-Oblast Mañğıstaw
-Oblast Türkistan
-Oblast Pavlodar
-Oblast Qarağandı
-
-
-
-Oblast Qostanay
-Oblast Qızılorda
-Oblast Oost-Kazachstan
-
-Oblast Noord-Kazachstan
-Oblast Jambıl
+Mangystau
+Turkestan
+Pavlodar
+Karaganda
+Abai
+Jetisu
+Ulytau
+Kostanaj
+Kyzylorda
+Oost-Kazachstan
+Sjymkent
+Noord-Kazachstan
+Zjambyl
 Attapeu
 Champassak
 Hua Phan
@@ -1692,10 +1692,10 @@ Phongsali
 Savannakhet
 Bokeo
 Bolikhamsai
-Vientiane
+Prefectuur Vientiane
 Sekong
-Vientiane
-Saisomboun
+Provincie Vientiane
+Xaisomboun
 Beiroet
 Libanongebergte
 Gouvernement Zuid
@@ -1777,7 +1777,7 @@ Kanton Mersch
 Kanton Redange
 Kanton Remich
 Kanton Wiltz
-District Aizkraukle
+Aizkraukle
 
 District Balvi
 District Bauska
@@ -1794,7 +1794,7 @@ District Kuldīga
 
 District Limbaži
 District Ludza
-
+Madona
 
 
 
@@ -1809,16 +1809,16 @@ Riga
 
 Ādažu novads
 
+Līvāni
+
+
+Augšdaugava
 
 
 
 
 
-
-
-
-
-gemeente Zuid-Koerland
+Zuid-Koerland
 
 Al Jabal al Akhdar
 
@@ -1829,7 +1829,7 @@ Az Zawiyah
 Benghazi
 Derna
 Ghat
-Misratah
+Misrata
 
 Nalut
 Sabha
@@ -1842,22 +1842,22 @@ Al Jfara
 Al Murgub
 Al Wahat
 Wadi Al Hayaa
+Tanger-Tétouan-Al Hoceima
 
-
-
+Fez-Meknes
 
 
 
 Marrakech-Safi
 
 
-Nûl Lamta
+
 
 
 
 Gagaoezië
 Chisinau
-
+Transnistrië
 
 Bălți
 
@@ -1925,8 +1925,8 @@ Haute Matsiatra
 Amoron'i Mania
 Ihorombe
 Atsimo-Atsinanana
-
-
+Fitovinany
+Vatovavy
 Atsinanana
 Analanjirofo
 Alaotra-Mangoro
@@ -1940,7 +1940,7 @@ Anosy
 Menabe
 Diana
 Sava
-
+Ailinglaplap
 
 Arno
 
@@ -1954,13 +1954,13 @@ Kwajalein
 
 
 
-
+Maloelap
 
 
 Namorik
 
 
-
+Ujae
 
 
 
@@ -2041,7 +2041,7 @@ Mopti
 Ségou
 Sikasso
 Koulikoro
-Regio Timboektoe
+Timboektoe
 Gao
 Kidal
 Taoudénit
@@ -2065,12 +2065,12 @@ Arhangaj
 Bajanhongor
 Bajan-Ölgi
 Dornod
-Dornogovĭ
-Dundgovĭ
+Dornogovi
+Dundgovi
 Zavhan
 Govĭ-Altaj
 Henti
-Ajmag Hovd
+
 Hövsgöl
 Ömnögovĭ
 Övörhangaj
@@ -2078,8 +2078,8 @@ Selenge
 Sühbaatar
 Töv
 Uvs
+Ulaanbaatar
 
-Ajmag Bulgan
 Darhan-Uul
 Govĭsümber
 Orhon
@@ -2182,29 +2182,29 @@ Savanne
 Agalega-eilanden
 
 
-Seenu-atol
-Laamu-atol
+Addu
+Laamu
 Alif Dhaal-atol
 Alif Alif-atol
 Baa-atol
 Dhaalu-atol
-Faafu-atol
-Gaafu Alif-atol
+Faafu
+Gaafu Alif
 Gaafu Dhaalu-atol
 Haa Alif-atol
 Haa Dhaalu-atol
-Kaafu-atol
+Kaafu
 Lhaviyani-atol
 Meemu-atol
 Gnaviyani-atol
 Noonu-atol
 Raa-atol
 Shaviyani-atol
-Thaa-atol
+Thaa
 Vaavu-atol
-Central
-Northern
-Southern
+Centrale Regio
+Noordelijke Regio
+Zuidelijke Regio
 Aguascalientes
 Baja California
 Baja California Sur
@@ -2256,7 +2256,7 @@ Penang
 Cabo Delgado
 Gaza
 Inhambane
-Maputo provincie
+Provincie Maputo
 Sofala
 
 Niassa
@@ -2290,7 +2290,7 @@ Dosso
 
 Tillabéri
 Lagos
-
+Federaal Hoofdstedelijk Territorium
 Ogun
 Akwa Ibom
 Cross River
@@ -2324,7 +2324,7 @@ Bayelsa
 Ebonyi
 Ekiti
 Gombe
-Nassarawa
+Nasarawa
 Zamfara
 Boaco
 Carazo
@@ -2341,8 +2341,8 @@ Matagalpa
 Nueva Segovia
 Río San Juan
 Rivas
-Región Autónoma del Atlántico Norte
-Región Autónoma del Atlántico Sur
+Costa Caribe Norte
+Costa Caribe Sur
 Drenthe
 Fryslân
 Gelderland
@@ -2360,7 +2360,7 @@ Buskerud
 Finnmark
 Møre og Romsdal
 Nordland
-
+Oslo
 Østfold
 Rogaland
 Telemark
@@ -2372,11 +2372,11 @@ Vestfold
 
 
 
-
-
-
-
-
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 Aiwo
 Anabar
 Anibare
@@ -2384,6 +2384,7 @@ Baiti
 Ijuw
 Uaboe
 
+Chathameilanden
 
 
 
@@ -2398,20 +2399,19 @@ Uaboe
 
 
 
-Wellington regio
 
 
-Ad Dachiliyah
-Al Batinah
+Ad Dakhiliyah
+Al Batinah Zuid
 Al Wusta
-Ash Sharqiyah gouvernement
+Ash Sharqiyah Zuid
 Masqat
 
 Dhofar
 Az Zahirah
 Al Buraimi
-
-Asj Sjarqiyah
+Al Batinah Noord
+Ash Sharqiyah Noord
 Bocas del Toro
 Chiriquí
 Coclé
@@ -2424,7 +2424,7 @@ Kuna Yala
 Veraguas
 
 
-Panama Oeste
+
 Amazonas
 Ancash
 Apurímac
@@ -2439,7 +2439,7 @@ Ica
 Junín
 La Libertad
 Lambayeque
-Lima
+Regio Lima
 Loreto
 Madre de Dios
 Moquegua
@@ -2456,68 +2456,68 @@ Benedenwindse Eilanden
 Gambiereilanden
 Marquesaseilanden
 
-Central
+Centrale Provincie
 Gulf
 Milne Bay
-Northern
-Southern Highlands
-Western
+Oro
+Zuidelijke Hooglanden
+Westelijke Provincie
 Autonome Regio Bougainville
 Chimbu
-Eastern Highlands
+Oostelijke Hooglanden
 East New Britain
-East Sepik
+Oost-Sepik
 Madang
 Manus
 Morobe
 
 Western Highlands
-West New Britain
+West-Nieuw-Brittannië
 Sandaun
 Enga
 
 Hela Province
 Jiwaka Province
-Ilocos Region
 
 
-Bicol Region
+Centraal-Luzon
 
-
-
-
-
-Davao Region
-
-
+West-Visayas
+Centraal-Visayas
+Oost-Visayas
+Schiereiland Zamboanga
+Noord-Mindanao
 
 
 
+Bangsamoro
+Cordillera
 
 
+Metro Manilla
 Beloetsjistan
 Khyber-Pakhtunkhwa
 Punjab
-Sind
+
 Azad Kasjmir
 
-Hoofdstedelijk Territorium Islamabad
-Woiwodschap Neder-Silezië
-Kujavië-Pommeren
-Woiwodschap Łódź
+
+Neder-Silezië
+Koejavië-Pommeren
+Łódź
 Lublin
-Woiwodschap Lubusz
-Woiwodschap Klein-Polen
-Woiwodschap Mazovië
+Lubusz
+Klein-Polen
+Mazovië
 Opole
-Woiwodschap Subkarpaten
+Subkarpaten
 Podlachië
 Pommeren
 Silezië
 Święty Krzyż
 Ermland-Mazurië
-Woiwodschap Groot-Polen
-Woiwodschap West-Pommeren
+Groot-Polen
+West-Pommeren
 
 
 
@@ -2663,133 +2663,133 @@ Umm Salal
 Al Daayen
 
 
-District Alba
-District Arad
-District Argeș
-District Bacău
-District Bihor
+
+
+Argeș
+
+
 Bistrița-Năsăud
-District Botoșani
-District Brăila
-District Brașov
+Botoșani
 
-District Buzău
+Brașov
+
+
 Caraș-Severin
-District Cluj
-District Constanța
-District Covasna
-District Dâmbovița
-District Dolj
-District Galați
-District Gorj
 
-District Hunedoara
-District Ialomița
-District Iași
-District Maramureș
+
+
+Dâmbovița
+
+Galați
+
+
+
+Ialomița
+Iași
+Maramureș
 District Mehedinți
-District Mureș
-District Neamț
-District Olt
-District Prahova
+Mureș
+Neamț
+
+
 
 District Satu Mare
-District Sibiu
-District Suceava
-District Teleorman
-District Timiș
-District Tulcea
-District Vaslui
-District Vâlcea
-District Vrancea
-District Călărași
-District Giurgiu
-District Ilfov
+
+
+
+Timiș
+
+
+
+
+Călărași
+
+
 Centraal-Servië
 Vojvodina
 Adygea
-Altaj
+Republiek Altaj
 Kraj Altaj
-Oblast Amoer
-Oblast Archangelsk
-Oblast Astrachan
+Amoer
+Archangelsk
+Astrachan
 Basjkirostan
-Oblast Belgorod
-Oblast Brjansk
+Belgorod
+Brjansk
 Boerjatië
 Tsjetsjenië
-Oblast Tsjeljabinsk
+Tsjeljabinsk
 Tsjoekotka
 Tsjoevasjië
 
 Ingoesjetië
-oblast Irkoetsk
-Oblast Ivanovo
+Irkoetsk
+Ivanovo
 Kabardië-Balkarië
-Oblast Kaliningrad
+Kaliningrad
 Kalmukkië
-Oblast Kaloega
+Kaloega
 Karatsjaj-Tsjerkessië
-Republiek Karelië
-Oblast Kemerovo
-Kraj Chabarovsk
+Karelië
+Kemerovo
+Chabarovsk
 Chakassië
 Chanto-Mansië
-Oblast Kirov
+Kirov
 
-Oblast Kostroma
-Kraj Krasnodar
-Oblast Koergan
-Oblast Koersk
-Oblast Leningrad
-Oblast Lipetsk
-Oblast Magadan
+Kostroma
+Krasnodar
+Koergan
+Koersk
+Leningrad
+Lipetsk
+Magadan
 Mari El
 Mordovië
 Oblast Moskou
 Moskou
-Oblast Moermansk
+Moermansk
 Nenetsië
-Oblast Nizjni Novgorod
-Oblast Novgorod
-Oblast Novosibirsk
-Oblast Omsk
-Oblast Orenburg
-Oblast Orjol
-Oblast Penza
-kraj Primorje
-Oblast Pskov
-Oblast Rostov
-Oblast Rjazan
+Nizjni Novgorod
+Novgorod
+Novosibirsk
+Omsk
+Orenburg
+Orjol
+Penza
+Primorje
+Pskov
+Rostov
+Rjazan
 Jakoetië
-Oblast Sachalin
-Oblast Samara
+Sachalin
+Samara
 Sint-Petersburg
-Oblast Saratov
+Saratov
 Noord-Ossetië
-Oblast Smolensk
-Kraj Stavropol
-Oblast Sverdlovsk
-Oblast Tambov
+Smolensk
+Stavropol
+Sverdlovsk
+Tambov
 Tatarije
-Oblast Tomsk
-Oblast Toela
-Oblast Tver
-Oblast Tjoemen
+Tomsk
+Toela
+Tver
+Tjoemen
 Toeva
 Oedmoertië
-Oblast Oeljanovsk
-Oblast Vladimir
-Oblast Wolgograd
-Oblast Vologda
-Oblast Voronezj
+Oeljanovsk
+Vladimir
+Wolgograd
+Vologda
+Voronezj
 Jamalië
-Oblast Jaroslavl
+Jaroslavl
 Joodse Autonome Oblast
-Kraj Perm
-Kraj Krasnojarsk
-Kraj Kamtsjatka
-kraj Transbaikal
+Perm
+Krasnojarsk
+Kamtsjatka
+Transbaikal
 Est
 Kigali
 Nord
@@ -2797,13 +2797,13 @@ Ouest
 Sud
 Al-Bahah
 Medina
-Ash Sharqiyah
+Oostelijke Provincie
 Al Qasim
 Riyad
 Asir
 Hail
 Mekka
-Al Hudud ash Shamaliyah
+Noordelijke Grensregio
 Najran
 Jizan
 Tabuk
@@ -2836,41 +2836,41 @@ Khartoem
 Al-Bahr-al-Ahmar
 Al-Jazirah
 Al-Qadarif
-An-Nil-al-Abyad
-An-Nil-al-Azraq
+Witte Nijl
+Blauwe Nijl
 Noord
-Gharb-Darfur
-Janub-Darfur
-Janub-Kordofan
+West-Darfur
+Zuid-Darfur
+Zuid-Kordofan
 Kassala
-Nahr-an-Nil
-Shamal-Darfur
-Shamal-Kordofan
+Nijl
+Noord-Darfur
+Noord-Kordofan
 
-Oost Darfoer
+Oost-Darfur
 Darfoer
-Gharb-Kordofan
-Blekinge län
-Gävleborgs län
-Gotlands län
-Hallands län
-Jämtlands län
-Jönköpings län
-Kalmar län
-Dalarnas län
-Kronobergs län
-Norrbottens län
-Örebro län
-Östergötlands län
-Södermanlands län
-Uppsala län
-Värmlands län
-Västerbottens län
-Västernorrlands län
-Västmanlands län
-Stockholms län
-Skåne län
-Västra Götalands län
+West-Kordofan
+Blekinge
+Gävleborg
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanland
+Uppsala
+Värmland
+Västerbotten
+Västernorrland
+Västmanland
+Stockholm
+Skåne
+Västra Götaland
 
 
 
@@ -3096,9 +3096,9 @@ Prešov
 Trenčín
 
 Žilina
-Eastern
-Northern
-Southern
+Oostelijke Provincie
+Noordelijke Provincie
+Zuidelijke Provincie
 Western
 
 Acquaviva
@@ -3139,7 +3139,7 @@ Shabeellaha Dhexe
 Shabeellaha Hoose
 Nugaal
 Togdheer
-Woqooyi-Galbeed
+Woqooyi Galbeed
 Awdal
 Sool
 Brokopondo
@@ -3152,16 +3152,16 @@ Paramaribo
 Saramacca
 Sipaliwini
 Wanica
-Central Equatoria
+Centraal-Equatoria
+Oost-Equatoria
 
+Meren
+Noord-Bahr el Ghazal
 
-
-
-
-
+Opper-Nijl
 Warrap
-Western Bahr el Ghazal
-
+West-Bahr el Ghazal
+West-Equatoria
 Principe
 Sao Tomé
 Ahuachapán
@@ -3181,7 +3181,7 @@ Usulután
 Al-Hasakah
 Latakia
 Quneitra
-Ar-Raqqah
+Raqqa
 As-Suwayda
 Daraa
 Deir ez-Zor
@@ -3213,10 +3213,10 @@ Moyen-Chari
 
 Mayo-Kebbi Ouest
 
-Bahr el Gazel Region
+Bahr el Gazel
 
-Sila Region
 
+Tibesti
 
 
 Saint-Paul en Amsterdam
@@ -3226,88 +3226,88 @@ Kergueleneilanden
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Changwat Buriram
-
+Mae Hong Son
+Chiang Mai
+Chiang Rai
+Nan
+Lamphun
+Lampang
+Phrae
+Tak
+Sukhothai
+Uttaradit
+Kamphaeng Phet
+Phitsanulok
+Phichit
+Phetchabun
+Uthai Thani
+Nakhon Sawan
+Nong Khai
+Loei
+Sakon Nakhon
+Khon Kaen
+Kalasin
+Maha Sarakham
+Roi Et
+Chaiyaphum
+Nakhon Ratchasima
+Buriram
+Surin
 Changwat Sisaket
-
+Narathiwat
 Changwat Chainat
-Changwat Singburi
-Changwat Lopburi
-
+Singburi
+Lopburi
+Ang Thong
 Changwat Ayutthaya
+Saraburi
+
+
+
+Phayao
+
+Nakhon Nayok
+
+Chonburi
+
+Chanthaburi
+Trat
+Kanchanaburi
+Suphanburi
 
 
 
 
+Phetchaburi
+Prachuap Khiri Khan
 
-
-
-
-Changwat Chonburi
-
-Changwat Chantaburi
-
-
-Changwat Suphanburi
-
-
-
-
-
-
-
-
-
+Ranong
+Surat Thani
 Changwat Phang Nga
 Changwat Phuket
-
-
-
+Krabi
+Nakhon Si Thammarat
+Trang
 Changwat Phattalung
 
+Songkhla
 
 
-
-
-
+Yasothon
+Nakhon Phanom
 Changwat Prachinburi
+Ubon Ratchathani
+Udon Thani
 
-
-
-
-
+Mukdahan
+Nong Bua Lamphu
 Changwat Sa Kaew
 Bueng Kan
 Gorno-Badachsjan
 Khatlon
 Sughd
 
-Regio ondergeordend aan de republiek
+Districten onder republikeins bestuur
 
 
 
@@ -3387,7 +3387,7 @@ Elazığ
 
 
 Istanboel
-
+Izmir
 
 
 
@@ -3493,42 +3493,42 @@ Rukwa
 Stedelijk- en West-Zanzibar
 Arusha
 Manyara
-Geita Regio
+Geita
 Katavi
+Njombe
+Simiyu
 
-Simiya
-
-Oblast Tsjerkasy
-Oblast Tsjernihiv
-Oblast Tsjernivtsi
-Oblast Dnjepropetrovsk
-Oblast Donetsk
-Oblast Ivano-Frankivsk
-Oblast Charkov
-Oblast Cherson
-Oblast Chmelnytsky
-Oblast Kirovohrad
-Autonome Republiek van de Krim
+Tsjerkasy
+Tsjernihiv
+Tsjernivtsi
+Dnipropetrovsk
+Donetsk
+Ivano-Frankivsk
+Charkiv
+Cherson
+Chmelnytsky
+Kirovohrad
+Krim
 
 Oblast Kyiv
-Oblast Loehansk
-Oblast Lviv
-Oblast Mykolajiv
-Oblast Odessa
-Oblast Poltava
-Oblast Rivne
+Loehansk
+Lviv
+Mykolajiv
+Odessa
+Poltava
+Rivne
 
-Oblast Soemy
-Oblast Ternopil
-Oblast Vinnytsja
-Oblast Wolynië
-Oblast Transkarpatië
-Oblast Zaporizja
-Oblast Zjytomyr
-Central
-Eastern
-Northern
-Western
+Soemy
+Ternopil
+Vinnytsja
+Wolynië
+Transkarpatië
+Zaporizja
+Zjytomyr
+Centrale Regio
+Oostelijke Regio
+Noordelijke Regio
+Westelijke Regio
 Howland
 
 
@@ -3606,9 +3606,9 @@ San José
 Soriano
 Tacuarembó
 Treinta y Tres
-Andizan
-Buxoro
-Fargʻona
+Andizjan
+Buchara
+Fergana
 Xorazm
 Namangan
 Navoiy
@@ -3617,7 +3617,7 @@ Qashqadaryo
 Samarkand
 Surxondaryo
 Tasjkent
-Tasjkent
+Provincie Tasjkent
 Jizzax
 Sirdaryo
 Charlotte
@@ -3650,44 +3650,44 @@ Yaracuy
 Zulia
 Federale gebieden
 Hoofdstedelijk District
-Vargas
+La Guaira
 
 
 
 
 Cao Bằng
-
+Tuyên Quang
 Điện Biên
 Lai Châu
 Sơn La
-
-
+Lào Cai
+Thái Nguyên
 Lạng Sơn
 Quảng Ninh
-
-
-
-
+Bắc Ninh
+Phú Thọ
+Haiphong
+Hưng Yên
 
 Thanh Hóa
 Nghệ An
 Hà Tĩnh
-
+Quảng Trị
 Huế
+Da Nang
+Quảng Ngãi
 
+Khánh Hòa
+Đắk Lắk
+Lâm Đồng
+Đồng Nai
+Ho Chi Minhstad
+Tây Ninh
+Đồng Tháp
+Vĩnh Long
 
-
-
-
-
-
-
-
-
-
-
-
-
+Cần Thơ
+Cà Mau
 Torba
 Sanma
 Tafea
@@ -3725,16 +3725,16 @@ Al Mahwit
 Dhamar
 Ma'rib
 Sa'dah
-
+Gouvernement Sanaa
 Ad Dali'
 'Amran
-Al Bayda'
+Al Bayda
 Al Jawf
 Hajjah
 
 Lahij
 Ta'izz
-
+Sanaa-Stad
 Raymah
 
 
@@ -3763,23 +3763,23 @@ Noord-Kaap
 
 Noordwest-Provincie
 West-Kaap
-Western
-Central
-Eastern
+Westelijke Provincie
+Centrale Provincie
+Oostelijke Provincie
 Luapula
-Northern
-North-Western
-Southern
+Noordelijke Provincie
+Noordwestelijke Provincie
+Zuidelijke Provincie
 Copperbelt
 Lusaka
-
+Muchinga
 Manicaland
 Midlands
-Mashonaland Central
-Mashonaland East
-Mashonaland West
+Centraal-Mashonaland
+Oost-Mashonaland
+West-Mashonaland
 Matabeleland North
-Matabeleland South
+Zuid-Matabeleland
 Masvingo
 
 

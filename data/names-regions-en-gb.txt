@@ -111,7 +111,7 @@ Nangarhar Province
 
 
 
-Buenos Aires Province
+
 
 
 
@@ -430,7 +430,7 @@ San Salvador Island
 
 
 
-Southern District
+
 
 
 
@@ -584,7 +584,7 @@ Bío Bío Region
 Libertador General Bernardo O'Higgins Region
 
 
-Santiago Metropolitan Region
+
 
 Tarapacá Region
 
@@ -659,7 +659,7 @@ Antioquia department
 
 
 
-Bogotá
+
 
 
 
@@ -721,7 +721,7 @@ South Moravia
 
 
 
-Liberec
+
 
 
 
@@ -729,7 +729,7 @@ Liberec
 
 Ústí nad Labem
 
-Baden-Württemberg
+
 
 Bremen
 Hamburg
@@ -939,7 +939,7 @@ Tartu County
 
 
 
-Castile and León
+
 
 
 
@@ -972,13 +972,13 @@ Varsinais-Suomi
 
 
 
-Central Finland
+
 Southern Ostrobothnia
 
 
 
 
-Lapland
+
 
 
 
@@ -1005,7 +1005,7 @@ Brittany
 
 Occitania
 
-Provence-Alpes-Côte d'Azur
+
 
 
 
@@ -1101,7 +1101,7 @@ Eastern Macedonia and Thrace
 
 
 
-Western Greece
+
 
 
 
@@ -1258,7 +1258,7 @@ Grad Zagreb
 
 
 
-Jakarta
+
 
 Central Java Province
 East Java Province
@@ -1282,7 +1282,7 @@ West Java Province
 
 
 
-Papua
+
 
 
 
@@ -1329,7 +1329,6 @@ Tel Aviv District
 
 
 
-Delhi
 
 
 
@@ -1337,8 +1336,9 @@ Delhi
 
 
 
-Manipur
-Meghalaya
+
+
+
 
 
 Orissa
@@ -1346,11 +1346,11 @@ Pondicherry
 
 
 
-Tripura
+
 
 Sikkim
 
-Mizoram
+
 
 
 
@@ -2301,12 +2301,12 @@ Labuan
 
 
 
-Kwara
+
 
 
 
 Delta State
-Edo
+
 
 
 
@@ -2495,10 +2495,10 @@ East New Britain
 
 
 
-Balochistan
 
-Punjab
-Sindh
+
+
+
 
 
 
@@ -2716,24 +2716,24 @@ Arkhangelsk Oblast
 
 
 
-Buryatia
+
 
 
 Chukotka Autonomous Okrug
-Chuvashia
-
-Ingushetia
 
 
-Kabardino-Balkaria
-
-Kalmykia
-
-Karachay-Cherkessia
-Karelia
 
 
-Khakassia
+
+
+
+
+
+
+
+
+
+
 Khanty-Mansi Autonomous Okrug
 
 
@@ -2745,7 +2745,7 @@ Khanty-Mansi Autonomous Okrug
 
 
 
-Mordovia
+
 
 
 
@@ -2771,14 +2771,14 @@ Saint Petersburg
 Stavropol Krai
 
 
-Tatarstan
 
 
 
 
-Tuva
-Udmurtia
-Ulyanovsk
+
+
+
+
 
 
 
@@ -2789,7 +2789,7 @@ Yamalo-Nenets Autonomous Okrug
 
 
 Kamchatka Krai
-Zabaykalsky Krai
+
 
 
 
@@ -2847,7 +2847,7 @@ Makkah Region
 
 
 
-East Darfur
+
 
 
 
@@ -3156,11 +3156,11 @@ Slovenska Bistrica
 
 
 
-Northern Bahr el Ghazal
 
 
 
-Western Bahr el Ghazal
+
+
 
 
 São Tomé Province

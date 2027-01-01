@@ -2,16 +2,19 @@
 """Writes the rows of corrections.tsv for a reviewed table of region names (tab separated: gid, lang, name, actuel, ...).
 `actuel` must be the text a reader of the data of --base-ref shows (the language's name, else the international name); a row
 whose `actuel` differs is not applied and is listed. 'pt' rows of the table are written to the Brazilian layer pt-br, which
-is read over pt. A row replaces any earlier correction of the same (gid, lang). The data is read from git, so a second run
-gives the same file. No AI. Usage: corrections-from-review.py TABLE --base-ref REF --source LABEL [--date YYYY-MM-DD]"""
-import argparse, collections, csv, os, struct, subprocess, sys
+is read over pt. A row replaces any earlier correction of the same (gid, lang); other rows are kept. An English row also reaches the en-ca,
+en-gb and en-us layers whose source (corrections, name tables, GeoNames) still gives the replaced text, which would otherwise
+show again over the new name. The data is read from git, so a second run gives the same file. No AI. Usage: corrections-from-review.py TABLE --base-ref REF --source LABEL [--date YYYY-MM-DD] [--inputs DIR]"""
+import argparse, collections, csv, gzip, os, struct, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CORRECTIONS = os.path.join(ROOT, "corrections.tsv")
+EN_LAYERS = ("en-ca", "en-gb", "en-us")
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("table"); ap.add_argument("--base-ref", required=True); ap.add_argument("--source", required=True); ap.add_argument("--date", default="2027-01-01")
+    ap.add_argument("--inputs", default=os.environ.get("WORLD_PLACES_INPUTS", os.path.join(ROOT, "inputs")))
     a = ap.parse_args()
     def blob(name):
         p = subprocess.run(["git", "-C", ROOT, "show", f"{a.base_ref}:data/{name}"], capture_output=True)
@@ -39,12 +42,27 @@ def main():
         out[key] = (name, r.get("motif") or "relecture"); counts[lang] += 1
     with open(CORRECTIONS, encoding="utf-8", newline="\n") as f: old = f.read().split("\n")
     while old and not old[-1]: old.pop()
+    english = {g: (name, why) for (g, lang), (name, why) in out.items() if lang == "en"}
+    if english:
+        sys.path.insert(0, os.path.join(ROOT, "scripts")); import build
+        source = {k: v for k, v in build.load_alt(os.path.join(a.inputs, "alternateNamesV2.zip"), set(english)).items() if k[1] in EN_LAYERS}
+        with gzip.open(os.path.join(ROOT, "names", "admin.tsv.gz"), "rt", encoding="utf-8", newline="\n") as f:
+            for line in f:
+                p = line.rstrip("\n").split("\t")
+                if len(p) >= 3 and p[0].isdigit() and p[1] in EN_LAYERS and int(p[0]) in english: source[(int(p[0]), p[1])] = p[2]
+        for l in old:
+            p = l.split("\t")
+            if p[0].isdigit() and p[1] in EN_LAYERS and int(p[0]) in english and p[3] != a.source: source[(int(p[0]), p[1])] = p[2]
+        before = {(int(r["gid"])): r["actuel"] for r in table if r["lang"] == "en"}
+        for (g, layer), v in sorted(source.items()):
+            v = build.clean(v)
+            if v == before[g]: out[(g, layer)] = english[g]; counts[layer] += 1
+            elif v != english[g][0]: print("LAYER KEPT", g, layer, repr(v), "| old en", repr(before[g]), "| new en", repr(english[g][0]), sep="\t")
     kept = []; replaced = 0
     for l in old:
         p = l.split("\t")
         if l and not l.startswith("#") and p[0].isdigit():
-            if p[3] == a.source: continue
-            if (int(p[0]), p[1]) in out: replaced += 1; continue
+            if (int(p[0]), p[1]) in out: replaced += p[3] != a.source; continue
         kept.append(l)
     body = ["\t".join((str(g), lang, n, a.source, why, a.date)) for (g, lang), (n, why) in sorted(out.items(), key=lambda kv: (kv[0][1], kv[0][0]))]
     with open(CORRECTIONS, "w", encoding="utf-8", newline="\n") as f: f.write("\n".join(kept + body) + "\n")

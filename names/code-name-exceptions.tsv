@@ -1,88 +1,82 @@
 # Regions whose ISO 3166-2 code carries another name in CLDR than in the dataset, each checked by hand (2027-01-01).
 # scripts/verify.py fails on any other disagreement. A CLDR name must not be shown by code for the codes listed here.
 code	cldr_en	name	reason
-BY-HO	Homel	Homyel’ Voblasc’	same region: CLDR writes the Belarusian form, the dataset the Russian one
-BY-HR	Hrodna	Grodnenskaya	same region: CLDR writes the Belarusian form, the dataset the Russian one
-BY-MA	Magileu	Mogilev Region	same region: CLDR writes the Belarusian form, the dataset the Russian one
-DK-82	Central Denmark	Central Jutland	same entity: translated, renamed or differently styled name
+BY-HR	Hrodna	Grodno	same region: CLDR writes the Belarusian form, the dataset the Russian one
+BY-MA	Magileu	Mogilev	same region: CLDR writes the Belarusian form, the dataset the Russian one
+CD-BC	Bas-Congo	Kongo Central	same province: CLDR keeps the name used before 2015, the dataset the current one
 FI-06	Tavastia Proper	Kanta-Häme	same entity: translated, renamed or differently styled name
-FI-16	Päijänne Tavastia	Paijat-Hame	same entity: other spelling or other usual name
+FI-16	Päijänne Tavastia	Päijät-Häme	same entity: other spelling or other usual name
 ID-PD	Papua Barat Daya	Southwest Papua	same entity: translated, renamed or differently styled name
 IQ-BB	Babylon	Babil Governorate	same entity: other spelling or other usual name
 IQ-DA	Dohuk	Duhok Governorate	same entity: other spelling or other usual name
-IR-01	East Azerbaijan	Gilan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-01	East Azerbaijan	Gilan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-02	West Azarbaijan	Mazandaran	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-03	Ardabil	East Azerbaijan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-04	Isfahan	West Azerbaijan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-05	Ilam	Kermanshah Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-03	Ardabil	East Azerbaijan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-04	Isfahan	West Azerbaijan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-05	Ilam	Kermanshah	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-06	Bushehr	Khuzestan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-07	Tehran	Fars	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-08	Chaharmahal and Bakhtiari	Kerman	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-09	Khorāsān-e Raẕavī	Razavi Khorasan Province	same province: other transliteration and word order
+IR-09	Khorāsān-e Raẕavī	Razavi Khorasan	same province: other transliteration and word order
 IR-10	Khuzestan	Isfahan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-11	Zanjan	Sistan and Baluchestan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-12	Semnan	Kurdistan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-13	Sistan and Baluchestan	Hamadan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-12	Semnan	Kurdistan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-13	Sistan and Baluchestan	Hamadan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-14	Fars	Chaharmahal and Bakhtiari Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-15	Kerman	Lorestan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-16	Kurdistan	Ilam Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-15	Kerman	Lorestan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-16	Kurdistan	Ilam	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-17	Kermanshah	Kohgiluyeh and Boyer-Ahmad	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-18	Kohgiluyeh and Boyer-Ahmad	Bushehr	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-19	Gilan	Zanjan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-20	Lorestan	Semnan Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-21	Mazandaran	Yazd Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-19	Gilan	Zanjan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-20	Lorestan	Semnan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-21	Mazandaran	Yazd	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-22	Markazi	Hormozgan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-23	Hormozgan	Tehran Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-24	Hamadan	Ardabil Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-25	Yazd	Qom Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-26	Qom	Qazvin Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-23	Hormozgan	Tehran	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-24	Hamadan	Ardabil	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-25	Yazd	Qom	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-26	Qom	Qazvin	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IR-28	Qazvin	North Khorasan	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
-IR-30	Razavi Khorasan	Alborz Province	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
+IR-30	Razavi Khorasan	Alborz	CLDR 49 numbers Iran's provinces another way (pre-ISO-update); code = current ISO 3166-2:IR (Wikidata, iso-codes)
 IT-32	Trentino-South Tyrol	Trentino-Alto Adige	same entity: translated, renamed or differently styled name
 KH-18	Sihanoukville	Preah Sihanouk	same entity: other spelling or other usual name
-KZ-10	Abay oblysy	Abai Region	same entity: other spelling or other usual name
+KZ-10	Abay oblysy	Abai	same entity: other spelling or other usual name
 KZ-15	Aqtöbe oblysy	Aktobe	same region: CLDR writes the Kazakh name, the dataset the English one
 KZ-27	Batys Qazaqstan oblysy	West Kazakhstan	same region: CLDR writes the Kazakh name, the dataset the English one
-KZ-33	Zhetisū oblysy	Zhetysu Region	same region: CLDR writes the Kazakh name, the dataset the English one
+KZ-33	Zhetisū oblysy	Jetisu	same region: CLDR writes the Kazakh name, the dataset the English one
 KZ-47	Mangghystaū oblysy	Mangystau	same region: CLDR writes the Kazakh name, the dataset the English one
 KZ-59	Soltüstik Qazaqstan oblysy	North Kazakhstan	same region: CLDR writes the Kazakh name, the dataset the English one
 KZ-63	Shyghys Qazaqstan oblysy	East Kazakhstan	same region: CLDR writes the Kazakh name, the dataset the English one
 LA-OU	Oudomxay	Udomsai	same entity: other spelling or other usual name
 LY-DR	Derna	Darnah	same entity: other spelling or other usual name
-LY-MB	Murqub	Al Marqab	same entity: other spelling or other usual name
 LY-SR	Sirte	Surt	same entity: other spelling or other usual name
 MA-02	Gharb-Chrarda-Béni Hssen	Oriental	CLDR 49 keeps the name of the pre-2015 region MA-02; code = current ISO 3166-2:MA (Wikidata, iso-codes)
-MD-SN	Transnistria	Administrative-Territorial Units of the Left Bank of the Dniester	same entity: translated, renamed or differently styled name
-MN-047	Töv	Central Aimak	same entity: translated, renamed or differently styled name
-MN-063	Dornogovi	East Gobi Aymag	same entity: translated, renamed or differently styled name
 MT-49	San Ġwann	Saint John	same entity: other spelling or other usual name
 MV-02	Alif Alif	Northern Ari Atoll	same entity: translated, renamed or differently styled name
 MV-13	Raa	Raa Atoll	same atoll: code letter name against atoll name
 MV-20	Baa	Baa Atoll	same atoll: code letter name against atoll name
-NI-AN	Atlántico Norte	North Caribbean Coast Autonomous Region	same entity: translated, renamed or differently styled name
-NI-AS	Atlántico Sur	South Caribbean Coast Autonomous Region	same entity: translated, renamed or differently styled name
-NP-P2	Province 2	Madhesh Province	same entity: translated, renamed or differently styled name
-OM-BJ	Janub al Batinah	Al Batinah South Governorate	same entity: CLDR writes the Arabic name, the dataset the English one
-OM-BS	Shamal al Batinah	Al Batinah North Governorate	same entity: CLDR writes the Arabic name, the dataset the English one
-OM-SJ	Janub ash Sharqiyah	Ash Sharqiyah South Governorate	same entity: CLDR writes the Arabic name, the dataset the English one
-OM-SS	Shamal ash Sharqiyah	Ash Sharqiyah North Governorate	same entity: CLDR writes the Arabic name, the dataset the English one
-PA-10	West Panamá	Panamá Oeste Province	same entity: translated, renamed or differently styled name
-PL-20	Podlachia	Podlasie Voivodship	same entity: translated, renamed or differently styled name
-PL-26	Holy Cross	Świętokrzyskie Voivodship	same entity: translated, renamed or differently styled name
-RU-ZAB	Zabaykalsky Krai	Zabaykalskiy (Transbaikal) Kray	same entity: other spelling or other usual name
-SA-02	Makkah	Mecca Region	same entity: other spelling or other usual name
+NI-AN	Atlántico Norte	North Caribbean Coast	same entity: translated, renamed or differently styled name
+NI-AS	Atlántico Sur	South Caribbean Coast	same entity: translated, renamed or differently styled name
+NP-P2	Province 2	Madhesh	same entity: translated, renamed or differently styled name
+OM-BJ	Janub al Batinah	South Al Batinah	same entity: CLDR writes the Arabic name, the dataset the English one
+OM-BS	Shamal al Batinah	North Al Batinah	same entity: CLDR writes the Arabic name, the dataset the English one
+OM-SJ	Janub ash Sharqiyah	South Ash Sharqiyah	same entity: CLDR writes the Arabic name, the dataset the English one
+OM-SS	Shamal ash Sharqiyah	North Ash Sharqiyah	same entity: CLDR writes the Arabic name, the dataset the English one
+PA-10	West Panamá	Panamá Oeste	same entity: translated, renamed or differently styled name
+PL-20	Podlachia	Podlaskie	same entity: translated, renamed or differently styled name
+PL-26	Holy Cross	Świętokrzyskie	same entity: translated, renamed or differently styled name
+SA-02	Makkah	Mecca	same entity: other spelling or other usual name
 SO-BY	Bay, Somalia	Bay	same entity: other spelling or other usual name
-TJ-RA	Nohiyahoi Tobei Jumhurí	Region of Republican Subordination	same entity: translated, renamed or differently styled name
-UA-05	Vinnychchyna	Vinnytsia Oblast	same oblast: CLDR writes the regional short name (-shchyna)
-UA-09	Luhanshchyna	Luhansk Oblast	same oblast: CLDR writes the regional short name (-shchyna)
-UA-14	Donechchyna	Donetsk Oblast	same oblast: CLDR writes the regional short name (-shchyna)
-UA-26	Prykarpattia	Ivano-Frankivsk Oblast	same oblast: CLDR writes the regional short name (-shchyna)
-UA-51	Odeshchyna	Odesa Oblast	same oblast: CLDR writes the regional short name (-shchyna)
-UA-53	Poltavshchyna	Poltava Oblast	same oblast: CLDR writes the regional short name (-shchyna)
+TJ-RA	Nohiyahoi Tobei Jumhurí	Districts of Republican Subordination	same entity: translated, renamed or differently styled name
+UA-05	Vinnychchyna	Vinnytsia	same oblast: CLDR writes the regional short name (-shchyna)
+UA-09	Luhanshchyna	Luhansk	same oblast: CLDR writes the regional short name (-shchyna)
+UA-14	Donechchyna	Donetsk	same oblast: CLDR writes the regional short name (-shchyna)
+UA-26	Prykarpattia	Ivano-Frankivsk	same oblast: CLDR writes the regional short name (-shchyna)
+UA-51	Odeshchyna	Odesa	same oblast: CLDR writes the regional short name (-shchyna)
+UA-53	Poltavshchyna	Poltava	same oblast: CLDR writes the regional short name (-shchyna)
 UA-59	Sumshchyna	Sumy	same oblast: CLDR writes the regional short name (-shchyna)
-UA-68	Khmelnychchyna	Khmelnytskyi Oblast	same oblast: CLDR writes the regional short name (-shchyna)
+UA-68	Khmelnychchyna	Khmelnytskyi	same oblast: CLDR writes the regional short name (-shchyna)
 US-DC	Washington DC	District of Columbia	same entity: translated, renamed or differently styled name
 VE-A	Capital	Distrito Federal	same entity: other spelling or other usual name
-VE-X	Vargas	La Guaira state	same entity: other spelling or other usual name
+VE-X	Vargas	La Guaira	same entity: other spelling or other usual name
 YE-DA	Dhale	Aḑ Ḑāli‘	same entity: other spelling or other usual name
 YE-SU	Arkhabil Suqutra	Soqatra Governorate	same entity: CLDR writes the Arabic name, the dataset the English one

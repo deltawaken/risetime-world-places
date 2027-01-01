@@ -14,38 +14,38 @@ Fujaïrah
 Émirat de Charjah
 Oumm al Qaïwaïn
 Badakhchan
-Bâdghîs
-Baghlân
-Bâmiyân
-Farâh
-Fâryâb
+Badghis
+Baghlan
+Bamiyan
+Farah
+Faryab
 Ghazni
-Ghôr
+Ghor
 
 Hérat
 Kaboul
-Kâpîssâ
-Lôgar
+Kapissa
+Logar
 Nangarhâr
 Nimroz
-Kandahâr
-Kondôz
-Takhâr
+Kandahar
+
+Takhar
 Province de Maidan Wardak
 Zabol
-Paktîkâ
+Paktika
 
-Djôzdjân
-Samangân
+Djozdjan
+Samangan
 Sar-é Pol
 Kounar
 Laghmân
-Paktiyâ
-Khôst
-Nourestân
-Orozgân
+Paktiya
+Khost
+Nouristan
+Orozgan
 Parwan
-Deykandi
+Daykundi
 Panchir
 Île de Barbuda
 Saint-George
@@ -92,32 +92,32 @@ Comté de Vlorë
 
 Erevan
 
-Bie
+Bié
 
 Kwanza-Nord
 Kwanza-Sud
-Kunene
+Cunene
 
-Huila
+Huíla
 Malanje
 Namibe
 
 Uíge
-province de Zaïre
+Zaïre
 Lunda-Nord
 Lunda-Sud
 Bengo
 Luanda
+Cubango
+Cuando
 
-
-
-
+Province de Buenos Aires
 Catamarca
 Chaco
 Chubut
 Córdoba
 Corrientes
-Buenos Aires
+Ville de Buenos Aires
 Entre Ríos
 Formosa
 Jujuy
@@ -241,9 +241,9 @@ Brčko
 
 
 
-Dhâkâ
-Khulnâ
-Râjshâhî
+Dacca
+Khulna
+
 
 Barisâl
 Sylhet
@@ -259,29 +259,29 @@ Cascades
 
 
 
-
+Région de l'Est
 Hauts-Bassins
-région Nord
+Région du Nord
 
 
-Sud-Ouest
+Région du Sud-Ouest
 
-
-Dobrich
+Bourgas
+Dobritch
 
 Sofia-Capital
 
 Kardzhali
 Kyustendil
-
+Lovetch
 Montana
-
+Pazardjik
 
 Pleven
 
 Razgrad
 Ruse
-Shumen
+Choumen
 Silistra
 Sliven
 Smolyan
@@ -371,11 +371,11 @@ Paraïba
 
 Pernambouc
 
-îles Bimini
+Bimini
 
 îles Exumas
 
-Île Long
+
 
 Ragged Island
 Harbour Island
@@ -423,7 +423,7 @@ Trongsa
 Wangdue Phodrang
 
 Trashiyangtse
-District Central
+District central
 Ghanzi
 Kgalagadi
 Kgatleng
@@ -438,13 +438,13 @@ District du Nord-Ouest
 
 
 
-
+Sowa
 Brest
-Voblast de Homiel
-Hrodna
+Gomel
+Grodno
 Minsk
-Minsk
-Mahiliow
+Région de Minsk
+Moguilev
 Vitebsk
 Belize
 Cayo
@@ -468,26 +468,26 @@ Territoires du Nord-Ouest
 Équateur
 Kasaï-Oriental
 Kinshasa
-Bas-Congo
+Kongo-Central
 Maniema
 Nord-Kivu
 Sud-Kivu
-Bas-Uele
+Bas-Uélé
 Haut-Katanga
 Haut-Lomami
-Haut-Uele
+Haut-Uélé
 
-Kasai
-
-
+Kasaï
 
 
-Kasaï central
+
+
+
 Mai-Ndombe
 
+Nord-Ubangi
 
-
-
+Sud-Ubangi
 Tanganyika
 
 
@@ -517,7 +517,7 @@ Kouilou
 
 Niari
 
-département de la Sangha
+
 
 Brazzaville
 
@@ -549,19 +549,19 @@ Vaud
 Valais
 Zoug
 Zurich
-District du Bas-Sassandra
-District du Denguélé
-District des Montagnes
-District des Lacs
-District des Lagunes
-District des Savanes
-District de la Vallée du Bandama
-District du Zanzan
 
-District du Comoé
-District du Gôh-Djiboua
-District du Sassandra-Marahoué
-District du Woroba
+
+
+
+
+
+
+
+
+
+
+
+
 district autonome de Yamoussoukro
 
 
@@ -574,32 +574,32 @@ district autonome de Yamoussoukro
 
 
 
-Valparaiso
-Aysen
+Valparaíso
+Aysén
 Antofagasta
-Araucania
+Araucanie
 Atacama
-Biobio
+Biobío
 Coquimbo
 O'Higgins
-région de Magallanes
-région du Maule
+Magallanes
+Maule
 Santiago
-Région des Lacs
+Los Lagos
 Tarapacá
 Arica et Parinacota
-Région des Fleuves
+Los Ríos
 Ñuble
-Est
+Région de l'Est
 Littoral
-Province du Nord-Ouest
-Province de l'Ouest
-Sud-Ouest
+Région du Nord-Ouest
+Région de l'Ouest
+Région du Sud-Ouest
 Adamaoua
-Centre
+Région du Centre
 Extreme-Nord
 Région du Nord
-Sud
+Région du Sud
 
 
 
@@ -634,7 +634,7 @@ Chongqing
 
 Antioquia
 Arauca
-Atlantique
+Atlántico
 Caquetá
 Cauca
 Cesar
@@ -645,7 +645,7 @@ Guainía
 Huila
 La Guajira
 Meta
-Narino
+Nariño
 Norte de Santander
 Putumayo
 Quindío
@@ -659,7 +659,7 @@ Vaupés
 Vichada
 Casanare
 Cundinamarca
-Bogota D.C.
+Bogota
 Bolívar
 Boyacá
 Caldas
@@ -674,7 +674,7 @@ San José
 Pinar del Río
 La Havane
 Matanzas
-
+Île de la Jeunesse
 Camagüey
 Ciego de Ávila
 Cienfuegos
@@ -719,9 +719,9 @@ Prague
 Moravie-du-Sud
 Bohême-du-Sud
 Vysocina
-Région de Carlsbad
+Karlovy Vary
 Région de Hradec Králové
-Région de Liberec
+Liberec
 Région d'Olomouc
 Moravie-Silésie
 Région de Pardubice
@@ -735,13 +735,13 @@ Ville libre hanséatique de Brême
 Ville-État de Hambourg
 Hesse
 Basse-Saxe
-Rhénanie du Nord-Westphalie
+Rhénanie-du-Nord-Westphalie
 Rhénanie-Palatinat
 Sarre
 
 Brandebourg
-Mecklembourg-Poméranie
-État libre de Saxe
+Mecklembourg-Poméranie-Occidentale
+Saxe
 Saxe-Anhalt
 Thuringe
 État de Berlin
@@ -797,7 +797,7 @@ Sánchez Ramírez
 
 
 San José de Ocoa
-Santo Domingo
+Saint-Domingue
 Alger
 Batna
 Constantine
@@ -805,7 +805,7 @@ Médéa
 Mostaganem
 wilaya d'Oran
 Saïda
-
+Sétif
 Tiaret
 
 Tlemcen
@@ -821,7 +821,7 @@ Mascara
 M'Sila
 Oum El Bouaghi
 Sidi Bel Abbès
-wilaya de Skikda
+Skikda
 
 
 Aïn Defla
@@ -842,7 +842,7 @@ Naâma
 Ouargla
 Relizane
 Souk Ahras
-
+Tamanrasset
 Tindouf
 Tipaza
 Tissemsilt
@@ -856,10 +856,10 @@ Béni Abbès
 
 
 
-Galapagos
+Galápagos
 Azuay
-Bolivar
-Canar
+Bolívar
+
 Carchi
 
 Cotopaxi
@@ -868,14 +868,14 @@ Esmeraldas
 Guayas
 Imbabura
 Loja
-Los Rios
-Manabi
+Los Ríos
+Manabí
 Morona-Santiago
 
 Pichincha
 
 Zamora-Chinchipe
-Sucumbios
+Sucumbíos
 Napo
 
 Santa Elena
@@ -885,16 +885,16 @@ Hiiu
 Comté de Viru-Est
 Comté de Järva
 Comté de Jõgeva
-Comté de Lääne
-Comté de Viru-Ouest
-Comté de Pärnu
+Lääne
+Viru-Ouest
+Pärnu
 Comté de Põlva
 Comté de Rapla
 Saare
 Comté de Tartu
 Comté de Valga
 Viljandi
-Comté de Võru
+Võru
 Dakahleya
 Mer Rouge
 Beheira
@@ -924,27 +924,27 @@ Sinaï Nord
 Louxor
 Anseba
 Debub
-Debub-Keih-Bahri
+Mer Rouge méridionale
 Gash-Barka
 Maekel
 Semien-Keih-Bahri
 Îles Baléares
 
 Communauté de Madrid
-Région de Murcie
+Murcie
 Navarre
 Asturies
 Cantabrie
 Andalousie
 
 Canaries
-Castille-La-Manche
+Castille-La Manche
 Castille-et-León
 Catalogne
 Estrémadure
 Galice
-Pays Basque
-Communauté Valencienne
+Pays basque
+Communauté valencienne
 
 
 Addis-Abeba
@@ -957,10 +957,10 @@ Harar
 Oromia
 Somali
 Tigré
-
-
+Éthiopie centrale
+Éthiopie du Sud
 Sidama
-
+Éthiopie du Sud-Ouest
 
 Finlande du Sud-Ouest
 
@@ -979,11 +979,11 @@ Ostrobotnie-Centrale
 Ostrobotnie du Nord
 
 Laponie
-division centrale
+Division centrale
 Division orientale
-division septentrionale
+Division septentrionale
 
-division occidentale
+Division occidentale
 Kosrae
 Pohnpei
 Chuuk
@@ -1005,12 +1005,12 @@ Région Bretagne
 
 
 
-Région Provence-Alpes-Côte d'Azur
+
 
 
 Haut-Ogooué
 Moyen-Ogooué
-Nguni
+Ngounié
 Nyanga
 Ogooué-Ivindo
 Ogooué-Lolo
@@ -1018,7 +1018,7 @@ Ogooué-Maritime
 Woleu-Ntem
 Angleterre
 Irlande du Nord
-Ecosse
+Écosse
 Pays de Galles
 Paroisse de Saint Andrew
 Paroisse de Saint David
@@ -1052,20 +1052,20 @@ Saint-Sampson
 
 Grand Accra
 Ashanti
-Région du Centre
-Région Orientale
+Région centrale
+Région orientale
 Région du Nord
 Volta
-Région Occidentale
+Région occidentale
 Haut Ghana oriental
 Haut Ghana occidental
-Région d'Ahafo
-Région Bono
+
+
 Bono région est
 Région Nord-Est
-Région d'Oti
+
 Savannah Region
-Région du Nord Ouest
+Région occidentale du Nord
 
 
 
@@ -1079,11 +1079,11 @@ Division de Central River
 
 Région de Conakry
 Boké
-Région de Kindia
+Kindia
 Faranah
 Kankan
 Labé
-région de Mamou
+Mamou
 Nzérékoré
 
 Annobon
@@ -1127,7 +1127,7 @@ Sacatepéquez
 San Marcos
 Santa Rosa
 Sololá
-Suchitepeque
+Suchitepéquez
 Totonicapan
 Zacapa
 Agana Heights
@@ -1162,7 +1162,7 @@ Barima-Waini
 Cuyuni-Mazaruni
 Demerara-Mahaica
 Berbice oriental-Courantyne
-Îles d'Essequibo-Demerara Occidental
+Îles d'Essequibo-Demerara occidental
 Mahaica-Berbice
 Pomeroon-Supenaam
 Potaro-Siparuni
@@ -1201,7 +1201,7 @@ La Paz
 Lempira
 Ocotepeque
 Olancho
-Santa Barbara
+Santa Bárbara
 Valle
 Yoro
 Bjelovar-Bilogora
@@ -1209,14 +1209,14 @@ Brod-Posavina
 Dubrovnik-Neretva
 Istrie
 Karlovac
-Koprivnica-Krizevci
+Koprivnica-Križevci
 Krapina-Zagorje
 Lika-Senj
 Medimurje
 Osijek-Baranja
 Pozega-Slavonia
 Primorje-Gorski Kotar
-Sibenik-Knin
+Šibenik-Knin
 Sisak-Moslavina
 Split-Dalmatie
 Varazdin
@@ -1230,7 +1230,7 @@ Artibonite
 
 
 Nord-Est
-Ouest
+
 
 Département du Sud-Est
 
@@ -1265,7 +1265,7 @@ Java oriental
 Yogyakarta
 Kalimantan occidental
 Kalimantan du Sud
-Kalimantan Tengah
+Kalimantan central
 Kalimantan oriental
 Lampung
 Petites îles de la Sonde occidentales
@@ -1287,7 +1287,7 @@ Riau
 Sulawesi du Sud
 Papouasie occidentale
 Îles Riau
-Sulawesi Occidental
+Sulawesi occidental
 Kalimantan du Nord
 Papouasie du Sud-Ouest
 Papouasie des Hautes Terres
@@ -1298,9 +1298,9 @@ Papouasie centrale
 
 
 district sud
-district centre
+District centre
 District nord
-district de Haïfa
+Haïfa
 Tel-Aviv
 Jérusalem
 Zone de Judée-Samarie
@@ -1325,7 +1325,7 @@ Bride (île de Man)
 
 
 
-Andaman et Nicobar
+Andaman-et-Nicobar
 Andhra Pradesh
 
 Chandigarh
@@ -1343,7 +1343,7 @@ Karnataka
 Nagaland
 Odisha
 L'État de Pondichéry
-Penjab
+Pendjab
 Rajasthan
 Tamil Nadu
 
@@ -1364,7 +1364,7 @@ Télangana
 Al-Anbar
 Bassora
 Al-Muthanna
-Qadisiyya
+Al-Qadisiyya
 As-Sulaymaniya
 Babil
 Bagdad
@@ -1390,7 +1390,7 @@ Hamedan
 Ilam
 Hormozgan
 Kermanchah
-Khuzestan
+Khouzistan
 Kurdistan
 Bouchehr
 Lorestan
@@ -1424,7 +1424,7 @@ Basilicate
 Calabre
 Campanie
 Émilie-Romagne
-Frioul-Vénétie julienne
+Frioul-Vénétie Julienne
 Latium
 Ligurie
 Lombardie
@@ -1516,7 +1516,7 @@ Yamagata
 
 
 
-comté de Baringo
+
 
 
 
@@ -1525,33 +1525,33 @@ comté d'Embu
 
 
 comté d'Isiolo
-comté de Kajiado
+
 
 Comté de Kericho
-comté de Kiambu
+
 
 comté de Kirinyaga
 
 
-comté de Kitui
 
 
 
-comté de Machakos
+
+
 
 Comté de Mandera
 
-comté de Meru
-
-Mombasa District
-comté de Muranga
 
 
-Comté de Narok
+
+Murang'a
+
+
+
 
 comté de Nyandarua
 comté de Nyeri
-comté de Samburu
+
 
 Taita-Taveta
 comté de Tana River
@@ -1561,36 +1561,36 @@ District de Trans-Nzoia
 comté de Uasin Gishu
 
 comté de Wajir
-Comté de West Pokot
+
 Bichkek
-province de Tchouï
-province de Djalal-Abad
+Tchouï
+Djalal-Abad
 Naryn
 
 Issyk-Koul
-Och
+Région d'Och
 
 
 
 Kampong Spoe
 
 
-Province de Kaoh Kong
 
-
-Pouthisat
-
-
-Stoeng Treng
+Kratié
 
 
 
-Municipalité de Phnom-Penh
-Province de Ratanakiri
 
-Banteay Mean Chey
 
-Otdar Mean Cheay
+
+
+
+
+
+
+
+
+Oddar Meanchey
 
 
 
@@ -1619,7 +1619,7 @@ Chagang
 Hamgyong du Sud
 Hwanghae du Sud
 Hwanghae du Nord
-Kangwon-do
+Kangwon
 Pyongan du Nord
 
 
@@ -1657,44 +1657,44 @@ Mubarak al Kabir
 
 
 
-
+Région d'Almaty
 
 Akmola
 Aktobe
 
-Atyrau Oblisi
+Atyraou
 Kazakhstan-Occidental
 Baïkonour
-Mangystau
+Manguistaou
 Turkestan
 Pavlodar
 Karaganda
-
-
-
+Abaï
+Jetisu
+Ulytau
 Kostanaï
 Kyzylorda
 Kazakhstan-Oriental
 Chymkent
 Kazakhstan-Septentrional
-Zhambyl
-
-
+Jambyl
+Attapeu
+Champassak
 
 Oudômxai
-province de Xaignabouli
-Xiang-Khouang
-
-Louang-Namtha
-province de Louang-Phabang
+Sayaboury
+Xieng Khouang
+Khammouane
+Luang Namtha
+Luang Prabang
 Province de Phôngsali
-
-Savannakhét
-Bokèo
-
-Vientiane
-Xékong
-Vientiane
+Saravane
+Savannakhet
+Bokéo
+Bolikhamsai
+Préfecture de Vientiane
+Sékong
+Province de Vientiane
 Xaisomboun
 
 Mont Liban
@@ -1777,7 +1777,7 @@ Luxembourg Campagne
 
 
 
-Aizkraukle Municipality
+Aizkraukle
 Alūksne
 Balvi Municipality
 Bauska Municipality
@@ -1818,14 +1818,14 @@ Salaspils
 Municipalité de Saulkrasti
 Municipalité de Sigulda
 Municipalité de Smiltene
-commune de Courlande du Sud
+Courlande du Sud
 Varakļāni
 Al Jabal al Akhdar
 Al Djoufrah
 Al-Koufrah
 
 An Nuqat al Khams
-Az Zawiyah
+Zaouïa
 Benghazi
 
 Ghat
@@ -1836,7 +1836,7 @@ Sebha
 
 District de Tripoli
 Wadi ash Shati'
-Al Butnan
+Al Boutnan
 Al Djabal al Gharbi
 Al Jafarah
 
@@ -1921,12 +1921,12 @@ Analamanga
 Vakinankaratra
 Itasy
 Bongolava
-Matsiatra Supérieur
+Haute Matsiatra
 Amoron'i Mania
 Ihorombe
 Atsimo-Atsinanana
-
-
+Fitovinany
+Vatovavy
 Atsinanana
 Analanjirofo
 Alaotra-Mangoro
@@ -1936,9 +1936,9 @@ Betsiboka
 Melaky
 Atsimo-Andrefana
 Androy
-Anôsy
+Anosy
 Menabe
-Région Diana
+Diana
 Sava
 Ailinglaplap
 Ailuk
@@ -2009,7 +2009,7 @@ Studenichani
 
 Vevchani
 
-Vrapchishte
+Vrapčište
 
 Zhelino
 
@@ -2046,41 +2046,41 @@ Gao
 Kidal
 Taoudénit
 Ménaka
-État d'Arakan
+Arakan
 État de Chin
-Région d'Ayeyarwady
-État de Kachin
-État de Kayin
-État de Kayah
-Région de Mandalay
-Région de Sagaing
-État de Shan
-Région de Tanintharyi
-État de Môn
-Région de Magway
-Région de Bago
-Région de Yangon
+Ayeyarwady
+État kachin
+État karen
+État kayah
+Mandalay
+Sagaing
+État shan
+Tanintharyi
+État môn
+Magway
+Bago
+Rangoun
 Naypyidaw
 Arkhangai
 Bayankhongor
-Aymag de Bayan-Ölgii
+Bayan-Ölgii
 Dornod
 Dornogovi
-Aymag du Govi Central
+Dundgovi
 Zavkhan
-Govi-Altai
+Govi-Altaï
 Khentii
-
-Province de Khövsgöl
+Khovd
+Khövsgöl
 Ömnögovi
-Aymag d'Övorkhangay
+Övörkhangai
 Selenge
-Sühbaatar
-Aymak Central
+Sükhbaatar
+Töv
 Uvs
 Oulan-Bator
 
-Darhan-Uul
+Darkhan-Uul
 Govisümber
 Orkhon
 Notre-Dame du Carme
@@ -2090,18 +2090,18 @@ Rota
 Saipan
 Tinian
 
-Région du Hodh Ech Chargui
-Région du Hodh El Gharbi
-Région de l’Assaba
-Région du Gorgol
+Hodh Ech Chargui
+Hodh El Gharbi
+
+
 Région du Brakna
-Région du Trarza
-Région de l’Adrar
-Région de Dakhlet Nouadhibou
-Région du Tagant
-Région du Guidimaka
-Région du Tiris Zemmour
-Région de l’Inchiri
+Trarza
+
+
+
+Guidimakha
+
+
 
 
 
@@ -2183,13 +2183,13 @@ Savanne
 Écueils des Cargados Carajos
 
 Addu
-Atoll Hadhdhunmathi
+Laamu
 Atoll d'Ari-du-Sud
 Atoll d'Ari-du-Nord
 Baa
 Atoll Nilandhe Sud
-Atoll Nilandhe Nord
-Atoll de Gaafu Alif
+Faafu
+Gaafu Alif
 Atoll de Gaafu Dhaalu
 Haa Alifu
 Haa Dhaalu
@@ -2200,11 +2200,11 @@ Atoll de Gnyaviyani
 Atoll de Noonu
 Atoll de Raa
 Shaviyani
-Atoll Kolhumadulu
+Thaa
 Vaavu
-Malawi central
+Région centrale
 Région Nord
-Sud
+Région Sud
 Aguascalientes
 Basse-Californie
 Basse-Californie du Sud
@@ -2277,7 +2277,7 @@ Zambezi
 
 
 Kavango East
-Kavango West
+Kavango occidental
 
 
 Îles Loyauté
@@ -2287,10 +2287,10 @@ Dosso
 
 
 
-Région de Niamey
+
 Tillabéri
 Lagos
-Territoire de la capitale fédérale du Nigeria
+Territoire de la capitale fédérale
 Ogun
 Akwa Ibom
 Cross River
@@ -2324,7 +2324,7 @@ Bayelsa
 Ebonyi
 Ekiti
 Gombe
-Nassarawa
+Nasarawa
 Zamfara
 Boaco
 Carazo
@@ -2341,8 +2341,8 @@ Matagalpa
 Nueva Segovia
 Río San Juan
 Rivas
-Atlántico Norte
-Atlántico Sur
+Côte caraïbe nord
+Côte caraïbe sud
 Drenthe
 Frise
 Gueldre
@@ -2372,11 +2372,11 @@ Vestfold
 
 
 
-
-Province 4
-
-Karnali Pradesh
-
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 Aiwo
 Anabar
 Anibare
@@ -2401,10 +2401,10 @@ Baie de l'Abondance
 
 
 
-Ad-Dākhilīyah
+Ad-Dakhiliyah
 Al-Batina du Sud
 Al Wusta
-Gouvernorat du Sud-Est
+Ach-Charqiya du Sud
 Mascate
 
 Dhofar
@@ -2424,7 +2424,7 @@ Panama
 Veraguas
 Embera
 
-Province du Panama-Ouest
+Panama-Ouest
 Amazonas
 Ancash
 Apurímac
@@ -2439,17 +2439,17 @@ Ica
 Junín
 La Libertad
 Lambayeque
-Lima
+Région de Lima
 Loreto
 Madre de Dios
 Moquegua
 Pasco
 Piura
-Région de Puno
+Puno
 San Martín
 Tacna
 Tumbes
-Région dUcayali
+Ucayali
 province de Lima
 îles du Vent
 îles Sous-le-Vent
@@ -2459,7 +2459,7 @@ province de Lima
 Province centrale
 Golfe
 Baie de Milne
-province nord
+Province du Nord
 Hautes-Terres méridionales
 Province de l'Ouest
 région autonome de Bougainville
@@ -2485,38 +2485,38 @@ Luçon centrale
 Visayas occidentales
 Visayas centrales
 Visayas orientales
-péninsule de Zamboanga
+Péninsule de Zamboanga
 Mindanao du Nord
 
 
 
-Région autonome en Mindanao musulmane
-Région administrative de la Cordillère
+Bangsamoro
+Cordillère
 
 
-Metro Manila
+Grand Manille
 Baloutchistan
 Khyber Pakhtunkhwa
 Pendjab
 Sind
 Azad Cachemire
 
-Territoire fédéral d'Islamabad
-voïvodie de Basse-Silésie
-Voïvodie de Cujavie-Poméranie
-voïvodie de Łódź
-voïvodie de Lublin
-voïvodie de Lubusz
-voïvodie de Petite-Pologne
-Voïvodie de Mazovie
+
+Basse-Silésie
+Cujavie-Poméranie
+Łódź
+Lublin
+Lubusz
+Petite-Pologne
+Mazovie
 Voïvodie d'Opole
 Basses-Carpates
-Voïvodie de Podlachie
-Voïvodie de Poméranie
-Voïvodie de Silésie
-Voïvodie de Sainte-Croix
-voïvodie de Varmie-Mazurie
-voïvodie de Grande-Pologne
+Podlachie
+Poméranie
+Silésie
+Sainte-Croix
+Varmie-Mazurie
+Grande-Pologne
 Poméranie-Occidentale
 
 
@@ -2611,7 +2611,7 @@ Faro
 Madère
 Guarda
 Leiria
-District de Lisbonne
+Lisbonne
 Portalegre
 Porto
 Santarém
@@ -2640,7 +2640,7 @@ Alto Paraná
 Amambay
 Caaguazú
 Caazapá
-département Central
+Département central
 Concepción
 Cordillera
 Guairá
@@ -2680,12 +2680,12 @@ Caraș-Severin
 
 Dâmbovița
 
-Județ de Galați
+Galați
 
 Comté de Harghita
 
 Ialomița
-Județ de Iași
+Iași
 Maramureș
 Mehedinți
 Mureș
@@ -2695,11 +2695,11 @@ Neamț
 
 
 
-Bucovine
+
 
 Timiș
 
-Comté de Vaslui
+
 
 
 Călărași
@@ -2707,89 +2707,89 @@ Călărași
 
 Serbie centrale
 Voïvodine
-République d'Adyguée
-République d'Altaï
-Kraï d'Altaï
-Oblast de l'Amour
-Oblast d'Arkhangelsk
-Oblast d'Astrakhan
-République de Bachkirie
-Oblast de Belgorod
-Oblast de Briansk
-République de Bouriatie
-République de Tchétchénie
-Oblast de Tcheliabinsk
-District autonome de Tchoukotka
-République de Tchouvachie
-République de Daghestan
-République d'Ingouchie
-Oblast d'Irkoutsk
-Oblast d'Ivanovo
-République de Kabardino-Balkarie
-Oblast de Kaliningrad
-République de Kalmoukie
-Oblast de Kalouga
-Province de Karatchaïévo-Tcherkessie
-République de Carélie
-Oblast de Kemerovo
-Kraï de Khabarovsk
-République de Khakassie
-District autonome de Khantys-Mansis
-Oblast de Kirov
-République de Komis
-Oblast de Kostroma
-Kraï de Krasnodar
-Oblast de Kourgan
-Oblast de Koursk
-Oblast de Léningrad
-Oblast de Lipetsk
-Oblast de Magadan
-République de Maris
-République de Mordovie
-oblast de Moscou
+Adyguée
+République de l'Altaï
+Kraï de l'Altaï
+Amour
+Arkhangelsk
+Astrakhan
+Bachkirie
+Belgorod
+Briansk
+Bouriatie
+Tchétchénie
+Tcheliabinsk
+Tchoukotka
+Tchouvachie
+Daghestan
+Ingouchie
+Irkoutsk
+Ivanovo
+Kabardino-Balkarie
+Kaliningrad
+Kalmoukie
+Kalouga
+Karatchaïévo-Tcherkessie
+Carélie
+Kemerovo
+Khabarovsk
+Khakassie
+Khantys-Mansis
+Kirov
+
+Kostroma
+Krasnodar
+Kourgan
+Koursk
+Léningrad
+Lipetsk
+Magadan
+Mari El
+Mordovie
+Oblast de Moscou
 Moscou
-Oblast de Mourmansk
-District autonome de Nénétsie
-Oblast de Nijni Novgorod
-Oblast de Novgorod
-Oblast de Novossibirsk
-Oblast d'Omsk
-Oblast d'Orenbourg
-Oblast d'Orel
-Oblast de Penza
-Kraï de Primorie
-Oblast de Pskov
-Oblast de Rostov
-Oblast de Riazan
-République de Sakha
-Oblast de Sakhaline
-Oblast de Samara
+Mourmansk
+Nénétsie
+Nijni Novgorod
+Novgorod
+Novossibirsk
+Omsk
+Orenbourg
+Orel
+Penza
+Primorie
+Pskov
+Rostov
+Riazan
+Sakha
+Sakhaline
+Samara
 Saint-Pétersbourg
-Oblast de Saratov
-République d'Ossétie-du-Nord-Alanie
-Oblast de Smolensk
-Kraï de Stavropol
-Oblast de Sverdlovsk
-Oblast de Tambov
-République de Tatarstan
-Oblast de Tomsk
-Oblast de Toula
-Oblast de Tver
-Oblast de Tioumen
-République de Touva
-République d'Oudmourtie
-Oblast d'Oulianovsk
-Oblast de Vladimir
-Oblast de Volgograd
-Oblast de Vologda
-Oblast de Voronej
-District autonome de Iamalie
-Oblast d'Iaroslavl
-oblast autonome juif
-Kraï de Perm
-Kraï de Krasnoïarsk
-Kraï de Kamtchatka
-Kraï de Transbaïkalie
+Saratov
+Ossétie-du-Nord-Alanie
+Smolensk
+Stavropol
+Sverdlovsk
+Tambov
+
+Tomsk
+Toula
+Tver
+Tioumen
+Touva
+Oudmourtie
+Oulianovsk
+Vladimir
+Volgograd
+Vologda
+Voronej
+Iamalie
+Iaroslavl
+Oblast autonome juif
+Perm
+Krasnoïarsk
+Kamtchatka
+Transbaïkalie
 Est
 Ville de Kigali
 Nord
@@ -2797,19 +2797,19 @@ Ouest
 Sud
 Al Bahah
 Médine
-Ach-Charqiya
+Province orientale
 Al Qasim
 Riyad
 Asir
 Haïl
 La Mecque
-Al-Hudud ach-Chamaliya
+Frontières du Nord
 Najran
 Jizan
 Tabuk
 Al Jawf
 Province de Malaita
-Province de Guadalcanal
+Guadalcanal
 Province de Isabel
 Province de Makira-Ulawa
 Province de Temotu
@@ -2846,31 +2846,31 @@ Kassala
 Nil
 Darfour du Nord
 Kordofan du Nord
-Sannar
+
 Darfour-Oriental
 Darfour-Central
 Kordofan-Occidental
-Comté de Blekinge
-Comté de Gävleborg
-Comté de Gotland
-Comté de Halland
-Comté de Jämtland
-Comté de Jönköping
-Comté de Kalmar
-Comté de Dalarna
-Comté de Kronoberg
-Comté de Norbotten
-Comté d'Örebro
-Comté d'Östergötland
-Comté de Södermanland
-Comté d'Uppsala
-Comté de Värmland
-Botnie occidentale
-Comté de Västernorrland
-Comté de Västmanland
-Comté de Stockholm
-Comté de Skåne
-Comté de Västra Götaland
+Blekinge
+Gävleborg
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalécarlie
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanland
+Uppsala
+Värmland
+Västerbotten
+Västernorrland
+Västmanland
+Stockholm
+Scanie
+Västra Götaland
 Île d'Ascension
 Sainte Hélène
 Île Tristan da Cunha
@@ -3131,12 +3131,12 @@ Bay
 Galguduud
 Gedo
 Hiiraan
-Jubbada Dhexe
-Jubbada Hoose
+Moyen-Juba
+Bas-Juba
 Mudug
 Sanaag
-Shabeellaha Dhexe
-Shabeellaha Hoose
+Moyen-Shabelle
+Bas-Shabelle
 Nugaal
 Togdheer
 Woqooyi Galbeed
@@ -3158,8 +3158,8 @@ Wanica
 Lacs
 Bahr el Ghazal du Nord
 Unité
-Nil Supérieur
-Warab
+Haut-Nil
+Warrap
 Bahr el Ghazal occidental
 Équatoria-Occidental
 Principe
@@ -3178,17 +3178,17 @@ Santa Ana
 San Vicente
 Sonsonate
 Usulután
-Gouvernorat de Hassaké
+Hassaké
 Gouvernorat de Lattaquié
 Quneitra
-Gouvernorat de Raqqa
+Raqqa
 Gouvernorat de Soueïda
-Gouvernorat de Deraa
-Gouvernorat de Deir ez-Zor
+Deraa
+Deir ez-Zor
 Rif Dimashq
-Gouvernorat d'Alep
-Gouvernorat de Hama
-Gouvernorat de Homs
+Alep
+Hama
+Homs
 Idlib
 Gouvernorat de Damas
 Gouvernorat de Tartous
@@ -3196,27 +3196,27 @@ Gouvernorat de Tartous
 Lubombo
 
 Shiselweni
-Région du Batha
-Région du Wadi Fira
-Région du Guéra
-Région du Kanem
+Batha
+Wadi Fira
+Guéra
+Kanem
 Région du Lac
-Région du Logone Occidental
-Région du Logone Oriental
-Région du Ouaddaï
-Région du Salamat
-Région du Tandjilé
-Région du Chari-Baguirmi
+Logone Occidental
+Logone Oriental
+Ouaddaï
+Salamat
+Tandjilé
+Chari-Baguirmi
 Mayo-Kebbi Est
-Région du Moyen-Chari
-Région du Hadjer-Lamis
-Région du Mandoul
-Région du Mayo-Kébbi Ouest
+Moyen-Chari
+
+
+Mayo-Kebbi Ouest
 Région de la Ville de N'Djaména
-Région du Barh el Gazel
+Barh el Gazel
 Région du Borkou
-Région du Sila
-Région du Tibesti
+
+Tibesti
 
 
 îles Saint-Paul et Nouvelle-Amsterdam
@@ -3242,10 +3242,10 @@ Phichit
 Phetchabun
 Uthai Thani
 Nakhon Sawan
-province de Nongkhai
+Nong Khai
 Loei
 Sakon Nakhon
-province de Khonkèn
+Khon Kaen
 Kalasin
 Maha Sarakham
 Roi Et
@@ -3281,7 +3281,7 @@ Samut Sakhon
 Phetchaburi
 Prachuap Khiri Khan
 Chumphon
-province de Ranong
+Ranong
 Surat Thani
 Phang Nga
 Phuket
@@ -3297,17 +3297,17 @@ Yasothon
 Nakhon Phanom
 Prachin Buri
 Ubon Ratchathani
-Province d’Oudon-Thani
+Udon Thani
 Amnat Charoen
 Mukdahan
-province de Nongboualamphou
+Nong Bua Lamphu
 Sa Kaeo
 Bueng Kan
 Haut-Badakhshan
 Khatlon
 Sughd
 Douchanbé
-Subordination Républicaine
+Districts de subordination républicaine
 
 
 
@@ -3333,7 +3333,7 @@ Achkhabad
 Kasserine
 Kairouan
 Jendouba
-Kef
+Le Kef
 Mahdia
 Monastir
 Béja
@@ -3378,7 +3378,7 @@ Vava’u
 
 
 
-
+Elazığ
 
 
 
@@ -3430,7 +3430,7 @@ Izmir
 
 
 
-Province de Kars
+
 
 
 
@@ -3493,42 +3493,42 @@ Rukwa
 Zanzibar Urbain/Ouest
 Arusha
 Manyara
-Région de Geita
-Région de Katavi
-Région de Njombe
+Geita
+Katavi
+Njombe
 Simiyu
 
-Oblast de Tcherkassy
-Oblast de Tchernihiv
-Oblast de Tchernivtsi
-Oblast de Dnipropétrovsk
-Oblast de Donetsk
-Oblast d'Ivano-Frankivsk
-Oblast de Kharkiv
-Oblast de Kherson
-Oblast de Khmelnytskyï
-Oblast de Kirovohrad
-République autonome de Crimée
+Tcherkassy
+Tchernihiv
+Tchernivtsi
+Dnipropetrovsk
+Donetsk
+Ivano-Frankivsk
+Kharkiv
+Kherson
+Khmelnytskyï
+Kirovohrad
+Crimée
 Municipalité de Kiev
 Oblast de Kyïv
-Oblast de Louhansk
-Oblast de Lviv
-Oblast de Mykolaïv
-Oblast d'Odessa
-oblast de Poltava
-Oblast de Rivne
+Louhansk
+Lviv
+Mykolaïv
+Odessa
+Poltava
+Rivne
 Municipalité de Sébastopol
-Oblast de Soumy
-Oblast de Ternopil
-Oblast de Vinnytsia
-Oblast de Volhynie
-Oblast de Transcarpatie
-Oblast de Zaporijjia
-Oblast de Jytomyr
-Centre
-Est
-Nord
-Ouest
+Soumy
+Ternopil
+Vinnytsia
+Volhynie
+Transcarpatie
+Zaporijjia
+Jytomyr
+Région centrale
+Région Est
+Région Nord
+Région Ouest
 Île Howland
 Atoll Johnston
 
@@ -3592,7 +3592,7 @@ Canelones
 Cerro Largo
 Colonia
 Durazno
-Département de Flores
+Flores
 Florida
 Lavalleja
 Maldonado
@@ -3606,7 +3606,7 @@ San José
 Soriano
 Tacuarembó
 Treinta y Tres
-province d'Andijan
+Andijan
 Boukhara
 Ferghana
 Khorezm
@@ -3617,7 +3617,7 @@ Kachkadaria
 Samarcande
 Sourkhan-Daria
 Tachkent
-Tachkent
+Province de Tachkent
 Djizak
 Syr-Daria
 Charlotte
@@ -3633,15 +3633,15 @@ Aragua
 Barinas
 Bolívar
 Carabobo
-Cojèdes
-Delta de l'Orénoque
+Cojedes
+
 Falcón
 Guárico
 Lara
 Mérida
 
 Monagas
-Nouvelle-Esparte
+Nueva Esparta
 Portuguesa
 Sucre
 Táchira
@@ -3650,44 +3650,44 @@ Yaracuy
 Zulia
 Dépendances fédérales
 District capitale de Caracas
-Vargas
+La Guaira
 Saint Croix
 Saint John
 Saint-Thomas
 Hanoï
 Cao Bằng
-
+Tuyên Quang
 Province de Điện Biên
 Lai Châu
 Sơn La
-
-
+Lào Cai
+Thái Nguyên
 Lạng Sơn
 Quảng Ninh
-
-
-
-
+Bắc Ninh
+Phú Thọ
+Haïphong
+Hưng Yên
 
 Thanh Hóa
-Province de Nghe An
+Nghệ An
 Hà Tĩnh
+Quảng Trị
+Hué
+Da Nang
+Quảng Ngãi
 
-Province de Thua Thien Hue
+Khánh Hòa
+Đắk Lắk
+Lâm Đồng
+Đồng Nai
+Hô-Chi-Minh-Ville
+Tây Ninh
+Đồng Tháp
+Vĩnh Long
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+Cần Thơ
+Cà Mau
 Torba
 Sanma
 Tafea
@@ -3719,22 +3719,22 @@ Abyan
 Aden
 Al Mahra
 Hadramaout
-
+Chabwa
 Al Hudaydah
 Al Mahwit
 Dhamar
-Ma'rib
-Sa'dah
-Muhafadat Sanaa
+Marib
+Saada
+Gouvernorat de Sanaa
 Ad Dali'
 Amran
-Al Bayda'
+Al Bayda
 Al Jawf
 Hajjah
 
 Lahij
 Ta'izz
-Amanat Alasimah
+Ville de Sanaa
 Raima
 
 
@@ -3755,31 +3755,31 @@ Raima
 
 
 
-État libre
+État-Libre
 Cap-Oriental
 
 
 Cap-Nord
-Limpopo Province
+
 Province du Nord-Ouest
 Cap-Occidental
-province occidentale
-Province Centrale
+Province occidentale
+Province centrale
 Province orientale
 Luapula
-Province Septentrionale
-Province Nord-Occidentale
-Province Méridionale
+Province septentrionale
+Province nord-occidentale
+Province méridionale
 Copperbelt
 Lusaka
 Muchinga
 Manicaland
 Midlands
-Mashonaland Central
-Mashonaland Oriental
-Mashonaland Occidental
+Mashonaland central
+Mashonaland oriental
+Mashonaland occidental
 Matabeleland Septentrional
-Matabeleland Méridional
+Matabeleland méridional
 Masvingo
 Bulawayo
 Harare
