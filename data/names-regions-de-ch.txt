@@ -103,9 +103,9 @@ Fudschaira
 
 
 
-Provinz Zaire
 
-Provinz Lunda Sul
+
+
 
 
 
@@ -338,7 +338,6 @@ Oblast Widin
 
 
 
-Departamento Potosí
 
 
 
@@ -423,14 +422,15 @@ Departamento Potosí
 
 
 
-Central District
+
+
 
 
 
 
 North-East District
 
-Southern District
+
 North-West District
 
 
@@ -443,7 +443,7 @@ North-West District
 Woblast Homel
 Woblast Hrodna
 
-Woblast Minsk
+
 Mahiljouskaja Woblasz
 Woblast Wizebsk
 
@@ -468,7 +468,7 @@ Woblast Wizebsk
 
 
 
-Bas-Congo
+
 
 
 
@@ -588,7 +588,7 @@ Región de Magallanes y de la Antártica Chilena
 Región de los Lagos
 
 
-Región de Los Ríos
+
 
 
 
@@ -632,7 +632,6 @@ Autonomes Gebiet Tibet
 
 
 
-Departamento de Antioquia
 
 
 
@@ -686,7 +685,8 @@ Departamento de Antioquia
 
 
 
-Provinz Mayabeque
+
+
 
 
 
@@ -824,7 +824,7 @@ Region Syddanmark
 
 
 
-Ain Defla
+
 
 
 
@@ -857,21 +857,9 @@ Ain Defla
 
 
 Provinz Galápagos
-Provinz Azuay
+
 Provinz Bolívar
 Provinz Cañar
-Provinz Carchi
-Provinz Chimborazo
-
-Provinz El Oro
-Provinz Esmeraldas
-Provinz Guayas
-Provinz Imbabura
-
-
-
-
-Provinz Pastaza
 
 
 
@@ -881,13 +869,25 @@ Provinz Pastaza
 
 
 
-Kreis Hiiu
 
 
 
-Kreis Lääne
 
-Kreis Pärnu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1209,20 +1209,19 @@ Bolama
 
 
 
-Gespanschaft Koprivnica-Križevci
 
 
 
 
 
 
-Gespanschaft Šibenik-Knin
+
+
 
 
 
 
 Gespanschaft Vukovar-Srijem
-Gespanschaft Zadar
 
 
 
@@ -1260,25 +1259,26 @@ Gespanschaft Zadar
 
 
 
-Jawa Tengah
-Jawa Timur
+
+
+
 Daérah Istiméwa Yogyakarta
 
 
 
 
 
-Nusa Tenggara Barat
-Nusa Tenggara Timur
+
+
 
 
 
 
 
 Nordmolukken
-Jawa Barat
 
-Sumatera Selatan
+
+
 
 
 
@@ -1301,7 +1301,7 @@ Kepulauan Riau
 
 
 
-Bezirk Tel Aviv
+
 
 
 
@@ -1389,7 +1389,7 @@ Tschahār Mahāl und Bachtiyārī
 
 
 
-Kermānschāh
+
 
 Kordestān
 
@@ -1566,7 +1566,7 @@ Präfektur Okinawa
 
 
 
-Gebiet Talas
+
 
 
 
@@ -1760,7 +1760,7 @@ Balzers
 
 
 
-Bezirk Klaipėda
+
 
 
 
@@ -2331,7 +2331,6 @@ México
 
 
 
-Departamento Granada
 
 
 
@@ -2339,7 +2338,8 @@ Departamento Granada
 
 
 
-Departamento Río San Juan
+
+
 
 
 
@@ -2446,7 +2446,7 @@ Canterbury
 
 
 
-Region San Martín
+
 
 
 
@@ -2503,21 +2503,21 @@ Region San Martín
 
 
 Woiwodschaft Niederschlesien
-Woiwodschaft Kujawien-Pommern
-Woiwodschaft Łódź
-Woiwodschaft Lublin
-Woiwodschaft Lebus
-Woiwodschaft Kleinpolen
-Woiwodschaft Masowien
 
-Woiwodschaft Karpatenvorland
-Woiwodschaft Podlachien
-Woiwodschaft Pommern
-Woiwodschaft Schlesien
-Woiwodschaft Heiligkreuz
-Woiwodschaft Ermland-Masuren
-Woiwodschaft Großpolen
-Woiwodschaft Westpommern
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2663,7 +2663,7 @@ Doha
 
 
 
-Kreis Alba
+
 
 
 
@@ -2685,7 +2685,6 @@ Kreis Cluj
 
 
 
-Kreis Iași
 
 
 
@@ -2712,9 +2711,6 @@ Kreis Iași
 
 
 
-Oblast Astrachan
-
-Oblast Belgorod
 
 
 
@@ -2724,11 +2720,15 @@ Oblast Belgorod
 
 
 
-Oblast Iwanowo
 
-Oblast Kaliningrad
 
-Oblast Kaluga
+
+
+
+
+
+
+
 
 
 
@@ -2737,12 +2737,6 @@ Oblast Kaluga
 Autonomer Kreis der Chanten und Mansen/Jugra
 
 
-Oblast Kostroma
-Region Krasnodar
-
-
-
-Oblast Lipezk
 
 
 
@@ -2751,40 +2745,46 @@ Oblast Lipezk
 
 
 
-Oblast Nowgorod
-
-Oblast Omsk
-
-Oblast Orjol
-
-
-
-Oblast Rostow
-Oblast Rjasan
-
-
-Oblast Samara
-
-
-
-Oblast Smolensk
-
-
-Oblast Tambow
-
-
-
-Oblast Twer
 
 
 
 
-Oblast Wladimir
-Oblast Wolgograd
-Oblast Wologda
-Oblast Woronesch
 
-Oblast Jaroslawl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2852,8 +2852,8 @@ Provinz Mekka
 
 
 
-Gotlands län
-Hallands län
+
+
 
 
 
@@ -3155,13 +3155,13 @@ Kočevje
 
 
 
-Lakes
-Northern Bahr el Ghazal
 
 
 
-Western Bahr el Ghazal
-Western Equatoria
+
+
+
+
 
 
 
@@ -3501,8 +3501,8 @@ Zanzibar Central/South
 
 
 
-Oblast Dnipropetrowsk
-Oblast Donezk
+
+
 
 
 

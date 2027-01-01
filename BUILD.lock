@@ -2,7 +2,7 @@
  "dataVersion": 2026121203,
  "dataVersionText": "2026.12.12+r03",
  "outputs": {
-  "MANIFEST.json": "a7fccc9fb0159d921c58c47fd93b40b4a4c78771487ffff22d5d0ca204092974",
+  "MANIFEST.json": "fa249087eb4f2f54c021c1bdf7dc8590224987218c529f82812f13611e5584d5",
   "SOURCES.md": "b9f552d00db15d46b580c268d60906ac72ead32175c25f71c1ed2596212a30d7",
   "codes-regions.txt": "c96f58c6aaddb329496b21ef944805124f71556a0a3c348a48b7006803b5d738",
   "codes-regions2.txt": "1dbd53233aaeac15eaecc1b6bfda48d4ed33f887f5d0057f065a3ed52037ba2f",
@@ -687,8 +687,8 @@
   "names-regions-da.txt": "5cb07cf0f178e7df70ca90179037245134113ca2b43dea27ac6369266cad8fd4",
   "names-regions-dag.txt": "031ff7783e6247387b80a224d865f40ed73cf51efe5fd5d1c0a433b6a610924e",
   "names-regions-dar.txt": "8145dbaa1aa9248e0d1202f667b5e2f8dcf503a32b6118bd00ed02709dd1c34b",
-  "names-regions-de-at.txt": "90defed4138c746d780a44ed042cacf0f3ba68770fcb873dfe619fe1cadb3c5d",
-  "names-regions-de-ch.txt": "761502bc7333181181a6ba0843858cbaecef4d0d26733080f42254e77b4578f6",
+  "names-regions-de-at.txt": "a1211c3ac73da359fa1ce275d88a6c29c85df89c2b97a900f5ba4cc12276247a",
+  "names-regions-de-ch.txt": "48ec9c164037fe6ae7e0b3f743f96208d88f54fd95222e4a4cbc397b75ab2155",
   "names-regions-de.txt": "26d130b3249553fd862f65a54f08b7f47709659b4befdbfd008d38635ae2f619",
   "names-regions-dga.txt": "a221e6a467e2c3804b78bf5f7db9d23afa5f9adf0bd82faa2cce52ce34446850",
   "names-regions-din.txt": "aa9035ab8198f128de45489808e844f9bb936325714a70fcc5bdd5c3a47b595d",
@@ -704,8 +704,8 @@
   "names-regions-el.txt": "56e9a88eb8ae1708f87387d2ef29d406a22420095dc157d0ce62f720b2c9444c",
   "names-regions-eml.txt": "e4b7d066fff671b0222dde8e29a4543a639dc23689ef67193dd7fbb360877be4",
   "names-regions-en-ca.txt": "be73312577bbbae546e28333b06c98d9bbc02d61ce205d55d3b7d7562282848f",
-  "names-regions-en-gb.txt": "bc0c8efc88d0c91b82a5edcd2a096bf7e162d3251536efb159ee76b18a209599",
-  "names-regions-en-us.txt": "e1fe4e857626e51dec95cca45249faf020621e54a1ccc353f9979c1fdf96b1e8",
+  "names-regions-en-gb.txt": "8c8b4b68176a0775ebced67736bd8b65670d99debb959cbcb85c2f063e3795ba",
+  "names-regions-en-us.txt": "d41d226685bf01fd7c55ad7664cc1187644e0bb28dcafc4a5c85812ff7742b95",
   "names-regions-en.txt": "3520dc8fa050a4d51cb514e10a6dce471d2985726f8ddb967425cbf198472943",
   "names-regions-eo.txt": "2ea376cadbb7ed4aaef1cda60d7ab430c29c31ca93e657eb6a9203f0ef695f07",
   "names-regions-es.txt": "294c66b2a5e99d5b5490cf2af906557efb5074dbbb777df433ea629fd25838e8",
@@ -1174,8 +1174,8 @@
  },
  "params": {
   "corrections": {
-   "rows": 28346,
-   "sha256": "f2e667e0f88ba06b2a56f48addc1f06a3cd3d37f3082eb7b3cd7eaf1bd6cf1d3"
+   "rows": 28436,
+   "sha256": "b81f7658e413392c3407b28451832465428aa2549c08930d32e8b1cede6b3877"
   },
   "fetchedOn": "2026-12-12",
   "generator": "e2b5019816404430fd9debeda7e84405fc630822125b85bc14c9e8bec12dfbde",

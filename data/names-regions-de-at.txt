@@ -1260,7 +1260,7 @@ Asan-Maina
 
 
 
-Jawa Tengah
+
 
 Daérah Istiméwa Yogyakarta
 
@@ -2331,7 +2331,6 @@ Bender
 
 
 
-Departamento Granada
 
 
 
@@ -2515,7 +2514,6 @@ Departamento Granada
 
 
 
-Woiwodschaft Ermland-Masuren
 
 
 
@@ -2663,7 +2661,9 @@ Woiwodschaft Ermland-Masuren
 
 
 
-Kreis Alba
+
+
+
 
 
 
