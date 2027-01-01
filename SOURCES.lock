@@ -53,5 +53,17 @@
    "sha256": "5aea3f3c7b61d17000fdc460e6066caabed3349a403fff0791c1d21a9c32948c",
    "size": 14360341
   }
+ },
+ "subdivisions": {
+  "cldr-subdivisions.tsv.gz": {
+   "rows": 81004,
+   "sha256": "e8367e7ab5c39b756d698d77c837e1829bce983606dea2e613d42b537554ca8a",
+   "size": 540696
+  },
+  "wikidata-p300.tsv.gz": {
+   "rows": 5311,
+   "sha256": "772d38140f4f4f585e947f7421fd76cbefd882e788bf330decdc036c8463a176",
+   "size": 30352
+  }
  }
 }
