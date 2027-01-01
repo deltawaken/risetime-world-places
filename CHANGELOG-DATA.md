@@ -10,6 +10,7 @@ One entry per data version (most recent first). `npm run package` adds the entry
 - `corrections.tsv`: shortened names of Italian and Spanish provinces (source `CLDR + règle`).
 - Seven Spanish autonomous communities in `es` now carry their usual name (« Comunidad de Madrid », « Cataluña »…), not « Comunidad Autónoma de … ».
 - The 1.1 files keep their layout; their headers carry data version 2026121203. See FORMAT.md section 11.
+- Zip: `world-places-2026121203.zip`, sha256 `403da8ba0230b569fe7877be5473d2c24193e579968e49157716a1c05bc3cdc1`.
 - Reviewed region names (`corrections.tsv`): 5 973 rows in cs, tr, ar, de, id, es and Brazilian Portuguese (`pt-br` layer), mostly administrative words removed. Reviewed by a model, not by a native speaker.
 - Second reviewed table: 5 096 rows in fr, en, it, nl, pl, ru, ms, ja and ko, plus 411 rows that carry the English ones to the en-ca, en-gb and en-us layers. Same review by a model.
 - German and English layers: the reviewed name also reaches `de-at`, `de-ch`, `en-ca`, `en-gb` and `en-us` where the layer gave the replaced text; `en-gb` and `en-us` no longer call Équateur (DR Congo) "equator".

@@ -32,6 +32,7 @@ A scheduled job checks GeoNames once a month, rebuilds when it changed (GeoNames
 
 | Version | Date | Zip | Size | SHA-256 |
 |---|---|---|---|---|
+| 2026.12.12+r03 | 2026-12-12 | [world-places-2026121203.zip](https://github.com/deltawaken/risetime-world-places/releases/download/v2026121203/world-places-2026121203.zip) | 13.89 MB | `403da8ba0230b569fe7877be5473d2c24193e579968e49157716a1c05bc3cdc1` |
 | 2026.12.12+r02 | 2026-12-12 | [world-places-2026121202.zip](https://github.com/deltawaken/risetime-world-places/releases/download/v2026121202/world-places-2026121202.zip) | 13.87 MB | `aa3b06af76eaeca57874577db1cbf3425a45263dd9f9ee3932bf930d2f2104ae` |
 | 2026.12.12+r01 | 2026-12-12 | [world-places-2026121201.zip](https://github.com/deltawaken/risetime-world-places/releases/download/v2026121201/world-places-2026121201.zip) | 13.96 MB | `8a73b6a217a89483b7a9ed638d89bc549afd557af63f3be7c36f37dd6ee90ea6` |
 

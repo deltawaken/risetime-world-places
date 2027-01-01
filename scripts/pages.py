@@ -14,7 +14,7 @@ def main():
     rows = [f'| {r["version"]} | {r["date"]} | [{r["zip"]}]({r["url"]}) | {fmt_size(r["size"])} | `{r["sha256"]}` |' for r in rel]
     table = "\n".join(["| Version | Date | Zip | Size | SHA-256 |", "|---|---|---|---|---|"] + (rows or ["| No release yet. | | | | |"]))
     gz = lambda k: man["files"][k]["gzip9"]
-    langs = [k for k in man["files"] if k.startswith("names-") and k != "names-int.txt" and not k.startswith(("names-regions-", "names-countries-"))]
+    langs = [k for k in man["files"] if k.startswith("names-") and k != "names-int.txt" and not k.startswith(("names-regions", "names-countries-"))]
     nums = {"places": f"{man['count']:,}".replace(",", " "), "countries": str(man["ccUsed"]), "languages": str(len(langs)),
             "mb": f"{(gz('places.bin') + gz('names-int.txt') + gz('names-en.txt')) / 1e6:.1f}"}
     path = os.path.join(ROOT, "README.md")
