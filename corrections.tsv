@@ -28438,3 +28438,10 @@ gid	lang	name	source	reason	date
 13645452	tr	Cuando	Ferdi 2027-01-01 (relecture modèle, sans natif)	mot_administratif	2027-01-01
 216661	en-gb	Équateur	nom anglais relu	couche fausse : « equator »	2027-01-01
 216661	en-us	Équateur	nom anglais relu	couche fausse : « equator »	2027-01-01
+3117732	es	Comunidad de Madrid	CLDR + règle	mot_administratif	2027-01-01
+3336901	es	Cataluña	CLDR + règle	mot_administratif	2027-01-01
+2521383	es	Islas Baleares	CLDR + règle	mot_administratif	2027-01-01
+3336897	es	La Rioja	CLDR + règle	mot_administratif	2027-01-01
+3336898	es	Cantabria	CLDR + règle	mot_administratif	2027-01-01
+3336899	es	Aragón	CLDR + règle	mot_administratif	2027-01-01
+2593110	es	Canarias	CLDR + règle	mot_administratif	2027-01-01

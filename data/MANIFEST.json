@@ -5962,9 +5962,9 @@
    "sha256": "2ea376cadbb7ed4aaef1cda60d7ab430c29c31ca93e657eb6a9203f0ef695f07"
   },
   "names-regions-es.txt": {
-   "bytes": 38927,
-   "gzip9": 17345,
-   "sha256": "294c66b2a5e99d5b5490cf2af906557efb5074dbbb777df433ea629fd25838e8"
+   "bytes": 38739,
+   "gzip9": 17313,
+   "sha256": "effca243f0473e1ccd63592086d5eaa9a45fffa472fcc7e19d27a364a7a949b4"
   },
   "names-regions-et.txt": {
    "bytes": 28359,
@@ -8281,8 +8281,8 @@
   "allCountries.zip": "59431e99c35ef8c4a3d8a870bb3737cb2252bca8748ee26381690c212da3ad66",
   "alternateNamesV2.zip": "ecbdcfc83872a134c73a035143480d8c145f95a6bfdbcc8f6f629d7831e87b12",
   "corrections": {
-   "rows": 28436,
-   "sha256": "b81f7658e413392c3407b28451832465428aa2549c08930d32e8b1cede6b3877"
+   "rows": 28443,
+   "sha256": "50aca3b09ccc13bd175edff29f9a1b32f995daba8d1b7cbded1f6084c66464e3"
   },
   "countryInfo.txt": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
   "names": {
@@ -9793,9 +9793,9 @@
     "nonEmpty": 2643
    },
    "es": {
-    "bytes": 38927,
-    "gzip9": 17345,
-    "nonEmpty": 2869
+    "bytes": 38739,
+    "gzip9": 17313,
+    "nonEmpty": 2866
    },
    "et": {
     "bytes": 28359,

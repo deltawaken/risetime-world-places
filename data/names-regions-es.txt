@@ -928,19 +928,19 @@ Mar Rojo Meridional
 Gash-Barka
 Maekel
 Semenawi Keyih Bahri
-Comunidad Autónoma de las Islas Baleares
-Comunidad Autónoma de La Rioja
-Comunidad Autónoma de Madrid
+Islas Baleares
+
+
 Murcia
 Comunidad Foral de Navarra
 Asturias
-Comunidad Autónoma de Cantabria
+
 Andalucía
-Comunidad Autónoma de Aragón
-Comunidad Autónoma de Canarias
+Aragón
+Canarias
 
 
-Comunidad Autónoma de Cataluña
+Cataluña
 
 
 País Vasco

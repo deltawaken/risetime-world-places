@@ -2,7 +2,7 @@
  "dataVersion": 2026121203,
  "dataVersionText": "2026.12.12+r03",
  "outputs": {
-  "MANIFEST.json": "fa249087eb4f2f54c021c1bdf7dc8590224987218c529f82812f13611e5584d5",
+  "MANIFEST.json": "fa553e2fe29ed72d19a2e4a4fd74c88646b3cd430f95690134d392d955478322",
   "SOURCES.md": "b9f552d00db15d46b580c268d60906ac72ead32175c25f71c1ed2596212a30d7",
   "codes-regions.txt": "c96f58c6aaddb329496b21ef944805124f71556a0a3c348a48b7006803b5d738",
   "codes-regions2.txt": "1dbd53233aaeac15eaecc1b6bfda48d4ed33f887f5d0057f065a3ed52037ba2f",
@@ -708,7 +708,7 @@
   "names-regions-en-us.txt": "d41d226685bf01fd7c55ad7664cc1187644e0bb28dcafc4a5c85812ff7742b95",
   "names-regions-en.txt": "3520dc8fa050a4d51cb514e10a6dce471d2985726f8ddb967425cbf198472943",
   "names-regions-eo.txt": "2ea376cadbb7ed4aaef1cda60d7ab430c29c31ca93e657eb6a9203f0ef695f07",
-  "names-regions-es.txt": "294c66b2a5e99d5b5490cf2af906557efb5074dbbb777df433ea629fd25838e8",
+  "names-regions-es.txt": "effca243f0473e1ccd63592086d5eaa9a45fffa472fcc7e19d27a364a7a949b4",
   "names-regions-et.txt": "ed183fde8b89278cfc77f14c391b150131df0f1c95f2fbbe294e58d614d31c11",
   "names-regions-eu.txt": "1dbfae5ad6ba067eefdfee1f812270d947ab059b272dc2bd6be108aac0f1a8b6",
   "names-regions-ext.txt": "5bc7210969492187121baedd14fe951dba36ceecda5f2cbfbcffe2938f898bea",
@@ -1174,8 +1174,8 @@
  },
  "params": {
   "corrections": {
-   "rows": 28436,
-   "sha256": "b81f7658e413392c3407b28451832465428aa2549c08930d32e8b1cede6b3877"
+   "rows": 28443,
+   "sha256": "50aca3b09ccc13bd175edff29f9a1b32f995daba8d1b7cbded1f6084c66464e3"
   },
   "fetchedOn": "2026-12-12",
   "generator": "e2b5019816404430fd9debeda7e84405fc630822125b85bc14c9e8bec12dfbde",
