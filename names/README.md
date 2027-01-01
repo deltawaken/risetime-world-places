@@ -9,6 +9,13 @@ The merged name tables the build reads by default. They are versioned inputs of 
 
 One row is one GeoNames id (`gid`), one language (`int` is the international Latin name, otherwise a language code such as `fr` or `pt-br`), one name. In `admin.tsv.gz` the `source` tag says where the name comes from; every row of the current table is `wd` (Wikidata label). `places.tsv.gz` has no source column: the winning source of each row is not recorded in this repository. Tab separated, UTF-8, first line a header, gzip without a timestamp (`gzip -n`) so the bytes are reproducible. `SOURCES.lock` pins both files (`names` key: sha256, size, rows) and the build refuses a file that does not match.
 
+Two more tables give the ISO 3166-2 codes and the second-level names (schema 1.2), pinned in `SOURCES.lock` (`subdivisions` key) and refreshed with `scripts/fetch-subdivisions.py`:
+
+| file | content |
+|---|---|
+| `cldr-subdivisions.tsv.gz` | `code`, `lang`, `name` from Unicode CLDR release-49 (Unicode License v3); `lang` `*` marks a regular code |
+| `wikidata-p300.tsv.gz` | `gid`, `code`: Wikidata items with both a GeoNames id and an ISO 3166-2 code (CC0), fetched 2027-01-01 |
+
 ## Where the names come from
 
 Names merged from OpenStreetMap `name` and `name:*` tags, Wikidata labels and GeoNames alternate names, by the fixed precedence rules written in [METHOD.md](../METHOD.md) section 8, including two safeguards: R9 (when two sources agree on a name, the third cannot win) and R10 (a Wikidata item none of whose labels resembles a GeoNames name of the place is ignored). No name is written by hand. A row here wins over the plain GeoNames name; a place with no row keeps its GeoNames name.

@@ -6,7 +6,7 @@ This document is the contract between the generator (`scripts/build.py`) and any
 
 | notion | form | where | role |
 |---|---|---|---|
-| **schema** | `MAJOR.MINOR`, currently `1.1` | `MANIFEST.json`; the MAJOR is also the digit of the `RWP1` magic and the `formatVersion` field (u16) of `places.bin` | describes the byte **layout** |
+| **schema** | `MAJOR.MINOR`, currently `1.2` | `MANIFEST.json`; the MAJOR is also the digit of the `RWP1` magic and the `formatVersion` field (u16) of `places.bin` | describes the byte **layout** |
 | **dataVersion** | `YYYYMMDDNN` (u32), e.g. `2026121201` | `places.bin`, every names header, `MANIFEST.json` (`dataVersionText` = `2026.12.12+r01`) | identifies one **generation** of data (fetch date of the sources + revision NN) |
 
 - **MAJOR**: any change that breaks reading (field order, type, meaning of a value, sort). A reader that sees an unknown MAJOR (`formatVersion` different from the one it knows, or a different magic) **refuses** the file and falls back to "no list"; it never crashes.
@@ -89,7 +89,7 @@ Walk rings of 1-degree cells around the query point, compute the exact point-to-
 
 Additive: five new kinds of file, nothing in sections 3 to 9 changes (`places.bin`, `ids.bin`, `names-int.txt` and every `names-<lang>.txt` are byte-identical to what schema 1.0 wrote for the same dataVersion). A 1.0 reader ignores the new files. A new file name never matches `names-<lang>` (`regions-xx` and `countries-xx` are not language tags), so a reader that scans `names-*.txt` skips them.
 
-**Regions** are the first-level administrative divisions of GeoNames (feature code `ADM1`: states, provinces, regions, England/Scotland/Wales...). **No second level (ADM2) is provided.** **Countries** are the entries of the `ccTable` of `places.bin`.
+**Regions** are the first-level administrative divisions of GeoNames (feature code `ADM1`: states, provinces, regions, England/Scotland/Wales...). The second level (ADM2), for some countries only, and the ISO 3166-2 codes come with schema 1.2 (section 11). **Countries** are the entries of the `ccTable` of `places.bin`.
 
 ### `regions.bin` (little-endian)
 
@@ -123,7 +123,7 @@ Same conventions as section 4 (UTF-8, `\n`, no BOM, final `\n`, no `\t` or `\r` 
 
 ### `MANIFEST.json`
 
-`schema` = `"1.1"`. New top-level blocks: `regions` = `{"count": R, "placesWithRegion": n, "languages": {<lang>: {"nonEmpty", "base"?, "bytes", "gzip9"}}}` and `countries` = `{"count": C, "languages": {...}}`; the new files are in `files` like the others.
+`schema` = `"1.1"` for this section's additions (`"1.2"` since section 11). New top-level blocks: `regions` = `{"count": R, "placesWithRegion": n, "languages": {<lang>: {"nonEmpty", "base"?, "bytes", "gzip9"}}}` and `countries` = `{"count": C, "languages": {...}}`; the new files are in `files` like the others.
 
 `inputs` of the manifest lists the sha256 of each pinned source file, and since this release two more entries: `names` = `{"<table file>": {"sha256", "size", "rows"}}` for each name table the build read (`places.tsv.gz`, `admin.tsv.gz`), and `corrections` = `{"sha256", "rows"}` of `corrections.tsv` when that file exists (absent otherwise). Additive: a reader that ignores unknown keys is unaffected.
 
@@ -135,3 +135,37 @@ A tracked file at the repository root that fixes a name the sources get wrong. T
 - **Self-cleaning**: when the build, without the correction, would already produce the corrected name, it prints `correction no longer needed: <gid> <lang>` and the line should be removed. A correction for a gid that is not in the build is reported as a warning.
 - `scripts/verify.py` checks that every correction shows in the generated files and that `inputs.corrections` of the manifest matches the file; the byte-identical rebuild uses the file too.
 - Process: a wrong name is fixed by a pull request adding one line, reviewed by a maintainer; the line is removed when upstream is fixed and the build reports it unnecessary.
+
+## 11. Schema 1.2 additions: ISO 3166-2 codes and second-level divisions
+
+Additive again: new files only, nothing in sections 3 to 10 changes. A 1.0 or 1.1 reader ignores them. None of the new names matches `names-<lang>` (`regions2` is not a language tag), `names-regions-*`, or `names-countries-*`.
+
+### `codes-regions.txt` and `codes-regions2.txt`
+
+UTF-8, `\n`, final `\n`. Header `#RWP1 codes <dataVersion> <count>`, then exactly `<count>` lines: line `i` = entry `i` of the region table of `regions.bin` (`codes-regions.txt`) or of `regions2.bin` (`codes-regions2.txt`). A line is the full ISO 3166-2 code (`US-TX`, `FR-32`, `IT-MI`) or empty when no source gives one. A code is one that Unicode CLDR lists as regular (not deprecated), its prefix is the country of the entry, and it appears at most once in a file. The part after the hyphen is not always what people write: Paris is `FR-75C`, not `75`. A reader chooses the form.
+
+### `regions2.bin` (little-endian)
+
+The second level: GeoNames `ADM2` entities (French departments, Italian and Spanish provinces) for the countries listed in `MANIFEST.json` `regions2.countries` (`ES`, `FR`, `IT`). Other countries have no entry, and that is not an error.
+
+| offset | field | type | content |
+|---|---|---|---|
+| 0 | magic | 4 bytes | `52 57 52 32` (`RWR2`) |
+| 4 | formatVersion | u16 | = 1 |
+| 6 | dataVersion | u32 | same as `places.bin` |
+| 10 | regionCount | u32 | R2 |
+| 14 | placeCount | u32 | N, same as `places.bin` |
+| 18 | indexedCount | u32 | M, number of places that have a second-level entry |
+| 22 | region table | R2 x 9 bytes | as in `regions.bin`: `cc` u8, GeoNames id u32, `lat100` i16, `lon100` i16 |
+| 22+9R2 | place index | u32 length L + L bytes | M pairs of varints (section 3): `place - previousPlace` (previous = 0 before the first pair), then the index into the table. Places are strictly ascending. A place that does not appear has no second level |
+| end-4 | crc32 | u32 | CRC-32 (zlib) of all preceding bytes |
+
+Table order: `cc` index, then GeoNames admin1 code, then admin2 code, compared as byte strings. An entry is listed only if it owns at least one place. A place belongs to the `ADM2` entity with its own `(country, admin1, admin2)` codes. The index says nothing about the first level: read it from `regions.bin`.
+
+### `names-regions2-int.txt` and `names-regions2-<lang>.txt`
+
+Same conventions as the regions names files of section 10, with `<count>` = R2: line `i` = entry `i` of `regions2.bin`; `int` is never empty; a language line is empty when it equals the international name; `en` always ships. No regional (`pt-br`) file today. Names come from Unicode CLDR (by ISO 3166-2 code), the international name from CLDR English, else GeoNames; `corrections.tsv` is applied last. `MANIFEST.json` lists the languages in `regions2.languages`.
+
+### `MANIFEST.json`
+
+`schema` = `"1.2"`. `regions.codes` = number of non-empty code lines; new block `regions2` = `{"count": R2, "codes": n, "countries": [...], "placesWithRegion": M, "languages": {...}}`; `inputs.subdivisions` = `{"<table file>": {"sha256", "size", "rows"}}` for the two subdivision tables of `names/`.

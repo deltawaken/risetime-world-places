@@ -15,9 +15,11 @@ Usage: build.py [--inputs DIR] [--out DIR] [--work DIR] [--rev N] [--names-overr
     'en' always ships, 'int' is accepted and ignored since names-int.txt always ships; a region code still needs its base)."""
 import argparse, csv, re, gzip, hashlib, io, json, os, struct, sys, time, unicodedata, zipfile, zlib
 import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import subdivisions as S
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-SCHEMA = "1.1"            # FORMAT.md; major == places.bin formatVersion == the digit in the RWP magic
+SCHEMA = "1.2"            # FORMAT.md; major == places.bin formatVersion == the digit in the RWP magic
 SKIP_LANGS = {"link", "wkdt", "post", "iata", "icao", "faac", "abbr", "unlc", "phon", "piny", "tcid"}
 MIN_REGION_NAMES = 100   # a region file (pt-br, zh-tw...) ships from this many non-empty lines, and only if its base language ships
 MIN_ADMIN_NAMES = 1       # a regions / countries names file ships from this many non-empty lines (the files are tiny; "en" always ships)
@@ -67,11 +69,11 @@ def clean(s): return " ".join(s.replace("\r", " ").replace("\n", " ").replace("\
 def sec(b): return struct.pack("<I", len(b)) + b
 def gzlen(b): return len(gzip.compress(b, 9))
 
-def parse_geonames(path, names_tsv, adm1_out=None):
+def parse_geonames(path, names_tsv, adm1_out=None, adm2_out=None):
     """Numeric columns kept compact (array module + small code tables); names streamed to names_tsv (gid, name, asciiname)."""
     from array import array
     g = array("i"); la = array("f"); lo = array("f"); pop = array("q"); nalt = array("h")
-    site = array("b"); ccs, fcs, tzs, a1s = {}, {}, {}, {}; cc = array("H"); fc = array("H"); tz = array("H"); a1 = array("H")
+    site = array("b"); ccs, fcs, tzs, a1s = {}, {}, {}, {}; cc = array("H"); fc = array("H"); tz = array("H"); a1 = array("H"); a2s = {}; a2 = array("I")
     def code(d, k): return d.setdefault(k, len(d))
     with zipfile.ZipFile(path) as zf, zf.open("allCountries.txt") as f, open(names_tsv, "w", encoding="utf-8", newline="\n") as nf:
         for line in io.TextIOWrapper(f, encoding="utf-8", newline="\n"):
@@ -81,17 +83,21 @@ def parse_geonames(path, names_tsv, adm1_out=None):
                 k = (p[8], p[10]); old = adm1_out.get(k)
                 if old is None or int(p[0]) < old[0]: adm1_out[k] = (int(p[0]), p[1].replace(chr(9), " "), p[2].replace(chr(9), " "), float(p[4]), float(p[5]))
                 continue
+            if p[7] == "ADM2" and adm2_out is not None and p[8] in S.ADM2_COUNTRIES:   # second level, these countries only; lowest id wins too
+                k = (p[8], p[10], p[11]); old = adm2_out.get(k)
+                if old is None or int(p[0]) < old[0]: adm2_out[k] = (int(p[0]), p[1].replace(chr(9), " "), p[2].replace(chr(9), " "), float(p[4]), float(p[5]))
+                continue
             is_s = p[6] == "S" and p[7] in SITES
             if not is_s and (p[6] != "P" or p[7] in DROP): continue
             site.append(1 if is_s else 0)
             g.append(int(p[0])); la.append(float(p[4])); lo.append(float(p[5])); pop.append(int(p[14] or 0))
             nalt.append(len(p[3].split(",")) if p[3] else 0)
-            cc.append(code(ccs, p[8])); a1.append(code(a1s, p[10])); fc.append(code(fcs, p[7])); tz.append(code(tzs, p[17]))
+            cc.append(code(ccs, p[8])); a1.append(code(a1s, p[10])); a2.append(code(a2s, p[11])); fc.append(code(fcs, p[7])); tz.append(code(tzs, p[17]))
             nf.write(f"{p[0]}\t{p[1].replace(chr(9), ' ')}\t{p[2].replace(chr(9), ' ')}\n")
     def lst(d): return np.array(sorted(d, key=d.get))
     return dict(gid=np.frombuffer(g, np.int32), lat=np.frombuffer(la, np.float32), lon=np.frombuffer(lo, np.float32),
                 pop=np.frombuffer(pop, np.int64), nalt=np.frombuffer(nalt, np.int16),
-                cc=lst(ccs)[np.frombuffer(cc, np.uint16)], a1=lst(a1s)[np.frombuffer(a1, np.uint16)], fc=lst(fcs)[np.frombuffer(fc, np.uint16)], tz=lst(tzs)[np.frombuffer(tz, np.uint16)], site=np.frombuffer(site, np.int8).astype(bool))
+                cc=lst(ccs)[np.frombuffer(cc, np.uint16)], a1=lst(a1s)[np.frombuffer(a1, np.uint16)], a2=lst(a2s)[np.frombuffer(a2, np.uint32)], fc=lst(fcs)[np.frombuffer(fc, np.uint16)], tz=lst(tzs)[np.frombuffer(tz, np.uint16)], site=np.frombuffer(site, np.int8).astype(bool))
 
 def load_names(names_tsv, gids):
     out = {}
@@ -229,6 +235,19 @@ def check_names_lock(override, update=False):
 CORRECTIONS = os.path.join(ROOT, "corrections.tsv")
 CORR_HEADER = ["gid", "lang", "name", "source", "reason", "date"]
 
+def check_subdivisions_lock(update=False):
+    """The subdivision tables of names/ must match the "subdivisions" pins of SOURCES.lock (--update-names-lock rewrites the pins)."""
+    lp = os.path.join(ROOT, "SOURCES.lock"); lock = json.load(open(lp)); cur = {os.path.basename(p): S.table_entry(p) for p in S.TABLES}
+    if update:
+        lock["subdivisions"] = cur; write_json(lp, lock, indent=1, sort_keys=True); return
+    if lock.get("subdivisions") != cur: sys.exit("names/ subdivision tables differ from the pins of SOURCES.lock (restore them, or --update-names-lock)")
+
+def coord100(la_, lo_):
+    """Same rounding as the places (FORMAT.md section 2)."""
+    l1 = int(np.rint(float(f"{np.float32(la_):.5f}") * 100)); l2 = float(f"{np.float32(lo_):.5f}"); l2 = l2 - 360.0 if l2 >= 180.0 else l2
+    l2 = int(np.rint(l2 * 100))
+    return l1, -18000 if l2 == 18000 else l2
+
 def load_corrections(path):
     """-> list of (gid, lang, name) in file order (a later line wins a clash). Header line required, '#' lines and blank lines skipped; every row needs the 6 columns."""
     rows = []
@@ -254,7 +273,8 @@ def build_params(lock, rev, override):
     """Everything that decides the output besides the code's own text: pins, rev, override file, generator + schema."""
     return {"schema": SCHEMA, "rev": rev, "h3Res": H3_RES, "langs": "all", "minNames": MIN_NAMES, "minRegionNames": MIN_REGION_NAMES, "minAdminNames": MIN_ADMIN_NAMES, "override": [sha256(o) for o in override] if override else None, "corrections": corrections_entry(CORRECTIONS),
             "generator": sha256(os.path.abspath(__file__)), "inputs": {k: v["sha256"] for k, v in sorted(lock["inputs"].items())},
-            "fetchedOn": lock["fetchedOn"]}
+            "fetchedOn": lock["fetchedOn"],
+            "subdivisions": {os.path.basename(p): sha256(p) for p in S.TABLES}, "subdivisionsCode": sha256(S.__file__)}
 
 def up_to_date(out, params):
     if not os.path.exists(BLOCK): return None
@@ -276,7 +296,7 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
             print(f"up to date (data version {b['dataVersionText']}), nothing to regenerate (--force to rebuild)")
             return json.load(open(os.path.join(out, "MANIFEST.json")))
     dv = int(lock["fetchedOn"].replace("-", "")) * 100 + rev
-    log("parse"); ntsv = os.path.join(work, "names.tsv"); ADM1 = {}; P = parse_geonames(os.path.join(inputs, "allCountries.zip"), ntsv, ADM1); log("places", len(P["gid"]))
+    log("parse"); ntsv = os.path.join(work, "names.tsv"); ADM1 = {}; ADM2 = {}; check_subdivisions_lock(); sd = S.Subdivisions(); P = parse_geonames(os.path.join(inputs, "allCountries.zip"), ntsv, ADM1, ADM2); log("places", len(P["gid"]))
     if subset:
         want = set()
         for line in open(subset, encoding="utf-8"):
@@ -294,12 +314,13 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
     lon = np.where(lon >= 180.0, lon - 360.0, lon)
     la = np.rint(lat * 100).astype(np.int64); lo = np.rint(lon * 100).astype(np.int64); lo = np.where(lo == 18000, -18000, lo)
     cell = ((la // 100) + 90) * 360 + ((lo // 100) + 180)
-    a1c = P["a1"][ki]; pop = P["pop"][ki]; fcs = [str(x) for x in P["fc"][ki]]; ccs = [str(x) for x in P["cc"][ki]]
+    a1c = P["a1"][ki]; a2c = P["a2"][ki]; pop = P["pop"][ki]; fcs = [str(x) for x in P["fc"][ki]]; ccs = [str(x) for x in P["cc"][ki]]
     cls = np.array([{"PPLC": 3, "PPLA": 2, "PPLA2": 1}.get(f, 0) for f in fcs])
     pc = np.where(pop < 15000, 0, np.where(pop < 100000, 1, np.where(pop < 1000000, 2, 3)))
     rank = (cls << 2 | pc).astype(np.int64)
     order = np.lexsort((gid, -rank, lo, la, cell))
     gid, la, lo, cell, rank, a1c = gid[order], la[order], lo[order], cell[order], rank[order], a1c[order]
+    a2c = a2c[order]
     tzs = [tzs[i] for i in order]; ccs = [ccs[i] for i in order]; fcs = [fcs[i] for i in order]
     tzt = sorted(set(tzs)); tzi = {t: i for i, t in enumerate(tzt)}; cct = sorted(set(ccs)); cci = {c: i for i, c in enumerate(cct)}
     assert len(tzt) < 65536 and len(cct) < 256
@@ -323,10 +344,26 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
     rb = bytearray(b"RWR1" + struct.pack("<HIII", 1, dv, R_, N)); rgid = []
     for k in rkeys:
         g_, _n, _an, la_, lo_ = ADM1[k]; rgid.append(g_)
-        l1 = int(np.rint(float(f"{np.float32(la_):.5f}") * 100)); l2 = float(f"{np.float32(lo_):.5f}"); l2 = l2 - 360.0 if l2 >= 180.0 else l2
-        l2 = int(np.rint(l2 * 100)); l2 = -18000 if l2 == 18000 else l2
-        rb += struct.pack("<BIhh", cci[k[0]], g_, l1, l2)
+        rb += struct.pack("<BIhh", cci[k[0]], g_, *coord100(la_, lo_))
     rb += pr.tobytes(); files["regions.bin"] = bytes(rb) + struct.pack("<I", zlib.crc32(bytes(rb)) & 0xFFFFFFFF)
+    # second level (schema 1.2): ADM2 entities of ADM2_COUNTRIES that own at least one kept place, sparse place index
+    keys2 = list(zip(ccs, a1c.tolist(), a2c.tolist()))
+    r2keys = sorted({k for k in keys2 if k in ADM2}, key=lambda k: (cci[k[0]], k[1], k[2])); R2 = len(r2keys); rix2 = {k: i for i, k in enumerate(r2keys)}
+    pairs = bytearray(); prev = 0; n2 = 0
+    for i, k in enumerate(keys2):
+        if k in rix2: varint(i - prev, pairs); varint(rix2[k], pairs); prev = i; n2 += 1
+    rb2 = bytearray(b"RWR2" + struct.pack("<HIIII", 1, dv, R2, N, n2)); rgid2 = []
+    for k in r2keys:
+        g_, _n, _an, la_, lo_ = ADM2[k]; rgid2.append(g_); rb2 += struct.pack("<BIhh", cci[k[0]], g_, *coord100(la_, lo_))
+    rb2 += sec(bytes(pairs)); files["regions2.bin"] = bytes(rb2) + struct.pack("<I", zlib.crc32(bytes(rb2)) & 0xFFFFFFFF)
+    log("second level", R2, "entities; places with one", n2)
+    # ISO 3166-2 codes (schema 1.2), one line per entry of each region table
+    got = [sd.admin1(k[0], k[1], ADM1[k][0], (ADM1[k][1], ADM1[k][2])) for k in rkeys]
+    codes1 = S.unique_codes([c for c, _ in got], [r for _, r in got])
+    got2 = [sd.admin2(k[0], k[2], ADM2[k][0]) for k in r2keys]
+    codes2 = S.unique_codes([c for c, _ in got2], [r for _, r in got2])
+    files["codes-regions.txt"] = txt_k("codes", "codes", dv, codes1); files["codes-regions2.txt"] = txt_k("codes", "codes", dv, codes2)
+    log("codes: first level", sum(map(bool, codes1)), "of", R_, "| second level", sum(map(bool, codes2)), "of", R2)
     # names
     gset = set(gid.tolist()); NM = load_names(ntsv, gset)
     cinfo = read_country_info(os.path.join(inputs, "countryInfo.txt")); cgid = [cinfo.get(c, (c, 0))[1] for c in cct]
@@ -340,8 +377,18 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
     # corrections.tsv, applied LAST over the tables (places, regions, countries): first note what the build gives WITHOUT them
     corr = load_corrections(CORRECTIONS) if not subset else []; ov0 = dict(ov); notneeded = []
     rinfo = {ADM1[k][0]: (ADM1[k][1], ADM1[k][2]) for k in rkeys}
+    # second-level names: names tables and corrections, else CLDR by code (int: CLDR English, else the GeoNames name)
+    r2info = {ADM2[k][0]: (ADM2[k][1], ADM2[k][2], c) for k, c in zip(r2keys, codes2)}; d2set = set(rgid2)
+    def int2(g, table):
+        n, an, c = r2info[g]
+        v = table.get((g, "int")) or sd.names.get((c, "en")) or (n if is_latin(n) else an)
+        return clean(v) or clean(an)
     def generated(g, L):
         """The name the build produces for (gid, lang) without the corrections, or None."""
+        if g in d2set:
+            if L == "int": return int2(g, ov0)
+            v = ov0.get((g, L)) or sd.names.get((r2info[g][2], L))
+            return clean(v) if v else None
         if L == "int":
             if g in gset: n = NM[g][0]; an = NM[g][1]
             elif g in rinfo: n, an = rinfo[g]
@@ -355,7 +402,7 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
         v = ov0.get((g, L)) or (alt if g in gset else alt_e).get((g, L))
         return clean(v) if v else None
     for g, L, n in corr:
-        if g not in gset and g not in eset: log("WARNING correction for a gid that is not in this build:", g, L); continue
+        if g not in gset and g not in eset and g not in d2set: log("WARNING correction for a gid that is not in this build:", g, L); continue
         if generated(g, L) == n: notneeded.append((g, L))
         ov[(g, L)] = n
     for g, L in notneeded: print(f"correction no longer needed: {g} {L}")
@@ -430,8 +477,20 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
                 if rb_: kbase[L] = rb_
                 else: kb[L] = ls
         man_names[kind] = (kl, kbase)
+    # second-level names
+    r2int = [int2(g, ov) for g in rgid2]; assert all(r2int)
+    files["names-regions2-int.txt"] = txt_k("regions2", "int", dv, r2int); kl2 = {}
+    for L in sorted(set(sd.langs) | {L for g, L in ov if g in d2set and L != "int"} | {"en"}):
+        if forced is not None and L not in forced: continue
+        if region_base(L): continue
+        ls = []; ne = 0
+        for g, b_ in zip(rgid2, r2int):
+            v = clean(ov.get((g, L)) or sd.names.get((r2info[g][2], L), ""))
+            if v == b_: v = ""
+            ne += bool(v); ls.append(v)
+        if forced is not None or ne >= MIN_ADMIN_NAMES or L == "en": files[f"names-regions2-{L}.txt"] = txt_k("regions2", L, dv, ls); kl2[L] = ne
     for old in os.listdir(out):
-        if (old.startswith("names-") or old == "regions.bin") and old not in files: os.remove(os.path.join(out, old))   # a language that dropped below the threshold
+        if (old.startswith("names-") or old.startswith("codes-") or old in ("regions.bin", "regions2.bin")) and old not in files: os.remove(os.path.join(out, old))   # a language that dropped below the threshold
     for k, b in files.items(): atomic_write(os.path.join(out, k), b)
     kbuf = io.StringIO(newline="")                                                       # debug/verify reference, not shipped
     w = csv.writer(kbuf); w.writerow(["row", "gid", "cc", "tz", "lat100", "lon100", "rank", "name"])
@@ -447,8 +506,12 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
         kl, kbase = man_names[kind]
         man[kind] = {"count": cnt, "languages": {L: dict({"nonEmpty": kl[L]}, **({"base": kbase[L]} if L in kbase else {}), bytes=man["files"][f"names-{kind}-{L}.txt"]["bytes"], gzip9=man["files"][f"names-{kind}-{L}.txt"]["gzip9"]) for L in sorted(kl)}}
     man["regions"]["placesWithRegion"] = n_with
+    man["regions"]["codes"] = sum(map(bool, codes1))
+    man["regions2"] = {"count": R2, "codes": sum(map(bool, codes2)), "countries": list(S.ADM2_COUNTRIES), "placesWithRegion": n2,
+                       "languages": {L: {"nonEmpty": kl2[L], "bytes": man["files"][f"names-regions2-{L}.txt"]["bytes"], "gzip9": man["files"][f"names-regions2-{L}.txt"]["gzip9"]} for L in sorted(kl2)}}
     man["inputs"] = {k: v["sha256"] for k, v in sorted(lock["inputs"].items())}
     man["inputs"]["names"] = {os.path.basename(o): names_entry(o) for o in (override or [])}      # sha256 / size / rows of each names table
+    man["inputs"]["subdivisions"] = {os.path.basename(p): S.table_entry(p) for p in S.TABLES}
     ce = corrections_entry(CORRECTIONS) if not subset else None
     if ce: man["inputs"]["corrections"] = ce
     if subset: man["subset"] = True; man["subsetSource"] = os.path.basename(subset)
@@ -457,7 +520,9 @@ def build(inputs, out, work, rev=1, override=None, update_lock=False, force=Fals
     for k, v in sorted(lock["inputs"].items()):
         src.append(f"- {k}: {v['release']} | {v['url']} | sha256 {v['sha256']} | {v['size']} bytes")
     src += ["", f"Parameters: H3 resolution {H3_RES}, one place per cell (population, then feature rank, then distance to the cell centre, then GeoNames id), plus every PPLC and PPLA, every PPLA2 whose population is unknown or >= 5000, every place with population >= 15000, and every GeoNames class S site with feature code {' '.join(sorted(SITES))} that lies more than {int(SITE_KM)} km from every place kept by those rules; GeoNames feature codes dropped: {' '.join(sorted(DROP))}; coordinates round(x*100); every language with at least {MIN_NAMES} non-empty names, and every regional file (pt-br, zh-tw...) with at least {MIN_REGION_NAMES} non-empty names when its base language ships ({len(langs)}: {' '.join(sorted(langs))}).",
-            f"Regions (schema 1.1): GeoNames first-level administrative divisions (feature code ADM1) that own at least one kept place ({R_} regions, {n_with} places with a region); countries: the {len(cct)} codes of places.bin; names in every language with at least {MIN_ADMIN_NAMES} non-empty names. No second-level divisions.",
+            f"Regions (schema 1.1): GeoNames first-level administrative divisions (feature code ADM1) that own at least one kept place ({R_} regions, {n_with} places with a region); countries: the {len(cct)} codes of places.bin; names in every language with at least {MIN_ADMIN_NAMES} non-empty names.",
+            f"Second level (schema 1.2): GeoNames ADM2 entities of {' '.join(S.ADM2_COUNTRIES)} that own at least one kept place ({R2} entities, {n2} places); names from Unicode CLDR and corrections.tsv.",
+            f"ISO 3166-2 codes (schema 1.2): {sum(map(bool, codes1))} of {R_} regions, {sum(map(bool, codes2))} of {R2} second-level entities, from Unicode CLDR (names/cldr-subdivisions.tsv.gz), Wikidata (names/wikidata-p300.tsv.gz, CC0) and the GeoNames codes.",
             "Time zone: tz-boundary-builder land polygons, smallest polygon wins, nearest polygon when none contains the point.",
             "GeoNames data: CC BY 4.0, https://www.geonames.org. tz-boundary-builder: ODbL. Names added from OpenStreetMap (ODbL, (c) OpenStreetMap contributors) and Wikidata (CC0) are in the names/ tables."]
     atomic_write(os.path.join(out, "SOURCES.md"), "\n".join(src) + "\n", True)
@@ -475,7 +540,7 @@ def main():
     ap.add_argument("--subset"); ap.add_argument("--langs")
     a = ap.parse_args()
     if a.subset and not any(x.startswith("--work") for x in sys.argv[1:]): a.work = a.out.rstrip("/") + ".work"
-    if a.update_names_lock: check_names_lock(DEFAULT_OVERRIDES, True)
+    if a.update_names_lock: check_names_lock(DEFAULT_OVERRIDES, True); check_subdivisions_lock(True)
     if a.names_override is None: check_names_lock(DEFAULT_OVERRIDES); a.names_override = DEFAULT_OVERRIDES
     m = build(a.inputs, a.out, a.work, a.rev, a.names_override, a.update_lock, a.force,
               subset=a.subset, langs_forced=[x for x in a.langs.split(",") if x] if a.langs else None)

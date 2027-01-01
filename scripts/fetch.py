@@ -78,7 +78,8 @@ def main():
         elif lock and name in lock["inputs"] and "head" in lock["inputs"][name] and h == lock["inputs"][name]["sha256"]:
             new["inputs"][name]["head"] = lock["inputs"][name]["head"]
         print("ok" if not want or h == want else "BAD", name, h[:12], os.path.getsize(p))
-    if lock and "names" in lock: new["names"] = lock["names"]   # pins of names/, maintained by build.py --update-names-lock
+    for k in ("names", "subdivisions"):   # pins of names/, maintained by build.py --update-names-lock
+        if lock and k in lock: new[k] = lock[k]
     if bad: sys.exit("inputs differ from SOURCES.lock; rerun with --update-lock to accept the new data (new data version)")
     if lock is None or a.update_lock:
         with open(LOCK + ".tmp", "w") as f: json.dump(new, f, indent=1, sort_keys=True); f.write("\n")

@@ -103,6 +103,41 @@ for kind, cnt in (("regions", RN), ("countries", ccn)):
 check(man_pre["regions"]["placesWithRegion"] == int(has.sum()), "manifest placesWithRegion")
 print("regions", RN, "| places with a region", int(has.sum()), "of", N, "| country mismatches", cc_mismatch)
 print("all places compared with reference:", N - bad, "/", N, "| tz used", len(tzt), "| cc used", len(cct))
+# second level and ISO codes (schema 1.2)
+import subdivisions as S
+def lines_k(nm, head, cnt):
+    with open(os.path.join(OUT, nm), encoding="utf-8", newline="") as f: ls = f.read().split("\n")
+    check(ls[-1] == "" and ls[0] == f"#RWP1 {head} {dv} {cnt}" and len(ls) - 2 == cnt, nm + " header / line count")
+    return ls[1:-1]
+b2 = open(os.path.join(OUT, "regions2.bin"), "rb").read()
+check(b2[:4] == b"RWR2" and struct.unpack_from("<HI", b2, 4) == (1, dv), "regions2.bin header")
+R2, N2, M2 = struct.unpack_from("<III", b2, 10)
+check(N2 == N and zlib.crc32(b2[:-4]) & 0xFFFFFFFF == struct.unpack_from("<I", b2, len(b2) - 4)[0], "regions2.bin count/crc")
+t2 = [struct.unpack_from("<BIhh", b2, 22 + 9 * i) for i in range(R2)]
+L2, = struct.unpack_from("<I", b2, 22 + 9 * R2); check(len(b2) == 22 + 9 * R2 + 4 + L2 + 4, "regions2.bin length")
+s2 = b2[26 + 9 * R2:26 + 9 * R2 + L2]; q = 0; i = 0; idx2 = {}
+for k in range(M2):
+    d, q = rd_varint(s2, q); r, q = rd_varint(s2, q); check(k == 0 or d > 0, "regions2: places strictly ascending"); i += d; idx2[i] = r
+check(q == L2 and len(idx2) == M2 and all(p_ < N and r < R2 for p_, r in idx2.items()), "regions2: index fully consumed and in range")
+check(len({t[1] for t in t2}) == R2 and len(set(idx2.values())) == R2, "regions2: ids unique, every entity owns a place")
+check([t[0] for t in t2] == sorted(t[0] for t in t2), "regions2: table sorted by country")
+check(all(cc[p_] == t2[r][0] and cct[t2[r][0]] in S.ADM2_COUNTRIES for p_, r in idx2.items()), "regions2: country of the place")
+sd = S.Subdivisions()
+for kind, tab in (("regions", rtab), ("regions2", t2)):
+    codes = lines_k(f"codes-{kind}.txt", "codes", len(tab))
+    have = [c for c in codes if c]
+    check(len(have) == len(set(have)), f"codes {kind}: unique")
+    check(all(not c or (c in sd.regular and c[:3] == cct[t[0]] + "-") for c, t in zip(codes, tab)), f"codes {kind}: regular ISO 3166-2 code of the country")
+    check(man_pre[kind]["codes"] == len(have), f"manifest {kind} codes")
+    print("codes", kind, len(have), "of", len(tab))
+check(man_pre["regions2"]["count"] == R2 and man_pre["regions2"]["placesWithRegion"] == M2, "manifest regions2 counts")
+for L in ["int"] + sorted(man_pre["regions2"]["languages"]):
+    ls = lines_k(f"names-regions2-{L}.txt", L, R2)
+    if L == "int": check(all(ls), "names-regions2-int never empty")
+    for g_, n_ in zip((t[1] for t in t2), ls):
+        cc_ = cct[next(t[0] for t in t2 if t[1] == g_)]
+        if cc_ in ("ES", "IT"): check(not any(ch in n_ for ch in "¹²³") and not n_.casefold().startswith(("provincia ", "provincia de", "province ", "provinz ")), f"names-regions2-{L}: administrative word or mark in {n_!r}")
+print("second level", R2, "| places", M2)
 # manifest
 man = json.load(open(os.path.join(OUT, "MANIFEST.json")))
 check(man["dataVersion"] == dv and man["count"] == N, "manifest version/count")
@@ -120,7 +155,7 @@ def lines_of(nm):
     if nm not in _lines:
         with open(os.path.join(OUT, nm), encoding="utf-8", newline="") as fh: _lines[nm] = fh.read().split("\n")[1:-1]
     return _lines[nm]
-rows_of = {kind: {g: i for i, g in enumerate(idl) if g} for kind, idl in (("places", list(ids)), ("regions", rgids), ("countries", cg))}
+rows_of = {kind: {g: i for i, g in enumerate(idl) if g} for kind, idl in (("places", list(ids)), ("regions", rgids), ("countries", cg), ("regions2", [t[1] for t in t2]))}
 def shown(kind, g, L):
     """What a reader gets for (g, L): the language file, else the base file of a regional code, else int."""
     i = rows_of[kind][g]; pre = "names-" if kind == "places" else f"names-{kind}-"

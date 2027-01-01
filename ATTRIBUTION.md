@@ -18,17 +18,22 @@ filtered, re-encoded, and merged with the other sources listed here.
 
 ## Wikidata
 
-Place, region and country names (labels) from Wikidata
+Place, region and country names (labels), and the link between GeoNames ids and
+ISO 3166-2 codes (`names/wikidata-p300.tsv.gz`), from Wikidata
 (https://www.wikidata.org), released under the Creative Commons CC0 1.0
 Universal Public Domain Dedication.
 
 ## Unicode CLDR
 
-Region names of some countries, in the published data and in `corrections.tsv`,
-derive from the Unicode Common Locale Data Repository (CLDR,
+Region names of some countries, the names of the French, Italian and Spanish
+second-level divisions and the list of ISO 3166-2 codes in use, in the published
+data, in `names/cldr-subdivisions.tsv.gz` and in `corrections.tsv`, derive from the Unicode Common Locale Data Repository (CLDR,
 https://cldr.unicode.org), made available under the Unicode License v3
 (https://www.unicode.org/license.txt). Copyright © Unicode, Inc. The names have
 been modified: some were shortened or replaced.
+
+The ISO 3166-2 standard is © ISO. This database does not copy it: the codes here
+are those that CLDR, Wikidata and GeoNames publish.
 
 ## timezone-boundary-builder
 

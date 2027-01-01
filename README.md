@@ -65,6 +65,8 @@ Download `world-places-<dataVersion>.zip` from the [Releases](https://github.com
 | `data/names-int.txt`, `data/names-<lang>.txt` | names, one line per place |
 | `data/regions.bin` | schema 1.1: the first-level administrative division (GeoNames ADM1) of each place, as an index into a table of regions (GeoNames id, country, coordinates) |
 | `data/names-regions-int.txt`, `data/names-regions-<lang>.txt`, `data/names-countries-int.txt`, `data/names-countries-<lang>.txt` | schema 1.1: names of the regions and of the countries, one line per table entry, any language the sources carry (empty line = inherit: lang-region, lang, international) |
+| `data/codes-regions.txt`, `data/codes-regions2.txt` | schema 1.2: ISO 3166-2 code of each region and second-level entry |
+| `data/regions2.bin`, `data/names-regions2-<lang>.txt` | schema 1.2: second-level divisions of France, Italy and Spain, the places that belong to them, and their names |
 | `data/MANIFEST.json` | counts, sizes, gzip sizes, sha256 of each file, input pins |
 | `data/SOURCES.md` | sources and parameters of this generation |
 
