@@ -131,6 +131,18 @@ for kind, tab in (("regions", rtab), ("regions2", t2)):
     check(man_pre[kind]["codes"] == len(have), f"manifest {kind} codes")
     print("codes", kind, len(have), "of", len(tab))
 check(man_pre["regions2"]["count"] == R2 and man_pre["regions2"]["placesWithRegion"] == M2, "manifest regions2 counts")
+# a code must carry the name of the entity it is put on (CLDR English against the international / en name), else be listed with a reason
+exceptions = S.load_exceptions(); used = set()
+for kind, tab in (("regions", rtab), ("regions2", t2)):
+    codes = lines_k(f"codes-{kind}.txt", "codes", len(tab))
+    intl_k = lines_k(f"names-{kind}-int.txt", "int", len(tab)); en_k = lines_k(f"names-{kind}-en.txt", "en", len(tab))
+    names = [[intl_k[i], en_k[i] or intl_k[i]] for i in range(len(tab))]
+    for i, c, en, n, other in S.code_name_disagreements(sd, codes, [cct[t[0]] for t in tab], names):
+        key = (c, en, names[i][1]); used.add(key)
+        check(key in exceptions, f"{c} is on {names[i][1]!r} but CLDR calls it {en!r}" + (f" (the name of {', '.join(other)})" if other else "")
+              + ": check the code, then list it in names/code-name-exceptions.tsv")
+print("code / name exceptions used", len(used), "of", len(exceptions))
+for k in sorted(set(exceptions) - used): print("WARNING exception no longer needed:", *k)
 for L in ["int"] + sorted(man_pre["regions2"]["languages"]):
     ls = lines_k(f"names-regions2-{L}.txt", L, R2)
     if L == "int": check(all(ls), "names-regions2-int never empty")

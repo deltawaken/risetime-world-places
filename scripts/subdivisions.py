@@ -1,6 +1,6 @@
 """ISO 3166-2 codes of the regions (schema 1.2): reads the two tables of names/ and assigns a code to a GeoNames administrative entity.
 Used by build.py and corrections-from-subdivisions.py. Standard library only."""
-import collections, gzip, os, re, unicodedata
+import collections, difflib, gzip, os, re, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLDR_TABLE = os.path.join(ROOT, "names", "cldr-subdivisions.tsv.gz")
@@ -80,3 +80,52 @@ def unique_codes(codes, rules):
         for i in ix:
             if len(top) != 1 or i != top[0]: out[i] = ""
     return out
+
+# ---- consistency check: does the code carry the name of the entity it is put on? ----
+GENERIC = set(("province provincia region regione state governorate department departement county district oblast krai kray prefecture municipality "
+               "autonomous republic city capital territory metropolitan canton division voivodeship parish emirate island islands and of the de del la le el al "
+               "area community administrative special okrug kingdom union wilaya ostan muhafazah").split())
+
+DIRECTIONS = {"north": "n", "northern": "n", "nord": "n", "south": "s", "southern": "s", "sud": "s", "east": "e", "eastern": "e", "west": "w", "western": "w",
+              "upper": "up", "lower": "low", "central": "c"}
+
+def _words(s):
+    t = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).casefold()
+    w = [x for x in re.split(r"[\W_]+", t) if x]
+    return [x for x in w if x not in GENERIC] or w
+
+def name_key(s):
+    """Comparable form of a division name: no accents, no punctuation, no administrative words, word order ignored."""
+    return "".join(sorted(_words(s)))
+
+def same_name(a, b):
+    """True when two names plausibly name the same place: equal, contained, or close in spelling (transliterations).
+    Never when they differ by a compass or rank word ("North Khorasan" / "South Khorasan" / "Khorasan")."""
+    wa, wb = _words(a), _words(b)
+    if not wa or not wb: return False
+    if sorted(wa) == sorted(wb): return True
+    if {DIRECTIONS[w] for w in wa if w in DIRECTIONS} != {DIRECTIONS[w] for w in wb if w in DIRECTIONS}: return False
+    x, y = "".join(wa), "".join(wb)
+    if x == y or (min(len(x), len(y)) >= 4 and (x in y or y in x)): return True
+    return difflib.SequenceMatcher(None, x, y, autojunk=False).ratio() >= 0.75
+
+def code_name_disagreements(sub, codes, countries, names):
+    """codes[i] / countries[i] / names[i] (all the names the dataset and GeoNames give the entity, for one region table).
+    -> list of (index, code, CLDR English name, names, codes of the same country whose dataset name is that CLDR name)."""
+    out = []
+    for i, c in enumerate(codes):
+        en = sub.names.get((c, "en")) if c else None
+        if en is None or any(name_key(en) == name_key(n) for n in names[i]): continue
+        other = [codes[j] for j in range(len(codes)) if j != i and codes[j] and countries[j] == countries[i] and any(name_key(en) == name_key(n) for n in names[j])]
+        if not other and any(same_name(en, n) for n in names[i]): continue     # close enough, and not the name of a neighbour
+        out.append((i, c, en, names[i], other))
+    return out
+
+EXCEPTIONS_TABLE = os.path.join(ROOT, "names", "code-name-exceptions.tsv")
+
+def load_exceptions(path=EXCEPTIONS_TABLE):
+    """code<TAB>CLDR English name<TAB>dataset name<TAB>reason; '#' comments, one header line. -> {(code, cldr, name): reason}"""
+    with open(path, encoding="utf-8", newline="\n") as f:
+        rows = [l.rstrip("\n").split("\t") for l in f if l.strip() and not l.startswith("#")]
+    assert rows[0] == ["code", "cldr_en", "name", "reason"] and all(len(r) == 4 and all(r) for r in rows), path
+    return {(r[0], r[1], r[2]): r[3] for r in rows[1:]}
