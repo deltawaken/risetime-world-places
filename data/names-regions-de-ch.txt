@@ -103,9 +103,9 @@ Fudschaira
 
 
 
+Provinz Zaire
 
-
-
+Provinz Lunda Sul
 
 
 
@@ -336,9 +336,9 @@ Oblast Widin
 
 
 
-Oruro
 
 
+Departamento Potosí
 
 
 
@@ -423,14 +423,14 @@ Oruro
 
 
 
-
+Central District
 
 
 
 
 North-East District
 
-
+Southern District
 North-West District
 
 
@@ -443,7 +443,7 @@ North-West District
 Woblast Homel
 Woblast Hrodna
 
-
+Woblast Minsk
 Mahiljouskaja Woblasz
 Woblast Wizebsk
 
@@ -468,7 +468,7 @@ Woblast Wizebsk
 
 
 
-
+Bas-Congo
 
 
 
@@ -588,7 +588,7 @@ Región de Magallanes y de la Antártica Chilena
 Región de los Lagos
 
 
-
+Región de Los Ríos
 
 
 
@@ -632,6 +632,7 @@ Autonomes Gebiet Tibet
 
 
 
+Departamento de Antioquia
 
 
 
@@ -659,7 +660,6 @@ Autonomes Gebiet Tibet
 
 
 
-Bogotá
 
 
 
@@ -686,7 +686,7 @@ Bogotá
 
 
 
-
+Provinz Mayabeque
 
 
 
@@ -824,7 +824,7 @@ Region Syddanmark
 
 
 
-
+Ain Defla
 
 
 
@@ -857,9 +857,21 @@ Region Syddanmark
 
 
 Provinz Galápagos
-
+Provinz Azuay
 Provinz Bolívar
 Provinz Cañar
+Provinz Carchi
+Provinz Chimborazo
+
+Provinz El Oro
+Provinz Esmeraldas
+Provinz Guayas
+Provinz Imbabura
+
+
+
+
+Provinz Pastaza
 
 
 
@@ -869,25 +881,13 @@ Provinz Cañar
 
 
 
+Kreis Hiiu
 
 
 
+Kreis Lääne
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Kreis Pärnu
 
 
 
@@ -939,7 +939,7 @@ Navarra
 
 
 
-Kastilien und León
+
 
 
 
@@ -1201,7 +1201,6 @@ Bolama
 
 
 
-Santa Bárbara
 
 
 
@@ -1210,18 +1209,20 @@ Santa Bárbara
 
 
 
+Gespanschaft Koprivnica-Križevci
 
 
 
 
 
 
-
+Gespanschaft Šibenik-Knin
 
 
 
 
 Gespanschaft Vukovar-Srijem
+Gespanschaft Zadar
 
 
 
@@ -1256,29 +1257,28 @@ Gespanschaft Vukovar-Srijem
 
 
 
-Bali
 
 
 
-
-
+Jawa Tengah
+Jawa Timur
 Daérah Istiméwa Yogyakarta
 
 
 
 
 
-
-
+Nusa Tenggara Barat
+Nusa Tenggara Timur
 
 
 
 
 
 Nordmolukken
+Jawa Barat
 
-
-
+Sumatera Selatan
 
 
 
@@ -1301,6 +1301,7 @@ Kepulauan Riau
 
 
 
+Bezirk Tel Aviv
 
 
 
@@ -1330,31 +1331,30 @@ Kepulauan Riau
 
 
 
-Gujarat
-Haryana
-Himachal Pradesh
+
+
 Jammu und Kashmir
-Kerala
 
-Maharashtra
-Manipur
-Meghalaya
-Karnataka
-Nagaland
+
+
+
+
+
+
 Orissa
 
 
-Rajasthan
-Tamil Nadu
-Tripura
+
+
+
 
 Sikkim
 
-Mizoram
 
 
-Madhya Pradesh
-Uttar Pradesh
+
+
+
 
 
 
@@ -1389,7 +1389,7 @@ Tschahār Mahāl und Bachtiyārī
 
 
 
-
+Kermānschāh
 
 Kordestān
 
@@ -1566,7 +1566,7 @@ Präfektur Okinawa
 
 
 
-
+Gebiet Talas
 
 
 
@@ -1760,7 +1760,7 @@ Balzers
 
 
 
-
+Bezirk Klaipėda
 
 
 
@@ -2331,6 +2331,7 @@ México
 
 
 
+Departamento Granada
 
 
 
@@ -2338,8 +2339,7 @@ México
 
 
 
-
-
+Departamento Río San Juan
 
 
 
@@ -2446,7 +2446,7 @@ Canterbury
 
 
 
-
+Region San Martín
 
 
 
@@ -2503,21 +2503,21 @@ Canterbury
 
 
 Woiwodschaft Niederschlesien
+Woiwodschaft Kujawien-Pommern
+Woiwodschaft Łódź
+Woiwodschaft Lublin
+Woiwodschaft Lebus
+Woiwodschaft Kleinpolen
+Woiwodschaft Masowien
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Woiwodschaft Karpatenvorland
+Woiwodschaft Podlachien
+Woiwodschaft Pommern
+Woiwodschaft Schlesien
+Woiwodschaft Heiligkreuz
+Woiwodschaft Ermland-Masuren
+Woiwodschaft Großpolen
+Woiwodschaft Westpommern
 
 
 
@@ -2663,7 +2663,7 @@ Doha
 
 
 
-
+Kreis Alba
 
 
 
@@ -2685,6 +2685,7 @@ Kreis Cluj
 
 
 
+Kreis Iași
 
 
 
@@ -2711,6 +2712,9 @@ Kreis Cluj
 
 
 
+Oblast Astrachan
+
+Oblast Belgorod
 
 
 
@@ -2720,15 +2724,11 @@ Kreis Cluj
 
 
 
+Oblast Iwanowo
 
+Oblast Kaliningrad
 
-
-
-
-
-
-
-
+Oblast Kaluga
 
 
 
@@ -2737,6 +2737,12 @@ Kreis Cluj
 Autonomer Kreis der Chanten und Mansen/Jugra
 
 
+Oblast Kostroma
+Region Krasnodar
+
+
+
+Oblast Lipezk
 
 
 
@@ -2745,46 +2751,40 @@ Autonomer Kreis der Chanten und Mansen/Jugra
 
 
 
+Oblast Nowgorod
+
+Oblast Omsk
+
+Oblast Orjol
+
+
+
+Oblast Rostow
+Oblast Rjasan
+
+
+Oblast Samara
+
+
+
+Oblast Smolensk
+
+
+Oblast Tambow
+
+
+
+Oblast Twer
 
 
 
 
+Oblast Wladimir
+Oblast Wolgograd
+Oblast Wologda
+Oblast Woronesch
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Uljanowsk
-
-
-
-
-
-
+Oblast Jaroslawl
 
 
 
@@ -2852,8 +2852,8 @@ Provinz Mekka
 
 
 
-
-
+Gotlands län
+Hallands län
 
 
 
@@ -3155,13 +3155,13 @@ Kočevje
 
 
 
+Lakes
+Northern Bahr el Ghazal
 
 
 
-
-
-
-
+Western Bahr el Ghazal
+Western Equatoria
 
 
 
@@ -3501,8 +3501,8 @@ Zanzibar Central/South
 
 
 
-
-
+Oblast Dnipropetrowsk
+Oblast Donezk
 
 
 

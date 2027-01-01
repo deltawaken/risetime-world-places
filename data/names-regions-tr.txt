@@ -13,39 +13,39 @@ Füceyre Emirliği
 Resü'l-Hayme Emirliği
 Şârika Emirliği
 Ummül-Kayveyn Emirliği
-Badahşan Vilayeti
-Badgis Vilayeti
-Baglan Vilayeti
-Bamyan Vilayeti
-Ferah Vilayeti
-Faryab Vilayeti
-Gazni Vilayeti
-Gur Vilayeti
-Helmend Vilayeti
-Herat Vilayeti
-Kâbil Vilayeti
-Kapisa Vilayeti
-Lovgar Vilayeti
+Badahşan
+Badgis
+Baglan
+Bamyan
+Ferah
+Faryab
+Gazne
+Gur
+Helmend
+Herat
+Kâbil
+Kapisa
+Logar
 Nangarhar Vilayeti
-Nimruz Vilayeti
-Kandehar Vilayeti
-Kunduz Vilayeti
-Tahar Vilayeti
+Nimruz
+Kandehar
+
+Tahar
 Vardak Vilayeti
-Zabul Vilayeti
-Paktika Vilayeti
-Belh Vilayeti
-Cüzcan Vilayeti
-Samangan Vilayeti
-Sar-i Pol Vilayeti
+Zabul
+Paktika
+Belh
+Cüzcan
+Samangan
+Sar-i Pol
 Kunar Vilayeti
 Lagman Vilayeti
-Paktiya Vilayeti
-Host Vilayeti
-Nuristan Vilayeti
-Uruzgan Vilayeti
-Parvan Vilayeti
-Daykundi Vilayeti
+Paktiya
+Host
+Nuristan
+Uruzgan
+Parvan
+Daykundi
 Pençşir Vilayeti
 
 Saint George Parish
@@ -84,57 +84,57 @@ Alagöz
 Develi
 Kurdukulu
 Geğarkunik
-Yelkovan
+
 
 Konakkıran
-Sönük
+
 Tavuş
 
 Erivan
-Benguela Bölgesi
-Bié Bölgesi
-Cabinda Bölgesi
-Cuanza Norte Bölgesi
-Cuanza Sul Bölgesi
-Cunene Bölgesi
-Huambo Bölgesi
-Huíla Bölgesi
-Malanje Bölgesi
-Namibe Bölgesi
-Moxico Bölgesi
-Uíge Bölgesi
-Zaire Bölgesi
-Lunda Norte Bölgesi
-Lunda Sul Bölgesi
-Bengo Bölgesi
-Luanda Bölgesi
 
+Bié
 
+Cuanza Norte
+Cuanza Sul
+Cunene
 
-Buenos Aires eyaleti
-Catamarca eyaleti
-Chaco eyaleti
-Chubut eyaleti
-Córdoba eyaleti
-Corrientes eyaleti
+Huíla
+Malanje
+Namibe
 
-Entre Ríos eyaleti
-Formosa eyaleti
-Jujuy eyaleti
-La Pampa eyaleti
-La Rioja Eyaleti
-Mendoza eyaleti
-Misiones eyaleti
-Neuquén eyaleti
-Río Negro eyaleti
-Salta eyaleti
-San Juan eyaleti
-San Luis eyaleti
+Uíge
+
+Lunda Norte
+Lunda Sul
+Bengo
+Luanda
+Cubango
+Cuando
+
+Buenos Aires Eyaleti
+Catamarca
+Chaco
+Chubut
+Córdoba
+Corrientes
+Buenos Aires Şehri
+Entre Ríos
+Formosa
+Jujuy
+La Pampa
+La Rioja
+Mendoza
+Misiones
+Neuquén
+Río Negro
+Salta
+San Juan
+San Luis
 Santa Cruz
-Santa Fe eyaleti
-Santiago del Estero eyaleti
+Santa Fe
+Santiago del Estero
 Ateş Toprakları
-Tucumán eyaleti
+Tucumán
 Doğu Bölgesi, Amerikan Samoası
 
 Rose Atolu
@@ -199,7 +199,7 @@ Oğuz Rayonu
 Kabala Rayonu
 Kah rayonu
 Kazah Rayonu
-Kobustan Rayonu
+Kobustan
 Kuba Rayonu
 Kubadlı Rayonu
 Kusar Rayonu
@@ -241,10 +241,10 @@ Sain Joseph
 
 Sain Philip
 
-
-
+Dakka
+Khulna
 Racşahi
-Chittagong İli
+Çittagong
 Barisal Bölümü
 Silhet
 Rangpur
@@ -252,47 +252,47 @@ Mimensingh
 Brüksel Başkent Bölgesi
 Flaman Bölgesi
 Valonya
-Boucle du Mouhoun Bölgesi
-Cascades Bölgesi
+Boucle du Mouhoun
+Cascades
 Centre Bölgesi
 Centre-Est Bölgesi
 Centre-Nord Bölgesi
 Centre-Ouest Bölgesi
 Centre-Sud Bölgesi
 Est Bölgesi
-Hauts-Bassins Bölgesi
+Hauts-Bassins
 Nord Bölgesi
 Plateau-Central Bölgesi
-Sahel Bölgesi
+
 Sud-Ouest Bölgesi
-Yukarı Cuma ili
-Burgaz ili
-Dobriç ili
+Yukarı Cuma
+Burgaz
+Dobriç
 Gabrova
 Sofya şehri ili
-Hasköy ili
+Hasköy
 Kırcaali ili
 Köstendil ili
-Lofça ili
+Lofça
 Kutluviçe ili
 Tatarpazarcığı
 Pernik ili
 Plevne ili
-Filibe ili
+Filibe
 Razgrad ili
 Rusçuk ili
-Şumnu ili
-Silistre ili
+Şumnu
+Silistre
 İslimiye ili
 Paşmaklı ili
 Sofya
-Eski Zağra ili
+Eski Zağra
 Eski Cuma ili
 Varna ili
-Tırnova ili
+Tırnova
 Vidin ili
 İvraca ili
-Yanbolu ili
+Yanbolu
 Muharraq Yönetimi
 Başkent
 Güney Valiliği
@@ -303,7 +303,7 @@ Cankuzo ili
 
 
 
-
+Kirundo
 
 
 
@@ -311,16 +311,16 @@ Cankuzo ili
 
 Bujumbra Mairie Province
 Bujumbura Rural ili
+Rumonge
 
-Alibori Departmanı
-Atakora Departmanı
-Atlantique Departmanı
-Borgou Departmanı
+Atakora
+Atlantique
+Borgou
 Collines Departmanı
 
-Donga Departmanı
+
 Littoral Departmanı
-Mono Departmanı
+
 Ouémé Departmanı
 Plateau Departmanı
 Zou Departmanı
@@ -332,15 +332,15 @@ Belait District
 Brunedi-Muara District
 Temburong District
 Tutong District
-Chuquisaca Departmanı
-Cochabamba Departmanı
-Beni Departmanı
-La Paz Departmanı
-Oruro Departmanı
-Pando Departmanı
-Potosi Departmanı
-Santa Cruz Departmanı
-Tarija Departmanı
+Chuquisaca
+Cochabamba
+Beni
+La Paz
+Oruro
+Pando
+Potosí
+Santa Cruz
+Tarija
 
 
 
@@ -371,7 +371,7 @@ Federal Bölge
 
 
 
-Brimini
+Bimini
 Cat Adası
 Exuma
 
@@ -396,7 +396,7 @@ Hope Town
 
 Kuzey Abavo
 Kuzey Andros
-Kuzey Eleuthra
+Kuzey Eleuthera
 
 Güney Abaco
 Güney Andros
@@ -438,20 +438,20 @@ Kuzeybatı Bölgesi
 
 
 
-
-Byerastsye Bölgesi
-Homyel Voblastı
-Horadniya Bölgesi
+Sowa
+Brest
+Gomel
+Grodno
 Minsk
-Minsk Voblastı
-Mahilyov Bölgesi
-Vitsebsk Voblastı
+Minsk Bölgesi
+Mogilev
+Vitebsk
+Belize
 
 
+Orange Walk
 
-
-
-
+Toledo
 
 Britanya Kolumbiyası
 
@@ -465,13 +465,29 @@ Quebec
 
 Kuzeybatı Toprakları
 
-Equateur
-
-
-Bas-Congo
+Équateur
+Doğu Kasai
+Kinşasa
+Kongo Central
 Maniema
 Kuzey Kivu
 Güney Kivu
+Aşağı Uele
+Yukarı Katanga
+Yukarı Lomami
+Yukarı Uele
+
+Kasai
+
+
+
+
+Orta Kasai
+Mai-Ndombe
+
+Kuzey Ubangi
+
+Güney Ubangi
 
 
 
@@ -479,34 +495,18 @@ Güney Kivu
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Basse-Kotto Prefecture
-
-Mambéré-Kadei
 
 Kémo
-Lobaye Kaymakamlığı
-Mbomou Bölgesi
+
+
 Nana-Mambéré
-Ouaka Bölgesi
-Ouham Bölgesi
-Quận Ouham-Pendé
+
+
+Ouham-Pendé
 
 Nana-Grébizi
 Sangha-Mbaéré
-
+Ombella-M’Poko
 Bangui
 
 
@@ -549,13 +549,6 @@ Vaud
 Valais
 Zug
 Zürih
-Bas-Sassandra District
-Denguélé District
-
-
-
-Savanes District
-Vallée du Bandama District
 
 
 
@@ -574,28 +567,35 @@ Vallée du Bandama District
 
 
 
-Valparaíso bölgesi
-Aysen bölgesi
-Antofagasta bölgesi
-Araucanía bölgesi
-Atacama bölgesi
-Bío-Bío bölgesi
-Coquimbo bölgesi
-O'Higgins bölgesi
-Magallanes y la Antártica Chilena bölgesi
-Maule bölgesi
-Santiago Metropolitan bölgesi
-Los Lagos bölgesi
-Tarapacá bölgesi
-Arica ve Parinacota bölgesi
-Los Ríos bölgesi
+
+
+
+
+
+
+
+Valparaíso
+Aysén
+Antofagasta
+Araucanía
+Atacama
+Biobío
+Coquimbo
+O'Higgins
+Magallanes
+Maule
+Santiago
+Los Lagos
+Tarapacá
+Arica ve Parinacota
+Los Ríos
 Ñuble
 Doğu Bölgesi
-Littoral Bölgesi
+Littoral
 Kuzeybatı Bölgesi
 Batı Bölgesi
 Güneybatı Bölgesi
-Adamawa Bölgesi
+Adamawa
 Merkez Bölgesi
 Far North Bölgesi
 Kuzey Bölgesi
@@ -631,7 +631,7 @@ Yünnan
 
 Siçuan
 Çongçing
-Amazonas Departmantı
+
 Antioquia
 Arauca
 Atlántico
@@ -650,7 +650,7 @@ Norte de Santander
 Putumayo
 Quindío
 Risaralda
-San Andrés, Providencia ve Santa Catalina Takımadaları
+San Andrés ve Providencia
 Santander
 Sucre
 Tolima
@@ -664,29 +664,29 @@ Bolívar
 Boyacá
 Caldas
 Magdalena
-Alajuela Province
-Cartago ili
-Guanacaste Province
-Heredia ili
-Limón ili
-Puntaneras Province
-San soze Province
+Alajuela
+Cartago
+Guanacaste
+Heredia
+Limón
+Puntarenas
+San José
 Pinar del Río
 
-Matanzas ili
+Matanzas
+Isla de la Juventud
+Camagüey
+Ciego de Ávila
+Cienfuegos
+Granma
+Guantánamo
+Holguín
 
-Camagüey ili
-Ciego de Avila Province
-Cienfuegos ili
-Granma ili
-Guantánamo ili
-Holguín ili
-Las Tunas ili
-Sancti Spíritus ili
-Santiago de Cuba ili
-Villa Clara ili
-Artemisa ili
-Mayabeque ili
+Sancti Spíritus
+Santiago de Cuba
+Villa Clara
+
+Mayabeque
 Boa Vista
 Brava
 
@@ -715,13 +715,13 @@ Larnaka İlçesi
 Lefkoşa İlçesi
 Limasol İlçesi
 Baf İlçesi
-
+Prag
 Güney Moravya ili
-Güney Bohemya ili
+Güney Bohemya
 Vysocina Bölgesi
-Karlovy Vary ili
+Karlovy Vary
 Hradec Králové ili
-Liberec Bölgesi
+Liberec
 Olomuc Bölgesi
 Moravya-Silezya Bölgesi
 Pardubice Bölgesi
@@ -751,10 +751,10 @@ Tadjourah Bölgesi
 Dikhil Bölgesi
 
 Arta Bölgesi
-Danimarka Capital Bölgesi
-Merkezi Danimarka Bölgesi
+Başkent Bölgesi
+Orta Jutland
 Kuzey Danimarka Bölgesi
-Zealand Bölgesi
+Sjælland
 Güney Danimarka Bölgesi
 Saint Andrew Parish
 Saint David Parish
@@ -766,16 +766,16 @@ Saint Mark Parish
 Saint Patrick Parish
 Saint Paul Parish
 Saint Peter Parish
-Azua Province
+
 Baoruco Province
-Barahona Province
+
 
 Duerte Province
 Espaillat Province
-Independencia Province
-La Altagracia Province
+
+La Altagracia
 Elias Pina Province
-La Romano Province
+
 María Trinidad Sánchez
 Monte Cristi Province
 Pedernales Province
@@ -786,29 +786,29 @@ Sanchez Ramirez
 San Juan Province
 
 Santiago Province
-Santiago Rodriguez Province
 
-El Seibo Province
+
+
 Hato Mayor Province
 La Vega Province
 Monsenor Nouel Province
-Monte Plata Province
+
 San Cristobal Province
 
 Prevaia Province
 San José de Ocoa
-Santo domingo
+Santo Domingo
 Cezayir Vilayeti
-Batna Vilayeti
+Batna
 Konstantine Vilayeti
-Mediye Vilayeti
+Mediye
 Mostaganem Vilayeti
 Oran Vilayeti
 Saida Vilayeti
-Setif Vilayeti
+Setif
 Tiyaret Vilayeti
 Tizi Vuzu Vilayeti
-Tlemsan Vilayeti
+Tilimsan
 Becaye Vilayeti
 Biskra Vilayeti
 Blida Vilayeti
@@ -816,19 +816,19 @@ Buira Vilayeti
 Celfa Vilayeti
 Kalime Vilayeti
 Cicel Vilayeti
-Lagvat Vilayeti
-Muaskar Vilayeti
-M'Sila Vilayeti
+Laghouat
+Muaskar
+M'Sila
 Em El Buvaki Vilayeti
-Sidi Belabbas Vilayeti
-Sekikda Vilayeti
+Sidi Bel Abbès
+Skikda
 Tebesa Vilayeti
-Adrar Vilayeti
-Ayn el Defla Vilayeti
+
+Aïn Defla
 Ayn Temuşent Vilayeti
 Annaba Vilayeti
 Beşar Vilayeti
-Burc Bu Ariric Vilayeti
+Bordj Bou Arréridj
 Bumerdas Vilayeti
 Şelf Vilayeti
 El Beyaz Vilayeti
@@ -842,7 +842,7 @@ Niame Vilayeti
 Vurkla Vilayeti
 Relizane Vilayeti
 Sevk Ahras Vilayeti
-Tamanrasset Vilayeti
+Tamanrasset
 Tinduf Vilayeti
 Tibaze Vilayeti
 Tissemsilt Vilayeti
@@ -856,45 +856,45 @@ Burc Baci Muhtar
 
 
 Timimun
-Galapagos Province
-Azuay Province
-Bolivar Province
-Canar Province
-Carchi Province
+Galapagos
+Azuay
+Bolívar
 
-Cotopaxi Province
-El Oro Province
+Carchi
+
+Cotopaxi
+El Oro
 Esmeraldas
 Guayas
-Imbabura Province
-Loja province
-Los Rios Province
-Manabi Province
+Imbabura
+Loja
+Los Ríos
+Manabí
 Morona-Santiago
-Pastaza Province
-Pichincha ili
+
+Pichincha
 Tungurahua Province
-Zamora-Chinchip Province
-Sucumbios Province
-Napo Province
-Orellana Province
-Santa Elena Province
-Santo Domingo de los Tsachilas Province
-Harju ili
-Hiiu ili
+Zamora-Chinchipe
+Sucumbíos
+Napo
+
+Santa Elena
+Santo Domingo de los Tsáchilas
+
+
 Ida-Viru ili
 Järva ili
 Jõgeva ili
-Lääne ili
-Lääne-Viru ili
-Pärnu ili
+
+
+
 Põlva ili
 Rapla ili
-Saare ili
+
 Tartu ili
 Valga ili
 Viljandi ili
-Võru ili
+
 Dekahliye
 Kızıldeniz
 Buheyre
@@ -948,25 +948,25 @@ Valensiya
 Sebte
 
 
-Afar Bölgesi
-Amhara Bölgesi
-Benishangul-Gumuz Bölgesi
+Afar
+Amhara
+Benishangul-Gumuz
 Dire Dawa
-Gambela Bölgesi
+Gambela
 Harari Bölgesi
-Oromia Bölgesi
+Oromia
 Somali Bölgesi
-Tigray Bölgesi
-
-
-
-
+Tigray
+Orta Etiyopya
+Güney Etiyopya
+Sidama
+Güneybatı Etiyopya
 
 Güneybatı Finlandiya
 
-Tavastia Proper
 
-Päijänne Tavastia
+
+Päijät-Häme
 
 Güney Karelya
 Güney Savonya
@@ -978,12 +978,12 @@ Ostrobothnia
 Orta Ostrobothnia
 Kuzey Ostrobothnia
 
-Lappi
+Laponya
+Merkez Bölgesi
+Doğu Bölgesi
+Kuzey Bölgesi
 
-
-
-
-
+Batı Bölgesi
 
 Pohnpei Eyaleti
 Chuuk
@@ -995,15 +995,15 @@ Streymoy
 Suduroy
 Vágar
 
-Merkez
 
+Burgonya-Franche-Comté
 Normandiya
 
 
 
 Bretonya
 
-
+Oksitanya
 
 
 
@@ -1039,6 +1039,7 @@ Raca-Leçhumi ve Kvemo Svaneti
 Samegrelo-Zemo Svaneti
 Samtshe-Cavaheti
 Şida Kartli
+Fransız Guyanası
 
 
 
@@ -1049,23 +1050,22 @@ Samtshe-Cavaheti
 
 
 
-
-Büyük Accra Bölgesi
-Ashanti Bölgesi
+Büyük Akra
+Ashanti
 Merkez Bölgesi
 Doğu Bölgesi
 Kuzey Bölgesi
-Volta Bölgesi
+Volta
 Batı Bölgesi
 Yukarı Doğu Bölgesi
 Yukarı Batı Bölgesi
 
 
 
+Kuzeydoğu Bölgesi
 
 
-
-
+Batı Kuzey Bölgesi
 
 
 
@@ -1078,13 +1078,13 @@ Upper River Bölgesi
 
 North Bank Bölgesi
 
-Boké Bölgesi
-Kindia Bölgesi
-
-Kankan Bölgesi
-
-Mamou Bölgesi
-Nzérékoré Bölgesi
+Boké
+Kindia
+Faranah
+Kankan
+Labé
+Mamou
+Nzérékoré
 
 Annobón Province
 Bioko Norte Province
@@ -1107,29 +1107,29 @@ Mora
 Attika
 Kuzey Ege
 Güney Ege
-
-Alta Verapaz İli
+Girit
+Alta Verapaz
 Baja Verapaz
 Chimaltenango District
 Chiquimula Departmanı
 El Progreso Departmanı
-Escuintla Departmano
-Guatemala Departmanı
+Escuintla
+Guatemala
 Huehuetenango
-Izabel Departmanı
+Izabal
 Jalapa Departmanı
-Jutiapa Department
-Peten Departmanı
+Jutiapa
+Petén
 Quetzaltenango
 Quiche Departmanı
-Retalhuleu Departmanı
+Retalhuleu
 Sacatepeques District
-San Marcos Departmanı
-Santa Rosa Departman
+San Marcos
+Santa Rosa
 Solola Departmanı
-Suchitepéquez District
+Suchitepéquez
 Totonicapán
-Zacapa Department
+Zacapa
 
 
 Asan-Maina
@@ -1151,7 +1151,7 @@ Asan-Maina
 
 Bafata Bölgesi
 Quinara Bölgesi
-Oio Bölgesi
+Oio
 Bolama Bölgesi
 Cacheu
 Tombali Bölgesi
@@ -1162,7 +1162,7 @@ Barima-Waini
 Cuyuni-Maarauni
 Demerara- Mahaica
 Doğu Berbice-County
-Essequibo Adaları - Batı Demerara
+Essequibo Adaları-Batı Demerara
 
 Pomeroon-Supenaam
 Potaro-Siparuni
@@ -1186,24 +1186,24 @@ Sai Kung
 Tai Po
 Tsuen Wan
 Yuen Long
-Atlántida Departmanı
-Choluteca Departmanı
-Colon Departmanı
-Comayagua ili
-Copan Departmanı
-Cortés Departmanı
-El Paraiso Departmanı
-Francisco Moraz
+Atlántida
+Choluteca
+Colón
+Comayagua
+Copán
+Cortés
+El Paraíso
+Francisco Morazán
 Gracias a Dios
-Intibuca Departmanı
+Intibucá
 Bay Adaları
-La paz
-Lempira Departmanı
+La Paz
+Lempira
 Ocotepeque Departmanı
-Olancho Department
+Olancho
 Santa Bárbara
-Valle Department
-Yoro Departmanı
+Valle
+Yoro
 Bjelovar-Bilogora
 Brod-Posavina
 Dubrovnik-Neretva
@@ -1222,7 +1222,7 @@ Split-Dalmaçya
 Varaždin Bölgesi
 Virovitica-Podravina
 Vukovar-Syrmia
-Zadar Bölgesi
+Zadar
 Zagreb Bölgesi
 
 
@@ -1262,7 +1262,7 @@ Cakarta
 Jambi
 Orta Cava
 Doğu Cava
-Yogyakarta Özel Bölgesi
+Yogyakarta
 Batı Kalimantan
 Güney Kalimantan
 Orta Kalimantan
@@ -1279,7 +1279,7 @@ Kuzey Maluku
 Batı Cava
 Kuzey Sulawesi
 Güney Sumatra
-Bentem
+
 Gorontalo
 Bangka-Belitung
 Papua
@@ -1289,10 +1289,10 @@ Batı Papua
 Riau Adaları
 Batı Sulawesi
 Kuzey Kalimantan
+Güneybatı Papua
 
-
-
-
+Güney Papua
+Orta Papua
 
 
 
@@ -1300,8 +1300,8 @@ Kuzey Kalimantan
 Güney Bölgesi
 Merkez Bölge
 Kuzey Bölgesi
-Hayfa Bölgesi
-Tel Aviv Bölgesi
+Hayfa
+Tel Aviv
 Kudüs Bölgesi
 
 
@@ -1325,14 +1325,14 @@ Kudüs Bölgesi
 
 
 
-Andaman ve Nikobar adaları
+Andaman ve Nikobar Adaları
 Andhra Pradeş
 
 Çhandigarh
 Delhi
 Gucerat
 Haryana
-Himaçhal Pradeş
+Himaçal Pradeş
 Cemmu ve Keşmir
 Kerala
 Lakşadvip Adaları
@@ -1341,7 +1341,7 @@ Maharaştra
 Meghalaya
 Karnataka
 Nagaland
-Orissa
+Odisha
 Puduçeri
 Pencap
 Racastan
@@ -1349,7 +1349,7 @@ Tamil Nadu
 
 Batı Bengal
 
-Arunaçhal Pradesh
+Arunaçal Pradeş
 
 
 Bihar
@@ -1361,10 +1361,10 @@ Uttarakhand
 Telangana
 
 
-Enbar ili
-Basra İli
+Enbar
+Basra
 Müsenna ili
-Kadisiye İli
+Kadisiye
 Süleymaniye ili
 Babil ili
 Bağdat ili
@@ -1374,43 +1374,43 @@ Diyala ili
 Erbil ili
 Kerbela ili
 Kerkük ili
-Meysan ili
+Meysan
 Ninova ili
 Vasıt ili
 Necef ili
 Selahaddin ili
 Halepçe ili
-Batı Azerbaycan Eyaleti
+Batı Azerbaycan
 Çaharmahal ve Bahtiyari Eyaleti
-Sistan ve Belucistan Eyaleti
-Kohgiluye ve Buyer Ahmed Eyaleti
-Fars Eyaleti
-Gilan Eyaleti
-Hamedan Eyaleti
-İlam Eyaleti
-Hürmüzgan Eyaleti
-Kirmanşah Eyaleti
+Sistan ve Belucistan
+Kohgiluye ve Buyer Ahmed
+Fars
+Gilan
+Hemedan
+İlam
+Hürmüzgan
+Kirmanşah
 Huzistan
-Kürdistan Eyaleti
+Kürdistan
 Buşehr
-Luristan Eyaleti
-Simnan Eyaleti
-Tahran Eyaleti
-İsfahan Eyaleti
-Kirman Eyaleti
-Erdebil Eyaleti
-Doğu Azerbaycan Eyaleti
+Luristan
+Simnan
+Tahran
+İsfahan
+Kirman
+Erdebil
+Doğu Azerbaycan
 Merkezi Eyaleti
-Mazenderan Eyaleti
-Zencan Eyaleti
-Gülistan Eyaleti
-Kazvin Eyaleti
-Kum Eyaleti
-Yezd Eyaleti
-Güney Horasan Eyaleti
-Razavi Horasan Eyaleti
-Kuzey Horasan Eyaleti
-Elburz Eyaleti
+Mazenderan
+Zencan
+Gülistan
+Kazvin
+Kum
+Yezd
+Güney Horasan
+Razavi Horasan
+Kuzey Horasan
+Elburz
 Doğu Bölgesi
 Başkent Bölgesi
 Kuzeydoğu Bölgesi
@@ -1433,7 +1433,7 @@ Lombardiya
 Piyemonte
 
 Sardinya
-Sicilya Özerk Bölgesi
+Sicilya
 Toskana
 
 
@@ -1459,13 +1459,13 @@ Kingston Parish
 Balqa Yönetimi
 Karak Yönetimi
 Tafilah Yönetimi
-Mafraq Yönetimi
+Mafraq
 Amman ili
 Zarqa Yönetimi
 Irbid Yönetimi
 Ma'an Valiliği
 Ajloun Yönetimi
-Aqaba Yönetimi
+Akabe
 Jerash Yönetimi
 Madaba Yönetimi
 Aichi
@@ -1537,7 +1537,6 @@ Nairobi County
 
 
 
-Machakos ili
 
 
 
@@ -1545,6 +1544,7 @@ Machakos ili
 
 
 
+Murang'a
 
 
 
@@ -1563,36 +1563,36 @@ Machakos ili
 
 
 Bişkek
-Çuy İli
-Celal-Abad İli
-Narın ili
-Talas İli
-Issık-Göl İli
+Çuy
+Celal-Abad
+Narın
+
+Issık-Göl
 Oş İli
-Batken İli
+
 
 Kampong Chhang Province
 Kampong Speu Province
 
-Kandal Province
-Koh kong
-Kratie District
+
+
+
 Mondulkiri Province
-Pursat Province
-Preah Vihear Province
-Prey Veng Profince
-Stung Treng Province
-Svay Rieng Province
+
+
+
+
+
 Takéo Belediyesi
-Kampot Province
 
 
-Siem Reap Province
+
+
 
 Kep, Kamboçya
-Odday Mecanhey Province
+Oddar Meanchey
 Sihanoukville
-Battambang Province
+
 Pailin Province
 
 Gilbert Adaları
@@ -1619,7 +1619,7 @@ Chagang
 Güney Hamgyong
 Güney Hwanghae
 Kuzey Hwanghae
-Kangvon
+Kangwon
 Kuzey Pyongan
 
 
@@ -1645,8 +1645,8 @@ Güney Chungcheong
 Güney Gyeongsang
 
 Sejong
-El Asime Valiliği
-El Ahmedî Valiliği
+El Asime
+El Ahmedi
 El Cehrâ
 El Fervaniye Valiliği
 Hawalli Yönetimi
@@ -1659,43 +1659,43 @@ Mübarek El Kebir Valiliği
 
 Almatı Eyaleti
 Almatı
-Akmola Eyaleti
-Aktöbe eyaleti
+Akmola
+Aktöbe
 
-Atırav Eyaleti
-Batı Kazakistan Eyaleti
+Atırav
+Batı Kazakistan
 Baykonur
-Mangıstav eyaleti
-Türkistan Eyaleti
-Pavlodar Eyaleti
-Karagandı Eyaleti
+Mangıstav
+Türkistan
+Pavlodar
+Karagandı
 Abay
 Yedisu
 Ulıtav
-Kostanay Eyaleti
-Kızılordu Eyaleti
-Doğu Kazakistan Eyaleti
+Kostanay
+Kızılorda
+Doğu Kazakistan
 Çimkent
-Kuzey Kazakistan Eyaleti
-Jambıl Eyaleti
+Kuzey Kazakistan
+Jambıl
 Attapeu
-Çampasak Bölgesi
-Huaphanh
-Oudomxay Province
-Sainyabuli Province
-Sīang Khwāng
-Khammouane Province
-Luang Namtha Province
-Luang prabang Province
-Phongsaly Province
-Salavan Province
-Savanakhet Province
-Bokeo Province
-bolikhamsai Province
-Vientiane Özel Yönetim Bölgesi
-Sekong Province
-Vientiane Bölgesi
 
+Houaphanh
+Oudomxay Province
+Sainyabuli
+
+Khammouane
+Luang Namtha
+Luang Prabang
+Phongsaly Province
+
+Savannakhet
+Bokeo
+Bolikhamsai
+Vientiane Başkent Bölgesi
+Sekong
+Vientiane İli
+Xaisomboun
 Beyrut ili
 Cebel-i Lübnan İli
 Cenub ili
@@ -1732,13 +1732,13 @@ Vieux Fort
 Uva
 Batı Eyaleti
 
-
-
+Kuzey Eyaleti
+Bong
 Nimba
+Sinoe
 
-
-
-
+Grand Cape Mount
+Maryland
 
 
 
@@ -1746,8 +1746,8 @@ Nimba
 Rivercess County
 
 
-
-
+Gbarpolu
+River Gee
 Berea District
 Butha-Buthe Bölgesi
 
@@ -1759,13 +1759,13 @@ Qacha's Nek District
 Quthing Distring
 Thaba-Tseka District
 
-
+Kaunas
 Klaipėda
+Marijampolė
 
-Panevezys County
-Siauliai County
+Šiauliai
 Taurage County
-Teislai County
+Telšiai
 Utena
 
 Diekirch kantonu
@@ -1777,7 +1777,7 @@ Mersch kantonu
 Redange kantonu
 Remich kantonu
 Wiltz kantonu
-
+Aizkraukle
 Aluksne Belediyesi
 
 
@@ -1794,7 +1794,7 @@ Jurmala
 
 
 
-Madona Belediyesi
+Madona
 
 Preili Belediyesi
 Rezekne
@@ -1809,56 +1809,56 @@ Valka Belediyesi
 Ventspils Belediyesi
 Adazi Belediyesi
 
-Livani Belediyesi
+Līvāni
 Mareupe Belediyesi
 Olaine Belediyesi
-
+Augšdaugava
 Ropazi Belediyesi
 Salaspils Belediyesi
 Saulkrasti Belediyesi
 Sigulda Belediyesi
 Smiltene Belediyesi
-
+Dienvidkurzeme
 Varakjani Belediyesi
 Cebeliahdar
 El Cufra ili
 El-Küfre
 Meriç
 Hums
-Züvâre
+Zaviye
 Bingazi
 Derne
 Gât
-Mısrâte
+Misrata
 Merzûk
 Nalut
 Sebhâ
 Sirte
 Trablusgarp
 Vadi'ş-Şati
-Cağbub
+Butnan
 Cebeligarbî
 Cefare
-Merküb
+Murqub
 Cüdabiye
 Vadi el-Hayat
-
+Tanca-Tetuan-Al Hoceima
 Doğu
+Fes-Meknes
 
 
+Kazablanka-Settat
+Marakeş-Safi
 
-
-Marakeş-Asfi
-Dirâ-Tafilalit
 Sus-Massa
-Gulmim-Vadi Nun
+
 Layun-Sakiye El-Hamra
 Dahla-Vadi Ed-Dahab
 
 Gagavuzya
 Kişinev
+Transdinyester
 
-Anenii Noi ili
 Balçık
 Besarabka ili
 Bender Municipality
@@ -1866,7 +1866,7 @@ Briceni ili
 Kartal ili
 Kandemir
 Călărași ili
-Căușeni ili
+Căușeni
 Cimișlia ili
 Criuleni ili
 Dondușeni ili
@@ -1874,7 +1874,7 @@ Drochia ili
 Dubăsari ili
 Yeniköy ili
 Fălești ili
-Florești ili
+Florești
 Glodeni ili
 Hîncești ili
 Ialoveni ili
@@ -1921,26 +1921,26 @@ Analamanga
 Vakinankaratra
 Itasy
 Bongolava
-Hauta Matsiatra
+Haute Matsiatra
 Amoron'i Mania
 Ihorombe
 Atsimo-Atsinanana
-
-
+Fitovinany
+Vatovavy
 Atsinanana
 Analanjirofo
 Alaotra-Mangoro
 Boeny
-Sofia Bölgesi
+Sofia
 Betsiboka
 Melaky
 Atsimo-Andrefana
 Androy
 Anosy
 Menabe
-Diana Bölgesi
-
-
+Diana
+Sava
+Ailinglaplap
 
 
 
@@ -1954,13 +1954,13 @@ Kwajalein Atolü
 
 
 
-maloelap atoll
+Maloelap
 
 
 
 
 
-
+Ujae
 
 
 
@@ -1990,7 +1990,7 @@ Kruşova
 Lipkovo
 Cumalı
 
-Negotin
+
 Yeniköy
 Osmaniye
 
@@ -2036,51 +2036,51 @@ Valandova
 
 
 Bamako
-Kayes Bölgesi
-
-Ségou Bölgesi
-Sikasso Bölgesi
-Koulikoro Bölgesi
-Tombouctou Bölgesi
-Gao Belediyesi
+Kayes
+Mopti
+Ségou
+Sikasso
+Koulikoro
+Timbuktu
+Gao
 
 
 
 Arakan
 Chin Eyaleti
-Ayeryarwady Bölgesi
-Kachin Eyaleti
-Kayin Eyaleti
-Kayah Eyaleti
-Mandalay Bölgesi
-Sagaing Bölgesi
-
-
-Mon Eyaleti
-Magway Bölgesi
+Ayeyarwady
+Kachin
+Kayin
+Kayah
+Mandalay
+Sagaing
+Şan
+Tanintharyi
+Mon
+Magway
 Bago
-Yangon Bölgesi
+Yangon
 
 Arhangay
 Bayanhongor
-Bayan Ölgii ili
+Bayan-Ölgii
 Dornod
-Dornogobi
-Dundgobi
+Dornogovi
+Dundgovi
 Zavhan
-Gobi-Altay
-Hentii ili
+Govi-Altay
+Hentiy
 
 Hövsgöl
-Umnugobi
+Ömnögovi
 Övörhangay
 Selenge
-Sühbatur
-Tuv
+Sühbaatar
+Töv
 Uvs
+Ulanbator
 
-
-Darhan-Ul
+Darhan-Uul
 Gobisümber
 Orhun
 
@@ -2090,18 +2090,18 @@ Orhun
 
 
 
-Hodh Ech Chargui Bölgesi
-Hodh El Garbi
-Assaba Bölgesi
-Gorgol Region
+Hodh Ech Chargui
+Hodh El Gharbi
+
+
 Brakna Bölgesi
-Trarza Bölgesi
-Adrar Bölgesi
-Dakhlet Nouadhi
-Tagant Bölgesi
-Guidimaka Bölgesi
-Tiris Zemmour Bölgesi
-Ichiri Bölgesi
+Trarza
+
+
+
+
+
+
 
 
 
@@ -2182,25 +2182,25 @@ Savanne Bölgesi
 Agaléga Adaları
 
 
-
-Laamu Atoll
+Addu
+Laamu
 Alif Dhaal Atoll
 Alif Alif Atoll
 Baa Atoll
 Dhaalu Atoll
-Faafu Atoll
-Gaafu Alif Atoll
+Faafu
+Gaafu Alif
 Gaafu Dhaalu Atoll
 Haa Alif Atoll
 Haa Dhaalu Atoll
-
+Kaafu
 Lhayviyani Atoll
 Meemu Atoll
 
 
 Raa Atoll
 Shayviyani Atoll
-
+Thaa
 Vaavu Atoll
 Merkez Bölgesi
 Kuzey Bölgesi
@@ -2253,16 +2253,16 @@ Saravak
 
 
 
-Cabo Delgado Bölgesi
-Gaza Bölgesi
-Inhambane Bölgesi
-Maputo Bölgesi
-Sofala Bölgesi
-Nampula Bölgesi
-Niassa Bölgesi
-Tete Bölgesi
-Zambezia Bölgesi
-Manica Bölgesi
+Cabo Delgado
+Gaza
+Inhambane
+Maputo İli
+Sofala
+
+Niassa
+
+Zambezia
+Manica
 Maputo
 
 Caprivi
@@ -2277,72 +2277,72 @@ Caprivi
 
 
 
-
+Batı Kavango
 North Province
 South Province
 Loyalty Adaları Province
-Agadez bölgesi
-Diffa bölgesi
-Dosso bölgesi
-Maradi bölgesi
-Tahoua bölgesi
-Zinder bölgesi
-Niamey bölgesi
-Tillabéri bölgesi
-Lagos Eyaleti
+
+
+Dosso
+
+
+
+
+Tillabéri
+Lagos
 Federal Başkent Bölgesi
-Ogun Eyaleti
-Akwa Ibom Eyaleti
+Ogun
+Akwa Ibom
 Cross River Eyaleti
-Kaduna Eyaleti
-Katsina Eyaleti
-Anambra Eyaleti
-Benue Eyaleti
-Borno Eyaleti
-Imo Eyaleti
-Kano Devleti
-Kwara Eyaleti
-Niger Eyaleti
-Oyo Eyaleti
-Adamawa Eyaleti
-Delta Eyaleti
-Edo Eyaleti
-Jigawa Eyaleti
-Kebbi Eyaleti
-Kogi Eyaleti
-Osun Eyaleti
-Taraba Eyaleti
-Yobe Eyaleti
-Abia Eyaleti
-Bauchi Eyaleti
+Kaduna
+Katsina
+Anambra
+Benue
+Borno
+Imo
+Kano
+Kwara
+Niger
+Oyo
+Adamawa
+Delta
+
+Jigawa
+Kebbi
+Kogi
+Osun
+Taraba
+Yobe
+Abia
+Bauchi
 Enugu Eyaleti
-Ondo Eyaleti
-Plateau Eyaleti
-Rivers Eyaleti
-Sokoto Eyaleti
-Bayelsa Eyaleti
+Ondo
+Plateau
+Rivers
+Sokoto
+Bayelsa
 Ebonyi Eyaleti
-Ekiti Eyaleti
-Gombe Eyaleti
-Nasarawa Eyaleti
-Zamfara Eyaleti
+Ekiti
+Gombe
+Nasarawa
+Zamfara
 Boaco
 Carazo
 Chinandega
 Chontales
-Estelí İli
-Granada Departmanı
+Estelí
+Granada
 Jinotega
 León
 Madriz Departmanı
 Managua Departmanı
 Masaya Departmanı
 Matagalpa Departmanı
-Nueva Segovia District
-Rio San Juan Departmanı
+Nueva Segovia
+Río San Juan
 Rivas
-Özerk Bölge
-Güney Atlantik Otonom Bölgesi
+Kuzey Karayip Kıyısı
+Güney Karayip Kıyısı
 Drenthe
 Frizya
 Gelderland
@@ -2360,7 +2360,7 @@ Buskerud
 Finnmark
 Møre og Romsdal
 Nordland
-
+Oslo
 Østfold
 Rogaland
 Telemark
@@ -2372,11 +2372,11 @@ Vestfold
 
 
 
-
-
-
-
-
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 
 
 
@@ -2384,140 +2384,140 @@ Baiti
 İyuv
 
 
+Chatham Adaları
 
-Auckland Bölgesi
 Bay of Plenty Bölgesi
 Canterbury Bölgesi
 Gisborne Bölgesi
 Hawke Limano Bölgesi
 Manawatu-Wanguni Bölgesi
-Marlborough Bölgesi
+
 
 Northland Bölgesi
 Otago Bölgesi
-Southland Bölgesi
-Taranaki Bölgesi
+
+
 Waikato Bölgesi
-Wellington Bölgesi
+
 Batı Sahili Bölgesi
 Tasman Dstrict
-Ed Dahiliye Bölgesi
-Al Batinah Güney Yönetimi
-El Vusta Bölgesi
+Dahiliye
+Güney Batıne
+Vusta
 Güney Şarkiye
-Maskat valiliği
+Maskat
 Musandam valiliği
-Zufar valiliği
-Ez Zahira Bölgesi
-El Buraymi valiliği
+Zufar
+Zahire
+Buraymi
 Kuzey Batıne
-Ash Sharqiyah Kuzey Yönetimi
+Kuzey Şarkiye
 Bocas del Toro
-Chiriqui Province
-Coclé Province
-Colon Province
+Chiriquí
+Coclé
+Colón
 Darién
 Herrera Province
-Los Santos Province
+Los Santos
 Panama
 
-Veraguas Province
+Veraguas
 Embera-Wounaa Comarca
-Ngöbe-Buglé County
 
-Amazonas Bölgesi
-Ancash Bölgesi
-Apurímac Bölgesi
-Arequipa bölgesi
-Ayacuchı Bölgesi
+Batı Panama
+Amazonas
+Ancash
+Apurímac
+Arequipa
+Ayacucho
 Cajamarca
 
-Cusco Bölgesi
-Huancavelica Bölgesi
-Huanuco Region
-Ica Bölgesi
-Junin Region
-La Libertad Bölgesi
-Lambayaque Bölgesi
+Cusco
+Huancavelica
+Huánuco
+Ica
+Junín
+La Libertad
+Lambayeque
 Lima Bölgesi
-Loreto Bölgesi
-Madre de Dior Bölgesi
-Moquegua Bölgesi
-Pasco Bölgesi
-Piura Bölgesi
-Puno Bölgesi
-San Martín Bölgesi
-Tacna Bölge
-Tumbe Departmanı
-Ucayali Bölgesi
+Loreto
+Madre de Dios
+Moquegua
+Pasco
+Piura
+Puno
+San Martín
+Tacna
+Tumbes
+Ucayali
 Lima ili
 Windward Adaları
 Leeward Adaları
 Iles Tuamotu-Gambier
 Markiz Adaları
 
-
+Merkez Eyaleti
 gulf
-
-Oro Province
-Southern Highlands
-
+Milne Körfezi
+Oro
+Güney Dağlık Bölgesi
+Batı Eyaleti
 
 Chimbu
-Doğu Highlands
+Doğu Dağlık Bölgesi
 Doğu Yeni Britanya
-Doğu Sepik Province
-Madang ili
+Doğu Sepik
+Madang
+
+Morobe
+
+
+Batı Yeni Britanya
+Sandaun
 
 
 
 
-West New Britaion
-Sandaun Province
 
-
-
-
-Ilocos Bölgesi
 Cagayan Vadisi
-Merkez Luzon
+Orta Luzon
 
 Batı Visayas
-Merkez Visayas
+Orta Visayas
 Doğu Visayas
 Zamboanga Yarımadası
-
-Davao Bölgesi
-
-
-Müslüman Mindanao Özerk Bölgesi
-Cordillera İdari Bölgesi
+Kuzey Mindanao
 
 
 
-Belucistan Eyaleti
-Kuzeybatı Sınır Eyaleti
-Pencap Eyaleti
-Sind Eyaleti
+Bangsamoro
+Cordillera
+
+
+Metro Manila
+Belucistan
+Hayber Pahtunhva
+Pencap
+Sind
 Azad Keşmir
 
-İslamabad Başkent Bölgesi
-Aşağı Silezya Voyvodalığı
-Kuyavya-Pomeranya Voyvodalığı
-Łódź Voyvodalığı
-Lublin Voyvodalığı
-Lubusz Voyvodalığı
-Küçük Polonya Voyvodalığı
-Mazovya Voyvodalığı
+İslamabad
+Aşağı Silezya
+Kuyavya-Pomeranya
+Łódź
+Lublin
+Lubusz
+Küçük Polonya
+Mazovya
 Opole Voyvodalığı
-Alt Karpatya Voyvodalığı
-Podlakya Voyvodalığı
-Pomeranya Voyvodalığı
-Silezya Voyvodalığı
-Świętokrzyskie Voyvodalığı
-Varmiya-Mazurya Voyvodalığı
-Büyük Polonya Voyvodalığı
-Batı Pomeranya Voyvodalığı
+Alt Karpatya
+Podlakya
+Pomeranya
+Silezya
+Świętokrzyskie
+Varmiya-Mazurya
+Büyük Polonya
+Batı Pomeranya
 
 
 
@@ -2608,10 +2608,10 @@ Castelo Branco
 Coimbra
 Évora
 Faro
-Madeira Adaları
+
 Guarda
 Leiria
-Lisbon
+Lizbon
 Portalegre
 Porto
 Santarém
@@ -2636,24 +2636,24 @@ Ngeremlengui
 Ngiwal
 Peleliu
 Sonsorol
-Alto Parana
+Alto Paraná
 Amambay
-Caagazu
-Caazapa
-Central Departmant
-Concepción ili, Paraguay
+Caaguazú
+Caazapá
+Central Departmanı
+Concepción
 Cordillera
-Guaira
-Itapua
+Guairá
+Itapúa
 Misiones
-Neembucu
+Ñeembucú
 Paraguarí
 Presidente Hayes
 San Pedro
 Canindeyú
 
-Alta Paraguai
-XVI Boqueron
+Alto Paraguay
+Boquerón
 Doha
 Al Khor
 
@@ -2663,153 +2663,153 @@ Al Khor
 Ed-Daayin
 Eş-Şahaniye
 
-Alba ili
-Arad ili
-Argeș ili
-Bacău ili
-Bihor ili
+
+
+Argeș
+
+
 Bistrița-Năsăud ili
-Botoșani ili
-Brăila ili
-Brașov ili
+Botoșani
 
-Buzău ili
-Caraș-Severin ili
+Brașov
 
-Köstence ili
-Covasna ili
-Dâmbovița ili
-Dolj ili
-Galați ili
-Gorj ili
+
+Caraș-Severin
+
+Köstence
+
+Dâmbovița
+
+Galați
+
 Harghita ili
-Hunedoara ili
-Ialomița ili
-Yaș ili
-Maramureș ili
+
+Ialomița
+Yaş
+Maramureș
 Mehedinți ili
-Mureș ili
-Neamț ili
-Olt ili
-Prahova ili
-Sălaj ili
+Mureș
+Neamț
+
+
+
 Satu Mare ili
-Sibiu ili
-Suceava ili
-Teleorman ili
-Timiș ili
-Tulcea ili
-Vaslui ili
-Vâlcea ili
-Vrancea ili
-Călărași ili
-Yergöğü ili
-Ilfov ili
-Merkez Sırbistan
+
+
+
+Timiș
+Tulça
+
+
+
+Călărași
+Yergöğü
+
+Orta Sırbistan
 Voyvodina
-Adıge Cumhuriyeti
+Adıgey
 Altay Cumhuriyeti
 Altay Krayı
-Amur Oblastı
-Arhangelsk Oblastı
-Astrahan Oblastı
+Amur
+Arhangelsk
+Astrahan
 Başkurdistan
-Belgorod Oblastı
-Bryansk Oblastı
+Belgorod
+Bryansk
 Buryatya
 Çeçenistan
-Çelyabinsk Oblastı
-Çukotka Özerk Okrugu
+Çelyabinsk
+Çukotka
 Çuvaşistan
 Dağıstan
 İnguşetya
-İrkutsk Oblastı
-İvanovo Oblastı
+İrkutsk
+İvanovo
 Kabardino-Balkarya
-Kaliningrad Oblastı
+Kaliningrad
 Kalmukya
-Kaluga Oblastı
+Kaluga
 Karaçay-Çerkesya
-Karelya Cumhuriyeti
-Kemerovo Oblastı
-Habarovsk Krayı
+Karelya
+Kemerovo
+Habarovsk
 Hakasya
-Hantı-Mansi Özerk Okrugu
-Kirov Oblastı
-Komi Cumhuriyeti
-Kostroma Oblastı
-Krasnodar Krayı
-Kurgan Oblastı
-Kursk Oblastı
-Leningrad eyaleti
-Lipetsk Oblastı
-Magadan Oblastı
+Hantı-Mansi
+Kirov
+
+Kostroma
+Krasnodar
+Kurgan
+Kursk
+Leningrad
+Lipetsk
+Magadan
 Mari El
 Mordovya
 Moskova Oblastı
 Moskova
-Murmansk Oblastı
-Nenets Özerk Okrugu
-Nijniy Novgorod Oblastı
-Novgorod Oblastı
-Novosibirsk Oblastı
-Omsk Oblastı
-Orenburg Oblastı
-Oryol Oblastı
-Penza Oblastı
+Murmansk
+Nenets
+Nijniy Novgorod
+Novgorod
+Novosibirsk
+Omsk
+Orenburg
+Oryol
+Penza
 Primorskiy Krayı
-Pskov Oblastı
-Rostov Oblastı
-Ryazan Oblastı
+Pskov
+Rostov
+Ryazan
 Yakutistan
-Sahalin Oblastı
-Samara Oblastı
+Sahalin
+Samara
 
-Saratov Oblastı
+Saratov
 Kuzey Osetya-Alanya
-Smolensk Oblastı
-Stavropol Krayı
-Sverdlovsk Oblastı
-Tambov Oblastı
+Smolensk
+Stavropol
+Sverdlovsk
+Tambov
 Tataristan
-Tomsk Oblastı
-Tula Oblastı
-Tver Oblastı
-Tümen Oblastı
-Tuva Cumhuriyeti
+Tomsk
+Tula
+Tver
+Tümen
+Tuva
 Udmurtya
-Ulyanovsk Oblastı
-Vladimir Oblastı
-Volgograd Oblastı
-Vologda Oblastı
-Voronej Oblastı
-Yamalo-Nenets Özerk Okrugu
-Yaroslavl Oblastı
+Ulyanovsk
+Vladimir
+Volgograd
+Vologda
+Voronej
+Yamalo-Nenets
+Yaroslavl
 Yahudi Özerk Oblastı
-Perm Krayı
-Krasnoyarsk Krayı
-Kamçatka Krayı
+Perm
+Krasnoyarsk
+Kamçatka
 Zabaykalskiy Krayı
 Doğu Eyaleti
 Kigali
 Kuzey Eyaleti
 Batı Eyaleti
 Güney Eyaleti
-El Baha Bölgesi
-Medine Bölgesi
+El Baha
+Medine
 Doğu Bölgesi
 Kasım
-Riyad Bölgesi
-Asir Bölgesi
-Hail Bölgesi
-Mekke Bölgesi
+Riyad
+Asir
+Hail
+Mekke
 Kuzey Sınır Bölgesi
-Necran Bölgesi
-Cizan Bölgesi
-Tebük Bölgesi
-Cevf Bölgesi
+Necran
+Cizan
+Tebük
+Cevf
 
-
+Guadalcanal
 
 
 
@@ -2832,45 +2832,45 @@ La Digue dan Inner Islands
 La Rivière Anglaise
 
 
-Hartum Eyaleti
+Hartum
 Kızıl Deniz Eyaleti
-El Cezire Eyaleti
-El Kadarif Eyaleti
-Beyaz Nil Eyaleti
-Mavi Nil Eyaleti
+El Cezire
+El Kadarif
+Beyaz Nil
+Mavi Nil
 Kuzey
-Batı Darfur Eyaleti
-Güney Darfur Eyaleti
-Güney Kordofan Eyaleti
+Batı Darfur
+Güney Darfur
+Güney Kordofan
 Kassala Eyaleti
-Nil Nehri Eyaleti
-Kuzey Darfur Eyaleti
-Kuzey Kordofan Eyaleti
-Sennar Eyaleti
+Nil Nehri
+Kuzey Darfur
+Kuzey Kordofan
 
+Doğu Darfur
 Orta Darfur
 Batı Kordofan
-Blekinge ili
-Gävleborg ili
-Gotland ili
-Halland ili
-Jämtland ili
-Jönköping ili
-Kalmar ili
-Dalarna ili
-Kronoberg ili
-Norrbotten ili
-Örebro ili
-Östergötland ili
-Södermanland ili
-Uppsala ili
-Värmland ili
-Västerbotten ili
-Västernorrland ili
-Västmanland ili
+Blekinge
+Gävleborg
+Gotland
+Halland
+Jämtland
+Jönköping
+Kalmar
+Dalarna
+Kronoberg
+Norrbotten
+Örebro
+Östergötland
+Södermanland
+Uppsala
+Värmland
+Västerbotten
+Västernorrland
+Västmanland
 Stockholm
-Skåne ili
-Västra Götaland ili
+Skåne
+Västra Götaland
 
 
 
@@ -3096,9 +3096,9 @@ Prešov bölgesi
 Trenčín
 
 Žilina
-
-
-
+Doğu Eyaleti
+Kuzey Eyaleti
+Güney Eyaleti
 
 
 Acquaviva
@@ -3111,11 +3111,11 @@ San Marino
 Montegiardino
 
 
-Diorbel Bölgesi
-Tambacounda Bölgesi
+
+
 Thiès
 
-kaolack
+
 
 
 
@@ -3124,24 +3124,24 @@ kaolack
 Kaffrine
 Kédougou
 Sédhiou
-Bakul
+Bakool
 Banaadir
 Bari
 Bay
-Galgudud
+Galguduud
 Gedo
 Hiran
-Orta Cuba
+Orta Cubba
 Aşağı Cubba
 Mudug
-Sanag
-Orta Şabel
+Sanaag
+Orta Şabelle
 Aşağı Şabelle
 Nugal
-Togdeyr
-Woqoyi Galbed
-Adal
-Sul
+Togdheer
+Woqooyi Galbeed
+Awdal
+Sool
 Brokopondo District
 Commewjine District
 Coronie
@@ -3152,71 +3152,71 @@ Para District
 Saramacca District
 Sipaliwini District
 Wanica District
-Orta Equatoria
-Doğu Equatoria
+Orta Ekvatorya
+Doğu Ekvatorya
 
-
-Kuzey Bahr el Ghazal
-
-Yukarı Nil Eyaleti
+Göller
+Kuzey Bahr el Gazal
+Birlik
+Yukarı Nil
 Warrap
-Batı Bahr el Ghazal
-Batı Equatoria
+Batı Bahr el Gazal
+Batı Ekvatorya
 
 
 Ahuachpan Departmanı
-Cabanas Departmanı
+Cabañas
 Chalatenango ili
-Cuscatian Departmanı
+Cuscatlán
 La Libertad Departmanı
 Le Paz Departmanı
 
 Morazan Departmanı
 San Miguel Departmanı
 San Salvador
-Santa Ana Departmanı
-San Vicente Departmanı
+Santa Ana
+San Vicente
 Sonsonate Departmanı
 Usulutan Departmanı
-Hasiçi İli
+Haseke
 Lazkiye İli
 Kuneytire
-Rakka İli
+Rakka
 Süveyde İli
-Dera İli
-Deyrizor İli
+Dera
+Deyrizor
 Rif Şam
-Halep İli
-Hama İli
-Humus İli
-İdlip İli
+Halep
+Hama
+Humus
+İdlib
 Şam İli
 Tartus İli
 Hhohho District
 
 Manzini District
 
-Batha Bölgesi
-Wadi Fira Bölgesi
-Guéra Bölgesi
-Kanem Bölgesi
+Batha
+Wadi Fira
+Guéra
+Kanem
 Lac Bölgesi
-Logone Occidental Bölgesi
-Logone Oriental Bölgesi
-Ouaddaï Bölgesi
-Salamat Bölgesi
-Tandjilé Bölgesi
-Chari-Baguirmi Bölgesi
-Mayo-Kebbi Est Bölgesi
-Moyen-Chari Bölgesi
-Hadjer-Lamis Bölgesi
-Mandoul Bölgesi
-Mayo-Kebbi Ouest Bölgesi
+Batı Logone
+Doğu Logone
+Ouaddaï
+Salamat
+Tandjilé
+Chari-Baguirmi
+Doğu Mayo-Kebbi
+Moyen-Chari
 
-Bahr el Gazel Bölgesi
+
+Batı Mayo-Kebbi
+
+Bahr el Gazel
 Borkou Bölgesi
-Sila Bölgesi
-Tibesti Bölgesi
+
+Tibesti
 
 
 Saint Paul ve Amsterdam Adaları
@@ -3229,7 +3229,7 @@ Kerguelen Adaları
 Mae Hong Son
 Chiang Mai
 Chiang Rai
-Nan ili
+Nan
 Lamphun
 Lampang
 Phrae
@@ -3305,9 +3305,9 @@ Sa Kaeo
 Bueng Kan
 Dağlık Badahşan
 Hatlon
-Sogd
+Suğd
 
-Karategin
+Cumhuriyete Bağlı İlçeler
 
 
 
@@ -3324,22 +3324,22 @@ Manufahi Belediyesi
 Manatuto District
 Oecusse Belediyesi
 Viqueque Belediyesi
-Ahal vilayeti
-Balkan vilayeti
-Daşoğuz vilayeti
-Lebap vilayeti
-Mary vilayeti
+
+
+Daşoğuz
+
+
 Aşkabat
 Kassarin ili
 Kayravan
 Cendube ili
-Kâf ili
+Kef
 Mehdiye ili
 Munastır
 Bace ili
 Binzert ili
 Nabil ili
-Silyana ili
+Silyana
 Susa ili
 Ben Arus ili
 Medenin ili
@@ -3372,7 +3372,7 @@ Manuba ili
 
 
 
-Bursa İli
+
 
 
 
@@ -3403,7 +3403,7 @@ Elazığ
 
 
 
-Samsun İli
+
 
 
 
@@ -3467,64 +3467,64 @@ Fuijan Province
 
 
 Tayvan
-
+Pwani
 Dodoma
 Iringa
-Kigoma Bölgesi
-Kilimanjaro Bölgesi
-
-Mara Bölgesi
-Mbeya Bölgesi
-Morogora Bölgesi
-Mtwara Bölgesi
-Mwanza Bölgesi
+Kigoma
+Kilimanjaro
+Lindi
+Mara
+Mbeya
+Morogoro
+Mtwara
+Mwanza
 Kuzey Pemba Bölgesi
-
-Shinyanga Bölgesi
-Singida Bölgesi
-
-
-Kagera Bölgesi
+Ruvuma
+Shinyanga
+Singida
+Tabora
+Tanga
+Kagera
 South Pemba Bölgesi
 
 Kuzey Zanzibar Bölgesi
 Dar es Salaam Bölgesi
-Rukwa Bölgesi
+Rukwa
 Zanzibar Kırsal/Batı Bölgesi
+Arusha
+Manyara
+Geita
+Katavi
+Njombe
+Simiyu
 
-Manyara Bölgesi
-Geita Bölgesi
-Katavi Bölgesi
-Nhombe Bölgesi
-
-
-Çerkası Oblastı
-Çernigov Oblastı
-Çernivtsi Oblastı
-Dnipropetrovsk Oblastı
-Donetsk Oblastı
-İvano-Frankivsk Oblastı
-Harkiv Oblastı
-Herson Oblastı
-Hmelnitski Oblastı
-Kirovograd Oblastı
-Kırım Özerk Cumhuriyeti
+Çerkası
+Çernihiv
+Çernivtsi
+Dnipropetrovsk
+Donetsk
+İvano-Frankivsk
+Harkiv
+Herson
+Hmelnitski
+Kirovograd
+Kırım
 
 Kiev Oblastı
-Luhansk Oblastı
-Lviv Oblastı
-Mıkolayiv Oblastı
-Odessa Oblastı
-Poltava Oblastı
-Rivne Oblastı
+Luhansk
+Lviv
+Mıkolayiv
+Odessa
+Poltava
+Rivne
 
-Sumi Oblastı
-Ternopil Oblastı
-Vinnitsa Oblastı
-Volın Oblastı
-Zakarpatya Oblastı
-Zaporijya Oblastı
-Jitomir Oblastı
+Sumi
+Ternopil
+Vinnitsa
+Volın
+Zakarpatya
+Zaporijya
+Jitomir
 Merkez Bölgesi
 Doğu Bölgesi
 Kuzey Bölgesi
@@ -3587,39 +3587,39 @@ Teksas
 
 Batı Virginia
 
-Artigas Departmanı
-Canelones Departmanı
+Artigas
+Canelones
 Cerro Largo
-Colonia Department
-Durazno Departmanı
-Flores Departmanı
-Florida Departmanı
-Lavalleja Departmanı
-Maldonado Departmanı
+Colonia
+Durazno
+Flores
+Florida
+Lavalleja
+Maldonado
 Montevideo Departmanı
-Paysandu Departmanı
-Río Negro Departmanı
-Rivera Departmanı
-Rocha Departmanı
-Salto Departmanı
-San Jose Departmanı
-Soriana Department
-Tacuarembo Departmanı
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
+San José
+Soriano
+Tacuarembó
 Treinta y Tres
-Andican ili
-Buhara ili
-Fergana ili
+Andican
+Buhara
+Fergana
 Harezm ili
-Namangan ili
-Navoiy ili
+Namangan
+Navoiy
 Kaşkaderya
 Karakalpakistan
-Semerkand ili
+Semerkand
 Surhanderya
 Taşkent
-Taşkent ili
-Cizzak ili
-Sirderya ili
+Taşkent İli
+Cizzak
+Sirderya
 Charlotte Parish
 Saint Andrew Parish
 Saint David Parish
@@ -3627,16 +3627,16 @@ Saint George Parish
 Saint Patrick Parish
 
 Amazonas
-Anzoategui
+Anzoátegui
 Apure
 Aragua
 Barinas
-Bolivar
+Bolívar
 Carabobo
 Cojedes
-Deltra Amacuro
-Falcon
-Guarico
+
+Falcón
+Guárico
 Lara
 Mérida
 
@@ -3650,7 +3650,7 @@ Yaracuy
 Zulia
 Federal Dependencies
 Venezuela Başkent Bölgesi
-Vargas
+La Guaira
 
 
 
@@ -3659,7 +3659,7 @@ Cao Bằng ili
 
 Dien Bien
 Lai Chau
-Son la
+Son La
 
 
 Lang Son
@@ -3669,24 +3669,24 @@ Quang Ninh
 
 
 
-Thanh Hóa
+Thanh Hoa
 Nghe An
 Hà Tĩnh
 
-Huế
+Hue
+Da Nang
 
 
 
 
 
 
+Ho Chi Minh Kenti
 
 
 
 
-
-
-
+Can Tho
 
 
 
@@ -3715,26 +3715,26 @@ Mitroviça ili
 İpek ili
 Priştine ili
 Prizren ili
-Abyan ili
+Abyan
 Aden ili
-El Mahra ili
-Hadramut ili
-Şabva ili
+El Mahra
+Hadramut
+Şebve
 El Hudeyde ili
-El Mahvit ili
-Zamar ili
-Ma'rib ili
-Saada ili
-San'a ili
+El Mahvit
+Dhamar
+Marib
+Saada
+San'a İli
 Ed Dali ili
 Amran ili
-El Beyda ili
-El Cavf ili
+El Beyda
+El Cevf
 Hacca ili
-İb ili
+İbb
 Lahic ili
 Taiz ili
-
+San'a
 Rayima ili
 Sokotra
 
@@ -3761,21 +3761,21 @@ Doğu Kap
 
 Kuzey Kap
 
-Kuzeybatı
+Kuzeybatı Eyaleti
 Batı Kap
 Batı Bölgesi
 Merkez Bölgesi
 Doğu Bölgesi
-Luapula Bölgesi
+Luapula
 Kuzey Bölgesi
 Kuzeybatı Bölgesi
 Güney Bölgesi
-Copperbelt Bölgesi
-Lusaka Bölgesi
-Muchinga Bölgesi
+Copperbelt
+Lusaka
+Muchinga
 Manicaland
 Midlands
-Mashonaland Merkez
+Orta Mashonaland
 Doğu Mashonaland
 Batı Mashonaland
 Kuzey Matabeleland

@@ -9,6 +9,8 @@ One entry per data version (most recent first). `npm run package` adds the entry
 - New files `regions2.bin` and `names-regions2-*.txt`: second-level divisions of France, Italy and Spain.
 - `corrections.tsv`: shortened names of Italian and Spanish provinces (source `CLDR + règle`).
 - The 1.1 files keep their layout; their headers carry data version 2026121203. See FORMAT.md section 11.
+- Reviewed region names (`corrections.tsv`): 5 973 rows in cs, tr, ar, de, id, es and Brazilian Portuguese (`pt-br` layer), mostly administrative words removed. Reviewed by a model, not by a native speaker.
+- Known gap, not verified: the reviewer reports that regions of Burkina Faso were renamed and split in 2025. The old names are kept; this has to be redone from updated source data, not by renaming.
 
 ## 2026.12.12+r02 (schema 1.1)
 - Sources: see `SOURCES.lock` and `data/SOURCES.md`.

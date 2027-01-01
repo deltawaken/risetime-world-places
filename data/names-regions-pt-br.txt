@@ -20,7 +20,7 @@ Al Fujayrah
 
 
 
-
+Ghor
 
 
 
@@ -29,16 +29,10 @@ Kapisa
 
 
 
+Kunduz
 
 
-
-
-
-Balque
-
-
-
-
+Zabul
 
 
 
@@ -46,6 +40,12 @@ Balque
 
 
 
+
+
+
+
+
+Daykundi
 
 
 
@@ -91,22 +91,33 @@ Balque
 
 
 Erevan
+Benguela
+Bié
 
 
+Cuanza Sul
+
+Huambo
+
+Malanje
 
 
-
-
-
-
-
-
-
-
+Uíge
 
 
 Lunda Sul
 
+Luanda
+Cubango
+Cuando
+
+Província de Buenos Aires
+
+
+
+Córdoba
+
+Cidade Autônoma de Buenos Aires
 
 
 
@@ -123,18 +134,7 @@ Lunda Sul
 
 
 
-
-
-
-
-
-
-
-
-
-
-Terra do Fogo, Antártica e Ilhas do Atlântico Sul
-
+Tucumán
 
 
 
@@ -199,6 +199,7 @@ Naquichevão
 
 
 
+Gobustan
 
 
 
@@ -229,7 +230,6 @@ Naquichevão
 
 
 
-República Sérvia
 
 
 
@@ -241,18 +241,30 @@ República Sérvia
 
 
 
-
-Culna
-
-Chatigão (divisão)
-
-Silete
+Daca
 
 
+
+
+
+
+Mymensingh
 Bruxelas
 
 
 
+Cascades
+
+Região Centro-Leste
+
+
+
+Região Leste
+Hauts-Bassins
+
+
+Sahel
+Região Sudoeste
 
 
 
@@ -264,18 +276,6 @@ Bruxelas
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-Pazardzhik (província)
 
 
 
@@ -335,12 +335,12 @@ Hamilton
 
 
 
-
+La Paz
 Oruro
 
 Potosí
 
-
+Tarija
 
 
 
@@ -396,6 +396,7 @@ Long Island
 
 
 
+Eleuthera do Norte
 
 
 
@@ -422,6 +423,7 @@ Long Island
 
 
 
+Distrito Central
 
 
 
@@ -436,16 +438,14 @@ Long Island
 
 
 
+Sowa
+
+Gomel
 
 
-
-
-Voblast de Homiel
-Hrodna
-
-
-Voblast de Mahilou
-
+Região de Minsk
+Mogilev
+Vitebsk
 
 
 
@@ -466,29 +466,36 @@ Yukon
 
 Nunavut
 
-
+Kasai Oriental
 
 Congo Central
 
+Kivu do Norte
+Kivu do Sul
 
 
+Alto Lomami
 
 
-
-
-Administração Interina de Ituri
 
 
 Kwilu
 
 
+Kasai Central
 
 
+Ubangi do Norte
 
+Ubangi do Sul
+Tanganica
 
 
 
+Baixo Kotto
+Alto Kotto
 
+Alto Mbomou
 
 
 
@@ -514,6 +521,7 @@ Kwilu
 
 
 
+Cuvette Ocidental
 
 
 
@@ -541,9 +549,18 @@ Kwilu
 
 
 
+Baixo Sassandra
 
 
+Lagos
+Lagunas
+Savanas
 
+Zanzan
+Abidjan
+Comoé
+Gôh-Djiboua
+Sassandra-Marahoué
 
 
 
@@ -557,46 +574,29 @@ Kwilu
 
 
 
+Valparaíso
+Aysén
 
+Araucanía
 
+Biobío
+Coquimbo
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Aisén
-Região de Antofagasta
-Região da Araucanía
-Região de Atacama
-Região de Bío-Bío
-
-Região de O'Higgins
 Magalhães e Antártica Chilena
+Maule
+
+Los Lagos
+Tarapacá
+
+Los Ríos
 
 
 
+Região Noroeste
+Região Oeste
+Região Sudoeste
 
-Região de Arica e Parinacota
-Região de Los Rios
-
-
-
-
-
-
-
-
+Região Centro
 
 
 
@@ -633,7 +633,7 @@ Sichuan
 
 
 
-
+Arauca
 
 
 
@@ -645,7 +645,7 @@ Córdoba
 
 
 
-
+Nariño
 
 
 Quindío
@@ -661,6 +661,7 @@ Quindío
 
 Bogotá
 
+Boyacá
 
 
 
@@ -673,8 +674,7 @@ Bogotá
 
 
 
-
-
+Ilha da Juventude
 
 
 
@@ -739,7 +739,7 @@ Plzeň
 
 
 
-Brandenburg
+
 
 Saxônia
 
@@ -751,8 +751,8 @@ Turíngia
 
 
 
-Região da Capital (Dinamarca)
-Jutlândia Central (região)
+
+
 Jutlândia do Norte (região)
 
 Dinamarca do Sul (região)
@@ -801,6 +801,7 @@ Dinamarca do Sul (região)
 
 
 
+Médéa
 
 
 
@@ -827,6 +828,7 @@ Dinamarca do Sul (região)
 
 
 
+Bordj Bou Arréridj
 
 
 
@@ -840,6 +842,7 @@ Dinamarca do Sul (região)
 
 
 
+Tamanrasset
 
 
 
@@ -853,10 +856,7 @@ Dinamarca do Sul (região)
 
 
 
-
-
-
-Galápagos (província)
+Galápagos
 
 Bolívar
 Cañar
@@ -867,7 +867,7 @@ Chimborazo
 
 Guayas
 
-
+Loja
 Los Ríos
 Manabí
 
@@ -878,7 +878,7 @@ Manabí
 Sucumbíos
 
 
-
+Santa Elena
 
 
 
@@ -890,10 +890,14 @@ Läänemaa
 Pärnumaa
 
 
-
+Saaremaa
 Tartumaa
 
 
+Võrumaa
+
+
+Beheira
 
 
 
@@ -913,6 +917,21 @@ Tartumaa
 
 
 
+Qena
+
+
+
+
+
+
+Mar Vermelho do Sul
+
+
+
+
+
+
+Múrcia
 
 
 
@@ -923,26 +942,7 @@ Tartumaa
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Galícia
 
 
 
@@ -950,17 +950,17 @@ Melilla
 
 
 
+Benishangul-Gumuz
 
 
 
 
 
+Tigré
+Etiópia Central
+Sul da Etiópia
 
-
-
-
-
-
+Sudoeste da Etiópia
 
 
 
@@ -995,7 +995,6 @@ Savônia do Norte
 
 
 
-Centro
 
 
 
@@ -1008,9 +1007,10 @@ Centro
 
 
 
+Estuário
 
 
-
+Ngounié
 
 
 
@@ -1052,20 +1052,20 @@ Caquécia
 
 
 
+Região Central
+
+
+Volta
+Região Ocidental
 
 
 
 
 
+Região Nordeste
 
 
-
-
-
-
-
-
-
+Região Ocidental Norte
 
 
 
@@ -1119,6 +1119,7 @@ Conacri (região)
 
 
 
+Petén
 
 
 
@@ -1126,8 +1127,7 @@ Conacri (região)
 
 
 
-
-
+Suchitepéquez
 
 
 
@@ -1151,9 +1151,9 @@ Asan-Maina
 
 
 
-
+Oio
 Bolama
-
+Cacheu
 
 
 
@@ -1209,31 +1209,31 @@ Condado de Brod-Posavina
 
 Condado de Ístria
 Condado de Karlovac
-Condado de Koprivnica-Križevci
+Koprivnica-Križevci
 Condado de Krapina-Zagorje
 Condado de Lika-Senj
 Condado de Međimurje
 Condado de Osijek-Barânia
 Condado de Požega-Eslavônia
 Condado Litoral-Serrano
-Condado de Šibenik-Knin
+Šibenik-Knin
 Condado de Sisak-Moslavina
 Condado de Split-Dalmácia
 Condado de Varaždin
 Condado de Virovitica-Podravina
 Condado de Vukovar-Sírmia
-Condado de Zadar
+
 Condado de Zagreb
 
 
-
+Artibonite
 
 Departamento do Norte
 
 
 
 
-
+Grand'Anse
 
 
 
@@ -1271,7 +1271,7 @@ Bengkulu
 Sonda Ocidental
 Sonda Oriental
 
-
+Celebes do Sudeste
 
 
 Molucas
@@ -1284,9 +1284,15 @@ Sumatra do Sul
 
 
 
-
+Celebes Meridional
 
 Ilhas Riau
+Celebes Ocidental
+
+Papua do Sudoeste
+
+Papua do Sul
+Papua Central
 
 
 
@@ -1294,13 +1300,7 @@ Ilhas Riau
 
 
 
-
-
-
-
-
-
-
+Haifa
 
 
 região da Judeia e Samaria
@@ -1326,24 +1326,24 @@ região da Judeia e Samaria
 
 
 
+Andhra Pradesh
 
 
-
-Deli
-
+Délhi
+Gujarat
 
 Himachal Pradesh
 
 
 
+Maharashtra
 
 
 
 
 
-Orissa
 
-Panjabe
+
 
 
 
@@ -1354,10 +1354,7 @@ Arunachal Pradesh
 
 Bihar
 Madhya Pradesh
-
-
-Jarcanda
-
+Uttar Pradesh
 
 
 
@@ -1365,6 +1362,9 @@ Jarcanda
 
 
 
+
+
+Al-Qadisiyah
 
 
 
@@ -1383,7 +1383,7 @@ Uacite
 
 
 
-
+Kohgiluyeh e Boyer-Ahmad
 
 
 
@@ -1396,11 +1396,9 @@ Uacite
 
 
 Teerã
+Isfahan
 
-Carmânia
-
-
-
+Ardabil
 
 
 
@@ -1409,7 +1407,9 @@ Carmânia
 
 
 
-
+Khorasan do Sul
+Khorasan Razavi
+Khorasan do Norte
 
 
 
@@ -1518,6 +1518,40 @@ Trentino-Alto Ádige
 
 
 
+Bungoma
+Busia
+
+
+
+Homa Bay
+
+Kajiado
+
+
+Kiambu
+Kilifi
+
+
+
+Kitui
+Kwale
+Laikipia
+
+Machakos
+
+
+Marsabit
+Meru
+
+Mombaça
+Murang'a
+
+
+Narok
+
+
+
+Samburu
 
 
 
@@ -1525,50 +1559,16 @@ Trentino-Alto Ádige
 
 
 
+Vihiga
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Pokot Ocidental
 Bisqueque
 
 
 
 
 
-
+Região de Osh
 
 
 
@@ -1590,7 +1590,7 @@ Kratié
 
 
 
-
+Oddar Meanchey
 
 
 
@@ -1620,7 +1620,7 @@ Kratié
 
 
 Kangwon
-
+Pyongan do Norte
 Pyongyang
 
 
@@ -1657,22 +1657,22 @@ Gangwon
 
 
 
-Almaty (região)
+Região de Almaty
 
 
-Aqtöbe
+Aktobe
 
-
-
-
-
-Cazaquistão do Sul
-
-Qarağandı
+Atyrau
 
 
 
+Turquestão
 
+Karaganda
+Abai
+Jetisu
+Ulytau
+Kostanay
 
 
 
@@ -1691,8 +1691,10 @@ Jambyl
 
 
 
+Bolikhamxai
 
 
+Província de Vientiane
 
 
 
@@ -1775,6 +1777,7 @@ Jambyl
 
 
 
+Aizkraukle
 
 
 
@@ -1791,6 +1794,7 @@ Jambyl
 
 
 
+Madona
 
 
 
@@ -1805,27 +1809,23 @@ Jambyl
 
 
 
+Līvāni
 
 
+Augšdaugava
 
 
 
 
 
+Dienvidkurzeme
 
 
 
 
 
 
-
-
-
-
-
-
-
-
+Zawiya
 
 
 
@@ -1836,6 +1836,20 @@ Murzuque
 
 
 
+Butnan
+
+
+Murqub
+
+
+
+
+Fez-Meknès
+
+Béni Mellal-Khénifra
+
+
+Drâa-Tafilalet
 
 
 
@@ -1843,21 +1857,7 @@ Murzuque
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Transnístria
 
 
 
@@ -1895,7 +1895,7 @@ Bender
 Andrijevica (município)
 Bar (município)
 Berane (município)
-Bijelo Polje (município)
+
 Budva (município)
 Cetinje (município)
 Danilovgrad (município)
@@ -1907,7 +1907,7 @@ Mojkovac (município)
 
 Pljevlja (município)
 
-Podgoritza (município)
+
 
 
 Tivat (município)
@@ -1921,6 +1921,12 @@ Tivat (município)
 
 
 
+Haute Matsiatra
+
+
+
+Fitovinany
+Vatovavy
 
 
 
@@ -1948,19 +1954,13 @@ Tivat (município)
 
 
 
+Maloelap
 
 
 
 
 
-
-
-
-
-
-
-
-
+Ujae
 
 
 
@@ -1990,7 +1990,7 @@ Município de Kruševo
 Município de Lipkovo
 Município de Lozovo
 Município de Makedonska Kamenica
-Município de Negotino
+
 Município de Novo Selo
 Município de Pehčevo
 
@@ -2009,7 +2009,7 @@ Município de Sveti Nikole
 Município de Vasilevo
 
 Município de Vinica
-Município de Vrapčište
+Vrapčište
 Município de Zelenikovo
 Município de Želino
 
@@ -2061,28 +2061,28 @@ Bamaco
 
 
 
+Arkhangai
+
+Bayan-Ölgii
+
+Dornogovi
+Dundgovi
+
+Govi-Altai
+Khentii
+Khovd
+Khövsgöl
+Ömnögovi
+Övörkhangai
 
 
+Töv
 
+Ulan Bator
 
+Darkhan-Uul
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Orkhon
 
 
 
@@ -2182,25 +2182,25 @@ Porto Luís
 
 
 
+Addu
+Laamu
+
+
+
+
+Faafu
+Gaafu Alif
+
+
+
+Kaafu
 
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+Thaa
 
 
 
@@ -2251,9 +2251,18 @@ Jor
 
 
 
+Sabah
 
+Cabo Delgado
+Gaza
+Inhambane
 
+Sofala
+Nampula
+Niassa
+Tete
 
+Manica
 
 
 
@@ -2309,6 +2318,7 @@ Jor
 
 
 
+Rivers
 
 
 
@@ -2331,18 +2341,8 @@ Jor
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+Costa Caribe Norte
+Costa Caribe Sul
 
 
 
@@ -2372,6 +2372,11 @@ Møre og Romsdal
 
 
 
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 
 
 
@@ -2386,6 +2391,7 @@ Møre og Romsdal
 
 
 
+Marlborough
 
 
 
@@ -2396,6 +2402,18 @@ Møre og Romsdal
 
 
 
+Al Batinah Sul
+
+Ash Sharqiyah Sul
+Mascate
+
+Dhofar
+
+
+Al Batinah Norte
+Ash Sharqiyah Norte
+
+Chiriquí
 
 
 
@@ -2403,28 +2421,10 @@ Møre og Romsdal
 
 
 
+Veraguas
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Panamá Oeste
 
 
 
@@ -2437,25 +2437,17 @@ Cusco
 
 
 
+La Libertad
+
+Região de Lima
+
+Madre de Dios
+Moquegua
 
 
 
 
-
-
-
-Piúra
-
-San Martín (região)
-
-
-
-
-
-
-
-
-
+Tacna
 
 
 
@@ -2464,9 +2456,17 @@ San Martín (região)
 
 
 
+Província Central
+
+Baía de Milne
+
+Terras Altas do Sul
 
 
 
+Terras Altas Orientais
+
+Sepik Oriental
 
 
 
@@ -2481,6 +2481,17 @@ San Martín (região)
 Ilocos
 
 
+Bicol
+
+
+
+
+
+Davao
+
+
+Bangsamoro
+Cordillera
 
 
 
@@ -2490,34 +2501,23 @@ Ilocos
 
 
 
+Islamabad
+Baixa Silésia
 
-
-
-
-
-
-
-
-
-
-
-
-
-Voivodia da Cujávia-Pomerânia
-
-
-
-Voivodia da Pequena Polônia
-
+Łódź
+Lublin
+Lubúsquia
+Pequena Polônia
+Mazóvia
 Voivodia de Opole
+Subcarpácia
 
-Voivodia da Podláquia
-Voivodia da Pomerânia
-Voivodia da Silésia
-Voivodia de Santa Cruz
 
-Voivodia da Grande Polônia
 
+Santa Cruz
+Vármia-Masúria
+Grande Polônia
+Pomerânia Ocidental
 
 
 
@@ -2601,25 +2601,25 @@ San Germán
 
 Cisjordânia
 
+Beja
 
+Bragança
+Castelo Branco
 
+Évora
+Faro
+Madeira
 
-
-
-
-
-Região Autônoma da Madeira
-
-
+Leiria
 Lisboa
+Portalegre
+Porto
+Santarém
+Setúbal
 
+Vila Real
 
-
-
-
-
-
-
+Açores
 
 
 
@@ -2640,7 +2640,7 @@ Lisboa
 
 
 Caazapá
-
+Departamento Central
 
 
 
@@ -2699,6 +2699,7 @@ Doha
 
 
 
+Vaslui
 
 
 
@@ -2707,103 +2708,108 @@ Doha
 
 
 
+República de Altai
 
+Amur
+Arkhangelsk
+Astracã
 
-
-
-
-
-
-
-
+Belgorod
+Briansk
 Buriácia
 Chechênia
+Cheliabinsk
 
 
 
+Inguchétia
+Irkutsk
+Ivanovo
 
-Inguxétia
+Kaliningrado
 
+Kaluga
 
-
-
-
-
-
-
-Oblast de Kemerovo
-
+Carélia
+Kemerovo
+Khabarovsk
 
 Khantia-Mansia
-
-
-
-
-
-
-
-
-
+Kirov
+Komi
+Kostroma
+Krasnodar
+Kurgan
+Kursk
+Leningrado
+Lipetsk
+Magadan
 
 
 Oblast de Moscou
 
+Murmansk
+Nenétsia
+Níjni Novgorod
+Novgorod
+Novosibirsk
+Omsk
+Oremburgo
+Oriol
+Penza
 
-
-
-
-
-
-Oblast de Oremburgo
-
-
-
-
-
-
+Pskov
+Rostov
+Riazan
 Iacútia
+Sacalina
+Samara
 
+Saratov
 
+Smolensk
+Stavropol
+Sverdlovsk
+Tambov
 
-
-
-
-
-
-
-
-
-
-
-
+Tomsk
+Tula
+Tver
+Tiumen
 
 Udmúrtia
 Ulianovsk
+Vladimir
+Volgogrado
+Vologda
+Voronej
+Iamália-Nenétsia
+Iaroslavl
+
+Perm
+Krasnoiarsk
+
+Transbaicália
 
 
 
 
 
-
-
-
-Krai de Krasnoiarsk
-Krai de Camecháteca
-Krai de Zabaykalsky
-
-
-
-
-
-
-
-Oriental
-Al Qasim
-
-
+Al Bahah
+Medina
+Província Oriental
+Al-Qassim
+Riad
+Asir
 Hail
 Meca
-Al Hudud ash Shamaliyah
+Fronteiras do Norte
+
+Jizan
+
+Al Jawf
+
+Guadalcanal
 
 
 
@@ -2841,13 +2847,7 @@ Al Hudud ash Shamaliyah
 
 
 
-
-
-
-
-
-
-
+Darfur Oriental
 
 
 
@@ -3096,6 +3096,8 @@ Piran
 Trenčín
 
 
+Província Oriental
+Província do Norte
 
 
 
@@ -3120,6 +3122,7 @@ Trenčín
 
 
 
+Kédougou
 
 
 
@@ -3151,16 +3154,18 @@ Trenčín
 
 
 
+Jonglei
 
+Bahr el Ghazal do Norte
 
 
+Warrap
+Bahr el Ghazal Ocidental
 
 
-Bar-El-Gazal do Norte
 
 
 
-Bar-El-Gazal Ocidental
 
 
 
@@ -3176,14 +3181,9 @@ Bar-El-Gazal Ocidental
 
 
 
+Raqqa
 
-
-
-
-
-
-
-
+Daraa
 
 
 
@@ -3198,16 +3198,25 @@ província de Damasco
 
 
 
+Guéra
 
 
+Logone Ocidental
+Logone Oriental
 
+Salamat
 
+Chari-Baguirmi
+Mayo-Kebbi Oriental
 
 
 
+Mayo-Kebbi Ocidental
 
 
 
+Sila
+Tibesti
 
 
 
@@ -3254,21 +3263,12 @@ província de Damasco
 
 
 
+Bangcoc
 
 
 
 
-província de Ántom
 
-
-
-
-Bancoque
-
-
-
-
-província de Chomburi
 
 
 
@@ -3286,6 +3286,28 @@ província de Chomburi
 
 Ilhas Phuket
 
+Nakhon Si Thammarat
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nong Bua Lamphu
+
+Bueng Kan
+
+
+
+
+Distritos de Subordinação Republicana
 
 
 
@@ -3300,33 +3322,11 @@ Ilhas Phuket
 
 
 
-província de Nǭngbūalamphū
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Daşoguz
 
 
 
@@ -3365,7 +3365,7 @@ Vava'u
 
 
 
-
+Aydın
 
 
 
@@ -3495,36 +3495,36 @@ Zanzibar Central/South
 
 
 
+Njombe
+Simiyu
 
+Cherkasy
+Chernihiv
+Chernivtsi
 
+Donetsk
+Ivano-Frankivsk
+Kharkiv
 
-Oblast de Chercássi
-
-
-Oblast de Dnipropetrovsk
-
-
-Oblast de Carcóvia
-Oblast de Quérson
-
-
-República Autônoma da Crimeia
+Khmelnitski
+Kirovohrad
+Crimeia
 
 Oblast de Kiev
+Lugansk
+Lviv
+Mikolaiv
+Odessa
+Poltava
 
 
-Oblast de Mikolaiv
-
-oblast de Poltava
-Oblast de Rivne
-
-
-
-
-
-
-
-Oblast de Jitomir
+Sumi
+Ternopil
+Vinnytsia
+Volínia
+Transcarpátia
+Zaporíjia
+Jitomir
 
 
 
@@ -3588,25 +3588,26 @@ Vermont
 
 
 Artigas
-
-
-
+Canelones
+Cerro Largo
+Colonia
 Durazno
 Flores
 
 
+Maldonado
 
-
-
+Paysandú
 
 Rivera
 Rocha
+Salto
 
 
-
-
+Tacuarembó
 Treinta y Tres
 
+Bucara
 
 
 
@@ -3616,6 +3617,7 @@ Treinta y Tres
 
 
 
+Região de Tashkent
 
 
 
@@ -3624,17 +3626,31 @@ Treinta y Tres
 
 
 
-
-
-
+Amazonas
 Anzoátegui
-
-
-
+Apure
+Aragua
+Barinas
 Bolívar
+Carabobo
+Cojedes
 
+Falcón
+Guárico
+Lara
+Mérida
+Miranda
+Monagas
+Nueva Esparta
+Portuguesa
+Sucre
+Táchira
+Trujillo
+Yaracuy
+Zulia
 
 
+La Guaira
 
 
 
@@ -3650,21 +3666,27 @@ Bolívar
 
 
 
+Haiphong
 
 
 
+Nghe An
 
 
+Hue
+Da Nang
 
 
 
 
 
 
+Cidade de Ho Chi Minh
 
 
 
 
+Can Tho
 
 
 
@@ -3697,44 +3719,22 @@ Bolívar
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Shabwa
 Hodeida
 
 
+Marib
+Saada
+Província de Sanaa
+
+
+Al Bayda
 
 
 
 
 
-
-
-
-
-
-
-
+Cidade de Sanaa
 
 
 
@@ -3761,22 +3761,22 @@ KwaZulu-Natal
 Mpumalanga
 
 
+Província do Noroeste
 
 
 
 
 
 
+Província do Noroeste
 
 
 
+Muchinga
 
 
 
-
-
-
-
+Mashonaland Leste
 
 
 

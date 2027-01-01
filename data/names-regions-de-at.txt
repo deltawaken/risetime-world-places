@@ -717,7 +717,7 @@ BR-RS
 
 
 Südmähren
-Südböhmen
+
 
 
 
@@ -1256,11 +1256,11 @@ Asan-Maina
 
 
 
-Bali
 
 
 
 
+Jawa Tengah
 
 Daérah Istiméwa Yogyakarta
 
@@ -2331,6 +2331,7 @@ Bender
 
 
 
+Departamento Granada
 
 
 
@@ -2514,6 +2515,7 @@ Bender
 
 
 
+Woiwodschaft Ermland-Masuren
 
 
 
@@ -2661,9 +2663,7 @@ Bender
 
 
 
-
-
-
+Kreis Alba
 
 
 

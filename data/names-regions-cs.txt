@@ -94,30 +94,30 @@ Jerevan
 
 Bié
 
+Cuanza Norte
+Cuanza Sul
+Cunene
 
-
-
-
-
+Huíla
 Malanje
+Namibe
 
+Uíge
 
-
-
-
-
+Lunda Norte
+Lunda Sul
 Bengo
 Luanda
+Cubango
+Cuando
 
-
-
-
+provincie Buenos Aires
 Catamarca
 Chaco
 Chubut
 Córdoba
 Corrientes
-
+Autonomní město Buenos Aires
 Entre Ríos
 Formosa
 Jujuy
@@ -131,7 +131,7 @@ Salta
 San Juan
 San Luis
 Santa Cruz
-Santa Fé
+Santa Fe
 Santiago del Estero
 Ohňová země
 Tucumán
@@ -242,29 +242,29 @@ Brčko
 
 
 Dhácká oblast
-Khulanská oblast
-Rádžašáhská oblast
+Khulnská oblast
+Rádžšáhská oblast
 Čattagrámská oblast
 Barišálská oblast
-Silétská oblast
+Silhetská oblast
 Rangpurská oblast
 Mymensinghská oblast
 Bruselský region
 Vlámský region
 Valonsko
+Boucle du Mouhoun
+Cascades
 
 
 
 
 
 
-
-Goulmou
-
+Hauts-Bassins
 
 
 
-
+Sud-Ouest
 Blagoevgradská oblast
 Burgaská oblast
 Dobričská oblast
@@ -303,6 +303,7 @@ Muharrak
 
 
 
+Kirundo
 
 
 
@@ -310,12 +311,11 @@ Muharrak
 
 
 
+Rumonge
 
-
-
-
-
-
+Atakora
+Atlantique
+Borgou
 
 
 
@@ -332,15 +332,15 @@ Hamilton
 
 
 
-Departement Chuquisaca
+Chuquisaca
 Cochabamba
-Departement Beni
-Departement La Paz
-Departement Oruro
+Beni
+La Paz
+Oruro
 Pando
-Departement Potosí
-departement Santa Cruz
-Departement Tarija
+Potosí
+Santa Cruz
+Tarija
 
 
 Svatý Eustach
@@ -396,7 +396,7 @@ Crooked Island
 
 
 
-
+Severní Eleuthera
 
 
 
@@ -423,13 +423,14 @@ Chhukha
 
 
 
-
+Centrální distrikt
 
 Okres Kgalagadi
 
 
 
 
+Jižní distrikt
 
 
 
@@ -437,8 +438,7 @@ Okres Kgalagadi
 
 
 
-
-
+Sowa
 Brestská oblast
 Homelská oblast
 Hrodenská oblast
@@ -446,12 +446,12 @@ Minsk
 Minská oblast
 Mohylevská oblast
 Vitebská oblast
-
+Belize
 
 Distrikt Corozal
+Orange Walk
 
-
-
+Toledo
 
 Britská Kolumbie
 
@@ -465,24 +465,29 @@ Ostrov prince Edwarda
 
 Severozápadní teritoria
 
-
-
-
+Équateur
+Východní Kasai
+Kinshasa
 Kongo Central
 Maniema
 Severní Kivu
 Jižní Kivu
+Dolní Uele
+Horní Katanga
+Horní Lomami
+Horní Uele
 
-
-
-
-
-
+Kasai
 
 
 
 
 Střední Kasai
+Mai-Ndombe
+
+Severní Ubangi
+
+Jižní Ubangi
 
 
 
@@ -491,31 +496,26 @@ Střední Kasai
 
 
 
+Kémo
 
 
+Nana-Mambéré
 
 
+Ouham-Pendé
 
 
-
-
-
-
-
-
-
-
-
+Sangha-Mbaéré
 
 Bangui
 
 
 
+Bouenza
+Kouilou
 
 
-
-
-
+Niari
 
 
 
@@ -551,13 +551,13 @@ Zug
 Curych
 
 
-distrikt Hor
 
 
 
 
 
 
+Abidžan
 
 
 
@@ -578,28 +578,28 @@ Valparaíso
 Aysén
 Antofagasta
 Araukánie
-Region Atacama
-Bío-Bío
-Region Coquimbo
-Region O'Higgins
+Atacama
+Biobío
+Coquimbo
+O'Higgins
 Magallanes a Chilská Antarktida
-Region Maule
+Maule
 Metropolitní region Santiago
 Los Lagos
-Region Tarapacá
-Region Arica y Parinacota
+Tarapacá
+Arica y Parinacota
 Los Ríos
 Ñuble
+Východní region
+Přímořský region
+Severozápadní region
+Západní region
+Jihozápadní region
+Adamaoua
+Centrální region
 
-Littoral
-Severozápadní provincie
-
-
-
-
-
-
-
+Severní region
+Jižní region
 An-chuej
 Če-ťiang
 Ťiang-si
@@ -674,7 +674,7 @@ San José
 Pinar del Río
 
 Matanzas
-
+Ostrov mládeže
 Camagüey
 Ciego de Ávila
 Cienfuegos
@@ -684,7 +684,7 @@ Holguín
 
 Sancti Spíritus
 Santiago de Cuba
-
+Villa Clara
 
 Mayabeque
 
@@ -715,13 +715,13 @@ Larnaka
 Nikósie
 Distrikt Lemesos
 Distrikt Pafos
-
+Praha
 
 
 
 
 Královéhradecký
-Liberecký
+
 
 
 
@@ -773,10 +773,10 @@ Provincie Dajabón
 
 
 
+La Altagracia
 
 
-
-
+María Trinidad Sánchez
 
 
 Provincie Puerto Plata
@@ -792,23 +792,23 @@ Provincie San Juan
 
 
 
-Provincie Monte Plata
+
 
 
 
 Provincie San José de Ocoa
+Santo Domingo
 
+Batna
 
-
-
-
+Médéa
 Mostaganem
 Provincie Vahrán
 Saida
+Sétif
 
 
-
-Tilimsán
+Tlemcen
 
 Biskra
 Blida
@@ -816,19 +816,19 @@ Blida
 Dželfa
 
 Džidžel
+Laghouat
+Mascara
+M’Sila
 
-
-
-
-
+Sidi Bel Abbès
 Skikda
 Tebessa
 
-
+Aïn Defla
 
 
 Béchar
-
+Bordj Bou Arréridj
 
 
 
@@ -857,29 +857,29 @@ Tipasa
 
 
 Galapágy
+Azuay
+Bolívar
 
-provincie Bolívar
+Carchi
 
-
-
-
+Cotopaxi
 El Oro
-
-
+Esmeraldas
+Guayas
 Imbabura
-
+Loja
 Los Ríos
 Manabí
 
 
+Pichincha
 
 
+Sucumbíos
+Napo
 
-
-
-
-
-
+Santa Elena
+Santo Domingo de los Tsáchilas
 
 
 
@@ -922,8 +922,8 @@ Súhág
 Jižní Sinaj
 Severní Sinaj
 
-
-
+Anseba
+Debub
 Jižní rudomořský region
 
 
@@ -943,24 +943,24 @@ Kastilie a León
 Katalánsko
 
 Galicie
-Autonomní společenství Baskicko
+Baskicko
 Valencijské společenství
 
 
 Addis Abeba
 Afarsko
 Amharsko
-Beningšangul-Gumuz
+Benišangul-Gumuz
 Dire Dawa
 Gambela
 Harari
 Oromie
-Somálsko
+Somálský region
 Tigraj
-
-
+Střední Etiopie
+Jižní Etiopie
 Sidama
-
+Jihozápadní Etiopie
 
 Vlastní Finsko
 
@@ -979,11 +979,11 @@ Střední Pohjanmaa
 Severní Pohjanmaa
 
 Laponsko
+Střední divize
+Východní divize
+Severní divize
 
-
-
-
-
+Západní divize
 
 
 Chuuk
@@ -995,7 +995,7 @@ Streymoy
 Suðuroy
 Vágar
 
-Centre
+
 Burgundsko-Franche-Comté
 
 
@@ -1005,7 +1005,7 @@ Bretaň
 Nová Akvitánie
 Okcitánie
 
-
+Provence-Alpes-Côte d’Azur
 
 
 Haut-Ogooué
@@ -1039,6 +1039,7 @@ Rača Lečchumi a Kvemo Svaneti
 Samegrelo-Zemo Svaneti
 Samcche-Džavachetie
 Šida Kartli
+Francouzská Guyana
 
 
 
@@ -1049,12 +1050,22 @@ Samcche-Džavachetie
 
 
 
-
-Greater Accra
-
-
-
+Velká Akkra
+Ashanti
+Střední region
+Východní region
 Severní kraj
+Volta
+Západní region
+Horní východní region
+
+
+
+
+Severovýchodní region
+
+
+Západoseverní region
 
 
 
@@ -1067,24 +1078,13 @@ Severní kraj
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Boké
+Kindia
+Faranah
+Kankan
+Labé
+Mamou
+Nzérékoré
 
 
 
@@ -1108,28 +1108,28 @@ Attika
 Severní Egeis
 Jižní Egeis
 Kréta
+Alta Verapaz
 
 
 
 
+Escuintla
+Guatemala
+Huehuetenango
+Izabal
 
-
-
-
-
-
-
+Jutiapa
 Petén
 
 
+Retalhuleu
 
+San Marcos
+Santa Rosa
 
+Suchitepéquez
 
-
-
-
-
-
+Zacapa
 
 
 Asan-Maina
@@ -1164,7 +1164,7 @@ Barima-Waini
 East Berbice-Corentyne
 Essequibo Islands-West Demerara
 
-
+Pomeroon-Supenaam
 
 
 
@@ -1185,25 +1185,25 @@ Wan Čchaj
 
 
 
-
-
+Yuen Long
+Atlántida
 Choluteca
-
+Colón
 Comayagua
-
+Copán
 Cortés
-
-
+El Paraíso
+Francisco Morazán
 Gracias a Dios
-
+Intibucá
 Islas de la Bahía
-
-
+La Paz
+Lempira
 
 Olancho
-
-
-
+Santa Bárbara
+Valle
+Yoro
 Bjelovarsko-bilogorská župa
 Brodsko-posávská župa
 Dubrovnicko-neretvanská župa
@@ -1225,15 +1225,15 @@ Vukovarsko-sremská župa
 Zadarská župa
 Záhřebská župa
 
+Severozápadní departement
+Artibonite
 
 
 
+Západní departement
 
-
-Ouest
-
-
-
+Jihovýchodní departement
+Grand’Anse
 
 Bács-Kiskun
 Baranya
@@ -1262,12 +1262,12 @@ Jakarta
 Jambi
 Střední Jáva
 Východní Jáva
-Daérah Istiméwa Yogyakarta
+Yogyakarta
 Západní Kalimantan
 Jižní Kalimantan
 Střední Kalimantan
 Východní Kalimantan
-
+Lampung
 Západní Nusa Tenggara
 Východní Nusa Tenggara
 Střední Sulawesi
@@ -1291,8 +1291,8 @@ Západní Sulawesi
 Severní Kalimantan
 Jihozápadní Papua
 
-
-
+Jižní Papua
+Střední Papua
 
 
 
@@ -1361,10 +1361,10 @@ Uttarákhand
 Telangána
 
 
-Guvernorát Anbár
-Guvernorát Basra
+Anbár
+Basra
 Guvernorát Mutanná
-Guvernorát Kádisíja
+Kádisíja
 Guvernorát Sulejmánie
 Guvernorát Bábil
 Bagdád
@@ -1374,7 +1374,7 @@ Guvernorát Dijála
 Guvernorát Irbíl
 Guvernorát Karbalá
 Guvernorát Kirkúk
-Guvernorát Majsán
+Majsán
 Guvernorát Ninive
 Guvernorát Wásit
 Nadžaf
@@ -1465,7 +1465,7 @@ Zarká
 
 Ma'án
 Adžlún
-
+Akaba
 Džaraš
 
 Aiči
@@ -1544,7 +1544,7 @@ Jamanaši
 
 
 
-
+Murang’a
 
 
 
@@ -1590,7 +1590,7 @@ Phnompenh
 
 
 
-
+Oddar Meanchey
 Sihanoukville
 
 
@@ -1619,7 +1619,7 @@ Mwali
 Jižní Hamgjŏng
 Jižní Hwanghä
 Severní Hwanghä
-Kangwon
+Kangwŏn
 Severní Pchjŏngan
 Pchjongjang
 Rjanggang
@@ -1645,8 +1645,8 @@ Tedžon
 Jižní Kjongsang
 
 Sedžong
-
-
+Al Asimah
+Al Ahmadi
 
 
 
@@ -1675,27 +1675,27 @@ Ulytauská oblast
 Kostanajská oblast
 Kyzylordská oblast
 Východokazachstánská oblast
-
+Šymkent
 Severokazachstánská oblast
 Žambylská oblast
-Provincie Attapeu
+Attapeu
 
 Houaphanh
 Oudomxay
-Provincie Sainyabuli
-Provincie Xiangkhouang
+Sainyabuli
+
 Khammouane
 Luang Namtha
-Provincie Luang Prabang
+Luang Prabang
 Provincie Phongsaly
-Provincie Salavan
-Provincie Savannakhet
+
+Savannakhet
 Bokeo
 Bolikhamsai
 Prefektura Vientiane
 Sekong
 Provincie Vientiane
-Provincie Xaisomboun
+Xaisomboun
 Bejrútský guvernorát
 Horský Libanon
 Jižní Libanon
@@ -1732,6 +1732,13 @@ Baalbek-Hermel
 
 
 
+Severní provincie
+Bong
+Nimba
+Sinoe
+
+Grand Cape Mount
+Maryland
 
 
 
@@ -1739,15 +1746,8 @@ Baalbek-Hermel
 
 
 
-
-
-
-
-
-
-
-
-
+Gbarpolu
+River Gee
 
 
 
@@ -1777,6 +1777,7 @@ Kanton Mersch
 Kanton Redingen
 Kanton Remich
 
+Aizkraukle
 
 
 
@@ -1793,8 +1794,7 @@ Kanton Remich
 
 
 
-
-
+Madona
 
 
 
@@ -1809,10 +1809,10 @@ Kraj Tukums
 
 Ādaži (kraj/okres)
 Ķekava
+Līvāni
 
 
-
-
+Augšdaugava
 
 
 
@@ -1825,26 +1825,26 @@ Al-Džufra
 Al-Kufra
 
 
+Zawiya
+
+
+
+Misuráta
 
 
 
 
 
 
+Butnan
 
 
-
-
-
-
-
-
-
+Murqub
 Al Wáhát
 
+Tanger-Tetuán-Al Hoceima
 
-
-
+Fes-Meknes
 
 
 
@@ -1857,8 +1857,8 @@ Sús-Mássa
 
 Gagauzsko
 Kišiněvská municipalita
-Autonomní územně správní jednotka se zvláštním statusem Podněstří
-Okres Anenii Noi
+Podněstří
+
 Bălți
 Okres Basarabeasca
 Bender
@@ -1866,7 +1866,7 @@ Okres Briceni
 Okres Cahul
 Okres Cantemir
 Okres Călărași
-Okres Căușeni
+Căușeni
 Okres Cimișlia
 Okres Criuleni
 Okres Dondușeni
@@ -1874,7 +1874,7 @@ Okres Drochia
 Okres Dubăsari
 Okres Edineț
 Okres Fălești
-Okres Florești
+Florești
 Okres Glodeni
 Okres Hîncești
 Okres Ialoveni
@@ -1921,26 +1921,26 @@ Analamanga
 Vakinankaratra
 Itasy
 Bongolava
-
+Haute Matsiatra
 Amoron'i Mania
-
-
-
-
+Ihorombe
+Atsimo-Atsinanana
+Fitovinany
+Vatovavy
 Atsinanana
-
+Analanjirofo
 Alaotra Mangoro
-
-
-
+Boeny
+Sofia
+Betsiboka
 Melaky
-
-
-
-
-
-
-
+Atsimo-Andrefana
+Androy
+Anosy
+Menabe
+Diana
+Sava
+Ailinglaplap
 
 
 
@@ -1954,13 +1954,13 @@ Kwajalein
 
 
 
-
+Maloelap
 
 
 
 Namu
 
-
+Ujae
 
 
 
@@ -1990,7 +1990,7 @@ Opština Kriva Palanka
 
 
 Opština Makedonska Kamenica
-Opština Negotino
+
 Opština Novo Selo
 
 
@@ -2009,7 +2009,7 @@ Opština Tearce
 Opština Vasilevo
 
 
-
+Vrapčište
 
 
 
@@ -2036,13 +2036,13 @@ Opština Valandovo
 Opština Debarca
 
 Bamako
-
-
+Kayes
+Mopti
 Ségou
-
-
-
-
+Sikasso
+Koulikoro
+Timbuktu
+Gao
 
 
 
@@ -2058,27 +2058,27 @@ Sakainská oblast
 Tenaserimská oblast
 Monský stát
 Makweiská oblast
-
+Bago
 Rangúnská oblast
 
 Severochangajský ajmag
-
+Bajanchongor
 Bajanölgijský ajmag
 Východní ajmag
 Východogobijský ajmag
-
-
-
+Středogobijský ajmag
+Zavchan
+Gobi-altajský ajmag
 Chentij
 Chovdský ajmag
-
+Chövsgöl
 Jihogobijský ajmag
-
+Jihochangajský ajmag
 Selengský ajmag
 Süchbátarský ajmag
 Centrální ajmag
-
-
+Uvs
+Ulánbátar
 
 Darchanúlský ajmag
 
@@ -2188,12 +2188,12 @@ Alif Dál
 Alif Alif
 Bá
 
-
+Fáfu
 Gáfu Alif
 Gáfu Dálu
 Há Alif
 Há Dálu
-Kaafu
+Káfu
 Lavijani
 
 Gnavijani
@@ -2202,8 +2202,8 @@ Rá
 Šavijani
 Tá
 
-
-
+Střední kraj
+Severní kraj
 Jižní kraj
 Aguascalientes
 Baja California
@@ -2253,16 +2253,16 @@ Penang
 
 
 
+Cabo Delgado
+Gaza
+Inhambane
+Provincie Maputo
+Sofala
 
+Niassa
 
-
-
-
-
-
-
-
-
+Zambézie
+Manica
 Maputo
 
 Caprivi
@@ -2277,20 +2277,20 @@ Caprivi
 
 
 
+Západní Kavango
 
 
 
 
 
+Dosso
 
 
 
 
-
-
-
+Tillabéri
 Lagos
-
+Teritorium federálního hlavního města
 Ogun
 Akwa Ibom
 Cross River
@@ -2324,7 +2324,7 @@ Bayelsa
 Ebonyi
 Ekiti
 Gombe
-Nassarawa
+Nasarawa
 Zamfara
 Boaco
 Carazo
@@ -2341,8 +2341,8 @@ Matagalpa
 Nueva Segovia
 Río San Juan
 Rivas
-Región Autónoma del Atlántico Norte
-Región Autónoma del Atlántico Sur
+Severní karibské pobřeží
+Jižní karibské pobřeží
 Drenthe
 Frísko
 Gelderland
@@ -2358,9 +2358,9 @@ Flevoland
 Akershus
 Buskerud
 Finnmark
-Møre a Romsdal
+Møre og Romsdal
 Nordland
-
+Oslo
 Østfold
 Rogaland
 Telemark
@@ -2372,6 +2372,11 @@ Vestfold
 
 
 
+Bagmati
+Gandaki
+Lumbini
+Karnali
+Sudurpashchim
 
 
 
@@ -2379,12 +2384,7 @@ Vestfold
 
 
 
-
-
-
-
-
-
+Chathamské ostrovy
 
 
 
@@ -2439,7 +2439,7 @@ Ica
 Junín
 La Libertad
 Lambayeque
-Lima
+region Lima
 Loreto
 Madre de Dios
 Moquegua
@@ -2456,52 +2456,52 @@ Závětrné ostrovy
 
 Markézy
 
+Centrální provincie
 
-
-
-
-
-
+Milne Bay
+Severní provincie
+Jižní vysočina
+Západní provincie
 Autonomní území Bougainville
 Chimbu
+Východní vysočina
 
+Východní Sepik
+Madang
 
-
-
-
-
+Morobe
 
 
 Západní Nová Británie
+Západní Sepik
 
 
 
 
 
-
-
+Údolí Cagayan
 Střední Luzon
 
-
+Západní Visayas
 Střední Visayas
-
+Východní Visayas
 Poloostrov Zamboanga
 Severní Mindanao
 
 
 
-Autonomní region Muslimské Mindanao
+Bangsamoro
+Cordillera
 
 
-
-
+Metro Manila
 Balúčistán
 Chajbar Paštúnchwá
 Paňdžáb
 
 Ázád Kašmír
 Gilgit-Baltistán
-
+Islámábád
 Dolnoslezské vojvodství
 Kujavsko-pomořské vojvodství
 Lodžské vojvodství
@@ -2601,23 +2601,23 @@ Vieques
 Pásmo Gazy
 Západní břeh Jordánu
 
-Distrikt Beja
+Beja
 Distrikt Braga
+Bragança
+Castelo Branco
+
+Évora
+Faro
 
 
-
-
-
-
-
-
-Distrikt Lisabon
-
-Distrikt Porto
+Leiria
+Lisabon
+Portalegre
+Porto
 Santarém
-okres Setúbal
+Setúbal
 
-
+Vila Real
 
 Azory
 Aimeliik
@@ -2636,23 +2636,23 @@ Ngarchelong
 
 Peleliu
 
-
+Alto Paraná
 Amambay
-
-
-
-
-
-
-
-
-
-
+Caaguazú
+Caazapá
+Central
+Concepción
+Cordillera
+Guairá
+Itapúa
+Misiones
+Ñeembucú
+Paraguarí
 Presidente Hayes
+San Pedro
+Canindeyú
 
-
-
-
+Alto Paraguay
 Boquerón
 Dauhá
 
@@ -2674,9 +2674,9 @@ Botoșani
 Brašov
 
 
-Karaš-Severin
+Caraș-Severin
 Kluž
-
+Konstanca
 
 Dâmbovița
 
@@ -2686,7 +2686,7 @@ Galați
 
 Ialomița
 Jasy
-Maramureș
+Maramureš
 Mehedinți
 Mureș
 Neamț
@@ -2697,7 +2697,7 @@ Neamț
 Sibiň
 Sučava
 
-Temešská župa
+Timiș
 
 
 
@@ -2730,13 +2730,13 @@ Kaliningradská oblast
 Kalmycko
 Kalužská oblast
 Karačajsko-Čerkesko
-Karelská republika
+Karélie
 Kemerovská oblast
 Chabarovský kraj
 Chakasie
-
+Chantymansijský autonomní okruh
 Kirovská oblast
-Republika Komi
+
 Kostromská oblast
 Krasnodarský kraj
 Kurganská oblast
@@ -2795,21 +2795,21 @@ Kigali
 Severní provincie
 Západní provincie
 Jižní provincie
-Provincie al-Báha
-Provincie Medína
+al-Báha
+Medína
 Východní provincie
-Provincie al-Qassím
-Provincie Rijád
+al-Kasím
+Rijád
 Asír
-Provincie Háíl
+Há'il
 Mekka
-Provincie Severní hranice
-Provincie Nadžrán
-Džižan
-Tabúcká provincie
-Provincie al-Džauf
+Severní hranice
+Nadžrán
+Džizán
+Tabúk
+al-Džauf
 
-
+Guadalcanal
 
 
 
@@ -2832,25 +2832,25 @@ Centrální provincie
 
 
 
-
+Chartúm
 Rudé moře
-
-Al Qadarif
-
+al-Džazíra
+al-Kadárif
+Bílý Nil
 Modrý Nil
 Severní stát
-
-
+Západní Dárfúr
+Jižní Dárfúr
 Jižní Kordofán
 
-
-
-
-
+Nil
+Severní Dárfúr
+Severní Kordofán
+Sennár
 Východní Dárfúr
 
-
-Blekinge län
+Západní Kordofán
+Blekinge
 Gävleborg
 Gotland
 Halland
@@ -2864,10 +2864,10 @@ Norrbotten
 Östergötland
 Södermanland
 Uppsala
-Värmlands län
+Värmland
 Västerbotten
-Västernorrlandský kraj
-Västmanlan
+Västernorrland
+Västmanland
 Stockholm
 Skåne
 Västra Götaland
@@ -3096,9 +3096,9 @@ Prešovský kraj
 Trenčínský kraj
 Trnavský kraj
 Žilinský kraj
-
-
-
+Východní provincie
+Severní provincie
+Jižní provincie
 
 
 Acquaviva
@@ -3111,7 +3111,7 @@ San Marino
 Montegiardino
 
 
-Diourbelský kraj
+
 
 Thiès
 
@@ -3121,25 +3121,25 @@ Thiès
 
 
 
+Kaffrine
+Kédougou
 
-
-
-
-
-
-
-
+Bakool
+Banaadir
+Bari
+Bay
+Galguduud
 Gedo
-
-
-Jižní Džuba
-
+Hiiraan
+Střední Džuba
+Dolní Džuba
+Mudug
 Sanaag
-
-
+Střední Šabelle
+Dolní Šabelle
 
 Togdheer
-
+Woqooyi Galbeed
 Awdal
 Sool
 
@@ -3152,16 +3152,16 @@ Coronie
 
 
 
+Střední Ekvatorie
+Východní Ekvatorie
 
-Východní rovníková provincie
-
-
-
-
-
-
-
-
+Jezera
+Severní Bahr al-Ghazál
+Jednota
+Horní Nil
+Warrap
+Západní Bahr al-Ghazál
+Západní Ekvatorie
 
 
 Ahuachapán
@@ -3178,18 +3178,18 @@ Santa Ana
 San Vicente
 Sonsonate
 Usulután
-Guvernorát Hasaka
+Hasaka
 Guvernorát Latákia
 Guvernorát Kunejtra
-Guvernorát Rakka
+Rakka
 Guvernorát Suvajda
-Guvernorát Dar'á
-Guvernorát Dajr az-Zaur
+Dar'á
+Dajr az-Zaur
 guvernorát Ríf Dimašq
-Guvernorát Aleppo
-guvernorát Hamá
-Guvernorát Homs
-Guvernorát Idlib
+Aleppo
+Hamá
+Homs
+Idlib
 
 Guvernorát Tartús
 
@@ -3199,24 +3199,24 @@ Guvernorát Tartús
 Batha
 Wadi Fira
 Guéra
+Kanem
 
-
-Logone Occidental
-
-
+Západní Logone
+Východní Logone
+Ouaddaï
 Salamat
-
+Tandjilé
 Chari-Baguirmi
+Východní Mayo-Kebbi
+Střední Šari
 
 
+Západní Mayo-Kebbi
 
-
-
-
-Barh El Gazel
+Bahr el Gazel
 Borkou
 
-
+Tibesti
 
 
 Ostrovy Svatý Pavel a Amsterdam
@@ -3226,83 +3226,83 @@ Kergueleny
 
 
 
-
+Mae Hong Son
 Čiang Mai
 Čiang Rai
-
-
-
-
-
-
-
-
+Nan
+Lamphun
+Lampang
+Phrae
+Tak
+Sukhothai
+Uttaradit
+Kamphaeng Phet
 Phitsanulok
+Phichit
+Phetchabun
+Uthai Thani
+Nakhon Sawan
+Nong Khai
+Loei
+Sakon Nakhon
+Khon Kaen
+Kalasin
+Maha Sarakham
+Roi Et
+Chaiyaphum
+Nakhon Ratchasima
+Buri Ram
+Surin
 
+Narathiwat
 
+Sing Buri
+Lopburi
+Ang Thong
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Saraburi
 Nonthaburi
 
 
+Phayao
 
-
-
+Nakhon Nayok
 
 Čonburi
 Rayong
+Chanthaburi
+Trat
+Kanchanaburi
+Suphan Buri
 
 
 
 
+Phetchaburi
+Prachuap Khiri Khan
 
-
-
-
-
-
-
-
-
+Ranong
+Surat Thani
 Provincie Phang Nga
 Phuket
 Krabi
+Nakhon Si Thammarat
+Trang
 
 
+Songkhla
 
 
+Yasothon
+Nakhon Phanom
 
+Ubon Ratchathani
+Udon Thani
 
+Mukdahan
+Nong Bua Lamphu
 
-
-
-
-
-
-
-
-
-
-
+Bueng Kan
 Horský Badachšán
 Chatlonský vilájet
 Sogdijský vilájet
@@ -3324,22 +3324,22 @@ Centrálně spravované okresy
 
 
 
-
-Balkanský region
+Ahalský vilájet
+Balkánský vilájet
 Daşoguz
-Lebapský region
+Lebapský vilájet
 
 Ašchabad
 
 Kajruván
 
-
+Kef
 
 
 
 
 Nábul
-
+Siliana
 
 
 Madanín
@@ -3360,14 +3360,14 @@ Vava'u
 
 
 Adıyamanská provincie
-Provincie Afyonkarahisar
+
 Ağrıská provincie
 Amasyjská provincie
-Antalijská provincie
+Antalyjská provincie
 Artvinská provincie
 Aydınská provincie
 Balıkesirská provincie
-Biledžik
+
 Bingölská provincie
 Bitliská provincie
 Bolská provincie
@@ -3378,7 +3378,7 @@ Burdurská provincie
 Denizliská provincie
 Diyarbakırská provincie
 Edirneská provincie
-
+Elazığ
 Erzincanská provincie
 
 
@@ -3466,37 +3466,37 @@ Nanumaga
 Fu-ťien
 Kao-siung
 Tchaj-pej
-Provincie Tchaj-wan
+Tchaj-wan
+Pwani
+Dodoma
+Iringa
+Kigoma
+Kilimandžáro
+Lindi
+Mara
+Mbeya
+Morogoro
+Mtwara
+Mwanza
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Ruvuma
+Shinyanga
+Singida
+Tabora
 Tanga
+Kagera
 
 
 
 
-
-
+Rukwa
 
 Arusha
-
-
-
-
-
+Manyara
+Geita
+Katavi
+Njombe
+Simiyu
 
 Čerkaská oblast
 Černihivská oblast
@@ -3508,7 +3508,7 @@ Charkovská oblast
 Chersonská oblast
 Chmelnycká oblast
 Kirovohradská oblast
-Autonomní republika Krym
+Krym
 
 Kyjevská oblast
 Luhanská oblast
@@ -3525,10 +3525,10 @@ Volyňská oblast
 Zakarpatská oblast
 Záporožská oblast
 Žytomyrská oblast
-
-
-
-
+Centrální region
+Východní region
+Severní region
+Západní region
 Howlandův ostrov
 
 
@@ -3587,38 +3587,38 @@ Virginie
 
 Západní Virginie
 
-
+Artigas
 Canelones
-
+Cerro Largo
 Colonia
-
+Durazno
 Flores
 Florida
 Lavalleja
 Maldonado
 
-
-
-
-
-
+Paysandú
+Río Negro
+Rivera
+Rocha
+Salto
 San José
 Soriano
-
-
+Tacuarembó
+Treinta y Tres
 Andižanský vilájet
 Bucharský vilájet
 Ferganský vilájet
 Chorazmský vilájet
 Namanganský vilájet
-Navoiyská oblast
+Navojský vilájet
 Kaškadarjinský vilájet
 Karakalpakstán
 Samarkandský vilájet
-Surchandarijský kraj
+Surchandarjinský vilájet
 Taškent
 Taškentský vilájet
-Džizzacký vilájet
+Džizacký vilájet
 Syrdarjinský vilájet
 
 
@@ -3643,7 +3643,7 @@ Mérida
 Monagas
 Nueva Esparta
 Portuguesa
-Sucre (stát)
+Sucre
 Táchira
 Trujillo
 Yaracuy
@@ -3666,27 +3666,27 @@ Lang Son
 Quang Ninh
 
 
-
+Haiphong
 
 
 Thanh Hoa
-Nghệ An
+Nghe An
 Ha Tinh
 
 Hue
+Da Nang
 
 
 
 
 
 
+Ho Či Minovo Město
 
 
 
 
-
-
-
+Can Tho
 
 
 
@@ -3718,23 +3718,23 @@ Prizrenský okruh
 Abjan
 Aden
 
-Guvernorát Hadramaut
+Hadramaut
 
 Hudajda
+Al Mahwit
+Dhamar
+Ma'rib
+Sa'da
+Guvernorát Saná
 
 
-
-Provincie Sa'ada
-Saná
-
-
-
-
+Al Bayda
+Al Jawf
 
 
 
 Taiz
-
+Hlavní město Saná
 
 
 
@@ -3763,23 +3763,23 @@ Severní Kapsko
 
 Severozápadní provincie
 Západní Kapsko
-
+Západní provincie
 Centrální provincie
-
-Provincie Luapula
-
-
-
+Východní provincie
+Luapula
+Severní provincie
+Severozápadní provincie
+Jižní provincie
 Copperbelt
-
-
+Lusaka
+Muchinga
 Provincie Manica
 Gweru
+Střední Mashonaland
+Východní Mashonaland
+Západní Mashonaland
 
-
-
-
-
+Jižní Matabeleland
 
 
 

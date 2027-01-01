@@ -5497,9 +5497,9 @@
    "sha256": "6a44da8b85753a2d6e60e4f754bfd9c0d777f91890dfc0d56572e563e284cdf0"
   },
   "names-regions-ar.txt": {
-   "bytes": 82039,
-   "gzip9": 21512,
-   "sha256": "01d09555d349194c4172827ddbf36a4d0fc5b5cb70d79f670143b30e36966d8b"
+   "bytes": 72595,
+   "gzip9": 20733,
+   "sha256": "56d09ab3b8df07779c64a27cdcdccfe4ab3156139a8a3894bf8564249c2cf368"
   },
   "names-regions-arc.txt": {
    "bytes": 5567,
@@ -5817,9 +5817,9 @@
    "sha256": "5229f663c2408d40ff4acd7ffe57ce1d6be5c8198289ae3f844431146e28c755"
   },
   "names-regions-cs.txt": {
-   "bytes": 28636,
-   "gzip9": 12336,
-   "sha256": "3a29014e9ccdbedd162697c3e08b866a0578a2608626047d6d02d94c25628c7a"
+   "bytes": 32172,
+   "gzip9": 14288,
+   "sha256": "f0831bb43e56aa5ca9952b1f81e505443d4e2d57f53455f31b534887cc5fbe51"
   },
   "names-regions-csb.txt": {
    "bytes": 4658,
@@ -5857,19 +5857,19 @@
    "sha256": "8145dbaa1aa9248e0d1202f667b5e2f8dcf503a32b6118bd00ed02709dd1c34b"
   },
   "names-regions-de-at.txt": {
-   "bytes": 4006,
-   "gzip9": 277,
-   "sha256": "dc9fa9ca5472f330640d02078608263e01836eca90af90b88094e9b3210ede87"
+   "bytes": 4060,
+   "gzip9": 316,
+   "sha256": "90defed4138c746d780a44ed042cacf0f3ba68770fcb873dfe619fe1cadb3c5d"
   },
   "names-regions-de-ch.txt": {
-   "bytes": 6467,
-   "gzip9": 1614,
-   "sha256": "4e5b0d2e799a9554565f1e2e29bbde032569b67d10afa8836cb48e1a74112eb8"
+   "bytes": 7667,
+   "gzip9": 2122,
+   "sha256": "761502bc7333181181a6ba0843858cbaecef4d0d26733080f42254e77b4578f6"
   },
   "names-regions-de.txt": {
-   "bytes": 38475,
-   "gzip9": 17613,
-   "sha256": "6408813d88e13d5b43603d2e4f2b14cb9b40ac179fda089104e18c835f0f34f0"
+   "bytes": 34137,
+   "gzip9": 16870,
+   "sha256": "26d130b3249553fd862f65a54f08b7f47709659b4befdbfd008d38635ae2f619"
   },
   "names-regions-dga.txt": {
    "bytes": 3956,
@@ -5962,9 +5962,9 @@
    "sha256": "2ea376cadbb7ed4aaef1cda60d7ab430c29c31ca93e657eb6a9203f0ef695f07"
   },
   "names-regions-es.txt": {
-   "bytes": 46333,
-   "gzip9": 18318,
-   "sha256": "49c5a21180f4b6ea655c85a4ed70bca0016aae4697127d7393b9bf55220adbab"
+   "bytes": 38927,
+   "gzip9": 17345,
+   "sha256": "294c66b2a5e99d5b5490cf2af906557efb5074dbbb777df433ea629fd25838e8"
   },
   "names-regions-et.txt": {
    "bytes": 28359,
@@ -6307,9 +6307,9 @@
    "sha256": "5120c81071c8114c1e827992a69b6bad6ab392a46f32a74f415a81af8e5d485b"
   },
   "names-regions-id.txt": {
-   "bytes": 49474,
-   "gzip9": 18800,
-   "sha256": "da753bd74e0a2c168a5192d48a0025d0da24288539e9bae05ee9e553e2426412"
+   "bytes": 38588,
+   "gzip9": 16826,
+   "sha256": "6e839599366bd42cc78290a8b870475cec7c60dcea611b5268ba60adf67903af"
   },
   "names-regions-ie.txt": {
    "bytes": 6486,
@@ -7187,9 +7187,9 @@
    "sha256": "8e07dc5c3a5c9b56d6aaf64299d3c92bf853935cb0aaaf7da609d59de63eb4fc"
   },
   "names-regions-pt-br.txt": {
-   "bytes": 8574,
-   "gzip9": 2718,
-   "sha256": "39558360c653e6f1e5348f834ccca70e6227c2dca512f3d504a508a5d8bd3524"
+   "bytes": 11352,
+   "gzip9": 4627,
+   "sha256": "db55b65752016d150acdfd69257ea9dd46f48d193c7f008b49f1e2ca0763668a"
   },
   "names-regions-pt.txt": {
    "bytes": 34636,
@@ -7637,9 +7637,9 @@
    "sha256": "3e85ed990a2876b444777286cb5c9c68c0ec851fbb93bd3bb22aa68800face43"
   },
   "names-regions-tr.txt": {
-   "bytes": 39406,
-   "gzip9": 17079,
-   "sha256": "8f163aa48a36cddfab3c81903232970efb4953d7ee0b90aff56ab08e00e64b58"
+   "bytes": 33265,
+   "gzip9": 16074,
+   "sha256": "f0ef29ea0df78735f1761e967e1439e9ed0e49017ffdddf1b0cad658e9cf98d2"
   },
   "names-regions-ts.txt": {
    "bytes": 3882,
@@ -8281,8 +8281,8 @@
   "allCountries.zip": "59431e99c35ef8c4a3d8a870bb3737cb2252bca8748ee26381690c212da3ad66",
   "alternateNamesV2.zip": "ecbdcfc83872a134c73a035143480d8c145f95a6bfdbcc8f6f629d7831e87b12",
   "corrections": {
-   "rows": 16866,
-   "sha256": "f57fa17a36c97710674d0896c7b345ef6b757347b1baf766d7ba28b7a11c9a9a"
+   "rows": 22839,
+   "sha256": "96f164341f15910518affe4257ce117a48daa8a450f8755610ac65c3cf4efbd2"
   },
   "countryInfo.txt": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
   "names": {
@@ -9318,9 +9318,9 @@
     "nonEmpty": 3
    },
    "ar": {
-    "bytes": 82039,
-    "gzip9": 21512,
-    "nonEmpty": 3285
+    "bytes": 72595,
+    "gzip9": 20733,
+    "nonEmpty": 3414
    },
    "ar-latn": {
     "bytes": 3829,
@@ -9643,9 +9643,9 @@
     "nonEmpty": 93
    },
    "cs": {
-    "bytes": 28636,
-    "gzip9": 12336,
-    "nonEmpty": 1880
+    "bytes": 32172,
+    "gzip9": 14288,
+    "nonEmpty": 2276
    },
    "csb": {
     "bytes": 4658,
@@ -9683,21 +9683,21 @@
     "nonEmpty": 1
    },
    "de": {
-    "bytes": 38475,
-    "gzip9": 17613,
-    "nonEmpty": 2781
+    "bytes": 34137,
+    "gzip9": 16870,
+    "nonEmpty": 2778
    },
    "de-at": {
     "base": "de",
-    "bytes": 4006,
-    "gzip9": 277,
-    "nonEmpty": 17
+    "bytes": 4060,
+    "gzip9": 316,
+    "nonEmpty": 19
    },
    "de-ch": {
     "base": "de",
-    "bytes": 6467,
-    "gzip9": 1614,
-    "nonEmpty": 171
+    "bytes": 7667,
+    "gzip9": 2122,
+    "nonEmpty": 234
    },
    "dga": {
     "bytes": 3956,
@@ -9793,9 +9793,9 @@
     "nonEmpty": 2643
    },
    "es": {
-    "bytes": 46333,
-    "gzip9": 18318,
-    "nonEmpty": 2878
+    "bytes": 38927,
+    "gzip9": 17345,
+    "nonEmpty": 2869
    },
    "et": {
     "bytes": 28359,
@@ -10138,9 +10138,9 @@
     "nonEmpty": 39
    },
    "id": {
-    "bytes": 49474,
-    "gzip9": 18800,
-    "nonEmpty": 2922
+    "bytes": 38588,
+    "gzip9": 16826,
+    "nonEmpty": 2714
    },
    "ie": {
     "bytes": 6486,
@@ -11025,9 +11025,9 @@
    },
    "pt-br": {
     "base": "pt",
-    "bytes": 8574,
-    "gzip9": 2718,
-    "nonEmpty": 314
+    "bytes": 11352,
+    "gzip9": 4627,
+    "nonEmpty": 663
    },
    "qu": {
     "bytes": 12376,
@@ -11472,9 +11472,9 @@
     "nonEmpty": 58
    },
    "tr": {
-    "bytes": 39406,
-    "gzip9": 17079,
-    "nonEmpty": 2695
+    "bytes": 33265,
+    "gzip9": 16074,
+    "nonEmpty": 2673
    },
    "ts": {
     "bytes": 3882,
